@@ -2,29 +2,39 @@
 
 Last updated: 2026-12-23
 
-| Language tag | Language | Content | Status |
-|---|---|---|---|
-| th | Thai | Source research set | source |
-| en | English | Research set | draft / needs technical review |
-| lo | Lao | Not yet translated | planned |
-| km | Khmer | Not yet translated | planned |
-| vi | Vietnamese | Not yet translated | planned |
-| zh-Hans | Chinese (Simplified) | Not yet translated | planned |
-| zh-Hant | Chinese (Traditional) | Not yet translated | planned |
-| id | Indonesian | Not yet translated | planned |
-| ms | Malay | Not yet translated | planned |
-| my | Burmese | Not yet translated | planned |
-| hi | Hindi | Not yet translated | planned |
-| bn | Bengali | Not yet translated | planned |
-| ur | Urdu | Not yet translated | planned |
-| ar | Arabic | Not yet translated | planned |
-| es | Spanish | Not yet translated | planned |
-| pt | Portuguese | Not yet translated | planned |
-| fr | French | Not yet translated | planned |
-| de | German | Not yet translated | planned |
-| ja | Japanese | Not yet translated | planned |
-| ko | Korean | Not yet translated | planned |
-| ru | Russian | Not yet translated | planned |
-| sw | Swahili | Not yet translated | planned |
+This register distinguishes a localized research overview from a complete translation of the five-document research set. A language must not be described as fully translated merely because its landing page exists.
 
-This is an initial priority register, not an exhaustive list of human languages. The policy uses BCP 47 tags and permits contributions for any language. Do not mark a language reviewed until both language quality and technical meaning have been checked.
+| Language tag | Language | Research overview | Five research documents | Review |
+|---|---|---|---|---|
+| th | Thai | Source index | Source set (5/5) | source |
+| en | English | Available | Draft set (5/5) | needs technical review |
+| lo | Lao | Draft overview available | Not yet translated in full | needs language and technical review |
+| km | Khmer | Draft overview available | Not yet translated in full | needs language and technical review |
+| vi | Vietnamese | Draft overview available | Not yet translated in full | needs language and technical review |
+| zh-Hans | Chinese (Simplified) | Draft overview available | Not yet translated in full | needs language and technical review |
+| zh-Hant | Chinese (Traditional) | Draft overview available | Not yet translated in full | needs language and technical review |
+| id | Indonesian | Draft overview available | Not yet translated in full | needs language and technical review |
+| ms | Malay | Draft overview available | Not yet translated in full | needs language and technical review |
+| my | Burmese | Draft overview available | Not yet translated in full | needs language and technical review |
+| hi | Hindi | Draft overview available | Not yet translated in full | needs language and technical review |
+| bn | Bengali | Draft overview available | Not yet translated in full | needs language and technical review |
+| ur | Urdu | Draft overview available | Not yet translated in full | needs language and technical review |
+| ar | Arabic | Draft overview available | Not yet translated in full | needs language and technical review |
+| es | Spanish | Draft overview available | Not yet translated in full | needs language and technical review |
+| pt | Portuguese | Draft overview available | Not yet translated in full | needs language and technical review |
+| fr | French | Draft overview available | Not yet translated in full | needs language and technical review |
+| de | German | Draft overview available | Not yet translated in full | needs language and technical review |
+| ja | Japanese | Draft overview available | Not yet translated in full | needs language and technical review |
+| ko | Korean | Draft overview available | Not yet translated in full | needs language and technical review |
+| ru | Russian | Draft overview available | Not yet translated in full | needs language and technical review |
+| sw | Swahili | Draft overview available | Not yet translated in full | needs language and technical review |
+
+## Coverage notes
+- Twenty additional language-specific research overview files were added under `translations/<language-tag>/research/README.md`.
+- These overviews summarize the scope, key topics, core measurement concepts and major cautions. They are machine-assisted drafts and have not been reviewed by native-language specialists.
+- The five full research documents are currently maintained in Thai and an English draft edition only. The other language editions are **not** complete translations of those five documents.
+- The root static website also contains legacy localized HTML pages. Their page-level translation status is separate from this research-library register.
+- This is a priority register, not an exhaustive list of human languages. The repository accepts contributions using any valid BCP 47 language tag.
+
+## Review requirements
+Do not mark a translation as reviewed until both a fluent speaker and a relevant technical reviewer have checked terminology, numbers, units, scientific names, tables, citations, uncertainty and safety cautions. When the Thai source changes, synchronize the English edition and all localized summaries/documents.
