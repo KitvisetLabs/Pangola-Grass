@@ -7,3 +7,16 @@ The repository contains 109 HTML pages across nine languages. Locale hubs use `/
 Business archive pictures appear only in the products galleries and do not represent current stock. Shop and field are separate locations; call 093-069-8712 to confirm the collection location and time before travelling.
 
 The project-folder robots.txt is a reference file, not the origin-level robots policy. No scripts, trackers, forms or dependencies are required to read the static HTML pages.
+
+## Knowledge Base & Research
+
+The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap.
+
+- [Research index (Thai)](research/README.md)
+- [Source guide synthesis](research/01-source-synthesis.md)
+- [Agronomy and feed science](research/02-agronomy-and-feed-science.md)
+- [Business, logistics and unit economics](research/03-business-and-unit-economics.md)
+- [Value chain and R&D opportunities](research/04-value-chain-and-rd.md)
+- [Research and field-validation roadmap](research/05-research-roadmap.md)
+
+**Evidence policy:** historical prices, supplier contacts, transport rates and carrier workflows in the source guide are not current quotes. Research findings are context-specific; fresh-weight and dry-matter figures must never be compared without conversion. See the research index for source and validation conventions.
