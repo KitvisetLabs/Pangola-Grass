@@ -8,6 +8,16 @@ Business archive pictures appear only in the products galleries and do not repre
 
 The project-folder robots.txt is a reference file, not the origin-level robots policy. No scripts, trackers, forms or dependencies are required to read the static HTML pages.
 
+## Pangola Value-Addition Proposal (7 research directions)
+
+A 13-page proposal has been synthesized into a Thai source document, an English edition, and localized summaries in all 20 priority languages. These are proposal summaries, not validation of the proposed technologies.
+
+- [Thai source synthesis](proposals/01-pangola-value-addition-proposal.md)
+- [English edition](translations/en/proposals/01-pangola-value-addition-proposal.md)
+- [All localized proposal summaries](translations/)
+- The proposal covers biomass-to-bio-crude/biochar, grass-derived food ingredients, nutrients for cultivated meat, an agro-bioindustrial cluster, air-to-fertilizer/water technology monitoring, sheltered smallholder drying equipment, and PTO-driven pelletizing equipment.
+- All technical routes remain subject to experimental validation, safety review, permits, and economic feasibility analysis.
+
 ## Multilingual Research Library
 
 Research-language coverage and translation status are tracked in [i18n/language-status.md](i18n/language-status.md). The Thai source and English draft contain the five-document research set. Additional language overview pages are available for Lao, Khmer, Vietnamese, Simplified and Traditional Chinese, Indonesian, Malay, Burmese, Hindi, Bengali, Urdu, Arabic, Spanish, Portuguese, French, German, Japanese, Korean, Russian and Swahili. These localized overviews are drafts; they are not full translations of all five research documents.
