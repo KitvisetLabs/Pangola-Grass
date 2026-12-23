@@ -29,6 +29,10 @@ This register distinguishes a localized research overview from a complete transl
 | ru | Russian | Draft overview available | Not yet translated in full | needs language and technical review |
 | sw | Swahili | Draft overview available | Not yet translated in full | needs language and technical review |
 
+## Additional proposal translation coverage
+
+A separate 13-page Pangola value-addition proposal has a Thai source synthesis at `proposals/01-pangola-value-addition-proposal.md`, an English edition at `translations/en/proposals/01-pangola-value-addition-proposal.md`, and localized proposal summaries at `translations/<language-tag>/proposals/01-pangola-value-addition-proposal.md` for all 20 priority language tags listed below. These localized documents are machine-assisted draft summaries, not certified full translations; native-language and technical review remains required.
+
 ## Coverage notes
 - Twenty additional language-specific research overview files were added under `translations/<language-tag>/research/README.md`.
 - These overviews summarize the scope, key topics, core measurement concepts and major cautions. They are machine-assisted drafts and have not been reviewed by native-language specialists.
