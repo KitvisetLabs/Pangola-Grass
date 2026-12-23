@@ -8,6 +8,14 @@ Business archive pictures appear only in the products galleries and do not repre
 
 The project-folder robots.txt is a reference file, not the origin-level robots policy. No scripts, trackers, forms or dependencies are required to read the static HTML pages.
 
+## Multilingual Research Library
+
+Research-language coverage and translation status are tracked in [i18n/language-status.md](i18n/language-status.md). The Thai source and English draft contain the five-document research set. Additional language overview pages are available for Lao, Khmer, Vietnamese, Simplified and Traditional Chinese, Indonesian, Malay, Burmese, Hindi, Bengali, Urdu, Arabic, Spanish, Portuguese, French, German, Japanese, Korean, Russian and Swahili. These localized overviews are drafts; they are not full translations of all five research documents.
+
+- [Multilingual documentation policy](i18n/README.md)
+- [Language coverage and review status](i18n/language-status.md)
+- [All localized research overviews](translations/)
+
 ## Knowledge Base & Research
 
 The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap.
