@@ -38,3 +38,13 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Research and field-validation roadmap](research/05-research-roadmap.md)
 
 **Evidence policy:** historical prices, supplier contacts, transport rates and carrier workflows in the source guide are not current quotes. Research findings are context-specific; fresh-weight and dry-matter figures must never be compared without conversion. See the research index for source and validation conventions.
+
+## Open-source governance and protection
+
+- [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
+- [Open Source Protection System — Technical Blueprint](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
+- [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
+- [Provenance register](PROVENANCE.yml)
+- Automated records check: `.github/workflows/open-source-records.yml`
+
+The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
