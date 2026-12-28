@@ -58,6 +58,18 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 
 **Evidence policy:** historical prices, supplier contacts, transport rates and carrier workflows in source materials are not current quotes. Research findings are context-specific; fresh-weight and dry-matter figures must never be compared without conversion. Conversation-derived claims are labelled separately from published evidence and field measurements. See the research and dataset indexes for source and validation conventions.
 
+## Open Research Operations — human and AI collaboration
+
+The research library now includes a machine-readable task registry, a gap register, a cross-stream integration map, an evidence-validation standard and a provider-neutral AI handoff protocol. These are coordination tools: task status does not imply experimental validation.
+
+- [Research task registry (CSV)](research/operations/RESEARCH_TASK_REGISTRY.csv)
+- [Research gap register](research/operations/RESEARCH_GAPS.md)
+- [Cross-research integration map](research/operations/CROSS_RESEARCH_INTEGRATION_MAP.md)
+- [Evidence validation and reproducibility standard](research/operations/EVIDENCE_VALIDATION_STANDARD.md)
+- [AI agent handoff protocol](research/operations/AI_AGENT_HANDOFF_PROTOCOL.md)
+
+New contributors should select a task ID, check its dependencies and acceptance evidence, then leave a handoff packet. Open tasks are available to independent researchers and AI agents; no exclusive assignment is implied.
+
 ## Research collaboration and AI agents
 
 - [Contributor and AI-agent instructions](AGENTS.md)
