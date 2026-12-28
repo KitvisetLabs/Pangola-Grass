@@ -10,7 +10,7 @@
 | Field | Meaning |
 |---|---|
 | record_id | Stable unique identifier |
-| topic | Broad domain: agronomy, feed_science, business, hay, logistics, biomass, environment, finance, network, marketplace, research |
+| topic | Broad domain: agronomy, feed_science, animal_nutrition, business, hay, logistics, biomass, biogas, biomaterials, environment, finance, network, marketplace, digital_twin, bioeconomy, research |
 | subtopic | More specific category |
 | claim_or_measure | Machine-readable claim/metric name |
 | value | Value or qualitative description |
@@ -76,3 +76,7 @@ The dedicated [silage-pellet-observation-template.csv](silage-pellet-observation
 Silage and feed-pellet observations must be kept separate from fuel-pellet data and from hay moisture records. Each process batch/treatment/replicate receives a unique record ID. Do not infer missing process parameters. Add laboratory methods, instrument calibration, uncertainty and source files where available.
 
 **Filename correction:** the consolidated dataset is `pangola-knowledge-v2.csv`; the legacy file is `pangola-chat-research-v1.csv`. The v1 file is retained for history.
+
+
+## Research Directions 14–18 records
+Dataset v2 records PG2-083–PG2-087 index the five new research frameworks. Their evidence_class is proposal and source_type is research_document. These rows describe planned work packages and validation boundaries; they are not experimental measurements. Keep future animal feeding, BMP, materials testing, AI model evaluation and commercial validation data in method-specific records with raw data retained separately.
