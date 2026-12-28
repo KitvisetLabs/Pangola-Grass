@@ -40,10 +40,22 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Biomass valorization, biofuels and residue management](research/07-biomass-valorization-and-residue-management.md)
 - [Enterprise finance, capital strategy and risk controls](research/08-enterprise-capital-and-risk-framework.md)
 - [Inclusive grower-to-industrial wealth pathway — beginner how-to, business models, finance and agent research direction](research/09-inclusive-grower-to-industrial-wealth-pathway.md)
-- [Research dataset, data dictionary and provenance](datasets/README.md)
-- [Conversation-derived structured dataset (CSV)](datasets/pangola-chat-research-v1.csv)
+- [Consolidated knowledge and evidence map — project history, claims, decisions, research architecture and AI handoff](research/10-consolidated-pangola-knowledge-and-evidence-map.md)
+- [Dataset catalogue and legacy seed dataset](datasets/README.md)
+- [Consolidated knowledge dataset v2 (CSV)](datasets/pangola-knowledge-v2.csv)
+- [Field observation template (CSV)](datasets/field-observation-template.csv)
+- [Dataset v2 data dictionary and provenance](datasets/02-data-dictionary-and-provenance.md)
+- [Legacy conversation-derived dataset v1 (CSV)](datasets/pangola-chat-research-v1.csv)
 
 **Evidence policy:** historical prices, supplier contacts, transport rates and carrier workflows in source materials are not current quotes. Research findings are context-specific; fresh-weight and dry-matter figures must never be compared without conversion. Conversation-derived claims are labelled separately from published evidence and field measurements. See the research and dataset indexes for source and validation conventions.
+
+## Research collaboration and AI agents
+
+- [Contributor and AI-agent instructions](AGENTS.md)
+- [Research changelog](RESEARCH_CHANGELOG.md)
+- [Consolidated evidence map and project knowledge](research/10-consolidated-pangola-knowledge-and-evidence-map.md)
+
+Contributors must preserve provenance, distinguish measurements from estimates and proposals, append rather than overwrite raw observations, and update both research and root indexes after substantive additions.
 
 ## Open-source governance and protection
 
