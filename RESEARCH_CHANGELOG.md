@@ -20,3 +20,12 @@ This log records material changes to the public research knowledge base. It is n
 - Updated grower-to-industrial pathway, consolidated evidence map, dataset guide, data dictionary, research index and root README.
 - CSV records remain evidence-classified; the template is blank. No Pangola-specific process optimum is claimed.
 - Validation status: source-based guide and repository/CSV checks only. No new fermentation or pellet production trial, laboratory assay, feed safety certification or machinery validation was performed.
+
+
+## 2026-12-28 — Open machinery design research direction
+- Added Research Direction 12: an open-design machinery library covering farm production, harvesting, chopping, drying, hay, silage, feed milling/pelleting, biomass handling, utilities and industrial integration.
+- Defined five design scales from hand tools and small farms to community service centres and industrial plants.
+- Established reusable machine dossier requirements for dimensioned drawings, CAD, BOM, fabrication, controls, operation/maintenance, risk assessment, test plans, raw data and revision history.
+- Added maturity/evidence labels, safety gates, machine performance metrics, research work packages and starter engineering references.
+- Updated root README and research index for discoverability.
+- Validation status: source-based research architecture and repository write; no new machine CAD, fabrication, prototype testing, certification or Pangola-specific mechanical-property measurements are claimed.
