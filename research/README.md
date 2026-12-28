@@ -35,3 +35,5 @@
 16. [แบบฟอร์มบันทึกการทดลองหญ้าหมักและหญ้าอัดเม็ด](../datasets/silage-pellet-observation-template.csv)
 
 17. [คลังแบบเครื่องจักรเปิด ตั้งแต่รายย่อยถึงอุตสาหกรรม (Research Direction 12)](./12-open-design-machinery-library.md)
+
+18. [ข้อกำหนดออกแบบเครื่องจักรต้นแบบ 3 ระบบแรก: เครื่องสับหญ้า เครื่องอบแห้ง และเครื่องอัดหญ้า](./13-first-three-machine-design-briefs.md)
