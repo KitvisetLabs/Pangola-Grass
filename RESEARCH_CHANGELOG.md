@@ -49,3 +49,13 @@ This log records material changes to the public research knowledge base. It is n
 - Updated root README, research index and dataset catalogue.
 - Evidence boundary: these are M0 research frameworks. No new feeding trial, BMP test, material extraction, deployed AI model, prediction accuracy, market validation, investment return or industrial performance is claimed.
 - Validation status: repository write and read-back checks only; no field, laboratory, animal, engineering or commercial validation was performed.
+
+
+## 2026-12-28 — Open Research Operations and multi-agent handoff release
+- Added a machine-readable research task registry with 22 initial tasks spanning agronomy, forage quality, animal nutrition, conservation, machinery, bioenergy, biomaterials, digital agriculture, markets, economics, environment, governance, community review and systems integration.
+- Added a project-level research gap register with 20 gaps, evidence requirements and closure rules. Gaps are explicitly scoped to the current project evidence base, not claims that no global research exists.
+- Added a cross-research integration map connecting feed, drying, silage, machinery, energy, materials, markets, environmental assessment and digital traceability.
+- Added a provider-neutral AI Agent Handoff Protocol with task states, reproducibility packet, multi-agent coordination, privacy, rights and safety rules.
+- Added an Evidence Validation and Reproducibility Standard with domain-specific minimum metadata and review states.
+- Updated root README and research index to make the new operational layer discoverable.
+- Validation status: new files were created on the default branch. Scientific validation, external peer review, field/lab trials, license audit and market validation were not performed. Registry statuses indicate proposed availability/dependencies, not completed work.
