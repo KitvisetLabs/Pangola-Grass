@@ -1,7 +1,7 @@
 # Pangola Dataset v2 — Data Dictionary and Provenance Rules
 
 ## Files
-- `pangola-chat-research-v2.csv`: consolidated project knowledge records. Includes research findings, historical user-reported business data, source-manual figures, calculations, scenarios, proposals and open questions.
+- `pangola-knowledge-v2.csv`: consolidated project knowledge records. Includes research findings, historical user-reported business data, source-manual figures, calculations, scenarios, proposals and open questions.
 - `field-observation-template.csv`: blank template for new field measurements. It is not an observation dataset.
 - `pangola-chat-research-v1.csv`: retained legacy seed dataset; do not delete or silently rewrite it.
 
