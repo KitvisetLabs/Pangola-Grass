@@ -29,3 +29,11 @@ This log records material changes to the public research knowledge base. It is n
 - Added maturity/evidence labels, safety gates, machine performance metrics, research work packages and starter engineering references.
 - Updated root README and research index for discoverability.
 - Validation status: source-based research architecture and repository write; no new machine CAD, fabrication, prototype testing, certification or Pangola-specific mechanical-property measurements are claimed.
+
+
+## 2026-12-28 — First three machinery design briefs
+- Added Research Direction 13: preliminary design briefs for MACH-CHOP-001 forage chopper, MACH-DRY-001 modular sheltered forced-air dryer, and MACH-BALE-001 hay press/baler family.
+- Added engineering architecture, scale variants M0–M4, sizing/calculation requirements, prototype test protocols, safety gates, system interfaces and work packages.
+- Added literature-derived machinery reference records PG2-075 to PG2-082 in dataset v2.
+- Updated root README and research index.
+- Evidence boundary: published study values are specific to their original forage and machine contexts. No Pangola-specific machine CAD, fabrication, performance test, or certification is claimed.
