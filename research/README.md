@@ -18,7 +18,11 @@
 7. [การเพิ่มมูลค่าชีวมวล เชื้อเพลิงชีวภาพ และการจัดการเศษวัสดุ](./07-biomass-valorization-and-residue-management.md)
 8. [กรอบเงินทุนและการควบคุมความเสี่ยงของธุรกิจ](./08-enterprise-capital-and-risk-framework.md)
 9. [เส้นทางผู้ปลูกรายย่อยสู่เครือข่ายธุรกิจและอุตสาหกรรม: How-to, โมเดลธุรกิจ การเงิน และทิศทางวิจัยสำหรับมนุษย์/AI agents](./09-inclusive-grower-to-industrial-wealth-pathway.md)
-10. [ชุดข้อมูลสนทนาและพจนานุกรมข้อมูล](../datasets/README.md)
+10. [แผนที่องค์ความรู้รวม ประวัติข้อสรุป หลักฐาน และโครงสร้างวิจัย](./10-consolidated-pangola-knowledge-and-evidence-map.md)
+11. [สารบัญชุดข้อมูลและกติกา provenance](../datasets/README.md)
+12. [ชุดข้อมูลรวม v2 (CSV)](../datasets/pangola-knowledge-v2.csv)
+13. [แบบฟอร์มบันทึกข้อมูลภาคสนาม (CSV)](../datasets/field-observation-template.csv)
+14. [พจนานุกรมข้อมูลและกติกา provenance v2](../datasets/02-data-dictionary-and-provenance.md)
 
 ## หลักการใช้งาน
 - ห้ามนำราคาเก่าในคู่มือไปใช้เป็นราคาปัจจุบันโดยไม่ขอใบเสนอราคาใหม่
