@@ -28,7 +28,7 @@ Research-language coverage and translation status are tracked in [i18n/language-
 
 ## Knowledge Base & Research
 
-The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap.
+The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap. It now includes an inclusive grower-to-industrial pathway showing how a beginner can progress from a small plot to value-added businesses, service networks, finance options and industrial ecosystems; this is a research direction, not a guaranteed wealth projection.
 
 - [Research index (Thai)](research/README.md)
 - [Source guide synthesis](research/01-source-synthesis.md)
@@ -39,6 +39,7 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Sheltered drying and distributed hay network](research/06-sheltered-drying-and-distributed-network.md)
 - [Biomass valorization, biofuels and residue management](research/07-biomass-valorization-and-residue-management.md)
 - [Enterprise finance, capital strategy and risk controls](research/08-enterprise-capital-and-risk-framework.md)
+- [Inclusive grower-to-industrial wealth pathway — beginner how-to, business models, finance and agent research direction](research/09-inclusive-grower-to-industrial-wealth-pathway.md)
 - [Research dataset, data dictionary and provenance](datasets/README.md)
 - [Conversation-derived structured dataset (CSV)](datasets/pangola-chat-research-v1.csv)
 
