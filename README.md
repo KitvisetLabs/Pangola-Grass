@@ -4,7 +4,7 @@ The source repository is public. The GitHub Pages site is at https://kitvisetlab
 
 The repository contains 109 HTML pages across nine languages. Locale hubs use `/{locale}/home.html`; the hay-quote checklist remains at the legacy `/{locale}/` route. The eight non-Thai language versions are draft translations awaiting native-speaker review; consult the Thai source.
 
-Business archive pictures appear only in the products galleries and do not represent current stock. Shop and field are separate locations; call 093-069-8712 to confirm the collection location and time before travelling.
+Business archive pictures appear only in the products galleries and do not represent current stock. Shop and field are separate locations; contact the business through its current published channel to confirm collection location, stock and time before travelling.
 
 The project-folder robots.txt is a reference file, not the origin-level robots policy. No scripts, trackers, forms or dependencies are required to read the static HTML pages.
 
@@ -36,8 +36,13 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Business, logistics and unit economics](research/03-business-and-unit-economics.md)
 - [Value chain and R&D opportunities](research/04-value-chain-and-rd.md)
 - [Research and field-validation roadmap](research/05-research-roadmap.md)
+- [Sheltered drying and distributed hay network](research/06-sheltered-drying-and-distributed-network.md)
+- [Biomass valorization, biofuels and residue management](research/07-biomass-valorization-and-residue-management.md)
+- [Enterprise finance, capital strategy and risk controls](research/08-enterprise-capital-and-risk-framework.md)
+- [Research dataset, data dictionary and provenance](datasets/README.md)
+- [Conversation-derived structured dataset (CSV)](datasets/pangola-chat-research-v1.csv)
 
-**Evidence policy:** historical prices, supplier contacts, transport rates and carrier workflows in the source guide are not current quotes. Research findings are context-specific; fresh-weight and dry-matter figures must never be compared without conversion. See the research index for source and validation conventions.
+**Evidence policy:** historical prices, supplier contacts, transport rates and carrier workflows in source materials are not current quotes. Research findings are context-specific; fresh-weight and dry-matter figures must never be compared without conversion. Conversation-derived claims are labelled separately from published evidence and field measurements. See the research and dataset indexes for source and validation conventions.
 
 ## Open-source governance and protection
 
