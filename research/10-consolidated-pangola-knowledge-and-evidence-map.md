@@ -214,3 +214,13 @@ The ambition of enterprise value reaching billions or larger is a long-term visi
 
 ## 8. Change-control policy
 This is a living synthesis. If later evidence contradicts a claim, preserve the prior record and add a correction/superseding record with a link to the new evidence. Do not silently erase history. A versioned dataset and source registry are the audit trail.
+
+
+## 9. Silage and forage/feed pellet pathways
+Research Direction 11 adds practical and research pathways for fermented Pangola silage and compressed forage/feed pellets. It covers bag, wilted bag, bunker/trench/stack, tube/pressed-bag, baleage, mixed forage/co-ensiling and additive-assisted silage; and dried-hay meal pellets, fresh-to-dried forage pellets, formulated feed pellets, dehydrated forage pellets, flat-die and ring-die systems. Fuel pellets are explicitly separated from animal-feed pellets.
+
+- [Research Direction 11 — Silage and Forage Pellet How-to](11-silage-and-forage-pellet-howto.md)
+- [Silage and pellet observation template](../datasets/silage-pellet-observation-template.csv)
+- [Dataset catalogue](../datasets/README.md)
+
+All Pangola-specific targets for moisture, additives, fermentation, particle size, die settings and shelf life remain research questions until measured and validated.
