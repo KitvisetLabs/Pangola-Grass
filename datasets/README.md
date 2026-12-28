@@ -1,56 +1,63 @@
-# Dataset: Pangola Chat Research v1
+# Pangola-Grass Dataset Catalogue
 
-## Purpose
+This directory contains structured knowledge records and templates for reproducible Pangola research. It deliberately distinguishes published evidence from project-owner reports, source-manual statements, calculations, scenarios and proposals.
 
-This dataset converts selected information from the Pangola-Grass project conversation into structured, reusable research records. It is a **conversation-derived seed dataset**, not a peer-reviewed scientific dataset and not a substitute for field measurements.
+## Current datasets
 
-## Files
+- [`pangola-knowledge-v2.csv`](pangola-knowledge-v2.csv) — consolidated knowledge dataset across agronomy, forage quality, business prices, source-manual claims, drying, logistics, biomass, environment, finance and network design.
+- [`field-observation-template.csv`](field-observation-template.csv) — blank standardized template for future plot, harvest, quality, cost and sales observations. It contains no measured records.
+- [`pangola-chat-research-v1.csv`](pangola-chat-research-v1.csv) — retained legacy 24-record conversation-derived seed dataset. Preserved for historical continuity.
+- [Data dictionary and provenance rules](02-data-dictionary-and-provenance.md) — field definitions, evidence classes, units, privacy and versioning.
 
-- `pangola-chat-research-v1.csv`: compact records with evidence class, units, geography/time context, source URL and limitations.
+## Dataset v2 evidence classes
 
-## Evidence classes
+- `published_research`: peer-reviewed or official research result.
+- `official_guidance`: official or recognized technical/extension guidance.
+- `source_manual`: historical claim transcribed from project source guide.
+- `user_reported`: business detail or price previously reported by project owner.
+- `field_observation`: measurement with documented protocol and metadata.
+- `calculated`: reproducible arithmetic from explicit inputs.
+- `scenario`: hypothetical planning example.
+- `proposal`: concept, business model or engineering idea not yet validated.
+- `research_question`: unresolved question.
+- `external_market_quote`: dated supplier/customer/carrier quote.
 
-- `published_research`: peer-reviewed research or official technical references.
-- `extension_guidance`: agricultural extension recommendations; transfer to Thai tropical conditions requires local validation.
-- `user_reported_business_data`: business details/prices reported in conversation; historical and not independently verified.
-- `user_proposal`: a proposed concept or target, not an established fact.
-- `illustrative_calculation`: arithmetic based on explicit assumptions; not measured performance.
-- `research_question`: a question requiring field/lab testing.
+## Important limitations
 
-## Important cautions
+1. Dataset v2 is a consolidated knowledge register, not a single homogeneous scientific dataset.
+2. Some rows preserve historical conversation and source-manual information; they are not independently verified.
+3. Price records are not current quotes. Reconfirm stock, grade, moisture, bale mass, delivery terms and date.
+4. Source-manual production figures require local replication.
+5. Fresh weight, dry matter and moisture are different bases. Do not compare them without conversion.
+6. A general hay moisture recommendation is not a Pangola-specific Thai standard.
+7. Calculated examples and long-term wealth ambitions are not measured performance or forecasts.
+8. Bio-oil is not finished petrol/diesel; syngas requires cleaning/conditioning; biochar is not graphene.
+9. Dataset v2 contains no private phone numbers, personal account data or private customer records.
+10. The field-observation template is empty. No field trial is implied by its presence.
 
-1. Fresh weight, dry matter (DM), and moisture content are different bases. Every mass record must specify basis.
-2. Moisture is recorded on a wet basis unless explicitly stated otherwise.
-3. Historical sale prices and shipping prices must be re-quoted before use.
-4. Yield varies by cultivar/genotype, soil, fertility, irrigation, harvest interval, season and management.
-5. A high fresh biomass yield is not a dry-matter yield.
-6. Bio-oil is not finished petrol/diesel. Gasification produces syngas that requires cleaning/conditioning and synthesis.
-7. A proposed device or process is not a validated design.
-8. No personal contact details, private financial account details or personal meditation content are included in this public research dataset.
+## Recommended workflow for researchers and AI agents
 
-## Suggested contribution format
+1. Read [AGENTS.md](../AGENTS.md), [Research Direction 10](../research/10-consolidated-pangola-knowledge-and-evidence-map.md), and the data dictionary.
+2. Identify an existing research work package before starting.
+3. Use the CSV for structured discovery, then read the linked source document/paper.
+4. For new measurements, copy the field template and assign stable IDs.
+5. Record methods, instruments, calibration, replicates, units, location precision, uncertainty and consent.
+6. Keep raw observations immutable; create derived datasets separately.
+7. Update specialist research documents, this catalogue, the research index and root README after substantive work.
+8. Record changes in [RESEARCH_CHANGELOG.md](../RESEARCH_CHANGELOG.md).
 
-For new measurements, create one row per plot × harvest × treatment or one row per biomass lot. Include:
-- unique record ID, date/time, site code, method, instrument and calibration;
-- cultivar/genotype and management metadata;
-- raw mass, moisture basis, DM calculation;
-- replicate number and uncertainty;
-- source/author and permission for public redistribution;
-- quality-control notes and links to raw files.
+## Source references already represented in the research library
 
-Do not overwrite raw observations. Append new versioned records and document corrections.
-
-## Source references
-
-- Thai DLD pangola planting-rate experiment (2002–2005; published in DLD research proceedings): https://nutrition.dld.go.th/images/research/research2549/R4907.pdf
-- Pangola forage review (2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3862857/
-- Tropical Forages species profile: https://tropicalforages.info/text/entities/digitaria_eriantha.htm
-- Virginia Tech hay moisture guide (reviewed 2025): https://spes.vt.edu/content/pubs_ext_vt_edu/en/442/442-106/442-106.html
-- University of Minnesota hay storage guidance: https://extension.umn.edu/agriculture/crop-production/forages/preserving-value-dry-stored-hay
-- KIT fast pyrolysis: https://www.elab.kit.edu/english/cclab-biomass-pyrolysis.php
+- DLD planting-rate trial: https://nutrition.dld.go.th/images/research/research2549/R4907.pdf
+- Pangola review: https://pmc.ncbi.nlm.nih.gov/articles/PMC3862857/
+- Tropical Forages profile: https://tropicalforages.info/text/entities/digitaria_eriantha.htm
+- JIRCAS Pangola hay study: https://www.jircas.go.jp/en/publication/jarq/42/2/123
+- Virginia Tech hay moisture guide: https://spes.vt.edu/content/pubs_ext_vt_edu/en/442/442-106/442-106.html
+- University of Minnesota hay storage guide: https://extension.umn.edu/agriculture/crop-production/forages/preserving-value-dry-stored-hay
+- KIT pyrolysis: https://www.elab.kit.edu/english/cclab-biomass-pyrolysis.php
 - KIT bioliq: https://www.iai.kit.edu/english/4088_1152.php
-- IEA Bioenergy gasification pathways: https://www.ieabioenergy.com/blog/publications/gasification-applications-in-existing-infrastructures-for-the-production-of-sustainable-value-added-products/
-- FAO soil organic matter and crop residues: https://www.fao.org/4/a0100e/a0100e07.htm
+- IEA Bioenergy gasification: https://www.ieabioenergy.com/blog/publications/gasification-applications-in-existing-infrastructures-for-the-production-of-sustainable-value-added-products/
+- FAO crop residues and soil: https://www.fao.org/4/a0100e/a0100e07.htm
 
-Dataset version: 1.0.0
-Created: 2026-12-28
+Dataset release: 2.0.0  
+Date: 2026-12-28
