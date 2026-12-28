@@ -61,3 +61,10 @@ This directory contains structured knowledge records and templates for reproduci
 
 Dataset release: 2.0.0  
 Date: 2026-12-28
+
+
+## Silage and forage pellet research
+- [Research Direction 11 — Silage and Forage Pellet How-to](../research/11-silage-and-forage-pellet-howto.md) — multiple silage systems, multiple feed-pellet systems, process controls, quality, safety, economics and trial designs.
+- [Silage and pellet observation template](silage-pellet-observation-template.csv) — batch/treatment/replicate data capture for fermentation and pelleting.
+
+The template is blank and contains no trial results. Do not treat generic literature settings as Pangola-specific validated recipes. Keep fuel pellets separate from animal-feed pellets.
