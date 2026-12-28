@@ -8,6 +8,7 @@ This directory contains structured knowledge records and templates for reproduci
 - [`field-observation-template.csv`](field-observation-template.csv) — blank standardized template for future plot, harvest, quality, cost and sales observations. It contains no measured records.
 - [`pangola-chat-research-v1.csv`](pangola-chat-research-v1.csv) — retained legacy 24-record conversation-derived seed dataset. Preserved for historical continuity.
 - [Data dictionary and provenance rules](02-data-dictionary-and-provenance.md) — field definitions, evidence classes, units, privacy and versioning.
+- Dataset v2 now includes five proposal-class records PG2-083–PG2-087 for Research Directions 14–18: animal nutrition, biogas, advanced biomaterials, digital twin/AI agriculture and global bioeconomy. These describe research frameworks, not experimental results.
 
 ## Dataset v2 evidence classes
 
