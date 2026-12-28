@@ -37,3 +37,12 @@
 17. [คลังแบบเครื่องจักรเปิด ตั้งแต่รายย่อยถึงอุตสาหกรรม (Research Direction 12)](./12-open-design-machinery-library.md)
 
 18. [ข้อกำหนดออกแบบเครื่องจักรต้นแบบ 3 ระบบแรก: เครื่องสับหญ้า เครื่องอบแห้ง และเครื่องอัดหญ้า](./13-first-three-machine-design-briefs.md)
+
+19. [โภชนาการสัตว์และสมรรถนะการผลิต (Research Direction 14)](./14-pangola-animal-nutrition-and-livestock-performance.md)
+20. [ก๊าซชีวภาพและพลังงานหมุนเวียนแบบหมุนเวียน (Research Direction 15)](./15-pangola-biogas-and-circular-energy.md)
+21. [วัสดุชีวภาพขั้นสูงและวัตถุดิบไบโอรีไฟเนอรี (Research Direction 16)](./16-pangola-advanced-biomaterials.md)
+22. [Digital Twin เกษตรแม่นยำและโครงสร้างพื้นฐาน AI (Research Direction 17)](./17-pangola-digital-twin-and-ai-agriculture.md)
+23. [เศรษฐกิจชีวภาพโลกและเครือข่ายอุตสาหกรรมแบบกระจายตัว (Research Direction 18)](./18-pangola-global-bioeconomy-and-industrial-network.md)
+
+## Research Directions 14–18: ขอบเขตหลักฐาน
+เอกสารทั้งห้าเป็นกรอบวิจัยและข้อเสนอ (proposal) ระดับ M0 ไม่ใช่ผลการทดลองที่ยืนยันแล้ว ไม่มีการอ้างว่ามีผลทดสอบอาหารสัตว์ ผลผลิตมีเทน ผลการสกัดวัสดุ ความแม่นยำ AI หรือผลตอบแทนทางธุรกิจเกิดขึ้นแล้ว ผู้ร่วมวิจัยต้องสร้างข้อมูลตามวิธีที่กำหนด บันทึก provenance และอัปเดตสถานะเมื่อมีหลักฐานใหม่เท่านั้น.
