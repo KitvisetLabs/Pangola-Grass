@@ -37,3 +37,15 @@ This log records material changes to the public research knowledge base. It is n
 - Added literature-derived machinery reference records PG2-075 to PG2-082 in dataset v2.
 - Updated root README and research index.
 - Evidence boundary: published study values are specific to their original forage and machine contexts. No Pangola-specific machine CAD, fabrication, performance test, or certification is claimed.
+
+
+## 2026-12-28 — Research Directions 14–18 and dataset extension
+- Added Direction 14: species-specific Pangola animal nutrition, forage-lot characterization, ration evaluation, controlled feeding trial design and feed-safety work packages.
+- Added Direction 15: anaerobic digestion/BMP, continuous reactor validation, gas utilization, digestate, process safety and TEA/LCA framework.
+- Added Direction 16: Pangola fibre chemistry, fractionation screening, pulp/fibre, composites, absorbents and material-property validation.
+- Added Direction 17: digital-twin architecture, canonical data model, field-data capture, model validation, supply-chain simulation, privacy and interoperability.
+- Added Direction 18: global bioeconomy value-chain research, demand/supply verification, modular hubs, contracts, finance, LCA and social assessment.
+- Added dataset records PG2-083–PG2-087, each explicitly classified as proposal and linked to its research framework.
+- Updated root README, research index and dataset catalogue.
+- Evidence boundary: these are M0 research frameworks. No new feeding trial, BMP test, material extraction, deployed AI model, prediction accuracy, market validation, investment return or industrial performance is claimed.
+- Validation status: repository write and read-back checks only; no field, laboratory, animal, engineering or commercial validation was performed.
