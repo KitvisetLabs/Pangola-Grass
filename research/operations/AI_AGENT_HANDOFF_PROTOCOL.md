@@ -1,0 +1,92 @@
+# AI Agent Handoff Protocol — Pangola-Grass
+
+Version 1.0.0 | Created 2026-12-28 | Applies to humans and agents from any provider.
+
+## 1. Durable source of truth
+
+The public Git repository is the durable project record. Chat transcripts are not authoritative. Before acting, read README.md, AGENTS.md, research/README.md, Research Direction 10, the dataset data dictionary, this protocol and relevant task/gap records.
+
+## 2. Required handoff packet
+
+Every substantial work session must record:
+- Handoff ID and ISO date (UTC preferred).
+- Agent/tool and model/version if known; otherwise unknown.
+- Task IDs, gap IDs, branch and commit SHA.
+- Objective and exact completed scope.
+- Files changed and links.
+- Sources, publication dates, access dates and evidence classes.
+- Methods, calculations, assumptions and reproducibility steps.
+- Checks actually run and outcomes.
+- What was not done, limitations and disagreements.
+- Safety, permissions, ethics and privacy approvals required.
+- Next three actions with acceptance criteria.
+
+## 3. Workflow
+
+1. Discover existing work in the repository, registry and handoffs.
+2. Claim a task by recording in_progress in a branch or issue; do not imply exclusive ownership without maintainer agreement.
+3. Plan the question, method, inputs, acceptance criteria and stop conditions.
+4. Research primary sources and preserve conflicting findings.
+5. Separate raw data, cleaned data, derived outputs and interpretation.
+6. Validate calculations, units, schema, links and provenance.
+7. Update specialist files, datasets, indexes and changelog as appropriate.
+8. Write a handoff packet and leave task status truthful.
+
+## 4. Status vocabulary
+
+- proposed: idea recorded, not screened.
+- ready: scoped and available to contributors.
+- in_progress: actively worked on by an identified contributor.
+- blocked: requires approval, data, equipment, access or dependency.
+- review: awaiting independent review.
+- done: acceptance criteria met and evidence linked.
+- parked: deferred with reason.
+
+Drafting a document does not make a task done. Proposal documents remain M0 until validated.
+
+## 5. Multi-agent coordination
+
+- Split work by task IDs and non-overlapping files.
+- Fetch current file versions before edits.
+- Never run concurrent writes to the same path.
+- Use branches and pull requests for substantial or high-risk changes.
+- Each agent reports its own sources and checks.
+- One agent's claim is not independent verification.
+- Preserve disagreement as a review item.
+- Integrate only after provenance, schema and consistency checks.
+
+## 6. Data, privacy and rights
+
+Do not publish private phone numbers, customer details, precise private farm coordinates or identifiable records without explicit informed permission. Use generalized locations and pseudonymous IDs. Do not upload confidential or third-party data without authorization. Check LICENSE, NOTICE, THIRD_PARTY_NOTICES.md and provenance records before copying material. Public visibility does not make third-party assets open-licensed.
+
+## 7. Safety and research ethics
+
+Animal trials require qualified oversight, welfare/ethics approval and veterinary planning. Chemical processing, combustion, gasification, biogas, pressure systems and machinery require competent engineering, hazard analysis, suitable facilities and regulatory review. Concept sketches are not certified build instructions.
+
+## 8. Handoff file template
+
+Create research/operations/handoffs/YYYY-MM-DD-HANDOFF-ID.md:
+
+~~~markdown
+# Research Handoff — [ID]
+- Date (UTC):
+- Agent / model:
+- Task IDs:
+- Gap IDs:
+- Branch / commit:
+
+## Objective
+## Completed work
+## Files and datasets changed
+## Sources and evidence classes
+## Methods, assumptions and reproducibility
+## Checks actually run
+## Limitations / unresolved questions
+## Safety, ethics, privacy and licensing
+## Next actions and acceptance criteria
+1.
+2.
+3.
+~~~
+
+Never invent an agent identity, experiment, source or test result. Mark unknown fields explicitly.
