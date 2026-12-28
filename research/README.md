@@ -33,3 +33,5 @@
 
 15. [คู่มือ How-to หญ้าหมักและหญ้าอัดเม็ดหลายกระบวนการ (Research Direction 11)](./11-silage-and-forage-pellet-howto.md)
 16. [แบบฟอร์มบันทึกการทดลองหญ้าหมักและหญ้าอัดเม็ด](../datasets/silage-pellet-observation-template.csv)
+
+17. [คลังแบบเครื่องจักรเปิด ตั้งแต่รายย่อยถึงอุตสาหกรรม (Research Direction 12)](./12-open-design-machinery-library.md)
