@@ -42,6 +42,7 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Inclusive grower-to-industrial wealth pathway — beginner how-to, business models, finance and agent research direction](research/09-inclusive-grower-to-industrial-wealth-pathway.md)
 - [Consolidated knowledge and evidence map — project history, claims, decisions, research architecture and AI handoff](research/10-consolidated-pangola-knowledge-and-evidence-map.md)
 - [Silage and forage/feed pellet how-to — multiple processes, quality, safety and trial protocols](research/11-silage-and-forage-pellet-howto.md)
+- [Open-design machinery library — machine design research from smallholder tools to industrial production, CAD/BOM/test protocols](research/12-open-design-machinery-library.md)
 - [Silage and pellet batch observation template](datasets/silage-pellet-observation-template.csv)
 - [Dataset catalogue and legacy seed dataset](datasets/README.md)
 - [Consolidated knowledge dataset v2 (CSV)](datasets/pangola-knowledge-v2.csv)
