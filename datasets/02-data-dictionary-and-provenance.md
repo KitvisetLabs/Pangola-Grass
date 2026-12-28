@@ -1,0 +1,70 @@
+# Pangola Dataset v2 — Data Dictionary and Provenance Rules
+
+## Files
+- `pangola-chat-research-v2.csv`: consolidated project knowledge records. Includes research findings, historical user-reported business data, source-manual figures, calculations, scenarios, proposals and open questions.
+- `field-observation-template.csv`: blank template for new field measurements. It is not an observation dataset.
+- `pangola-chat-research-v1.csv`: retained legacy seed dataset; do not delete or silently rewrite it.
+
+## Dataset v2 schema
+
+| Field | Meaning |
+|---|---|
+| record_id | Stable unique identifier |
+| topic | Broad domain: agronomy, feed_science, business, hay, logistics, biomass, environment, finance, network, marketplace, research |
+| subtopic | More specific category |
+| claim_or_measure | Machine-readable claim/metric name |
+| value | Value or qualitative description |
+| unit | Explicit unit; use qualitative/multistage when not numeric |
+| geography | Region, study setting or scenario scope |
+| period | Study period, reported date or status |
+| evidence_class | Provenance/evidence category |
+| source_type | Conversation, peer-reviewed paper, official research, extension, source manual, calculation, proposal |
+| source_url | Public source where available; blank if none |
+| method_or_assumption | How the value was obtained or what was assumed |
+| limitations | Known caveats and conditions |
+| validation_status | Source identified, field validation required, quote required, illustrative only, etc. |
+
+## Evidence class vocabulary
+- `published_research`: published scientific/technical result.
+- `official_guidance`: official or recognized extension guidance.
+- `source_manual`: claim transcribed from the project source guide; not automatically validated.
+- `user_reported`: project-owner reported business or operational information.
+- `field_observation`: measured data with method and metadata.
+- `calculated`: reproducible arithmetic with explicit inputs.
+- `scenario`: hypothetical case for sensitivity analysis.
+- `proposal`: idea, design or intended business model.
+- `research_question`: unresolved question requiring evidence.
+- `external_market_quote`: dated third-party quotation.
+
+## Unit and measurement rules
+1. Fresh mass and dry matter are separate measures.
+2. Moisture must state wet-basis or dry-basis.
+3. Nutrient percentages should state the analytical basis, normally % DM.
+4. Specify rai/hectare conversion when converting area units (1 ha = 6.25 rai).
+5. Specify whether costs include labor, transport, losses, depreciation, finance and overhead.
+6. Hay prices require bale mass, moisture, grade and delivery terms before per-kg comparisons.
+7. Every field record should include method, instrument, calibration, replicate and uncertainty where possible.
+
+## Provenance and versioning
+- Never overwrite raw observations.
+- Corrections create a new record with a supersedes/correction note in the limitations or an accompanying change log.
+- Keep source URLs, publication years and access dates.
+- A URL alone does not prove that a claim is supported; record the exact source section/table/page in future enriched records.
+- Do not combine incompatible trials into one average without a justified meta-analysis.
+- Preserve both conflicting claims and document why they differ.
+
+## Privacy and consent
+Use farm codes and pseudonymous contributor IDs. Public records must not include private phone numbers, personal names, exact home/farm coordinates, customer order records, bank details or other identifying information without explicit permission and a valid reason. Location precision should be minimized.
+
+## Recommended future extensions
+For rigorous field research, create separate normalized tables for:
+- farm and plot metadata;
+- treatments and inputs;
+- harvest measurements;
+- laboratory analyses;
+- sales transactions;
+- transport and storage lots;
+- machine operations and energy;
+- finance and cost ledger.
+
+Keep raw observations separate from calculated metrics and derived summaries.
