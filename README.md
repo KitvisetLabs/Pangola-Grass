@@ -28,7 +28,7 @@ Research-language coverage and translation status are tracked in [i18n/language-
 
 ## Knowledge Base & Research
 
-The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap. It now includes an inclusive grower-to-industrial pathway showing how a beginner can progress from a small plot to value-added businesses, service networks, finance options and industrial ecosystems; this is a research direction, not a guaranteed wealth projection.
+The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap. It now includes an inclusive grower-to-industrial pathway showing how a beginner can progress from a small plot to value-added businesses, service networks, finance options and industrial ecosystems, plus dedicated silage and forage-pellet process guides; these are research directions, not guaranteed wealth projections.
 
 - [Research index (Thai)](research/README.md)
 - [Source guide synthesis](research/01-source-synthesis.md)
@@ -41,6 +41,8 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Enterprise finance, capital strategy and risk controls](research/08-enterprise-capital-and-risk-framework.md)
 - [Inclusive grower-to-industrial wealth pathway — beginner how-to, business models, finance and agent research direction](research/09-inclusive-grower-to-industrial-wealth-pathway.md)
 - [Consolidated knowledge and evidence map — project history, claims, decisions, research architecture and AI handoff](research/10-consolidated-pangola-knowledge-and-evidence-map.md)
+- [Silage and forage/feed pellet how-to — multiple processes, quality, safety and trial protocols](research/11-silage-and-forage-pellet-howto.md)
+- [Silage and pellet batch observation template](datasets/silage-pellet-observation-template.csv)
 - [Dataset catalogue and legacy seed dataset](datasets/README.md)
 - [Consolidated knowledge dataset v2 (CSV)](datasets/pangola-knowledge-v2.csv)
 - [Field observation template (CSV)](datasets/field-observation-template.csv)
