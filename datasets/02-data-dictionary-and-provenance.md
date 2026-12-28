@@ -68,3 +68,11 @@ For rigorous field research, create separate normalized tables for:
 - finance and cost ledger.
 
 Keep raw observations separate from calculated metrics and derived summaries.
+
+
+## Silage and pellet process records
+The dedicated [silage-pellet-observation-template.csv](silage-pellet-observation-template.csv) captures batch-level process data. Key fields include input DM/moisture, chop size, additive and co-ingredient details, silo type, compaction/sealing, fermentation duration, pH and fermentation acids, ammonia-N, DM recovery, aerobic stability, feedstock grinding, conditioner and die settings, pellet moisture, PDI, fines, energy use, laboratory IDs and consent/provenance.
+
+Silage and feed-pellet observations must be kept separate from fuel-pellet data and from hay moisture records. Each process batch/treatment/replicate receives a unique record ID. Do not infer missing process parameters. Add laboratory methods, instrument calibration, uncertainty and source files where available.
+
+**Filename correction:** the consolidated dataset is `pangola-knowledge-v2.csv`; the legacy file is `pangola-chat-research-v1.csv`. The v1 file is retained for history.
