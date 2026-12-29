@@ -62,3 +62,5 @@ The [task registry](RESEARCH_TASK_REGISTRY.csv), [evidence validation standard](
 
 ## 15:10 ICT owner direction
 [PG-ABH-R01](PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) integrates Abhidhamma into all 18 directions through sourced conceptual questions, not evidence substitution or compulsory belief. Continue measurable research, self-directed grower paid exchange, market metadata and local plot/quality gates. Keep doctrine/interpretation/evidence distinct; no clinical/spiritual claims or person scoring.
+
+[Edition-specific correction and next market evidence](PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md): do not equate PDF page with JSONL row; public release 138 PDF pages, 132 extracted records; historical guide reference preserved.

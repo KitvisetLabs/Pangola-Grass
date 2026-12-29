@@ -32,7 +32,7 @@ Research-language coverage and translation status are tracked in [i18n/language-
 
 ## Knowledge Base & Research
 
-The research library synthesizes the 146-page Thai Pangola trading and cultivation guide with external forage science and an auditable validation roadmap. It now includes an inclusive grower-to-industrial pathway showing how a beginner can progress from a small plot to value-added businesses, service networks, finance options and industrial ecosystems, plus dedicated silage and forage-pellet process guides; these are research directions, not guaranteed wealth projections.
+The research library synthesizes the historical Thai Pangola trading and cultivation guide (README previously described 146 pages; pinned public LM-026 release has 138 PDF pages and 132 extracted rows; see [edition-specific note](research/operations/PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md)) with external forage science and an auditable validation roadmap. It now includes an inclusive grower-to-industrial pathway showing how a beginner can progress from a small plot to value-added businesses, service networks, finance options and industrial ecosystems, plus dedicated silage and forage-pellet process guides; these are research directions, not guaranteed wealth projections.
 
 - [Research index (Thai)](research/README.md)
 - [Source guide synthesis](research/01-source-synthesis.md)
@@ -147,3 +147,6 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical sulfur/N balance study](research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests; printed N carrier balance and time contrast, no fertilizer/feed recommendation.
 
 [Historical Lampang hay dry-matter basis audit](research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) six tests distinguish equal wet mass and unequal dry mass, unit ambiguity; no current price/feeding.
+
+
+[Edition and next market evidence handoff](research/operations/PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md): public-source locators and one eligible de-identified already-occurring inquiry/quote/sale milestone; no new data.

@@ -141,3 +141,5 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 16:40 packet — 2010 seasonal hay evidence
 [Primary source audit](research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) six tests, moisture basis and unit ambiguity, no current lot.
+
+[LM-026 edition and market evidence handoff](research/operations/PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md) — public release identity/page-row distinction, historical references preserved; next one eligible de-identified already-occurring inquiry/quote/sale, no new data, outreach or current price.
