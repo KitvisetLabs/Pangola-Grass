@@ -36,3 +36,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_kalasin_historical_economics.py' -v
       - name: Test field water meter interval and evidence boundary
         run: python -m unittest discover -s scripts -p 'test_water_meter_interval.py' -v
+      - name: Test paired plot dry matter contrast boundaries
+        run: python -m unittest discover -s scripts -p 'test_paired_plot_contrast.py' -v

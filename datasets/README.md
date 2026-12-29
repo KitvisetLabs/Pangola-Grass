@@ -93,3 +93,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Kalasin 2007 selected historical facts](derived/pg-kalasin-2007-commercial-economics-v1.json) source title, authors, locators, rights and current data null. [Method](../research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md); original records unchanged.
 
 [Blank field water meter template](field-water-meter-template-v1.csv), [method and reciprocal AWG interface](../research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md). Header only, zero observations; meter arithmetic is not verified usable volume or current value.
+
+[Paired plot comparison template](paired-plot-comparison-template-v1.csv) header only; joins plot/meter records. [Method](../research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md). Synthetic comparison is not water productivity or actual quality/cost.

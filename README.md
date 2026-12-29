@@ -117,3 +117,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Kalasin 2007 historical grower cost and return audit](research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) — seven tests reconcile reported historical costs/revenue/profit and dry-mass units; no current prices, measured water or water value.
 
 [15:30 field-inlet water evidence interface](research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md) links blank plot meter schema with AWG research; seven synthetic tests keep missing vs zero, calibration, quality/price unknown. No actual water volume or recommendation.
+
+[Paired plot water/DM protocol](research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) seven synthetic arithmetic/boundary tests and blank linked design template; no real water, price or causal effect.

@@ -96,3 +96,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 15:30 ICT field inlet water interface
 [PG/AWG reciprocal meter protocol](research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md) seven synthetic calculations/checks, blank linked template, input AWG head pinned and historical Kalasin limitation preserved. No actual observations, water reuse recommendation, prices or causal estimate.
+
+## Second 15:30 packet — paired plot field design
+[Paired plot/DM protocol](research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) seven synthetic tests and blank linked template; matches treatment contexts, rejects missing/mixed evidence; no causal, price or field observation.
