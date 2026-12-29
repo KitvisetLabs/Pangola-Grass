@@ -204,3 +204,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 2026-12-29 [DLD2017 historical physical/acid quality and DM denominator audit](research/operations/PG_DLD2017_SILAGE_QUALITY_SCOPE_2026-12-29.md); paired masses missing, no actual market or safety proof.
 
 2026-12-29 [AW-G03P reciprocal paid-water denominator gate](research/operations/PG_AWG_G03P_PAID_WATER_SALEABLE_SCOPE_2026-12-29.md); hypothetical cost only, unknown basis blocks, no double counting.
+
+2026-12-29 [DLD2019 historical GAP attitude/practice marginal audit](research/operations/PG_DLD2019_GAP_ATTITUDE_PRACTICE_SCOPE_2026-12-29.md); expectations not actual prices or sales.

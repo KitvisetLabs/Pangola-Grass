@@ -1,0 +1,17 @@
+{
+  "source": "DLD2019 Harrison et al 58(1)-0214-024 survey Jan–Aug2015, 17 provinces, 180 respondents",
+  "url": "https://nutrition.dld.go.th/images/research/research2562.pdf#page=97",
+  "n": 180,
+  "attitude_income": 82.78,
+  "attitude_customers": 81.11,
+  "attitude_price": 80,
+  "attitude_more_cost": 71.11,
+  "practice_soil_water": [
+    31.11,
+    47.22,
+    21.67
+  ],
+  "published_mean": 1.1,
+  "irrigation_area": 59.44,
+  "main_rainwater": 70
+}

@@ -123,3 +123,6 @@ jobs:
 
       - name: Reciprocal AWG paid water saleable denominator gate
         run: python -m unittest discover -s scripts -p 'test_awg_g03p_cost_boundary.py' -v
+
+      - name: Historical DLD GAP attitude practice marginal audit
+        run: python -m unittest discover -s scripts -p 'test_dld2019_gap_marginal.py' -v
