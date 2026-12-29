@@ -136,3 +136,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [Yasothon 2008 primary purple guinea grower comparator (not Pangola), household denominator and cost scope, six tests.](../research/operations/PG_YASOTHON2008_OTHER_SPECIES_MARKET_SCOPE_2026-12-29.md)
 
 [JICA 2004/05 Chainat DLD historical comparison shows printed totals exclude fixed depreciation in all four cells; six arithmetic tests, not current or corrected profit.](../research/operations/PG_JICA2004_COST_DEPRECIATION_SCOPE_2026-12-29.md)
+
+[DLD 2010 historical project aggregate all-forage market and Pangola area share, six tests, not current Pangola unit price.](../research/operations/PG_DLD2010_NATIONAL_MARKET_SCOPE_AUDIT_2026-12-29.md)
