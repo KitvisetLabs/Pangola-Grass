@@ -1,0 +1,14 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2550/R5013.pdf#page=12",
+  "reciprocal": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/ed7e645a5fda2f937511cec4c207281b3e3f055c/docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md",
+  "fresh_as_is": "0.8",
+  "fresh_dm": "0.2149",
+  "hay_as_is": "2.5",
+  "hay_dm": "0.8852",
+  "hypothetical_acceptance": [
+    "0.5",
+    "0.8"
+  ],
+  "actual_dependence": null,
+  "actual_local_market": null
+}

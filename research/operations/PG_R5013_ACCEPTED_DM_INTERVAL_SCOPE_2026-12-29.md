@@ -5,3 +5,5 @@
 All18:01 source,02 process unknown,03/04 paid cost interval,05 water analogy only,06 actual quality unknown,07 residue unknown,08 paid inputs,09 autonomy/jobs,10 provenance,11–13 matched output unproved,14 safety unproved,15/16 energy/material unproved,17 robust conditional model,18 actual eligible market pending. Next same batch paid costs and quality plus eligibility; no actual market rows.
 
 2026-12-29 [R5014/R4924 historical shared witness](PG_R5014_R4924_SHARED_WITNESS_SCOPE_2026-12-29.md); prediction and measured endpoints not independent.
+
+2026-12-29 [AW-G03X reciprocal acceptance dependence](PG_AWG_G03X_ACCEPTANCE_DEPENDENCY_SCOPE_2026-12-29.md); identical ranges not evidence of common acceptance; no actual market.

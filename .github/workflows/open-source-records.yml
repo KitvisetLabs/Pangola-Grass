@@ -174,3 +174,6 @@ jobs:
 
       - name: Historical R5014 R4924 shared batch witness scope
         run: python -m unittest discover -s scripts -p 'test_r5014_r4924_witness.py' -v
+
+      - name: Reciprocal AWG G03X acceptance dependence
+        run: python -m unittest discover -s scripts -p 'test_awg_g03x_dependence.py' -v

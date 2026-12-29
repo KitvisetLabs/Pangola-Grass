@@ -238,3 +238,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 2026-12-29 [R07 conditional accepted-DM robust interval](research/operations/PG_R5013_ACCEPTED_DM_INTERVAL_SCOPE_2026-12-29.md); no actual local confidence interval or price.
 
 2026-12-29 [R5014/R4924 historical shared witness](research/operations/PG_R5014_R4924_SHARED_WITNESS_SCOPE_2026-12-29.md); prediction and measured endpoints not independent.
+
+2026-12-29 [AW-G03X reciprocal acceptance dependence](research/operations/PG_AWG_G03X_ACCEPTANCE_DEPENDENCY_SCOPE_2026-12-29.md); identical ranges not evidence of common acceptance; no actual market.
