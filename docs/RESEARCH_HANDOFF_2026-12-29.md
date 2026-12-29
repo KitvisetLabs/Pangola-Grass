@@ -234,3 +234,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [Tikam2015 energy method reversal](../research/operations/PG_TIKAM2015_ME_METHOD_AS_IS_REVERSAL_2026-12-29.md); point ranking not actual lot or price.
 
 [Tikam2015 model-fit scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2015_GAS_FIT_OBSERVED_SCOPE_2026-12-29.md): observed 96h volumes exceed fitted B; raw fits and actual paid/accepted batch unknown. No actual market or feed advice.
+
+[Tikam2017 cattle scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2017_CATTLE_PAID_INPUT_SCOPE_2026-12-29.md): 90/111 days, 15/16 reported animals, additive DM and paid input denominator; no actual local accepted lot or price.

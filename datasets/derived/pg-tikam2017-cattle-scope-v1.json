@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1080/1828051X.2017.1293478",
+  "duration": [
+    14,
+    90,
+    7
+  ],
+  "initial_groups": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "reported_groups": [
+    3,
+    4,
+    4,
+    4
+  ],
+  "grass_kg": "100",
+  "molasses_kg": "5",
+  "molasses_dm": "0.724",
+  "actual_market": null
+}
