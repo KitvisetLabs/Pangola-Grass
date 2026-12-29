@@ -105,3 +105,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [R5008 selected historical silage endpoint facts](derived/pg-r5008-silage-endpoint-v1.json), [method](../research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md); source rights and exact locators, no actual bag mass/current lot/market.
 
 [R4909 historical selected fact fixture](derived/pg-r4909-silage-source-conditions-v1.json), [method](../research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md), source rights/locators and internal discrepancies explicit. No current field/market observation.
+
+[Selected historical goat cost/gain facts](derived/pg-wiyabot-goat-cost-source-v1.json), [method](../research/operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md). Source CC BY-NC-ND respected, no reproduction/relicense; actual/current observations absent.

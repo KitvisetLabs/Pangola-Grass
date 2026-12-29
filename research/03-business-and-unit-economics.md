@@ -99,3 +99,6 @@
 
 ## Historical Kalasin primary-source audit, 15:20
 [2007 commercial Pangola study](operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) checks selected historical reported cost/returns and kg DM arithmetic; intensive management includes co-interventions, no metered volume. Not today's price, true full net cost or causal water effect.
+
+## Historical customer economics denominator guard
+[Wiyabot 2018](operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) reported unit cost versus total head cost direction differs and source denominator unresolved. No current pricing/net return or universal benefit.

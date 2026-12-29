@@ -48,3 +48,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_silage_endpoint_audit.py' -v
       - name: Test historical additive source inconsistency audit
         run: python -m unittest discover -s scripts -p 'test_silage_additive_source_audit.py' -v
+      - name: Test historical goat feed cost denominator consistency
+        run: python -m unittest discover -s scripts -p 'test_goat_cost_source_audit.py' -v

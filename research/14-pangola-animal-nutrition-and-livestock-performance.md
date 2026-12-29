@@ -54,3 +54,6 @@ Prioritize local cultivar identity, seasonal variability, digestibility, mineral
 
 ## Historical energy balance primary audit
 [JIRCAS 2008](operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) visually inspected energy-retention sign discrepancy; preserve paper and independent arithmetic. No new animal study, ration or current lot evidence.
+
+## 16:00 historical goat trial evidence
+[Wiyabot 2018 denominator audit](operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) preserves source internal duration/gain/cost inconsistency and null feed-cost significance. No actual animal trial or ration recommendation.

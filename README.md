@@ -129,3 +129,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [DLD R5008 silage endpoint audit](research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) six tests show last observed pH/lactate still changed, DM concentration not mass loss, no safety/sale or current price claim.
 
 [DLD R4909 silage source consistency audit](research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) six tests preserve abstract/table lactate difference and pH/butyrate counterexamples. No safety release, feeding recipe or market claim.
+
+[Historical goat feed cost denominator audit](research/operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) six tests, visually verified source discrepancies and no current economic/feeding advantage claim.

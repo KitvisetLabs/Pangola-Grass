@@ -114,3 +114,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 16:00 ICT R4909 additive source consistency
 [Historical source visual/negative audit](research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) six tests preserve lactate, pH and butyrate internal discrepancies; no feeding, sale, actual pricing, recipe or stability inference.
+
+## Second 16:00 packet — historical goat cost denominator audit
+[Wiyabot 2018 visual p448 Table 3/4](research/operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) six tests preserve discrepant growth/time and cost/kg denominator; no significant feed-cost difference as reported, no current ranch economics or ration advice.

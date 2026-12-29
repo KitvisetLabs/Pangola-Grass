@@ -98,3 +98,5 @@
 [ผลการตรวจปลายช่วงหมัก R5008](operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) 6 tests; ไม่รับรองความพร้อมขายหรือเลี้ยงสัตว์.
 
 [16:00 ตรวจความสอดคล้องของหลักฐาน R4909](operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) 6 tests จากตารางปฐมภูมิ ไม่ใช่สูตรหมักหรือการรับรองคุณภาพ.
+
+[ตรวจตัวหารต้นทุนแพะจาก Wiyabot 2018](operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) 6 tests; ไม่อ้างราคาปัจจุบันหรือสูตรอาหาร.

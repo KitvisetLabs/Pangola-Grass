@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Pangola (Digitaria eriantha) Hay as a Roughage Source in Total Mixed Ration (TMR) on Growth Performance and Meat Quality of Thai Native Male Goats in a Tropical Area",
+    "author": "T. Wiyabot",
+    "edition": "International Journal of Agricultural Technology 14(3):441–454 (2018)",
+    "url": "https://li04.tci-thaijo.org/index.php/IJAT/article/view/5964",
+    "pdf": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/5964/632/37161",
+    "accessed": "2026-12-29",
+    "rights": "Article explicitly CC BY-NC-ND 4.0; selected numeric factual observations and independently authored calculations with citation, not reproducing/adapting article, full table, PDF or author contact. No relicensing.",
+    "context": "45 Thai native male goats in three treatments, reported 90-day trial (p443); diet mixtures differed; not a Pangola-only ration. No independent original animal data; source claims feed cost differences not significant."
+  },
+  "locators": {
+    "growth": "Table 3 p448 visually inspected",
+    "cost": "Table 4 p448 visually inspected",
+    "duration": "p443 methods",
+    "statistical_limit": "p447, p450–451 author text"
+  },
+  "selected": {
+    "tmr1_total_cost_thb_head": "257.75",
+    "tmr1_reported_cost_thb_kg_gain": "66.42",
+    "tmr3_initial_kg": "15.58",
+    "tmr3_final_kg": "29.45",
+    "tmr3_reported_total_gain_kg": "15.01",
+    "tmr3_adg_g_day": "98.10",
+    "tmr3_total_cost_thb_head": "260.75",
+    "tmr3_reported_cost_thb_kg_gain": "50.51",
+    "reported_days": 90
+  },
+  "current_market_observations": [],
+  "local_field_observations": []
+}
