@@ -1,0 +1,36 @@
+{
+  "source": "DLD2009 Prachya Prachyalak, Sumon Pojun, Somsak Paotong registry (50)(1)-0514-014 Table2 printed p59/PDF63",
+  "url": "https://nutrition.dld.go.th/images/research/research2552.pdf#page=63",
+  "cases": [
+    {
+      "id": "pangola",
+      "hay": 1.156,
+      "concentrate": 0.62,
+      "hay_assumed_price": 3.2,
+      "reported_cost": 9.51,
+      "reported_ratio": 19.41,
+      "gain": 0.49
+    },
+    {
+      "id": "ruzi",
+      "hay": 0.898,
+      "concentrate": 0.616,
+      "hay_assumed_price": 3.2,
+      "reported_cost": 8.64,
+      "reported_ratio": 20.57,
+      "gain": 0.42
+    },
+    {
+      "id": "purple-guinea",
+      "hay": 1.046,
+      "concentrate": 0.622,
+      "hay_assumed_price": 3.16,
+      "reported_cost": 9.13,
+      "reported_ratio": 20.29,
+      "gain": 0.45
+    }
+  ],
+  "concentrate_assumed_price": 9.37,
+  "groups_n": 5,
+  "days": 56
+}
