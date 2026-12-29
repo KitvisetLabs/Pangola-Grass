@@ -254,3 +254,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 [MOAC2025 Chainat product-purpose scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_MOAC2025_CHAINAT_PRODUCT_PURPOSE_SCOPE_2026-12-30.md): indexed provisional official source headline includes planting material, own use separate, two-round cost not annual paid unit cost.
 
 - Lamphun DLD 2025 historical warehouse report [audit](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2025_LAMPHUN_STORAGE_PERIOD_SCOPE_2026-12-30.md): 120,000 THB ambiguous period, conditional 12x annual cost, no current price or actual accepted paid volume; ownership funding not assumed free.
+
+- Chainat 2010 [postharvest cash audit](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CHAINAT_POSTHARVEST_COST_SCOPE_2026-12-30.md): visually checked original 3/5-round tables, harvest+inward transport shares 36.09%/54.62%; not accepted buyer delivery or full cost.

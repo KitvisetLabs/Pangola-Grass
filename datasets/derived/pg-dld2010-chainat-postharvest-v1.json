@@ -1,0 +1,25 @@
+{
+  "source": "https://nutrition.dld.go.th/images/work_manual/manualplant/1.pangola_adjust.pdf#page=11",
+  "data_year": 2010,
+  "source_compiler": "Kharuethai Chanthibodi (ฆะฤทัย จันทร์ธิบดี)",
+  "rows": [
+    {
+      "period": "first_year_3_rounds",
+      "cash_total": 6055,
+      "harvest_baling": 1425,
+      "transport_to_storage": 760,
+      "hay_kg": 1900,
+      "bales": 95
+    },
+    {
+      "period": "later_year_5_rounds",
+      "cash_total": 9475,
+      "harvest_baling": 3375,
+      "transport_to_storage": 1800,
+      "hay_kg": 4500,
+      "bales": 225
+    }
+  ],
+  "verified_accepted_mass": null,
+  "rights": "unconfirmed; selected historical amounts only"
+}
