@@ -1,0 +1,33 @@
+{
+  "source": "https://www.opsmoac.go.th/chainat-dwl-files-471091791189#page=3",
+  "data_date": "2025-03",
+  "rows": [
+    {
+      "id": "fresh_sale",
+      "area": 213,
+      "reported_tonnes": 2526,
+      "entries": 40
+    },
+    {
+      "id": "hay_sale",
+      "area": 795,
+      "reported_tonnes": 2862,
+      "entries": 62
+    },
+    {
+      "id": "planting_material",
+      "area": 14,
+      "reported_tonnes": 252,
+      "entries": 9
+    },
+    {
+      "id": "own_feed",
+      "area": 2239,
+      "reported_tonnes": 10611,
+      "entries": 331
+    }
+  ],
+  "headline_sale_tonnes": 5640,
+  "reported_cost_2_cycles_per_rai": 6280,
+  "actual_market": null
+}

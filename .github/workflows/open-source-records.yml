@@ -312,3 +312,6 @@ jobs:
 
       - name: Historical DLD commercial area denominator
         run: python -m unittest discover -s scripts -p 'test_dld2021_commercial_area.py' -v
+
+      - name: Historical Chainat product purpose scope
+        run: python -m unittest discover -s scripts -p 'test_moac2025_chainat_purpose.py' -v
