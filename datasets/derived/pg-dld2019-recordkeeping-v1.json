@@ -1,0 +1,11 @@
+{
+  "source": "Harrison et al DLD2019 registry58(1)-0214-024 Table3 printed p77 PDF100, Jan–Aug2015 questionnaire n180",
+  "url": "https://nutrition.dld.go.th/images/research/research2562.pdf#page=100",
+  "n": 180,
+  "always_pct": {
+    "purchase_record": 52.22,
+    "field_calendar": 58.89,
+    "weather_check": 76.11,
+    "moisture_check": 59.44
+  }
+}

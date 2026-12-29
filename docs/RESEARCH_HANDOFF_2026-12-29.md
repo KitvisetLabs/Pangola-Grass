@@ -156,3 +156,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [DLD2019 GAP regression scope](../research/operations/PG_DLD2019_GAP_REGRESSION_SCOPE_2026-12-29.md); rounding consistent, method and scale unresolved, no causal market estimate.
 
 2026-12-29 [KC/AWG reciprocal site and crop gate](../research/operations/PG_KC_AWG_SITE_CROP_SCOPE_GATE_2026-12-29.md); source conflicts provisional, no transfer to actual Pangola local evidence.
+
+2026-12-29 [Historical GAP grower recordkeeping bounds](../research/operations/PG_DLD2019_GAP_RECORDKEEPING_BOUNDS_2026-12-29.md); separate paid input, process and quality records, no actual certification.
