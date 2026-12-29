@@ -177,3 +177,6 @@ jobs:
 
       - name: Reciprocal AWG G03X acceptance dependence
         run: python -m unittest discover -s scripts -p 'test_awg_g03x_dependence.py' -v
+
+      - name: Historical conditional paid cost headroom
+        run: python -m unittest discover -s scripts -p 'test_r5013_paid_headroom.py' -v
