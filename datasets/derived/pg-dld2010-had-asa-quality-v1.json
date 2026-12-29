@@ -1,0 +1,30 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=162",
+  "rows": [
+    {
+      "id": "had_usual",
+      "age": 56,
+      "yield": "629.4",
+      "cp": "7.52"
+    },
+    {
+      "id": "had_trial",
+      "age": 56,
+      "yield": "717.8",
+      "cp": "8.73"
+    },
+    {
+      "id": "pg11_usual",
+      "age": 62,
+      "yield": "838.3",
+      "cp": "8.35"
+    },
+    {
+      "id": "pg11_trial",
+      "age": 62,
+      "yield": "778.5",
+      "cp": "8.14"
+    }
+  ],
+  "actual_market": null
+}

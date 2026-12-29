@@ -293,3 +293,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [DLD2010 historical itemized cost closure](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_ITEMIZED_COST_CLOSURE_2026-12-29.md): printed totals differ from five shown cost categories; no corrected invoices or market claim.
 
 [DLD2010 historical gross ratio scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_GROSS_RATIO_SCOPE_2026-12-29.md): gross/yield ratios inside reported historical bands, conditional acceptance bound not measured actual paid lot.
+
+[DLD2010 quality/economic period scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_QUALITY_PERIOD_SCOPE_2026-12-29.md): Table4/5 yield differences distinct; no matched CP payment premium or actual lot.
