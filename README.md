@@ -180,3 +180,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Saraburi 2006–07 historical aggregate commercial sales and cost source, six local checks; not present local market data or feed recommendation.](research/operations/PG_SARABURI2007_SILAGE_AGGREGATE_SALES_AUDIT_2026-12-29.md)
 
 [DLD June 2010 historical stock capacity versus paid working capital counterexample; six local tests, no current prices or inventory.](research/operations/PG_DLD2010_STOCK_CAPITAL_CAPACITY_AUDIT_2026-12-29.md)
+
+[AW-G03I reciprocal paid displacement evidence cap, six synthetic condition tests; no actual meter/price/field.](research/operations/PG_AWG_G03I_DISPLACEMENT_EVIDENCE_CONDITION_2026-12-29.md)

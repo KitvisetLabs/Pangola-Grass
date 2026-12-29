@@ -5,3 +5,5 @@
 [Data](../../datasets/derived/pg-khonkaen-fee-budget-v1.json); `python scripts/khonkaen_fee_budget.py` and `python -m unittest discover -s scripts -p 'test_khonkaen_fee_budget.py' -v`: six tests. All 18: 01 source,02 production,03/04 market,05 metering,06 quality,07 soil/residue,08 paid budget,09 self-directed grower and local jobs,10 provenance,11–13 conservation/machinery,14 feed safety,15/16 energy/material unproved,17 arithmetic,18 actual demand pending. Next seek explicitly permitted deidentified real already-occurring local inquiry/quote/sale; no invented price/stock, no outreach or private publication.
 
 [Chainat 2010 DLD historical cash-only hay cost, denominator and hypothetical moisture/loss stress, six local tests. Not current price or full paid cost.](PG_CHAINAT2010_CASH_COST_BASIS_AUDIT_2026-12-29.md)
+
+[AW-G03I reciprocal paid displacement evidence cap, six synthetic condition tests; no actual meter/price/field.](PG_AWG_G03I_DISPLACEMENT_EVIDENCE_CONDITION_2026-12-29.md)

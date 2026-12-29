@@ -1,0 +1,43 @@
+{
+  "source": "AW-G03I pinned aea6c95ac5eb7ed0d7fec07e22463eddeb90db00 plus Taweekul 2020 historical fee",
+  "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/aea6c95ac5eb7ed0d7fec07e22463eddeb90db00/docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md",
+  "primary": "https://li01.tci-thaijo.org/index.php/agkasetkaj/article/download/251226/171774/883806#page=4",
+  "rights": "Primary explicit reuse license unconfirmed, one historical selected fact; synthetic scenarios original",
+  "historical_fee": 2,
+  "hypothetical_budget": 270,
+  "scenarios": [
+    {
+      "name": "matched_half",
+      "demand": 120,
+      "baseline_paid": 120,
+      "actual_paid": 60,
+      "accepted_applied": 60,
+      "machine_cost": 150,
+      "matched": true,
+      "paid_evidence": true,
+      "accepted_evidence": true
+    },
+    {
+      "name": "additive",
+      "demand": 120,
+      "baseline_paid": 120,
+      "actual_paid": 120,
+      "accepted_applied": 60,
+      "machine_cost": 150,
+      "matched": true,
+      "paid_evidence": true,
+      "accepted_evidence": true
+    },
+    {
+      "name": "unknown",
+      "demand": 120,
+      "baseline_paid": 120,
+      "actual_paid": 60,
+      "accepted_applied": 60,
+      "machine_cost": 150,
+      "matched": false,
+      "paid_evidence": true,
+      "accepted_evidence": true
+    }
+  ]
+}

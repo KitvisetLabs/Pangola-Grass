@@ -96,3 +96,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_saraburi_sales_basis.py' -v
       - name: Historical stock and capital basis audit
         run: python -m unittest discover -s scripts -p 'test_dld_stock_capital_basis.py' -v
+      - name: Reciprocal AWG displacement condition gate
+        run: python -m unittest discover -s scripts -p 'test_awg_displacement_condition.py' -v
