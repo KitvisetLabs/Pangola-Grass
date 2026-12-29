@@ -1,0 +1,42 @@
+{
+  "source": "https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/handle/20.500.11811/5853/3679.pdf?isAllowed=y&sequence=1#page=65",
+  "rows": [
+    {
+      "id": "ruzi",
+      "total": "2.84",
+      "forage": "2.22",
+      "concentrate": "0.52",
+      "block": "0.10",
+      "gain": "27.8",
+      "adg": "0.30"
+    },
+    {
+      "id": "fresh",
+      "total": "2.85",
+      "forage": "2.25",
+      "concentrate": "0.51",
+      "block": "0.09",
+      "gain": "43.6",
+      "adg": "0.48"
+    },
+    {
+      "id": "hay",
+      "total": "2.88",
+      "forage": "2.27",
+      "concentrate": "0.51",
+      "block": "0.10",
+      "gain": "36.0",
+      "adg": "0.40"
+    },
+    {
+      "id": "silage",
+      "total": "2.90",
+      "forage": "2.24",
+      "concentrate": "0.54",
+      "block": "0.12",
+      "gain": "47.9",
+      "adg": "0.53"
+    }
+  ],
+  "actual_market": null
+}

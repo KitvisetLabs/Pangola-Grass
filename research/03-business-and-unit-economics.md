@@ -220,3 +220,5 @@
 [Tikam2015 model-fit scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2015_GAS_FIT_OBSERVED_SCOPE_2026-12-29.md): observed 96h volumes exceed fitted B; raw fits and actual paid/accepted batch unknown. No actual market or feed advice.
 
 [Tikam2017 cattle scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2017_CATTLE_PAID_INPUT_SCOPE_2026-12-29.md): 90/111 days, 15/16 reported animals, additive DM and paid input denominator; no actual local accepted lot or price.
+
+[Tikam2014 primary thesis Table9](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_RATION_DENOMINATOR_2026-12-29.md): whole ration closes; supplemental DM .60–.66 kg/day means forage-only denominator is incomplete, no actual prices or paid acceptance.
