@@ -120,3 +120,6 @@ jobs:
 
       - name: Historical DLD silage quality scope audit
         run: python -m unittest discover -s scripts -p 'test_dld2017_silage_quality.py' -v
+
+      - name: Reciprocal AWG paid water saleable denominator gate
+        run: python -m unittest discover -s scripts -p 'test_awg_g03p_cost_boundary.py' -v

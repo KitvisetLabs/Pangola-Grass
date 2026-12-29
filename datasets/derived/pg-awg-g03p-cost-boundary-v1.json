@@ -1,0 +1,8 @@
+{
+  "source": "AW-G03P ae327dd45630d8260e0e420842e60c9620641df3; DLD2017 p50 Table2 historical model. Synthetic inputs only",
+  "input_kg": 100,
+  "unit_cost": 1.25,
+  "saleable_kg": 80,
+  "water_m3": 1,
+  "historical_other_site_rate": 2
+}
