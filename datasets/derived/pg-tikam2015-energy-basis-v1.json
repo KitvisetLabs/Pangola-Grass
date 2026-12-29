@@ -1,0 +1,33 @@
+{
+  "source": "https://doi.org/10.1016/j.smallrumres.2015.05.002",
+  "rows": [
+    {
+      "id": "fresh",
+      "dm": 226,
+      "cp": 81.4,
+      "me": 8.3,
+      "me_group": "ab",
+      "ndfd": 52.5,
+      "adfd": 50
+    },
+    {
+      "id": "hay",
+      "dm": 852,
+      "cp": 80.5,
+      "me": 7.9,
+      "me_group": "b",
+      "ndfd": 54.3,
+      "adfd": 52.2
+    },
+    {
+      "id": "silage",
+      "dm": 220,
+      "cp": 82.4,
+      "me": 8.5,
+      "me_group": "a",
+      "ndfd": 52.9,
+      "adfd": 50
+    }
+  ],
+  "actual_cost": null
+}

@@ -202,3 +202,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 2026-12-29 [KKU2013 independent sheep buyer FCR scope](operations/PG_KKU2013_SHEEP_FCR_DURATION_SCOPE_2026-12-29.md); distinct duration/aggregation, no local sale.
 
 2026-12-29 [Historical sheep mixture mass basis](operations/PG_KKU2013_SHEEP_MIXTURE_DM_BASIS_2026-12-29.md); uncertain source denominator not a recipe.
+
+2026-12-29 [Tikam2015 as-is energy mass basis](operations/PG_TIKAM2015_AS_IS_ENERGY_SCOPE_2026-12-29.md); historical primary endpoint distinction, no actual lot.

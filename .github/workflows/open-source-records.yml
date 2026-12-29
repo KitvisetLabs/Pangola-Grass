@@ -240,3 +240,6 @@ jobs:
 
       - name: Historical sheep mixture dry-mass basis
         run: python -m unittest discover -s scripts -p 'test_kku2013_sheep_mixture_basis.py' -v
+
+      - name: Historical Tikam conserved forage energy mass basis
+        run: python -m unittest discover -s scripts -p 'test_tikam2015_energy_basis.py' -v
