@@ -57,3 +57,6 @@ Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-T
 
 ## Second 15:20 packet
 [Kalasin source and accounting reconciliation](PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) distinguishes historical scheme bundle, selected costs and unmeasured water/current market. All 18 lane gates remain.
+
+## 15:30 continuation
+[Field meter/AWG reciprocity](PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md): non-duplicate water evidence and voluntary grower questions, seven tested synthetic calculations, no field measurements. All 18 gates retained.

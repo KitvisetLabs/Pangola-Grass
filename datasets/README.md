@@ -91,3 +91,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [R4924 selected historical source fixture](derived/pg-r4924-historical-cp-digestibility-v1.json) — attribution/edition/locators/rights and context. No source full tables or current observations. [Method](../research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md).
 
 [Kalasin 2007 selected historical facts](derived/pg-kalasin-2007-commercial-economics-v1.json) source title, authors, locators, rights and current data null. [Method](../research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md); original records unchanged.
+
+[Blank field water meter template](field-water-meter-template-v1.csv), [method and reciprocal AWG interface](../research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md). Header only, zero observations; meter arithmetic is not verified usable volume or current value.

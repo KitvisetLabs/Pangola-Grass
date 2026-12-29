@@ -93,3 +93,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 15:20 packet — Kalasin grower economics primary audit
 [2007 source and seven arithmetic tests](research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) reconstruct historical cost/revenue/profit and kg DM/rai. No current price, water volume/value or wastewater recommendation. All 18 lane handoff and scope preserved.
+
+## 15:30 ICT field inlet water interface
+[PG/AWG reciprocal meter protocol](research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md) seven synthetic calculations/checks, blank linked template, input AWG head pinned and historical Kalasin limitation preserved. No actual observations, water reuse recommendation, prices or causal estimate.

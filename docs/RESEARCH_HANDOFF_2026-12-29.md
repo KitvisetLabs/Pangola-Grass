@@ -38,3 +38,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 15:20 packet
 [Kalasin 2007 historical grower economics](../research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) seven local tests and primary source locators. Next real metered water/local lot/dated market evidence and full costs; no invented water volume or market value, no wastewater recommendation.
+
+## 15:30 ICT
+[PG/AWG field meter protocol](../research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md) seven synthetic tests and blank linked records. Next actual consented qualified plot and calibrated inlet meter, quality, no double-counting, DM and cost evidence; current water and value unknown. No unsafe reuse or outreach.
