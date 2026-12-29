@@ -102,3 +102,5 @@
 
 ## Historical customer economics denominator guard
 [Wiyabot 2018](operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) reported unit cost versus total head cost direction differs and source denominator unresolved. No current pricing/net return or universal benefit.
+
+[Chainat 2010 DLD historical cash-only hay cost, denominator and hypothetical moisture/loss stress, six local tests. Not current price or full paid cost.](operations/PG_CHAINAT2010_CASH_COST_BASIS_AUDIT_2026-12-29.md)

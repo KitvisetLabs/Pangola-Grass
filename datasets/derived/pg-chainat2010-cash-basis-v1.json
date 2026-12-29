@@ -1,0 +1,16 @@
+{
+  "source": "ฆะฤทัย จันทร์ธิบดี (compiler), DLD planting manual, date unspecified; Chainat grower 2010 production data",
+  "url": "https://nutrition.dld.go.th/images/work_manual/manualplant/1.pangola_adjust.pdf#page=11",
+  "rights": "No explicit reuse license located; selected facts only",
+  "first": {
+    "annual_cash_THB_rai": 6055,
+    "annual_hay_kg_rai": 1900,
+    "cycles": 3
+  },
+  "later": {
+    "annual_cash_THB_rai": 9475,
+    "annual_hay_kg_rai": 4500,
+    "cycles": 5
+  },
+  "illustrative_DM_fraction": 0.85
+}

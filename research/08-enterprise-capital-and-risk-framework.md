@@ -92,3 +92,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 เอกสารนี้เป็นแนวทางควบคุมความเสี่ยงระดับกิจการ ไม่ใช่คำแนะนำให้กู้หรือซื้อผลิตภัณฑ์การเงินใด
 
 [Khon Kaen historical sponsored member fee stress against prior hypothetical grower paid budget; six local tests, no actual price/field claim.](operations/PG_KHONKAEN_HISTORICAL_FEE_PAID_BUDGET_2026-12-29.md)
+
+[Chainat 2010 DLD historical cash-only hay cost, denominator and hypothetical moisture/loss stress, six local tests. Not current price or full paid cost.](operations/PG_CHAINAT2010_CASH_COST_BASIS_AUDIT_2026-12-29.md)
