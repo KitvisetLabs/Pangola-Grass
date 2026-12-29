@@ -226,3 +226,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 [CMU2009 oxide-element conflict](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_OXIDE_ELEMENT_SOURCE_CONFLICT_2026-12-29.md): first-crop extracted parentheticals incompatible with FAO conversions; later values round correctly. No source correction or actual paid input.
 
 [CMU2009 elemental nutrient efficiency](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_ELEMENTAL_NUTRIENT_EFFICIENCY_2026-12-29.md): apparent >2× mixed-label ratio becomes <2× on elemental basis, not a paid economic ratio.
+
+[CMU2009 period-total visual verification](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_PERIOD_TOTAL_CONFLICT_2026-12-29.md): four regular rates recover Table4, first+3 does not; original PDF confirms earlier oxide conflict; paid lot absent.

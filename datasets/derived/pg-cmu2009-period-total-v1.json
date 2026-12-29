@@ -1,0 +1,20 @@
+{
+  "source": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409#page=8",
+  "methods": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409#page=3",
+  "first": {
+    "n": "12.1",
+    "p": "7.5",
+    "k": "7.5"
+  },
+  "later": {
+    "n": "12.95",
+    "p": "3.75",
+    "k": "3.75"
+  },
+  "table": {
+    "n": "51.8",
+    "p": "15.0",
+    "k": "15.0"
+  },
+  "actual_market": null
+}

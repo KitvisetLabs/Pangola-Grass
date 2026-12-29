@@ -276,3 +276,6 @@ jobs:
 
       - name: Historical Chiang Mai elemental nutrient denominator
         run: python -m unittest discover -s scripts -p 'test_cmu2009_elemental_efficiency.py' -v
+
+      - name: Historical Chiang Mai period total scope
+        run: python -m unittest discover -s scripts -p 'test_cmu2009_period_total.py' -v
