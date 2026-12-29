@@ -297,3 +297,5 @@ This log records material changes to the public research knowledge base. It is n
 [Tikam2014 ADG precision](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_ADG_PRECISION_2026-12-29.md): gain/90 rounding overlaps printed Pangola ADG but not Ruzi; raw animal evidence absent, not source correction or actual market.
 
 [Tikam2014 as-fed denominator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_AS_FED_RATION_COST_BASIS_2026-12-29.md): separate forage and supplemental DM conversions; paid accepted mass and actual price unknown.
+
+[Tikam2014 cattle CP reconstruction](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_RATION_CP_RECONSTRUCTION_2026-12-29.md): whole-ration CP includes purchased supplements, rounded range matches paper prose; hay CP table/prose conflict retained, no actual paid acceptance.

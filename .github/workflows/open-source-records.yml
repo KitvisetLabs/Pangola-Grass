@@ -261,3 +261,6 @@ jobs:
 
       - name: Historical cattle as-fed denominator
         run: python -m unittest discover -s scripts -p 'test_tikam2014_cattle_as_fed.py' -v
+
+      - name: Historical cattle ration CP reconstruction
+        run: python -m unittest discover -s scripts -p 'test_tikam2014_cattle_cp.py' -v
