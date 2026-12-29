@@ -13,3 +13,6 @@ python -m unittest discover -s scripts -p 'test_residue_screen.py' -v
 ```
 Tests check historical rounding/surface divergence and synthetic mass/permission/unknown gates, not soil response, sorbent, carbon credit or field result.
 All lanes: 01 source audit; 02 agronomy/soil; 03/04 opportunity cost/feed quality unknown; 05 protocol; 06 drying no tests; 07 residue historical and candidate gate; 08 financial unknown; 09 grower nondiversion choice; 10 provenance; 11–14 silage/machinery/nutrition evidence gates; 15–16 energy/material no actual tests; 17 deterministic fixtures; 18 industry/WG cross-repo boundary, no yield/cost proof. Next independent qualified soil/mass and economic assessment of available residue/competing uses, source-specific material and actual net water in AWG qualified test plans with consent; no field, feed diversion, unsafe preparation, actual material purchase or current price. Maintain hypothesis, condition, falsifier, revised claim and neutral non-harm.
+
+## Independent second source
+[Organic grazing 2018 project 57(1)-0214-028](PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) distinct upland randomized study with reported contradictions, no soil-C significant group differences. No transfer to AWG material/water, no diversion.

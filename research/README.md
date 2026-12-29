@@ -102,3 +102,5 @@
 [ตรวจตัวหารต้นทุนแพะจาก Wiyabot 2018](operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) 6 tests; ไม่อ้างราคาปัจจุบันหรือสูตรอาหาร.
 
 [16:10 คาร์บอนดินและเศษชีวมวลเชื่อม AWG](operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) 6 tests, แยกอาหารสัตว์/คืนดิน/ค่าเสียโอกาส ไม่อ้างเศษวัสดุฟรีหรือผลวัสดุจริง.
+
+[16:10 ตรวจหลักฐานแปลงอินทรีย์และคาร์บอนดิน](operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) 6 tests เก็บความขัดแย้งหน่วย/ช่วงเวลา ไม่ใช่คำแนะนำแทะเล็ม.

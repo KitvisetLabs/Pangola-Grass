@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Effects of buffaloes grazing pangola pastures managed under organic farming systems on soil properties and carbon sequestration potentials in upland soils",
+    "authors": [
+      "Autsawin Saichuer",
+      "Viroj Ritruechai",
+      "Boonsong Lertratnapong",
+      "Thumrongsakd Pholbumrungs"
+    ],
+    "edition": "DLD 2018 research report project 57(1)-0214-028, abstract pp176–177, Tables 2 p182, 4 p184, conclusions p186",
+    "url": "https://nutrition.dld.go.th/images/research/research2561.pdf",
+    "accessed": "2026-12-29",
+    "context": "Sakon Nakhon animal nutrition center, Oct 2013–Sep 2016, randomized complete block 3 replicates, organic hay vs 8-month and 12-month buffalo grazing. Study context not local universal outcomes; drought and water limitation reported.",
+    "rights": "Selected numeric facts and original contrasts; DLD rights not independently established; no whole table, source prose or PDF reproduced."
+  },
+  "selected": {
+    "t2_dm_abstract_en": "85.14",
+    "t2_dm_table": "815.14",
+    "t2_dm_abstract_th": "815.14",
+    "t1_dm_table": "1316.66",
+    "t3_dm_table": "639.77",
+    "t3_density_abstract_en_year3": "3.16",
+    "t3_density_table_year3": "3.01",
+    "t3_density_table_three_year_avg": "3.16",
+    "density_p_year3": "0.003",
+    "density_p_three_year_avg": "0.089"
+  },
+  "source_notes": "Table 4 header Mg/m³; p183 prose Mg/cm³ apparent unit mismatch, no conversion. Reported soil C group means not statistically different p>0.05 per abstract and conclusion; non-significance not equivalence. No actual metered water/removal experiment or current field data.",
+  "current_field_observations": [],
+  "current_market_observations": []
+}

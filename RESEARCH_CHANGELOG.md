@@ -120,3 +120,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 16:10 ICT historical soil and AWG reciprocal residue gate
 [Primary DLD 2018 soil context and AWG source boundary](research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md); six tests check SOC layer/aggregate rounding and synthetic retained feed/soil allocation, no actual material, water, credit or price. All 18 directions preserved.
+
+## Second 16:10 packet — organic grazing source scope audit
+[DLD 2018 project 57(1)-0214-028](research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) six tests preserve T2 abstract/table 730 kg DM/rai conflict, year3 vs mean density/P-value, soil C non-significance. Distinct primary study from prior lowland. No carbon credit, current costs or grazing recommendation.

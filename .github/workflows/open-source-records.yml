@@ -52,3 +52,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_goat_cost_source_audit.py' -v
       - name: Test historical soil and synthetic residue opportunity boundary
         run: python -m unittest discover -s scripts -p 'test_residue_screen.py' -v
+      - name: Test DLD historical organic grazing scope contradictions
+        run: python -m unittest discover -s scripts -p 'test_organic_grazing_source_audit.py' -v

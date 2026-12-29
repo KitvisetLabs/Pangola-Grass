@@ -109,3 +109,6 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 
 ## 16:10 opportunity-cost and source boundary
 [Soil/AWG residue audit](operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) preserves historical surface carbon decline despite positive aggregate and separates feed/soil return before hypothetical material allocation; no local sorbent or actual residue diversion proof.
+
+## Second 16:10 independent primary evidence
+[Organic grazing source audit](operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) distinct upland study, period/units/source contradictions and soil C non-significance; cannot transfer to residue diversion or material proof.

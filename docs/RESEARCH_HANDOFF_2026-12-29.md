@@ -65,3 +65,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 16:10 ICT
 [Soil/residue AWG source interface](../research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) six tests, historical depth and synthetic non-diversion. Next actual consented mass/soil/feed opportunity cost and independent qualified material/usable-water evidence. No current price/material or physical action.
+
+## Second 16:10 packet
+[Organic grazing primary source audit](../research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) six tests; next independent unit/time/scope review and qualified local soil/quality/meter/cost protocol. No actual field, price, carbon credit or grazing recommendation. All 18 directions retained.
