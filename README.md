@@ -336,3 +336,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 [DLD2021 commercial-area denominator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2021_COMMERCIAL_AREA_DENOMINATOR_SCOPE_2026-12-30.md): administrative planted area not sale volumes; item extraction gap retained, no local paid market claim.
 
 [MOAC2025 Chainat product-purpose scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_MOAC2025_CHAINAT_PRODUCT_PURPOSE_SCOPE_2026-12-30.md): indexed provisional official source headline includes planting material, own use separate, two-round cost not annual paid unit cost.
+
+- Lamphun DLD 2025 historical warehouse report [audit](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2025_LAMPHUN_STORAGE_PERIOD_SCOPE_2026-12-30.md): 120,000 THB ambiguous period, conditional 12x annual cost, no current price or actual accepted paid volume; ownership funding not assumed free.

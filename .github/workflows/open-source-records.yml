@@ -315,3 +315,6 @@ jobs:
 
       - name: Historical Chainat product purpose scope
         run: python -m unittest discover -s scripts -p 'test_moac2025_chainat_purpose.py' -v
+
+      - name: Historical Lamphun storage period boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2025_lamphun_storage_period.py' -v

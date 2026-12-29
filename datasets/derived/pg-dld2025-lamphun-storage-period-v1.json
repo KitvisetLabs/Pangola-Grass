@@ -1,0 +1,14 @@
+{
+  "source": "https://region5.dld.go.th/index.php/th/news-office8/news-activity/69ss12161",
+  "publisher": "Lamphun Provincial Livestock Office",
+  "date": "2025-12-16",
+  "reported_rent_thb": 120000,
+  "period": "ambiguous_month_year",
+  "conditional_annual_thb": {
+    "if_annual": 120000,
+    "if_monthly": 1440000
+  },
+  "actual_paid_verified": false,
+  "actual_accepted_mass": null,
+  "rights": "copyright reserved; selected numerical facts only"
+}
