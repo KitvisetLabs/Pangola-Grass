@@ -224,3 +224,5 @@
 2026-12-29 [DLD2017 Saraburi CPY mean scope](operations/PG_DLD2017_SARABURI_CPY_MEAN_SCOPE_2026-12-29.md); English author names confirmed from PDF180, use that exact attribution; no actual lot or price.
 
 2026-12-29 [DLD2017 historical CPY paid-cut threshold](operations/PG_DLD2017_SARABURI_CPY_PAID_CUT_THRESHOLD_2026-12-29.md); cost and output scope conditional, no actual lot.
+
+2026-12-29 [DLD2017 TDN/RFV precision](operations/PG_DLD2017_SARABURI_TDN_RFV_PRECISION_2026-12-29.md); formula-of-means discrepancy, no actual lot.

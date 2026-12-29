@@ -204,3 +204,6 @@ jobs:
 
       - name: Historical Saraburi crude protein paid-cut threshold
         run: python -m unittest discover -s scripts -p 'test_dld2017_cpy_cut_threshold.py' -v
+
+      - name: Historical Saraburi TDN RFV rounding scope
+        run: python -m unittest discover -s scripts -p 'test_dld2017_tdn_rfv_precision.py' -v
