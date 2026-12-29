@@ -295,3 +295,5 @@ This log records material changes to the public research knowledge base. It is n
 [Tikam2014 primary thesis Table9](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_RATION_DENOMINATOR_2026-12-29.md): whole ration closes; supplemental DM .60–.66 kg/day means forage-only denominator is incomplete, no actual prices or paid acceptance.
 
 [Tikam2014 ADG precision](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_ADG_PRECISION_2026-12-29.md): gain/90 rounding overlaps printed Pangola ADG but not Ruzi; raw animal evidence absent, not source correction or actual market.
+
+[Tikam2014 as-fed denominator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_AS_FED_RATION_COST_BASIS_2026-12-29.md): separate forage and supplemental DM conversions; paid accepted mass and actual price unknown.

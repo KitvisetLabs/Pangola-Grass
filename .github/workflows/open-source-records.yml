@@ -258,3 +258,6 @@ jobs:
 
       - name: Historical cattle ADG displayed precision
         run: python -m unittest discover -s scripts -p 'test_tikam2014_cattle_adg.py' -v
+
+      - name: Historical cattle as-fed denominator
+        run: python -m unittest discover -s scripts -p 'test_tikam2014_cattle_as_fed.py' -v

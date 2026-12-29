@@ -1,0 +1,13 @@
+{
+  "source": "https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/handle/20.500.11811/5853/3679.pdf?isAllowed=y&sequence=1#page=64",
+  "ration_source": "https://bonndoc.ulb.uni-bonn.de/xmlui/bitstream/handle/20.500.11811/5853/3679.pdf?isAllowed=y&sequence=1#page=65",
+  "forage_dm": {
+    "ruzi": ".2355",
+    "fresh": ".2290",
+    "hay": ".8358",
+    "silage": ".2155"
+  },
+  "concentrate_dm": ".8896",
+  "block_dm": ".7060",
+  "actual_market": null
+}
