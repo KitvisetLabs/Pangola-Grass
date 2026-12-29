@@ -1,0 +1,21 @@
+{
+  "source": "DLD2011 Soonthonwat/Prachyalak/Phojun 52(1)-0214-066 Table3 PDF39",
+  "url": "https://nutrition.dld.go.th/images/research/research2554.pdf#page=39",
+  "p": {
+    "days": 320,
+    "daily_feed": 29.37,
+    "reported_feed": 9398,
+    "animal": 4000,
+    "weight": 314.5,
+    "published_margin": 8617
+  },
+  "r": {
+    "days": 331,
+    "daily_feed": 27.69,
+    "reported_feed": 9165,
+    "animal": 4000,
+    "weight": 301.67,
+    "published_margin": 7952
+  },
+  "assumed_sale_unit": 70
+}

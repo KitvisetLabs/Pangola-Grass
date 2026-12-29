@@ -150,3 +150,5 @@
 2026-12-29 [DLD2009 historical buyer-side cost denominator](operations/PG_DLD2009_CALF_BUYER_COST_BASIS_2026-12-29.md); no actual market price or feed advice.
 
 2026-12-29 [AWG-G03U reciprocal inventory timing](operations/PG_AWG_G03U_INVENTORY_TIMING_SCOPE_2026-12-29.md); original hypothetical mass balance, no actual local stock or sale.
+
+2026-12-29 [DLD2011 historical partial margin omitted-cost condition](operations/PG_DLD2011_HEIFER_PARTIAL_MARGIN_SCOPE_2026-12-29.md); no actual sale or feed advice.

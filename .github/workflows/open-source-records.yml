@@ -147,3 +147,6 @@ jobs:
 
       - name: Reciprocal AWG storage timing inventory boundary
         run: python -m unittest discover -s scripts -p 'test_awg_g03u_inventory_timing.py' -v
+
+      - name: Historical DLD heifer partial margin omitted cost condition
+        run: python -m unittest discover -s scripts -p 'test_dld2011_heifer_cost_scope.py' -v
