@@ -1,0 +1,24 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2560.pdf#page=193",
+  "rows": [
+    {
+      "id": "30",
+      "cpy1": "589.51",
+      "cpy2": "773.94",
+      "cuts": 24
+    },
+    {
+      "id": "45",
+      "cpy1": "565.29",
+      "cpy2": "662.55",
+      "cuts": 16
+    },
+    {
+      "id": "60",
+      "cpy1": "525.81",
+      "cpy2": "500.48",
+      "cuts": 12
+    }
+  ],
+  "actual_paid_cost": null
+}
