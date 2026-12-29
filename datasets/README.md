@@ -193,3 +193,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 2026-12-29 [AW-G03T reciprocal exact accepted-output threshold](../research/operations/PG_AWG_G03T_UTILIZATION_OUTPUT_SCOPE_2026-12-29.md); hypothetical only and no species transfer.
 
 2026-12-29 [DLD2009 historical buyer-side cost denominator](../research/operations/PG_DLD2009_CALF_BUYER_COST_BASIS_2026-12-29.md); no actual market price or feed advice.
+
+2026-12-29 [AWG-G03U reciprocal inventory timing](../research/operations/PG_AWG_G03U_INVENTORY_TIMING_SCOPE_2026-12-29.md); original hypothetical mass balance, no actual local stock or sale.
