@@ -8,6 +8,10 @@ Business archive pictures appear only in the products galleries and do not repre
 
 The project-folder robots.txt is a reference file, not the origin-level robots policy. No scripts, trackers, forms or dependencies are required to read the static HTML pages.
 
+## Research scope and owner-intent handoff
+
+Start with [PG-SCOPE-R01: original mission and corrected research priorities](research/operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md). This foregrounds ordinary growers planting and selling for themselves, financial capability, fair market exchange without relying on giveaways, and the Direction 09 level 0–8 pathway toward independent industrial networks. Agronomy, economics, processing and all 18 research directions remain mutually supporting; historical source estimates are not current prices, measured cost or guaranteed returns.
+
 ## Pangola Value-Addition Proposal (7 research directions)
 
 A 13-page proposal has been synthesized into a Thai source document, an English edition, and localized summaries in all 20 priority languages. These are proposal summaries, not validation of the proposed technologies.

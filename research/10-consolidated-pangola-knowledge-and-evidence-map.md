@@ -224,3 +224,6 @@ Research Direction 11 adds practical and research pathways for fermented Pangola
 - [Dataset catalogue](../datasets/README.md)
 
 All Pangola-specific targets for moisture, additives, fermentation, particle size, die settings and shelf life remain research questions until measured and validated.
+
+## Scope-source addendum — 2026-12-29
+[PG-SCOPE-R01](operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) maps LM-026 owner-source pages to the Direction 09 level 0–8 pathway and the owner principle of mutually beneficial commerce without reliance on free assistance. It records the unresolved 57/92 THB/kg historical paddy scenario conflict and other gross-value/finance assumptions without changing source records. PG-TASK-001 field-protocol planning remains active; PG-TASK-015 market evidence and PG-TASK-016 source economics are immediate parallel desk priorities, not observed market data or experimental outcomes.

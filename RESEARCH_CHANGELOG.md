@@ -63,3 +63,9 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 2026-12-29 — PG-TASK-001 evidence and dry-matter audit
 - Checked actual v2 dataset (87 unique records) and empty field template (52 columns). Documented PG2-013 legacy owner-proposal mapping without altering raw data; calculated explicitly hypothetical unit conversions and passed three valid and six negative arithmetic cases. See [audit](research/operations/PG-TASK-001_DM_EVIDENCE_AUDIT_2026-12-29.md) and derived record. No field measurement, lab assay or current market data claimed.
+
+## 2026-12-29 — PG-SCOPE-R01 owner-intent re-audit and scope correction
+- Re-read the canonical research directions, task register, gaps, data dictionary, handoffs and the pinned original LM-026 manual pages. [PG-SCOPE-R01](research/operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) now foregrounds grower self-directed planting/commerce, finance and paid mutually beneficial value creation without reliance on giveaways; Direction 09 levels 0–8 and all 18 directions remain intact.
+- Documented the unresolved source paddy threshold conflict (57/92 THB/kg), gross-value and rounding/denominator assumptions as historical scenarios, not current prices or observed net profitability.
+- Updated entrypoints and task registry for concurrent PG-TASK-001 evidence protocol, PG-TASK-015 market evidence preparation, and PG-TASK-016 desk-source reconciliation/model. All remain M0; empirical dependencies, consent and safety gates unchanged.
+- Scope/documentation re-audit only: no raw data changed, no scientific or field trial, lab assay, new market quote, financial action, or unsolicited request for assistance. Read PG-SCOPE-R01 before further research.

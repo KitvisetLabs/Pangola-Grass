@@ -3,6 +3,7 @@
 This repository is a public knowledge base for Pangola grass, its products, businesses, value chains and related research. These instructions apply to human contributors and AI agents.
 
 ## Before starting
+0. Read `research/operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md` to preserve the owner's self-directed grower/commerce/financial-capability purpose, non-reliance on giveaways, levels 0–8 and updated desk research priorities. Source hypotheses remain unverified and no outreach or field experiment is authorized by a research note.
 1. Read `README.md`, `research/README.md`, `research/10-consolidated-pangola-knowledge-and-evidence-map.md` and `datasets/02-data-dictionary-and-provenance.md`.
 2. Search existing files and datasets before creating duplicate work.
 3. Identify the relevant work package in Research Direction 09 or research stream in Direction 10.

@@ -73,3 +73,6 @@ The template is blank and contains no trial results. Do not treat generic litera
 
 ## 2026-12-29 dataset validation increment
 - [PG-TASK-001 evidence/DM audit](../research/operations/PG-TASK-001_DM_EVIDENCE_AUDIT_2026-12-29.md) and [machine-readable result](derived/pg-task-001-dm-audit-2026-12-29.json) — actual static data audit and scenario arithmetic; no new measurements. Legacy owner proposal retained, reported as proposal.
+
+## 2026-12-29 source-alignment handoff
+[PG-SCOPE-R01](../research/operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) compares original LM-026 historical economic claims and highlights unresolved source discrepancies. The raw knowledge CSV and field template remain unchanged; no conflicting historical claim is promoted into a new observed measurement. Start from its locators and use versioned derived records for future verified findings.

@@ -17,3 +17,6 @@
 
 ## Continuation instructions
 A new contributor/AI agent should fetch current main, read README and linked canonical entrypoints, inspect CI and prior work, choose the bounded next task, record the actual method and result with provenance and limits, then publish a small traceable commit with explicit next action. Do not treat unexecuted protocols, synthetic examples or passing policy CI as empirical findings.
+
+## Research scope correction — later re-audit 2026-12-29
+Read [PG-SCOPE-R01](../research/operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) before the next substantive research. It foregrounds growers planting and selling for themselves, financial capability, paid mutual-benefit exchange (no asking or reliance on giveaways), and the level 0–8 pathway to distributed industrial networks. Field prerequisites remain intact; market evidence PG-TASK-015 and desk source economics PG-TASK-016 now advance in parallel with PG-TASK-001. Historical gross-value and price conflicts are logged as hypotheses needing source verification; no new measurements, current quotations or experiment resulted from this scope correction.

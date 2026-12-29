@@ -41,3 +41,6 @@ These are gaps in the current project evidence base, not claims that no research
 ## Submission template
 
 Gap ID; domain; precise unknown; literature/repository search performed; why it matters; evidence needed; method; acceptance criterion; safety/ethics/privacy; linked task; submitter/date.
+
+## Owner-intent source audit — 2026-12-29
+[PG-SCOPE-R01](OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) records historically conflicting paddy comparison thresholds and gross-versus-net assumptions in LM-026. No new contemporary price or field value has been established. GAP-013/014 remain open; prioritize PG-TASK-015 dated market/planting-material evidence and PG-TASK-016 desk model/source reconciliation while field measurements remain gated. No source claim overwritten.
