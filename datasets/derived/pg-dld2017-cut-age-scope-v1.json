@@ -1,0 +1,26 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2560.pdf#page=192",
+  "dm60_prose": 23.3,
+  "dm60_table": 28.3,
+  "fresh60_year1": 26948,
+  "dm60_year1": 7598,
+  "mean_fresh": {
+    "day30": 30948,
+    "day45": 30608.5
+  },
+  "mean_dm": {
+    "day30": 6495,
+    "day45": 7710.65
+  },
+  "cut_count_two_year": {
+    "day30": 24,
+    "day45": 16,
+    "day60": 12
+  },
+  "year2_dm_groups": {
+    "day30": "b",
+    "day45": "a",
+    "day60": "ab"
+  },
+  "actual_local_market": null
+}

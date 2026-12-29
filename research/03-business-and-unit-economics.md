@@ -182,3 +182,5 @@
 2026-12-29 [Distinct Na Phu primary project stage scope](operations/PG_NA_PHU_WATER_PROJECT_IDENTITY_SCOPE_2026-12-29.md); award of other project not farm supply.
 
 2026-12-29 [R11 shared capacity non-duplication](operations/PG_R11_SHARED_CAPACITY_NON_DUPLICATION_2026-12-29.md); no actual allocation or free water.
+
+2026-12-29 [DLD2017 Saraburi cut-age source scope](operations/PG_DLD2017_SARABURI_CUT_AGE_SOURCE_SCOPE_2026-12-29.md); fresh/dry ranking, source discrepancies, no actual lot.
