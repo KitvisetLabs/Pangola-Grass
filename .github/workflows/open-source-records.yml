@@ -207,3 +207,6 @@ jobs:
 
       - name: Historical Saraburi TDN RFV rounding scope
         run: python -m unittest discover -s scripts -p 'test_dld2017_tdn_rfv_precision.py' -v
+
+      - name: R13 conditional relative accepted CPY sensitivity
+        run: python -m unittest discover -s scripts -p 'test_pg_r13_accepted_cpy_q.py' -v

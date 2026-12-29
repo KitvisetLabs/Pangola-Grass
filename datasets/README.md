@@ -235,3 +235,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 2026-12-29 [DLD2017 historical CPY paid-cut threshold](../research/operations/PG_DLD2017_SARABURI_CPY_PAID_CUT_THRESHOLD_2026-12-29.md); cost and output scope conditional, no actual lot.
 
 2026-12-29 [DLD2017 TDN/RFV precision](../research/operations/PG_DLD2017_SARABURI_TDN_RFV_PRECISION_2026-12-29.md); formula-of-means discrepancy, no actual lot.
+
+2026-12-29 [R13 accepted output sensitivity](../research/operations/PG_R13_CPY_ACCEPTED_OUTPUT_SENSITIVITY_2026-12-29.md); conditional only, no actual lot.
