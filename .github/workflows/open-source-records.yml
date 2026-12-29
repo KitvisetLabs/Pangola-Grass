@@ -94,3 +94,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_chainat_dairy_basis.py' -v
       - name: Saraburi historical aggregate sales basis
         run: python -m unittest discover -s scripts -p 'test_saraburi_sales_basis.py' -v
+      - name: Historical stock and capital basis audit
+        run: python -m unittest discover -s scripts -p 'test_dld_stock_capital_basis.py' -v

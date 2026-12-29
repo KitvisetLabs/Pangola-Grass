@@ -98,3 +98,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 [DLD 2015 historical Chainat 2009 dairy trial cost denominator and ranking discrepancy, six local tests, no actual market/feed recommendation.](operations/PG_CHAINAT2009_DAIRY_COST_DENOMINATOR_AUDIT_2026-12-29.md)
 
 [Saraburi 2006–07 historical aggregate commercial sales and cost source, six local checks; not present local market data or feed recommendation.](operations/PG_SARABURI2007_SILAGE_AGGREGATE_SALES_AUDIT_2026-12-29.md)
+
+[DLD June 2010 historical stock capacity versus paid working capital counterexample; six local tests, no current prices or inventory.](operations/PG_DLD2010_STOCK_CAPITAL_CAPACITY_AUDIT_2026-12-29.md)
