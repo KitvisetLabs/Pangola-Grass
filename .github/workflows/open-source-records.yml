@@ -165,3 +165,6 @@ jobs:
 
       - name: Historical conditional accepted dry-mass ranking
         run: python -m unittest discover -s scripts -p 'test_r5013_accepted_dm.py' -v
+
+      - name: Historical R5014 composition and model scope
+        run: python -m unittest discover -s scripts -p 'test_r5014_composition_model.py' -v

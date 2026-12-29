@@ -1,0 +1,41 @@
+{
+  "source": "DLD R5014 Wanna Angthong et al, 2007 Table1 printed190/PDF5 and Table5 printed195/PDF10",
+  "url": "https://nutrition.dld.go.th/images/research/research2550/R5014.pdf#page=10",
+  "hay_cp": 4.04,
+  "hay_dm": 88.86,
+  "soy_abstract_cp": 4.04,
+  "soy_table_cp": 47.75,
+  "soy_table_dm": 88.32,
+  "observed_hay_percent": [
+    75,
+    80,
+    85,
+    90
+  ],
+  "rows": [
+    {
+      "id": "DDM",
+      "a": 99.008,
+      "b": -0.393,
+      "reported": 59.71
+    },
+    {
+      "id": "DCP",
+      "a": 167.961,
+      "b": -1.218,
+      "reported": 46.16
+    },
+    {
+      "id": "DE",
+      "a": 4.772,
+      "b": -0.025,
+      "reported": 2.3
+    },
+    {
+      "id": "ME",
+      "a": 3.917,
+      "b": -0.02,
+      "reported": 1.89
+    }
+  ]
+}
