@@ -330,3 +330,6 @@ jobs:
 
       - name: Historical hay grade spread boundary
         run: python -m unittest discover -s scripts -p 'test_dld2010_hay_grade_spread.py' -v
+
+      - name: Historical hay protein aggregate boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2005_2008_hay_protein_scope.py' -v

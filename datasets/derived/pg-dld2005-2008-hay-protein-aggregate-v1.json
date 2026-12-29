@@ -1,0 +1,27 @@
+{
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=15",
+  "author": "นพวรรณ ชมชัย",
+  "published": "2010-06",
+  "underlying_years": [
+    2005,
+    2008
+  ],
+  "locations": [
+    "Chainat",
+    "Sing Buri"
+  ],
+  "reported_cut_age_days": [
+    50,
+    275
+  ],
+  "reported_cp_mean_percent": 4.3,
+  "reported_plus_minus": 1.91,
+  "plus_minus_definition": null,
+  "sample_size": null,
+  "historical_reference_cp_percent": [
+    8,
+    10.9
+  ],
+  "actual_grade_acceptance": null,
+  "rights": "unconfirmed; selected aggregate facts"
+}
