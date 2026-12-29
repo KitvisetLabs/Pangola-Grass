@@ -213,3 +213,6 @@ jobs:
 
       - name: Conditional robust CPY acceptance and paid cost intervals
         run: python -m unittest discover -s scripts -p 'test_pg_r14_cpy_acceptance_interval.py' -v
+
+      - name: Conditional CPY joint versus independent scenarios
+        run: python -m unittest discover -s scripts -p 'test_pg_r14_cpy_joint_scenarios.py' -v

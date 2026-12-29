@@ -184,3 +184,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 2026-12-29 [R13 accepted output sensitivity](operations/PG_R13_CPY_ACCEPTED_OUTPUT_SENSITIVITY_2026-12-29.md); conditional only, no actual lot.
 
 2026-12-29 [R14 robust accepted CPY interval](operations/PG_R14_CPY_ACCEPTANCE_ROBUST_INTERVAL_2026-12-29.md); unknown/overlap unresolved, no actual lot.
+
+2026-12-29 [R14 paired scenario dependence](operations/PG_R14_CPY_JOINT_SCENARIO_SCOPE_2026-12-29.md); matching margins not joint evidence.
