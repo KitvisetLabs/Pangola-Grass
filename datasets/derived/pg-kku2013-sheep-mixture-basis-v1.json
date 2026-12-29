@@ -1,0 +1,22 @@
+{
+  "source": "https://ag2.kku.ac.th/kaj/PDF.cfm?filename=62P-ANI-002.pdf&id=891&keeptrack=7#page=4",
+  "dm_legume": "92.64",
+  "dm_pangola": "89.47",
+  "cp_legume": "15.95",
+  "cp_pangola": "4.30",
+  "rows": [
+    {
+      "fraction": "0.2",
+      "printed": "6.63"
+    },
+    {
+      "fraction": "0.35",
+      "printed": "8.38"
+    },
+    {
+      "fraction": "0.5",
+      "printed": "10.13"
+    }
+  ],
+  "actual_market": null
+}

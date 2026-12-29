@@ -255,3 +255,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 2026-12-29 [Historical Prachuap buyer intake scope](../research/operations/PG_DLD_Prachuap_BUYER_INTAKE_SCOPE_2026-12-29.md); abstract-only evidence, no actual producer sale.
 
 2026-12-29 [KKU2013 independent sheep buyer FCR scope](../research/operations/PG_KKU2013_SHEEP_FCR_DURATION_SCOPE_2026-12-29.md); distinct duration/aggregation, no local sale.
+
+2026-12-29 [Historical sheep mixture mass basis](../research/operations/PG_KKU2013_SHEEP_MIXTURE_DM_BASIS_2026-12-29.md); uncertain source denominator not a recipe.

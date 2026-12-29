@@ -237,3 +237,6 @@ jobs:
 
       - name: Historical sheep buyer FCR duration scope
         run: python -m unittest discover -s scripts -p 'test_kku2013_sheep_fcr_scope.py' -v
+
+      - name: Historical sheep mixture dry-mass basis
+        run: python -m unittest discover -s scripts -p 'test_kku2013_sheep_mixture_basis.py' -v
