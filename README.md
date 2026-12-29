@@ -296,3 +296,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 [Tikam2017 cattle scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2017_CATTLE_PAID_INPUT_SCOPE_2026-12-29.md): 90/111 days, 15/16 reported animals, additive DM and paid input denominator; no actual local accepted lot or price.
 
 [Tikam2014 primary thesis Table9](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_RATION_DENOMINATOR_2026-12-29.md): whole ration closes; supplemental DM .60–.66 kg/day means forage-only denominator is incomplete, no actual prices or paid acceptance.
+
+[Tikam2014 ADG precision](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_ADG_PRECISION_2026-12-29.md): gain/90 rounding overlaps printed Pangola ADG but not Ruzi; raw animal evidence absent, not source correction or actual market.
