@@ -1,0 +1,40 @@
+{
+  "source": "Tudsri, Pachanawan, Bumrung & Jengnay (1999), Kasetsart J Nat Sci 33:21–32, https://li01.tci-thaijo.org/index.php/anres/article/download/240426/163971/824600",
+  "rights": "CC BY-NC-ND publisher notice; selected numerical facts only",
+  "scope": "Kamphaeng Phet, October 1994–June 1995, historical; no market or local current evidence",
+  "methods_n_label": 70,
+  "abstract_table_n_label": 75,
+  "cut_days": [
+    30,
+    45,
+    60
+  ],
+  "cuts": [
+    8,
+    5,
+    4
+  ],
+  "total_dm_rai_mean": [
+    2738,
+    2590,
+    2801
+  ],
+  "per_cut_printed": [
+    342,
+    648,
+    700
+  ],
+  "leaf_oven_150_cells": [
+    14.2,
+    11.3,
+    10.7
+  ],
+  "leaf_oven_150_mean_printed": 10.07,
+  "leaf_sun_150_cells": [
+    10.9,
+    10.9,
+    10.1
+  ],
+  "leaf_sun_150_mean_printed": 11.53,
+  "chemical_statistical_analysis": false
+}

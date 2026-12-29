@@ -14,3 +14,5 @@ python -m unittest discover -s scripts -p 'test_organic_grazing_source_audit.py'
 ```
 6/6 local stdin-equivalent tests passed; CI added. Verify abstract/table delta, period p-value distinction, selected descriptive yield, invalid and local observations rejected, current recommendation/price/carbon credit withheld. No original ANOVA reproduced.
 All 18 directions retained: 01 source audit, 02 production context, 03/04 actual feed cost and buyer specs unknown, 05 protocol, 06 drying gate, 07 soil and residue evidence context, 08 finance unknown, 09 independent grower choice, 10 provenance, 11–13 conservation/machinery gates, 14 animal/quality qualified protocol, 15–16 no energy/material output, 17 arithmetic fixture, 18 actual network/demand gates. Next independent edition/unit/statistics review, qualified local paired soil/DM/quality and meter/cost protocol only after consent and safety. Maintain explicit conditions, counterexamples, revised claims and non-harm; no unauthorized activity.
+
+Independent source lane: [1999 CP-Pangola harvest and chemistry audit](PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md); does not corroborate current organic grazing or SOC.

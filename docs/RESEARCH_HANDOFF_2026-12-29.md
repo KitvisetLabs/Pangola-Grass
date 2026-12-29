@@ -68,3 +68,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 16:10 packet
 [Organic grazing primary source audit](../research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) six tests; next independent unit/time/scope review and qualified local soil/quality/meter/cost protocol. No actual field, price, carbon credit or grazing recommendation. All 18 directions retained.
+
+## 16:20 ICT
+[CP-Pangola N × cutting primary source](../research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests, next independent edition/denominator review and qualified protocol, all 18 lanes. No actual market, field, dose or feed recommendation.

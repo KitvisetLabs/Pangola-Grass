@@ -111,3 +111,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [DLD 2018 selected historical soil observations](derived/pg-dld-2018-soil-residue-source-v1.json), [method](../research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md), rights and depth rounding caveat. Original data unchanged; no field/market evidence.
 
 [Organic grazing selected historical facts](derived/pg-dld-2018-organic-grazing-source-v1.json), [method](../research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) with source rights and exact locators, original records unchanged, no actual/current observation.
+
+[Selected historical cut-N facts](derived/pg-tudsri-1999-cut-n-source-v1.json), [method](../research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md), publisher rights and exact locators, no copied table or current field data.

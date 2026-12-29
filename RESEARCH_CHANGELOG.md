@@ -123,3 +123,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 16:10 packet — organic grazing source scope audit
 [DLD 2018 project 57(1)-0214-028](research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) six tests preserve T2 abstract/table 730 kg DM/rai conflict, year3 vs mean density/P-value, soil C non-significance. Distinct primary study from prior lowland. No carbon credit, current costs or grazing recommendation.
+
+## 16:20 ICT CP-Pangola historical source audit
+[Primary 1999 source](research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests, printed N rate and harvest/CP means inconsistent; no actual trial or current prices.

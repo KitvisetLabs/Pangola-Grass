@@ -112,3 +112,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 
 ## Second 16:10 independent primary evidence
 [Organic grazing source audit](operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) distinct upland study, period/units/source contradictions and soil C non-significance; cannot transfer to residue diversion or material proof.
+
+[Historical harvest denominator audit](operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) does not support current residue availability or allocation.

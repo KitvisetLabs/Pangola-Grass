@@ -135,3 +135,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Pangola soil/AWG residue opportunity gate](research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) six tests preserve historical depth/carbon caveat and synthetic feed/soil reservation. No local material/water proof or current cost.
 
 [Historical organic grazing source consistency audit](research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) six tests: abstract yield and density aggregation conflict, printed year/mean P-values differ. No grazing recommendation, carbon credit or current price.
+
+[Historical CP-Pangola N × cutting source audit](research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests preserve printed rate, harvest denominator and CP mean inconsistencies; no current recommendation.
