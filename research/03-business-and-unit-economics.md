@@ -254,3 +254,5 @@
 [KU2008 historical interview sale scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_KU2008_NONG_SUA_HISTORICAL_SALE_SCOPE_2026-12-30.md): reported one grower using/selling hay per bale, no matched paid mass or current price, non-identifying only.
 
 [KU2008 economic adoption stage scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_KU2008_NONG_SUA_ADOPTION_STAGE_ECONOMIC_SCOPE_2026-12-30.md): ordinal interest/late-stage counts, not actual paid cost reduction or transactions.
+
+[DOAE2025 reported historical harvest ranges](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DOAE2025_SUPHANBURI_REPORTED_HARVEST_SCOPE_2026-12-30.md): dated official interview, conditional revenue bounds not measured gross or actual paid accepted lot, non-identifying data.

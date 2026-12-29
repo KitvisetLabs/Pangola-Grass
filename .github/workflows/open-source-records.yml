@@ -303,3 +303,6 @@ jobs:
 
       - name: Historical KU adoption economic stage scope
         run: python -m unittest discover -s scripts -p 'test_ku2008_adoption_economic.py' -v
+
+      - name: Dated official reported harvest scope
+        run: python -m unittest discover -s scripts -p 'test_doae2025_reported_harvest.py' -v

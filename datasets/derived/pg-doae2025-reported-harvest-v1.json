@@ -1,0 +1,18 @@
+{
+  "source": "https://suphanburi.doae.go.th/doembangnangbuat/?p=2073",
+  "date": "2025-10-02",
+  "product": "pangola_hay_bale",
+  "reported_bales_per_rai": [
+    60,
+    70
+  ],
+  "reported_historical_thb_per_bale": [
+    70,
+    110
+  ],
+  "actual_sold_quantity": null,
+  "actual_paid": null,
+  "accepted_mass": null,
+  "bale_mass": null,
+  "actual_market": null
+}
