@@ -42,3 +42,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_nitrogen_source_audit.py' -v
       - name: Test selected split nitrogen source counterexamples
         run: python -m unittest discover -s scripts -p 'test_split_nitrogen_audit.py' -v
+      - name: Test historical JIRCAS energy balance audit
+        run: python -m unittest discover -s scripts -p 'test_energy_balance_audit.py' -v

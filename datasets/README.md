@@ -99,3 +99,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Selected nitrogen trial source facts](derived/pg-isuwan-chobtang-nitrogen-source-v1.json) exact edition/locators, abstract/table ambiguity and rights boundary; [audit](../research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md), no current data.
 
 [1999 split nitrogen selected factual contrast fixture](derived/pg-tudsri-split-nitrogen-counterexample-v1.json), [method](../research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md); CC BY-NC-ND source rights noted, no copied article/table or adapted prose, no current observations.
+
+[Selected JIRCAS historical energy balance fixture](derived/pg-jircas-energy-balance-source-v1.json), [method](../research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md), publisher rights and exact locators, discrepancy unchanged, no current lot observations.

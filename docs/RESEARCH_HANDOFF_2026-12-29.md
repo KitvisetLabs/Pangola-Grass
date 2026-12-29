@@ -50,3 +50,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 15:40 packet
 [Split-N conditionality counterexample](../research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) six tests, historical primary source and exact conditions. Next qualified local soil/plot/harvest timing protocol and independently verified quality/water/cost; no dose recommendation. All 18 lanes remain.
+
+## 15:50 ICT
+[JIRCAS history sign consistency audit](../research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md), five tests and visually checked source. Next independent sign verification and qualified lot/energy protocol, no animal or field work, no current price/biogas claim. All 18 lanes retained.

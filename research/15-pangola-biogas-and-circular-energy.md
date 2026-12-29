@@ -45,3 +45,6 @@ Include collection, preprocessing, seasonal storage, capex, civil works, heating
 Biogas may contain toxic H2S and form explosive mixtures. Confined-space controls, ignition control, gas detection, ventilation, pressure protection and emergency response are essential. Never improvise gas storage or pressure vessels. Engage qualified process-safety engineers and verify Thai requirements.
 
 M0 literature; M1 feedstock characterized; M2 replicated BMP; M3 stable pilot; M4 independently assessed demonstration. Current status: M0. Deliverables: characterization dataset, BMP SOP/results, pilot operating envelope, gas/digestate design basis, TEA/LCA and safety review.
+
+## Enteric methane source boundary
+[JIRCAS 2008 energy balance audit](operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md). Historical enteric respiration methane is not digester BMP or yields of marketable gas. Qualified BMP gate remains.

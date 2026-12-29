@@ -123,3 +123,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Nitrogen primary-source condition audit](research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) applies Abhidhamma-inspired dependency and negative-evidence method: original printed date/CP discrepancy, five-cut arithmetic and six tests; no rate recommendation or current price.
 
 [Split-N counterexample source audit](research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) applies conditional falsification to 1999 matched-day data; six tests reject 'always better', no universal dose or current price.
+
+[JIRCAS primary energy balance audit](research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) exposes source sign inconsistency (printed +35.7 vs arithmetic −35.8; prose negative) with five tests. No ration, actual lot, biogas or current price claim.

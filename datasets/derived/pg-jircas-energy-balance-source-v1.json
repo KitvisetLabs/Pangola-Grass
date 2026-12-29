@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "In Vivo Nutritive Value of Pangola Grass (Digitaria eriantha) Hay by a Novel Indirect Calorimeter with a Ventilated Hood in Thailand",
+    "authors": "Tomoyuki Suzuki, Ittiphon Phaowphaisal, Pimpaporn Pholsen, Rumphrai Narmsilee, Somchit Indramanee, Peerapot Nitipot, Anan Chaokaur, Kritapon Sommart, Nuttanart Khotprom, Varunee Panichpol, Takehiro Nishida",
+    "edition": "JARQ 42(2):123–129 (2008), DOI 10.6090/jarq.42.123",
+    "url": "https://www.jircas.go.jp/en/publication/jarq/42/2/123",
+    "pdf": "https://www.jircas.go.jp/sites/default/files/publication/jarq/42-02-06_0.pdf",
+    "accessed": "2026-12-29",
+    "rights": "Publisher page identifies JIRCAS rights. Selected numeric facts and independent arithmetic only; no complete table/PDF/prose/figures reproduced or relicensed.",
+    "context": "Four Brahman steers, ~45-day hay from farms around Bangkok, 21-day study; no current lot or ration instruction."
+  },
+  "locators": {
+    "energy_intake_and_losses": "Table 4 printed p128 visually inspected",
+    "retention_printed": "Table 4 printed p128 visually inspected",
+    "negative_balance_prose": "p127 results/discussion",
+    "energy_density": "Table 3 p128"
+  },
+  "energy_kj_mbs_day": {
+    "gross": "1090.7",
+    "feces": "483.7",
+    "urine": "28.7",
+    "methane": "106.0",
+    "heat": "508.1",
+    "retention_printed": "35.7"
+  },
+  "density_mj_kg_dm": {
+    "de": "10.28",
+    "me": "7.99"
+  },
+  "current_lot_observations": [],
+  "current_market_observations": []
+}

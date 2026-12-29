@@ -105,3 +105,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 15:40 packet — split-N primary counterexample
 [1999 source audit and six arithmetic tests](research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) matched treatment/day −117,+317,−20 kg DM/rai and printed group differences; universal assumption rejected, no actual local effect or current price. Rights CC BY-NC-ND source respected, source facts only.
+
+## 15:50 ICT JIRCAS energy balance source consistency audit
+[Primary 2008 source, visual table and arithmetic](research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) retains sign conflict (printed 35.7, calculated −35.8 kJ/MBS/day, narrative negative). Five tests pass local. No current market/lot/ration/biogas claim, no source reproduction.

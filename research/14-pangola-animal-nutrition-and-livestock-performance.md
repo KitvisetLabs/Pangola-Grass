@@ -51,3 +51,6 @@ Prioritize local cultivar identity, seasonal variability, digestibility, mineral
 
 ## 15:20 ICT evidence continuation
 [PG-TASK-003/004/016 historical digestibility audit](operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) on 2006 DLD R4924 selected values and normalized arithmetic only, not a ration recommendation or a new animal trial.
+
+## Historical energy balance primary audit
+[JIRCAS 2008](operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) visually inspected energy-retention sign discrepancy; preserve paper and independent arithmetic. No new animal study, ration or current lot evidence.
