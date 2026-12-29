@@ -138,3 +138,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Thai SWP survey](operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) no free inputs or actual water/material value.
 
 [Loei 2026 two-cut scope](operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) no current residue/feed proof.
+
+[Historical enteric methane denominator](operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md) not biogas yield or carbon credit.

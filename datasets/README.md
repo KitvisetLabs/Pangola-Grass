@@ -139,3 +139,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [SWP survey aggregate selected facts](derived/pg-swp-2025-wtp-source-v1.json), [method](../research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md), CC BY source, no actual local record.
 
 [2026 Loei selected facts](derived/pg-boonpok-2026-two-cut-source-v1.json), [method](../research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md), rights and source locators; no actual local record.
+
+[Historical methane basis facts](derived/pg-chobtang-2012-methane-basis-v1.json), [method](../research/operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md), source license/locator and limited PDF access, no actual observations.

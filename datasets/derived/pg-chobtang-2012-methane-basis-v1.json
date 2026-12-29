@@ -1,0 +1,24 @@
+{
+  "source": "Chobtang et al. 2012 Khon Kaen Agr J 40 Suppl2:166–169 https://ag2.kku.ac.th/kaj/PDF.cfm?filename=365.pdf&id=703&keeptrack=12",
+  "rights": "NRCT public record CC BY-NC-ND 3.0 Thailand; selected numeric facts only",
+  "n": 4,
+  "crossover_periods": 2,
+  "dmi_kg_day": [
+    5.95,
+    5.97
+  ],
+  "dm_digestibility_pct": [
+    65.52,
+    55.62
+  ],
+  "methane_l_day": [
+    214,
+    247
+  ],
+  "printed_l_kg_dmdi": [
+    54.98,
+    74.7
+  ],
+  "dmi_stat": "ns",
+  "methane_l_day_stat": "*"
+}

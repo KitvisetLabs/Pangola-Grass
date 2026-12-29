@@ -109,3 +109,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 17:20 ICT
 [Loei 2026 primary study](../research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) six tests; next abstract/raw-block scope and paid local protocol; market blank. All 18.
+
+## Second 17:20 packet
+[Historical methane denominator audit](../research/operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md) six tests; next full source footnote, qualified lot/animal and energy scope; no actual activity or market data. All 18.

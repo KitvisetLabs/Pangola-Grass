@@ -164,3 +164,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 17:20 ICT new 2026 primary Loei planting research
 [Source audit](research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) six tests, separate-cut versus cumulative rank discrepancy, source rights and no actual recommendations.
+
+## Second 17:20 packet — historical enteric methane denominator
+[Primary text audit](research/operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md) six tests, possible digestible basis, unresolved footnote, no current claim.
