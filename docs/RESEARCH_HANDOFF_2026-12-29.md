@@ -88,3 +88,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [Historical hay seasonal mass audit](../research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) six tests; next qualified lot measure and cost protocol, all 18, no actual activity.
 
 [LM-026 edition and market evidence handoff](../research/operations/PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md) — public release identity/page-row distinction, historical references preserved; next one eligible de-identified already-occurring inquiry/quote/sale, no new data, outreach or current price.
+
+## 16:50 ICT
+[Historical DLD cost/net source audit](../research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) six tests, independent source reconciliation next; Na Phu actual eligible market evidence still pending. All 18, no outreach or field.

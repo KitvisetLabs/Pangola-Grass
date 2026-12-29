@@ -66,3 +66,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_sulfur_source_audit.py' -v
       - name: Test historical seasonal hay dry-matter basis
         run: python -m unittest discover -s scripts -p 'test_season_hay_source_audit.py' -v
+      - name: Test historical DLD net-income source consistency
+        run: python -m unittest discover -s scripts -p 'test_dld_net_income_source_audit.py' -v

@@ -1,0 +1,29 @@
+{
+  "source": "Chomchai et al. DLD annual research 2553, project 50(1)-0214-044, PDF p164 Table5, https://nutrition.dld.go.th/images/research/research2553.pdf#page=164",
+  "rights": "Public official research, license unconfirmed; selected aggregated historical facts only",
+  "period": "Nov 2007–Apr 2008; three harvests",
+  "group_a_cost": [
+    928.7,
+    1141.4
+  ],
+  "group_a_gross": [
+    1713.3,
+    1889.6
+  ],
+  "group_a_printed_net": [
+    783.7,
+    885.4
+  ],
+  "group_b_cost": [
+    1420,
+    1479.4
+  ],
+  "group_b_gross": [
+    2322,
+    2100.9
+  ],
+  "group_b_printed_net": [
+    902,
+    654.8
+  ]
+}

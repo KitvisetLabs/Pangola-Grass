@@ -150,3 +150,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 
 [Edition and next market evidence handoff](research/operations/PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md): public-source locators and one eligible de-identified already-occurring inquiry/quote/sale milestone; no new data.
+
+[Historical DLD enterprise income audit](research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) six tests preserve net-income sign reversal; no current market/price.

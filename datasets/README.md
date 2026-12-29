@@ -125,3 +125,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Historical seasonal hay facts](derived/pg-wittayakun-2010-season-hay-v1.json), [method](../research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md), rights and source location; no actual lot data.
 
 [LM-026 edition and market evidence handoff](../research/operations/PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md) — public release identity/page-row distinction, historical references preserved; next one eligible de-identified already-occurring inquiry/quote/sale, no new data, outreach or current price.
+
+[Historical DLD aggregate income facts](derived/pg-dld-2010-net-income-source-v1.json), [method](../research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md), rights and source locator; market template unchanged.
