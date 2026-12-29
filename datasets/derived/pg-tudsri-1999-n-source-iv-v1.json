@@ -1,0 +1,35 @@
+{
+  "source": "Tusdri, Pachanawan, Bumrung, Jengnay 1999, Kasetsart J Nat Sci 33:515–521 https://li01.tci-thaijo.org/index.php/anres/article/download/240404/163953/824507",
+  "rights": "CC BY-NC-ND publisher notice; selected facts only",
+  "days": [
+    30,
+    45,
+    60
+  ],
+  "n18_split_dm": [
+    315,
+    637,
+    763
+  ],
+  "n18_single_dm": [
+    364,
+    491,
+    601
+  ],
+  "urea_dm": [
+    311,
+    525,
+    588
+  ],
+  "ammonium_sulphate_dm": [
+    335,
+    552,
+    625
+  ],
+  "source_main_effect": [
+    "ns",
+    "ns",
+    "ns"
+  ],
+  "cp_statistical_analysis": false
+}

@@ -58,3 +58,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_cut_n_source_audit.py' -v
       - name: Test historical cutting-height yield-quality contrasts
         run: python -m unittest discover -s scripts -p 'test_cut_height_source_audit.py' -v
+      - name: Test historical nitrogen source IV timing counterexample
+        run: python -m unittest discover -s scripts -p 'test_nitrogen_source_iv_audit.py' -v

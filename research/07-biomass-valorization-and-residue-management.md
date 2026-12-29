@@ -116,3 +116,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Historical harvest denominator audit](operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) does not support current residue availability or allocation.
 
 [Historical quantity-quality contrast](operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md) does not establish current residue or feed allocation.
+
+[Historical N type/time contrast](operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) cannot establish current residue or feed availability.

@@ -129,3 +129,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 16:20 packet — distinct 1998 harvesting study
 [Historical yield/quality contrast](research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md) six tests, 180-day DM/protein ranks differ, source CP mean discrepancy and pooled chemistry. No actual recommendation.
+
+## 16:30 ICT historical source IV timing
+[Primary evidence](research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) six tests, matched-day sign reversal, main effect NS and CP descriptive; no dose/current price.

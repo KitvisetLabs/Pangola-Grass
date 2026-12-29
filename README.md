@@ -139,3 +139,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical CP-Pangola N × cutting source audit](research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests preserve printed rate, harvest denominator and CP mean inconsistencies; no current recommendation.
 
 [Historical harvesting quantity–quality contrast](research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md) six tests preserve opposite biomass/protein ranking and composition limitations; no current recommendation.
+
+[Historical fertilizer type/timing IV source audit](research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) six tests refute universal split superiority, no rate or price.

@@ -115,3 +115,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Selected historical cut-N facts](derived/pg-tudsri-1999-cut-n-source-v1.json), [method](../research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md), publisher rights and exact locators, no copied table or current field data.
 
 [1998 selected historical facts](derived/pg-tudsri-1998-cut-height-v1.json), [method](../research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md), rights and locators, no actual/current dataset.
+
+[Selected historical IV timing facts](derived/pg-tudsri-1999-n-source-iv-v1.json), [method](../research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md), source rights/locators and no current observations.
