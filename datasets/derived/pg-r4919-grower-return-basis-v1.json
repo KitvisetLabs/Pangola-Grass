@@ -1,0 +1,22 @@
+{
+  "source": "Saney Kunna, Sukhum Sukasame, Sukanya Kamphayae; DLD Annual Report 2006 R4919, 2004 survey project48(3)-0514-272",
+  "url": "https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=4",
+  "rights": "Public PDF, explicit reuse license unconfirmed; selected aggregate facts",
+  "fresh": {
+    "n": 12,
+    "yield_kg_rai": 14241.67,
+    "mean_price": 0.58,
+    "revenue": 8068.75,
+    "cost": 3928.84,
+    "remainder": 4139.91
+  },
+  "hay": {
+    "n": 33,
+    "yield_kg_rai": 4094.7,
+    "mean_price": 2.24,
+    "abstract_price": 2.23,
+    "revenue": 9065.36,
+    "cost": 4917.19,
+    "remainder": 4148.17
+  }
+}

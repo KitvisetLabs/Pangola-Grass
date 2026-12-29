@@ -102,3 +102,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 [DLD June 2010 historical stock capacity versus paid working capital counterexample; six local tests, no current prices or inventory.](operations/PG_DLD2010_STOCK_CAPITAL_CAPACITY_AUDIT_2026-12-29.md)
 
 [AW-G03I reciprocal paid displacement evidence cap, six synthetic condition tests; no actual meter/price/field.](operations/PG_AWG_G03I_DISPLACEMENT_EVIDENCE_CONDITION_2026-12-29.md)
+
+[R4919 2004 historical 45-farmer survey fresh/hay returns and product-of-means audit, six tests; not current market.](operations/PG_R4919_2004_GROWER_RETURN_SCOPE_2026-12-29.md)
