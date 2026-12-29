@@ -1,0 +1,24 @@
+{
+  "source": "DLD2007 Chaichaum et al R5013 Table6 printed p182 PDF18",
+  "url": "https://nutrition.dld.go.th/images/research/research2550/R5013.pdf#page=18",
+  "cases": [
+    {
+      "id": "g1-other-roughage",
+      "animal": 21512.21,
+      "feed": 7002.4,
+      "printed_cost": 28514.28,
+      "prose_cost": 28607.9,
+      "reported_revenue": 34585.2,
+      "reported_return": 5974.03
+    },
+    {
+      "id": "g4-pangola-hay",
+      "animal": 21827,
+      "feed": 9022.3,
+      "printed_cost": 30849.3,
+      "prose_cost": 30849.3,
+      "reported_revenue": 36351.2,
+      "reported_return": 5501.85
+    }
+  ]
+}

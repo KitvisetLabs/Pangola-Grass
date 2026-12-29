@@ -146,3 +146,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 2026-12-29 [AW-G03V reciprocal stock-service conditional cost](operations/PG_AWG_G03V_STOCK_SERVICE_COST_SCOPE_2026-12-29.md); no actual sale or quality proof.
 
 2026-12-29 [KKU2018 historical buyer hay cost basis audit](operations/PG_KKU2018_HAY_BUYER_COST_BASIS_2026-12-29.md); conflicting unit labels and no current price.
+
+2026-12-29 [R5013 historical buyer return reconciliation](operations/PG_R5013_HISTORICAL_RETURN_RECONCILIATION_2026-12-29.md); partial reported aggregate, no local actual sale evidence.
