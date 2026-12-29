@@ -59,3 +59,7 @@ This log records material changes to the public research knowledge base. It is n
 - Added an Evidence Validation and Reproducibility Standard with domain-specific minimum metadata and review states.
 - Updated root README and research index to make the new operational layer discoverable.
 - Validation status: new files were created on the default branch. Scientific validation, external peer review, field/lab trials, license audit and market validation were not performed. Registry statuses indicate proposed availability/dependencies, not completed work.
+
+
+## 2026-12-29 — PG-TASK-001 evidence and dry-matter audit
+- Checked actual v2 dataset (87 unique records) and empty field template (52 columns). Documented PG2-013 legacy owner-proposal mapping without altering raw data; calculated explicitly hypothetical unit conversions and passed three valid and six negative arithmetic cases. See [audit](research/operations/PG-TASK-001_DM_EVIDENCE_AUDIT_2026-12-29.md) and derived record. No field measurement, lab assay or current market data claimed.

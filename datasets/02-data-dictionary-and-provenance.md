@@ -36,6 +36,8 @@
 - `research_question`: unresolved question requiring evidence.
 - `external_market_quote`: dated third-party quotation.
 
+**Legacy class mapping (2026-12-29):** PG2-013 retains raw `user_proposal` as an owner-attributed historical estimate. Normalize to `proposal` only in derived reports; do not rewrite the source row or treat it as a measurement. See the [audit](../research/operations/PG-TASK-001_DM_EVIDENCE_AUDIT_2026-12-29.md). New records should use the documented vocabulary.
+
 ## Unit and measurement rules
 1. Fresh mass and dry matter are separate measures.
 2. Moisture must state wet-basis or dry-basis.

@@ -69,3 +69,7 @@ Date: 2026-12-28
 - [Silage and pellet observation template](silage-pellet-observation-template.csv) — batch/treatment/replicate data capture for fermentation and pelleting.
 
 The template is blank and contains no trial results. Do not treat generic literature settings as Pangola-specific validated recipes. Keep fuel pellets separate from animal-feed pellets.
+
+
+## 2026-12-29 dataset validation increment
+- [PG-TASK-001 evidence/DM audit](../research/operations/PG-TASK-001_DM_EVIDENCE_AUDIT_2026-12-29.md) and [machine-readable result](derived/pg-task-001-dm-audit-2026-12-29.json) — actual static data audit and scenario arithmetic; no new measurements. Legacy owner proposal retained, reported as proposal.

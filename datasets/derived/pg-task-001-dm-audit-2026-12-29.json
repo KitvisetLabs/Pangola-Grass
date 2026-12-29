@@ -1,0 +1,41 @@
+{
+  "audit": {
+    "knowledge_rows": 87,
+    "unique_ids": 87,
+    "evidence_counts_raw": {
+      "calculated": 3,
+      "official_guidance": 19,
+      "proposal": 24,
+      "published_research": 18,
+      "research_question": 2,
+      "scenario": 2,
+      "source_manual": 12,
+      "user_proposal": 1,
+      "user_reported": 6
+    },
+    "legacy_proposal_alias_ids": [
+      "PG2-013"
+    ],
+    "unknown_class_ids": [],
+    "field_template_columns": 52,
+    "field_template_data_rows": 0,
+    "illustrative_source_manual_dm_kg_rai_cut": [
+      "500.00",
+      "875.00"
+    ],
+    "illustrative_owner_proposal_dm_kg_rai_year": "6000.00",
+    "profile_unit_conversion_kg_dm_rai_time_unchanged": [
+      "1.6E+3",
+      "3.2E+3"
+    ],
+    "measurement_claim": false
+  },
+  "arithmetic_tests": {
+    "valid_cases": 3,
+    "invalid_cases_rejected": 6
+  },
+  "source_sha256": {
+    "pangola-knowledge-v2.csv": "a22fe50fc2f42e275326ebfe8ac6de135d3b68a57853ce0e3f3d45c9d65a8da6",
+    "field-observation-template.csv": "8d2c736c5d16d0e2cbcf7bed79e2b11b20e1604d6d45cfed73504cb79604207f"
+  }
+}

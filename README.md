@@ -33,6 +33,7 @@ The research library synthesizes the 146-page Thai Pangola trading and cultivati
 - [Research index (Thai)](research/README.md)
 - [Source guide synthesis](research/01-source-synthesis.md)
 - [Agronomy and feed science](research/02-agronomy-and-feed-science.md)
+- [PG-TASK-001: evidence and dry-matter unit audit (2026-12-29)](research/operations/PG-TASK-001_DM_EVIDENCE_AUDIT_2026-12-29.md) — reproducible data checks and illustrative conversions only.
 - [Business, logistics and unit economics](research/03-business-and-unit-economics.md)
 - [Value chain and R&D opportunities](research/04-value-chain-and-rd.md)
 - [Research and field-validation roadmap](research/05-research-roadmap.md)
