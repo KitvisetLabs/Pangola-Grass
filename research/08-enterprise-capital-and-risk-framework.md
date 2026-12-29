@@ -198,3 +198,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 2026-12-29 [KKU2007 cash vs fresh denominator](operations/PG_KKU2007_CASH_FRESH_DENOMINATOR_SCOPE_2026-12-29.md); historical means not matched marketed output.
 
 2026-12-29 [Historical Prachuap buyer intake scope](operations/PG_DLD_Prachuap_BUYER_INTAKE_SCOPE_2026-12-29.md); abstract-only evidence, no actual producer sale.
+
+2026-12-29 [KKU2013 independent sheep buyer FCR scope](operations/PG_KKU2013_SHEEP_FCR_DURATION_SCOPE_2026-12-29.md); distinct duration/aggregation, no local sale.

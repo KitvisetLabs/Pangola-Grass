@@ -1,0 +1,36 @@
+{
+  "source": "https://ag2.kku.ac.th/kaj/PDF.cfm?filename=62P-ANI-002.pdf&id=891&keeptrack=7#page=5",
+  "rows": [
+    {
+      "id": "T1",
+      "dmi": 730,
+      "adg": 40,
+      "fcr": 30.4,
+      "weight_gain": 2.7
+    },
+    {
+      "id": "T2",
+      "dmi": 720,
+      "adg": 50,
+      "fcr": 22.6,
+      "weight_gain": 3.3
+    },
+    {
+      "id": "T3",
+      "dmi": 750,
+      "adg": 50,
+      "fcr": 18.5,
+      "weight_gain": 3.8
+    },
+    {
+      "id": "T4",
+      "dmi": 770,
+      "adg": 60,
+      "fcr": 18.7,
+      "weight_gain": 4
+    }
+  ],
+  "total_days": 84,
+  "measured_days": 70,
+  "actual_market": null
+}
