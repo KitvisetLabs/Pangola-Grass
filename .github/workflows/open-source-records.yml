@@ -78,3 +78,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_nirs_source_audit.py' -v
       - name: Test Thai 2025 SWP stated WTP survey denominators
         run: python -m unittest discover -s scripts -p 'test_swp_wtp_source_audit.py' -v
+      - name: Test 2026 Loei two-cut source scope arithmetic
+        run: python -m unittest discover -s scripts -p 'test_loei_two_cut_source_audit.py' -v

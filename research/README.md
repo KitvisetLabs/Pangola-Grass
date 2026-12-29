@@ -128,3 +128,5 @@
 [ตรวจสมการ NIRS งานกรมปศุสัตว์ 2553](operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่การรับรองคุณภาพจริง.
 
 [ตรวจแบบสำรวจความเต็มใจจ่ายระบบสูบน้ำแสงอาทิตย์ ปี 2568](operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่การซื้อขายจริง.
+
+[งานวิจัยปฐมภูมิเลย ปี 2569 ตรวจผลสะสมสองรอบ](operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่คำแนะนำอัตราปลูก.

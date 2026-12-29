@@ -106,3 +106,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 17:10 packet
 [SWP survey source audit](../research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) six tests, not actual demand or quote; Na Phu eligible market record pending. All 18.
+
+## 17:20 ICT
+[Loei 2026 primary study](../research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) six tests; next abstract/raw-block scope and paid local protocol; market blank. All 18.

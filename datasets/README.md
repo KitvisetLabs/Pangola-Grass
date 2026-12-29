@@ -137,3 +137,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Historical NIRS selected facts](derived/pg-dld-2010-nirs-source-v1.json), [method](../research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md), rights and source locators, no actual observations.
 
 [SWP survey aggregate selected facts](derived/pg-swp-2025-wtp-source-v1.json), [method](../research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md), CC BY source, no actual local record.
+
+[2026 Loei selected facts](derived/pg-boonpok-2026-two-cut-source-v1.json), [method](../research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md), rights and source locators; no actual local record.

@@ -162,3 +162,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical DLD NIRS calibration audit](research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests preserve source discrepancies; not current grade/QA.
 
 [Thai SWP 2025 willingness-to-pay source]( research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md ) six tests, respondents' hypothetical consent denominator, no quote or local price.
+
+[2026 Loei primary two-cut scope audit](research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) six tests distinguish second cut vs cumulative, no local rate or price.

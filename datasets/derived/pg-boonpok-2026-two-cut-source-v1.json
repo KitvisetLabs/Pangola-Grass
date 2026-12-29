@@ -1,0 +1,29 @@
+{
+  "source": "Boonpok & Ganggan, JSET 6(2), 37–46, published 27 Oct 2026. https://ph02.tci-thaijo.org/index.php/JSET/article/download/260381/174672/1056122",
+  "rights": "CC BY-NC-ND 4.0 Loei Rajabhat University; selected numeric facts only",
+  "plot_m2": 4,
+  "rai_m2": 1600,
+  "rate_labels": [
+    300,
+    400
+  ],
+  "dm_plot_60": [
+    2.25,
+    1.9
+  ],
+  "dm_plot_second_105": [
+    2.6,
+    2.75
+  ],
+  "dm_rai_60": [
+    900,
+    760
+  ],
+  "dm_rai_second_105": [
+    1040,
+    1100
+  ],
+  "abstract_cumulative_claim_rate": 400,
+  "second_cut_stat": "ns",
+  "first_cut_stat": "**"
+}

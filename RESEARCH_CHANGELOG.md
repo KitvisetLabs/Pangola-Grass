@@ -161,3 +161,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 17:10 packet — Thai SWP stated preference
 [Primary survey denominator audit](research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) six tests, conditional vs all respondent sharing, no actual quote.
+
+## 17:20 ICT new 2026 primary Loei planting research
+[Source audit](research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) six tests, separate-cut versus cumulative rank discrepancy, source rights and no actual recommendations.

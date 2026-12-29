@@ -136,3 +136,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Historical NIRS source consistency](operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) no current material/quality proof.
 
 [Thai SWP survey](operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) no free inputs or actual water/material value.
+
+[Loei 2026 two-cut scope](operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md) no current residue/feed proof.

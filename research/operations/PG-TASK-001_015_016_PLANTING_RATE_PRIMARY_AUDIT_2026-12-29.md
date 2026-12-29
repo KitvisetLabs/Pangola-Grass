@@ -32,3 +32,5 @@ Expected observed arithmetic: abstract-minus-selected-row 15 and 57 kg DM/rai, h
 - PG-TASK-003: define representative lot sampling for DM/CP/NDF/ADF through a qualified lab; no presumed quality from historical CP numbers.
 - PG-TASK-015/016: first collect dated, consented actual local planting material offer and delivered cost components, lot and buyer specs, not fictitious market figures. Compare same-unit full costs for own-use and self-selling routes, cash timing, actual quality and losses. Preserve source-only unresolved LM-026 paddy 57/92; this round addresses establishment-rate evidence, not the historical paddy contradiction.
 - PG-TASK-019/020/021: independent transcription verification, provenance rights and local-language review; cite this source by report/project/page and commit. [18-direction grid](RESEARCH_ROUND_2026-12-29_1500_EVIDENCE_GRID.md).
+
+Fresh independent primary published Oct 2026 [Loei source audit](PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md), no pooling with DLD historical trials or universal rate recommendation.
