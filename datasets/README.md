@@ -113,3 +113,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Organic grazing selected historical facts](derived/pg-dld-2018-organic-grazing-source-v1.json), [method](../research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) with source rights and exact locators, original records unchanged, no actual/current observation.
 
 [Selected historical cut-N facts](derived/pg-tudsri-1999-cut-n-source-v1.json), [method](../research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md), publisher rights and exact locators, no copied table or current field data.
+
+[1998 selected historical facts](derived/pg-tudsri-1998-cut-height-v1.json), [method](../research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md), rights and locators, no actual/current dataset.

@@ -126,3 +126,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 16:20 ICT CP-Pangola historical source audit
 [Primary 1999 source](research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests, printed N rate and harvest/CP means inconsistent; no actual trial or current prices.
+
+## Second 16:20 packet — distinct 1998 harvesting study
+[Historical yield/quality contrast](research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md) six tests, 180-day DM/protein ranks differ, source CP mean discrepancy and pooled chemistry. No actual recommendation.

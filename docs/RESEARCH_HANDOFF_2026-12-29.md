@@ -71,3 +71,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 16:20 ICT
 [CP-Pangola N × cutting primary source](../research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests, next independent edition/denominator review and qualified protocol, all 18 lanes. No actual market, field, dose or feed recommendation.
+
+## Second 16:20 packet
+[1998 harvest quantity–quality audit](../research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md) six tests; next translation and source-edition check, qualified replicated sampling and paid cost/quality design. All 18, no actual field/feed/market.

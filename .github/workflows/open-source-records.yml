@@ -56,3 +56,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_organic_grazing_source_audit.py' -v
       - name: Test historical nitrogen and cutting source discrepancies
         run: python -m unittest discover -s scripts -p 'test_cut_n_source_audit.py' -v
+      - name: Test historical cutting-height yield-quality contrasts
+        run: python -m unittest discover -s scripts -p 'test_cut_height_source_audit.py' -v

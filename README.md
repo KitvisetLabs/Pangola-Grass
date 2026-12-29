@@ -137,3 +137,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical organic grazing source consistency audit](research/operations/PG_ORGANIC_GRAZING_PRIMARY_CONDITION_AUDIT_2026-12-29.md) six tests: abstract yield and density aggregation conflict, printed year/mean P-values differ. No grazing recommendation, carbon credit or current price.
 
 [Historical CP-Pangola N × cutting source audit](research/operations/PG_CUT_N_1999_SOURCE_CONSISTENCY_2026-12-29.md) six tests preserve printed rate, harvest denominator and CP mean inconsistencies; no current recommendation.
+
+[Historical harvesting quantity–quality contrast](research/operations/PG_CUT_HEIGHT_1998_YIELD_QUALITY_CONTRAST_2026-12-29.md) six tests preserve opposite biomass/protein ranking and composition limitations; no current recommendation.

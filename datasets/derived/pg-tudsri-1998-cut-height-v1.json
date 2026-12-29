@@ -1,0 +1,27 @@
+{
+  "source": "Tudsri et al. 1998, Kasetsart J Nat Sci 32(3):265–274 https://li01.tci-thaijo.org/index.php/anres/article/download/240575/164056/825326",
+  "rights": "Publisher CC BY-NC-ND; selected facts only",
+  "period_days": 180,
+  "interval_days": [
+    30,
+    60
+  ],
+  "total_dm_kg_rai": [
+    2649,
+    3541
+  ],
+  "protein_yield_kg_rai": [
+    192,
+    170
+  ],
+  "leaf_cp_60_cells": [
+    7.16,
+    7.82,
+    7.5,
+    8.41
+  ],
+  "leaf_cp_60_printed_mean": 7.12,
+  "chemistry_pooled": true,
+  "chemistry_inferential": false,
+  "table6_height_protein_significance": "NS"
+}
