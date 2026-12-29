@@ -149,3 +149,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Khon Kaen historical sponsored member fee stress against prior hypothetical grower paid budget; six local tests, no actual price/field claim.](../research/operations/PG_KHONKAEN_HISTORICAL_FEE_PAID_BUDGET_2026-12-29.md)
 
 [Chainat 2010 DLD historical cash-only hay cost, denominator and hypothetical moisture/loss stress, six local tests. Not current price or full paid cost.](../research/operations/PG_CHAINAT2010_CASH_COST_BASIS_AUDIT_2026-12-29.md)
+
+[DLD 2015 historical Chainat 2009 dairy trial cost denominator and ranking discrepancy, six local tests, no actual market/feed recommendation.](../research/operations/PG_CHAINAT2009_DAIRY_COST_DENOMINATOR_AUDIT_2026-12-29.md)

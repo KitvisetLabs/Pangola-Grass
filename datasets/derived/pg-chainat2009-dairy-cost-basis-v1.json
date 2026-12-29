@@ -1,0 +1,30 @@
+{
+  "source": "Buranapawang, Pakdeethai, Prakotrat, Chomchai, DLD annual 2015 project 52(1)-0214-067, Chainat May–July 2009",
+  "url": "https://nutrition.dld.go.th/images/research/research2558.pdf#page=64",
+  "rights": "Public PDF, explicit redistribution license unconfirmed; selected facts only",
+  "groups": [
+    {
+      "id": "G1",
+      "cost_day": 69.99,
+      "milk_kg_day": 11.86,
+      "reported_cost_milk": 6.18,
+      "reported_income_after_feed": 7.82
+    },
+    {
+      "id": "G2",
+      "cost_day": 83.28,
+      "milk_kg_day": 12.05,
+      "reported_cost_milk": 7.26,
+      "reported_income_after_feed": 6.74
+    },
+    {
+      "id": "G3",
+      "cost_day": 75.57,
+      "milk_kg_day": 11.15,
+      "reported_cost_milk": 7.36,
+      "reported_income_after_feed": 6.64
+    }
+  ],
+  "historical_milk_value": 14,
+  "unit_cost_significant": false
+}

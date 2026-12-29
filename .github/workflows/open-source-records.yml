@@ -90,3 +90,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_khonkaen_fee_budget.py' -v
       - name: Chainat 2010 cash cost basis audit
         run: python -m unittest discover -s scripts -p 'test_chainat_cash_basis.py' -v
+      - name: Chainat 2009 dairy cost denominator audit
+        run: python -m unittest discover -s scripts -p 'test_chainat_dairy_basis.py' -v
