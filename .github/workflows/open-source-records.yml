@@ -246,3 +246,6 @@ jobs:
 
       - name: Historical Tikam energy method as-is reversal
         run: python -m unittest discover -s scripts -p 'test_tikam2015_me_method.py' -v
+
+      - name: Historical model fit versus observed 96h gas
+        run: python -m unittest discover -s scripts -p 'test_tikam2015_gas_fit.py' -v

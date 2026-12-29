@@ -1,0 +1,30 @@
+{
+  "source": "https://doi.org/10.1016/j.smallrumres.2015.05.002",
+  "rows": [
+    {
+      "id": "napier",
+      "observed96": "47.6",
+      "B": "47.3",
+      "lag": "0.010"
+    },
+    {
+      "id": "fresh",
+      "observed96": "55.0",
+      "B": "54.0",
+      "lag": "-0.183"
+    },
+    {
+      "id": "hay",
+      "observed96": "51.2",
+      "B": "50.8",
+      "lag": "0.417"
+    },
+    {
+      "id": "silage",
+      "observed96": "58.5",
+      "B": "57.3",
+      "lag": "-1.467"
+    }
+  ],
+  "actual_market": null
+}
