@@ -168,3 +168,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [AWG-G03U reciprocal inventory timing](../research/operations/PG_AWG_G03U_INVENTORY_TIMING_SCOPE_2026-12-29.md); original hypothetical mass balance, no actual local stock or sale.
 
 2026-12-29 [DLD2011 historical partial margin omitted-cost condition](../research/operations/PG_DLD2011_HEIFER_PARTIAL_MARGIN_SCOPE_2026-12-29.md); no actual sale or feed advice.
+
+2026-12-29 [AW-G03V reciprocal stock-service conditional cost](../research/operations/PG_AWG_G03V_STOCK_SERVICE_COST_SCOPE_2026-12-29.md); no actual sale or quality proof.

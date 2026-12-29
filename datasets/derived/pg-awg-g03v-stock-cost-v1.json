@@ -1,0 +1,7 @@
+{
+  "source": "Original PG AW-G03U synthetic timing + reciprocal AW-G03V; no actual observations",
+  "paid": 160,
+  "served": 40,
+  "end_early": 40,
+  "end_late": 20
+}
