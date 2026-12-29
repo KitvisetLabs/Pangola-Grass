@@ -1,0 +1,11 @@
+{
+  "source": "DLD2007 R5013 Table2; R06 and AW-G03W conditional method",
+  "fresh": {
+    "unit": ".8",
+    "dm": ".2149"
+  },
+  "hay": {
+    "unit": "2.5",
+    "dm": ".8852"
+  }
+}

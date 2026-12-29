@@ -162,3 +162,6 @@ jobs:
 
       - name: Historical R5013 conditional DM cost conversion
         run: python -m unittest discover -s scripts -p 'test_r5013_dm_cost.py' -v
+
+      - name: Historical conditional accepted dry-mass ranking
+        run: python -m unittest discover -s scripts -p 'test_r5013_accepted_dm.py' -v

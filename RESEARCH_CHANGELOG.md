@@ -231,3 +231,5 @@ This log records material changes to the public research knowledge base. It is n
 2026-12-29 [R5013 historical buyer return reconciliation](research/operations/PG_R5013_HISTORICAL_RETURN_RECONCILIATION_2026-12-29.md); partial reported aggregate, no local actual sale evidence.
 
 2026-12-29 [R5013 historical dry-mass cost condition](research/operations/PG_R5013_HISTORICAL_DM_COST_RECONCILIATION_2026-12-29.md); conditional conversion only, no market or feed advice.
+
+2026-12-29 [R5013/AW-G03W conditional accepted-DM threshold](research/operations/PG_R5013_AWG_G03W_ACCEPTED_DM_REVERSAL_2026-12-29.md); no actual acceptance or local price.
