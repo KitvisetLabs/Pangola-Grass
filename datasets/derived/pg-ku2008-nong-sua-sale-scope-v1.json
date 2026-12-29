@@ -1,0 +1,12 @@
+{
+  "source": "https://doi.nrct.go.th/ListDoi/Download/79535?Resolve_DOI=10.14457%2FKU.the.2008.340#page=146",
+  "sample_source": "https://doi.nrct.go.th/ListDoi/Download/79535?Resolve_DOI=10.14457%2FKU.the.2008.340#page=5",
+  "training_sample": 69,
+  "depth_interviews": 5,
+  "reported_seller_cases": 1,
+  "reported_historical_bale_price": "55",
+  "bale_mass_kg": null,
+  "paid_amount": null,
+  "accepted_mass": null,
+  "actual_market": null
+}

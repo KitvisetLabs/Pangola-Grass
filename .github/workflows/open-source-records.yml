@@ -297,3 +297,6 @@ jobs:
 
       - name: Historical DLD Had Asa quality period scope
         run: python -m unittest discover -s scripts -p 'test_dld2010_had_asa_quality_period.py' -v
+
+      - name: Historical KU Nong Sua sale evidence scope
+        run: python -m unittest discover -s scripts -p 'test_ku2008_nong_sua_sale.py' -v
