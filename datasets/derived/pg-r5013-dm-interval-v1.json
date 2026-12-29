@@ -1,0 +1,11 @@
+{
+  "source": "DLD R5013 Table2, central R07 synthetic interval; as-is historical assumption",
+  "fresh": {
+    "unit": ".8",
+    "dm": ".2149"
+  },
+  "hay": {
+    "unit": "2.5",
+    "dm": ".8852"
+  }
+}

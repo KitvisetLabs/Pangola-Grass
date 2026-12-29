@@ -235,3 +235,5 @@ This log records material changes to the public research knowledge base. It is n
 2026-12-29 [R5013/AW-G03W conditional accepted-DM threshold](research/operations/PG_R5013_AWG_G03W_ACCEPTED_DM_REVERSAL_2026-12-29.md); no actual acceptance or local price.
 
 2026-12-29 [R5014 historical composition/model scope](research/operations/PG_R5014_HISTORICAL_COMPOSITION_MODEL_SCOPE_2026-12-29.md); extrapolation and abstract conflict, no actual quality approval.
+
+2026-12-29 [R07 conditional accepted-DM robust interval](research/operations/PG_R5013_ACCEPTED_DM_INTERVAL_SCOPE_2026-12-29.md); no actual local confidence interval or price.

@@ -168,3 +168,6 @@ jobs:
 
       - name: Historical R5014 composition and model scope
         run: python -m unittest discover -s scripts -p 'test_r5014_composition_model.py' -v
+
+      - name: Historical conditional accepted DM robust interval
+        run: python -m unittest discover -s scripts -p 'test_r5013_dm_interval.py' -v
