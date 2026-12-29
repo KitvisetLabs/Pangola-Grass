@@ -1,0 +1,17 @@
+{
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=43",
+  "comparison": "https://nutrition.dld.go.th/images/work_manual/manualplant/1.pangola_adjust.pdf#page=11",
+  "year": 2010,
+  "source_group": "Chainat farmer data 2553, tables duplicated across documents; independence not established",
+  "establishment": [
+    660,
+    500,
+    350
+  ],
+  "first_year_cash": 6055,
+  "first_year_kg": 1900,
+  "later_year_cash": 9475,
+  "later_year_kg": 4500,
+  "paid_accepted_mass": null,
+  "rights": "unconfirmed; selected facts"
+}

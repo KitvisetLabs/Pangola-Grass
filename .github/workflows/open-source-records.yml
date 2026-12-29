@@ -333,3 +333,6 @@ jobs:
 
       - name: Historical hay protein aggregate boundary
         run: python -m unittest discover -s scripts -p 'test_dld2005_2008_hay_protein_scope.py' -v
+
+      - name: Historical cost source dependency
+        run: python -m unittest discover -s scripts -p 'test_dld2010_chainat_cost_source_dependency.py' -v

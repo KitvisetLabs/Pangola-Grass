@@ -345,3 +345,5 @@ This log records material changes to the public research knowledge base. It is n
 - [Historical grade-A hay spread](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAY_GRADE_SPREAD_SCOPE_2026-12-30.md): DLD 2010 source p12–13, conditional .5–1 THB/kg before buyer delivery and losses, no actual paid/accepted margin.
 
 - [Historical Chainat/Sing Buri protein aggregate](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2005_2008_HAY_PROTEIN_AGGREGATE_SCOPE_2026-12-30.md): source mean4.30±1.91 vs historical reference8–10.9; no actual sample grade pass or paid acceptance, conditional mathematical bound only.
+
+- [Chainat cash-cost source dependency](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CHAINAT_COST_SOURCE_DEPENDENCY_2026-12-30.md): historical tables match across two DLD manuals, one dependent evidence group; establishment1510 already counted, no actual paid/accepted lot.
