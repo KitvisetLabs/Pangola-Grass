@@ -94,3 +94,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 16:50 packet
 [Synthetic market intake](../research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests; actual eligible deidentified already-occurring local inquiry/quote/sale still pending, all 18. No outreach or price invention.
+
+## 17:00 ICT
+[Historical cluster source](../research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, source/quality basis review; actual eligible Na Phu market observation pending. All 18.

@@ -128,3 +128,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Historical group economics](operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) no free inputs or current residue value assumed.
 
 [Market intake gate](operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) no current residue buyer evidence.
+
+[Historical quality proxy limits](operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) no residue/current feed claim.

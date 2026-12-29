@@ -70,3 +70,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_dld_net_income_source_audit.py' -v
       - name: Test synthetic market intake evidence boundary
         run: python -m unittest discover -s scripts -p 'test_market_intake_fixture.py' -v
+      - name: Test DLD historical clustering and proxy limitations
+        run: python -m unittest discover -s scripts -p 'test_dld_cluster_source_audit.py' -v

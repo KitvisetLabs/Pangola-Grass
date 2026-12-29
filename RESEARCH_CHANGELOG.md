@@ -149,3 +149,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 16:50 packet — synthetic market intake
 [Gate](research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests on stage/source/privacy/price-basis; real evidence milestone pending.
+
+## 17:00 ICT historical cluster/quality evidence
+[Primary source](research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, sampling concentration, age overlap/CP counterexample and DDM prediction residual.

@@ -154,3 +154,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical DLD enterprise income audit](research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) six tests preserve net-income sign reversal; no current market/price.
 
 [Synthetic market intake gate](research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests of evidence stage/publication conditions, no actual data or contact.
+
+[Historical DLD quality cluster proxy limits](research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, sampling imbalance and DDM proxy residual, no current grade.

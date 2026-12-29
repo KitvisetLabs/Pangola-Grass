@@ -129,3 +129,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Historical DLD aggregate income facts](derived/pg-dld-2010-net-income-source-v1.json), [method](../research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md), rights and source locator; market template unchanged.
 
 [Intake gate method](../research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md), template remains header-only and contains no real observations.
+
+[Historical cluster selected facts](derived/pg-dld-2010-cluster-source-v1.json), [method](../research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md), source rights and locator; no actual/current market data.
