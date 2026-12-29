@@ -258,3 +258,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - Chainat 2010 [postharvest cash audit](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CHAINAT_POSTHARVEST_COST_SCOPE_2026-12-30.md): visually checked original 3/5-round tables, harvest+inward transport shares 36.09%/54.62%; not accepted buyer delivery or full cost.
 
 - [DLD 2010 historical group machine pool](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_MACHINE_POOL_CAPITAL_SCOPE_2026-12-30.md): 10×434,770 grant pool closes, not earned capital; paid machinery, working reserve, accepted actual revenue required for independent autonomy.
+
+- [DLD 2010 historical fresh group cash chain](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_FRESH_GROUP_CASH_CHAIN_SCOPE_2026-12-30.md): reported machine downtime and nonpayment; synthetic settlement-sensitive cash balance, no actual lot or current rate.
