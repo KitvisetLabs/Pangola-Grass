@@ -219,3 +219,6 @@ jobs:
 
       - name: Conditional R15 CPY cost normalization invariant
         run: python -m unittest discover -s scripts -p 'test_pg_r15_cpy_normalization.py' -v
+
+      - name: Historical KKU Nakhon Sawan source discrepancies
+        run: python -m unittest discover -s scripts -p 'test_kku2013_source_discrepancies.py' -v

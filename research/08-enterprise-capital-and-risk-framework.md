@@ -188,3 +188,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 2026-12-29 [R14 paired scenario dependence](operations/PG_R14_CPY_JOINT_SCENARIO_SCOPE_2026-12-29.md); matching margins not joint evidence.
 
 2026-12-29 [R15 CPY normalization invariant](operations/PG_R15_CPY_COST_RENORMALIZATION_INVARIANT_2026-12-29.md); common numerator/denominator, no actual price.
+
+2026-12-29 [KKU2013 primary Nakhon Sawan source conflicts](operations/PG_KKU2013_NAKHON_SAWAN_SOURCE_DISCREPANCIES_2026-12-29.md); historical only, no actual lot.
