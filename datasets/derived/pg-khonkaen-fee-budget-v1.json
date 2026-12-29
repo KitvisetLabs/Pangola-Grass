@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "url": "https://li01.tci-thaijo.org/index.php/agkasetkaj/article/download/251226/171774/883806#page=4",
+      "locator": "Taweekul 2020 printed p456",
+      "rights": "No explicit reuse license located; selected fact only",
+      "historical_member_fee_THB_m3": 2,
+      "existing_water_and_sponsor": true
+    },
+    {
+      "url": "https://github.com/KitvisetLabs/Pangola-Grass/blob/0421c6bd5f595ca2992a7a4249bfbf28b880fc36/research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md",
+      "locator": "prior artificial stress; primary rights unconfirmed",
+      "first": {
+        "cap_THB": 270,
+        "volume_low_m3": 100,
+        "volume_high_m3": 120
+      },
+      "later": {
+        "cap_THB": 3630,
+        "volume_low_m3": 150,
+        "volume_high_m3": 180
+      }
+    }
+  ]
+}

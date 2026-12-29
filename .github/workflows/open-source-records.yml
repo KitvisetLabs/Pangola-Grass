@@ -86,3 +86,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_r5017_energy_audit.py' -v
       - name: DLD 2014 historical methane scope audit
         run: python -m unittest discover -s scripts -p 'test_dld2014_methane_scope.py' -v
+      - name: Historical sponsored water fee budget stress
+        run: python -m unittest discover -s scripts -p 'test_khonkaen_fee_budget.py' -v

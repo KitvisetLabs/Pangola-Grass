@@ -7,3 +7,5 @@
 [Historical NIRS source]( PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md ) no actual quality/yield result for water budget.
 
 [Thai SWP 2025 survey denominator audit](PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) not an AWG tariff, current water price or actual supplier terms.
+
+[Khon Kaen historical sponsored member fee stress against prior hypothetical grower paid budget; six local tests, no actual price/field claim.](PG_KHONKAEN_HISTORICAL_FEE_PAID_BUDGET_2026-12-29.md)
