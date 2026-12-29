@@ -84,3 +84,6 @@ This log records material changes to the public research knowledge base. It is n
 ## 2026-12-29 15:10 ICT — PG-ABH-R01 and grower market metadata gate
 - [Primary-Abhidhamma source references and 18-direction research crosswalk](research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) keeps doctrine/interpretation/independent evidence separate, safeguards voluntary paid exchange, source evidence and grower choice.
 - Ten local stdin-equivalent tests passed for metadata, source-date/rights, units, quantity delta and no unauthorized market inference; file-based CI added. DLD historical unit cost used only as non-current fixture; no new quotes, contacts, trial or fabricated market prices.
+
+## 15:10 second bounded packet PG-ABH-R01B
+[Quality basis audit](research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) five tests passed locally, explicit DLD Table 6 p100 and Abhidhamma lens; no new market or lot observations, no change of raw records.

@@ -29,3 +29,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 15:10 ICT cold start
 [PG-ABH-R01](../research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) integrates 18 directions and source-attributed Abhidhamma concepts as interpretation; ten local tests on market evidence metadata and material delta. Next PG-TASK-015/016 dated consented evidence, explicit unit conversion and verified actual costs; PG-TASK-001/003 field/lot protocol and independent historical source audit. No new current prices, quotes or trial. Reproduce `python -m unittest discover -s scripts -p 'test_grower_decision_gate.py' -v`.
+
+## 15:10 second packet
+[PG-ABH-R01B](../research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) five quality basis tests; next actual lot sampling and measured CP, delivered cost and buyer evidence. No simulated price or religious quality classification.

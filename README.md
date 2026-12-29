@@ -109,3 +109,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 **15:00 ICT research continuation:** [Planting-rate primary evidence and grower decision aid](research/operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) reconciles the historical LM-026 planting-rate claim against DLD R4907, preserves abstract/table discrepancies, and provides tested material-quantity arithmetic and buyer-evidence gates without asserting current prices. [All 18 directions](research/operations/RESEARCH_ROUND_2026-12-29_1500_EVIDENCE_GRID.md).
 
 **15:10 ICT:** [Abhidhamma-informed grower decisions and 18 directions](research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) separates canonical doctrine, ethical/conditional questions and evidence; tests refuse to treat historical/decontextualized offers as contemporary verified prices. No belief-based classification, customer contact or trade.
+
+[PG-ABH-R01B quality basis audit](research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) — five tests normalize historical source CP values on DM; current quality/cost/price unknown, all 18-direction R01 matrix gates remain.

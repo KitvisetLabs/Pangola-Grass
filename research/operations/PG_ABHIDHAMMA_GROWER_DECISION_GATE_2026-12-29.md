@@ -48,3 +48,6 @@ Local read-only stdin equivalent 10/10 passed. File-based CI runs same. Actual C
 
 ## Cold start / next independent work
 Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-TASK-015/016 next model dated delivered material quotes and different units (explicit conversions and actual approved evidence), with human verification, uncertainty, quality/payment and transparent cost. Do not use test fixture as current quote. PG-TASK-001/003 continue independent DLD transcription and consented plot/lot protocol; PG-TASK-019/020/021 provenance/rights, native Thai/domain specialists and independent critique. Maintain all 18 lane evidence gates, not spiritual classification. Keep no religious belief fields; preserve data and document what independently falsifies each claim. No customer contacts, actual orders or experiments without consent and authorization.
+
+## Next bounded packet
+[PG-ABH-R01B](PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) separates historical CP percentage and normalized mass, current evidence unknown. All 18 gates retained; next qualified actual assay and authorized dated cost evidence.
