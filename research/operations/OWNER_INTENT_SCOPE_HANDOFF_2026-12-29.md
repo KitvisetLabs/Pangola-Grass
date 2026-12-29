@@ -59,3 +59,6 @@ The [task registry](RESEARCH_TASK_REGISTRY.csv), [evidence validation standard](
 
 ## 15:00 ICT continuation
 [Verified primary-source and grower decision audit](PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md), eight calculation tests and [18-direction grid](RESEARCH_ROUND_2026-12-29_1500_EVIDENCE_GRID.md). DLD historical study is not universal planting guidance. Next independent source reread, local plot/lot protocol, current paid market evidence only when authorized.
+
+## 15:10 ICT owner direction
+[PG-ABH-R01](PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) integrates Abhidhamma into all 18 directions through sourced conceptual questions, not evidence substitution or compulsory belief. Continue measurable research, self-directed grower paid exchange, market metadata and local plot/quality gates. Keep doctrine/interpretation/evidence distinct; no clinical/spiritual claims or person scoring.

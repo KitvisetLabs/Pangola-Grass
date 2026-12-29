@@ -26,3 +26,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_pangola_economic_model.py' -v
       - name: Test historical planting-rate source audit
         run: python -m unittest discover -s scripts -p 'test_pangola_planting_rate_audit.py' -v
+      - name: Test grower market evidence and material decision gate
+        run: python -m unittest discover -s scripts -p 'test_grower_decision_gate.py' -v

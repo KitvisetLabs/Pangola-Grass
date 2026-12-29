@@ -84,3 +84,6 @@ The template is blank and contains no trial results. Do not treat generic litera
 
 ## 15:00 ICT — source facts and calculation fixture
 - [Selected DLD R4907 source facts and original LM-026 planting rate](derived/pg-task-001-015-planting-rate-source-audit-v1.json) — historical research, abstract/table discrepancies retained, source locators and rights, no current observation. [Method](../research/operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md); original CSV and empty templates unchanged.
+
+## PG-ABH-R01 — 15:10 ICT
+[Source-grounded research lens and market evidence gate](../research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) links scholarly citations and original questions, not scripture data or training corpus. The market template is still empty. Metadata passing structure does not certify market data/price. No actual observations or raw dataset modifications.

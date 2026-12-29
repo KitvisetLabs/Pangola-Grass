@@ -80,3 +80,7 @@ This log records material changes to the public research knowledge base. It is n
 - [Planting-rate primary evidence and grower decision aid](research/operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md): selected DLD R4907 pp90/99–101 facts and LM-026 p10 compared; retained abstract/table discrepancies 15 and 57 kg DM/rai; historic initial cost difference 350 THB/rai is not current price or full cost.
 - Added source-pinned JSON, deterministic area and cost audit and eight tests; local stdin-equivalent 8/8 passed, CI file-based tests added. No trial, lot assay, quote, contact, price claim or raw dataset revision.
 - [All-direction grid](research/operations/RESEARCH_ROUND_2026-12-29_1500_EVIDENCE_GRID.md) and handoff record next actual evidence needs; M0 retained.
+
+## 2026-12-29 15:10 ICT — PG-ABH-R01 and grower market metadata gate
+- [Primary-Abhidhamma source references and 18-direction research crosswalk](research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) keeps doctrine/interpretation/independent evidence separate, safeguards voluntary paid exchange, source evidence and grower choice.
+- Ten local stdin-equivalent tests passed for metadata, source-date/rights, units, quantity delta and no unauthorized market inference; file-based CI added. DLD historical unit cost used only as non-current fixture; no new quotes, contacts, trial or fabricated market prices.
