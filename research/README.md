@@ -178,3 +178,5 @@
 2026-12-29 [KC/AWG reciprocal site and crop gate](operations/PG_KC_AWG_SITE_CROP_SCOPE_GATE_2026-12-29.md); source conflicts provisional, no transfer to actual Pangola local evidence.
 
 2026-12-29 [Historical GAP grower recordkeeping bounds](operations/PG_DLD2019_GAP_RECORDKEEPING_BOUNDS_2026-12-29.md); separate paid input, process and quality records, no actual certification.
+
+2026-12-29 [DLD2009 other-species container utilization audit](operations/PG_DLD2009_RUZI_CONTAINER_COST_SCOPE_2026-12-29.md); partial historical cost and quality distinction only.

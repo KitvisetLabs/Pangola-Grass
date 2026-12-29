@@ -1,0 +1,18 @@
+{
+  "source": "DLD2009 Chobtaeng et al ruzi experiment 2007, Table5 printed p145/PDF152, other species",
+  "url": "https://nutrition.dld.go.th/images/research/research2552.pdf#page=152",
+  "species": "ruzi",
+  "reusable": {
+    "kg_dm": 15.43,
+    "cost_per_use": 13.34,
+    "estimated_uses": 30,
+    "printed": 0.86
+  },
+  "single_use": {
+    "kg_dm": 9.65,
+    "cost_per_use": 13.29,
+    "printed": 1.38
+  },
+  "all_physical_score": 17,
+  "acid_grade": "low"
+}
