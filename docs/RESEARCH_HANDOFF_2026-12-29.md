@@ -310,3 +310,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - [Historical DLD 20→8 participant attrition](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_FARMER_TRIAL_ATTRITION_SCOPE_2026-12-30.md): actual retention40%, missing success unknown; no generalization of paid outcomes.
 
 - [Historical DLD consignment/purchase distinction](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CONSIGNMENT_PURCHASE_SCOPE_2026-12-30.md): actual reported consignment vs member purchase, physical stock not ownership and cash not net profit; paid lot absent.
+
+- [Historical group development outcome](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_GROUP_DEVELOPMENT_OUTCOME_SCOPE_2026-12-30.md): 14 activities, 91/31 distinct event counts not retention, two pilot groups not all nine strong criteria after one year; paid autonomy unproven.

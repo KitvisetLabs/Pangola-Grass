@@ -363,3 +363,6 @@ jobs:
 
       - name: Historical consignment purchase boundary
         run: python -m unittest discover -s scripts -p 'test_dld2010_consignment_purchase_scope.py' -v
+
+      - name: Historical group development outcome boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2010_group_development_outcome.py' -v
