@@ -186,3 +186,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [R4919 2004 historical 45-farmer survey fresh/hay returns and product-of-means audit, six tests; not current market.](research/operations/PG_R4919_2004_GROWER_RETURN_SCOPE_2026-12-29.md)
 
 [KKU 2007 survey production-purpose denominator + LM025 owner model conditional economics; six local tests, source-pinned LM002/015/025/026, no current market.](research/operations/PG_KKU2007_OWNER_CORPUS_ECONOMIC_SCOPE_2026-12-29.md)
+
+[Yasothon 2008 primary purple guinea grower comparator (not Pangola), household denominator and cost scope, six tests.](research/operations/PG_YASOTHON2008_OTHER_SPECIES_MARKET_SCOPE_2026-12-29.md)
