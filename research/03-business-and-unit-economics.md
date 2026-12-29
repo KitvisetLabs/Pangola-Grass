@@ -122,3 +122,5 @@
 [JICA 2004/05 Chainat DLD historical comparison shows printed totals exclude fixed depreciation in all four cells; six arithmetic tests, not current or corrected profit.](operations/PG_JICA2004_COST_DEPRECIATION_SCOPE_2026-12-29.md)
 
 [DLD 2010 historical project aggregate all-forage market and Pangola area share, six tests, not current Pangola unit price.](operations/PG_DLD2010_NATIONAL_MARKET_SCOPE_AUDIT_2026-12-29.md)
+
+[DLD June2010 historical machine fee revenue-versus-surplus interpretation and no verified payback, six tests; not current pricing advice.](operations/PG_DLD2010_MACHINE_FEE_SURPLUS_SCOPE_2026-12-29.md)
