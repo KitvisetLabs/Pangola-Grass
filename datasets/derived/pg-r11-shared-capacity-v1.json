@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1b876cf6563ef7373cdb8e17abacbac6d6a6944c/research/integration/CROSS_PROJECT_INTEGRATION_R11.md",
+  "hypothetical_demand_each": 100,
+  "hypothetical_existing_each": 40,
+  "hypothetical_awg_each": 25,
+  "hypothetical_public_shared": 60,
+  "actual_capacity": null,
+  "actual_allocation": null,
+  "actual_cost": null
+}

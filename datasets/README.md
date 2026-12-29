@@ -225,3 +225,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 2026-12-29 [Na Phu proposed supply and paid autonomy](../research/operations/PG_NA_PHU_PROPOSED_SUPPLY_PAID_AUTONOMY_2026-12-29.md); official survey not actual capacity or entitlement.
 
 2026-12-29 [Distinct Na Phu primary project stage scope](../research/operations/PG_NA_PHU_WATER_PROJECT_IDENTITY_SCOPE_2026-12-29.md); award of other project not farm supply.
+
+2026-12-29 [R11 shared capacity non-duplication](../research/operations/PG_R11_SHARED_CAPACITY_NON_DUPLICATION_2026-12-29.md); no actual allocation or free water.

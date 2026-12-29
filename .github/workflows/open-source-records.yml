@@ -192,3 +192,6 @@ jobs:
 
       - name: Na Phu distinct public water project identity
         run: python -m unittest discover -s scripts -p 'test_na_phu_project_identity.py' -v
+
+      - name: R11 shared water capacity non-duplication
+        run: python -m unittest discover -s scripts -p 'test_pg_r11_shared_capacity.py' -v
