@@ -154,3 +154,5 @@
 2026-12-29 [DLD2011 historical partial margin omitted-cost condition](operations/PG_DLD2011_HEIFER_PARTIAL_MARGIN_SCOPE_2026-12-29.md); no actual sale or feed advice.
 
 2026-12-29 [AW-G03V reciprocal stock-service conditional cost](operations/PG_AWG_G03V_STOCK_SERVICE_COST_SCOPE_2026-12-29.md); no actual sale or quality proof.
+
+2026-12-29 [KKU2018 historical buyer hay cost basis audit](operations/PG_KKU2018_HAY_BUYER_COST_BASIS_2026-12-29.md); conflicting unit labels and no current price.

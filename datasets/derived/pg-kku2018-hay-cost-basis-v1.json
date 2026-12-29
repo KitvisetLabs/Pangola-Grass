@@ -1,0 +1,35 @@
+{
+  "source": "Manwicha et al KKU 2018 Table3 printed p559 PDF4, experiment May–Sep2015 n9",
+  "url": "https://ag2.kku.ac.th/kaj/PDF.cfm?filename=P26+Ani02.pdf&id=3067&keeptrack=0#page=4",
+  "footnote_hay": 7,
+  "table_hay": 7.5,
+  "cases": [
+    {
+      "id": "g1",
+      "roughage": 4.67,
+      "concentrate": 2.13,
+      "concentrate_unit": 9.9,
+      "daily": 53.8,
+      "gain": 0.79,
+      "reported_ratio": 67.14
+    },
+    {
+      "id": "g2",
+      "roughage": 4.9,
+      "concentrate": 2.27,
+      "concentrate_unit": 8.5,
+      "daily": 53.63,
+      "gain": 0.88,
+      "reported_ratio": 61.31
+    },
+    {
+      "id": "g3",
+      "roughage": 4.88,
+      "concentrate": 1.88,
+      "concentrate_unit": 7.2,
+      "daily": 47.66,
+      "gain": 0.55,
+      "reported_ratio": 86.3
+    }
+  ]
+}

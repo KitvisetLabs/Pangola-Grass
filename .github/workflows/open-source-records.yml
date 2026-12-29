@@ -153,3 +153,6 @@ jobs:
 
       - name: Reciprocal AWG stock service cost denominator
         run: python -m unittest discover -s scripts -p 'test_awg_g03v_stock_cost.py' -v
+
+      - name: Historical KKU 2018 hay buyer cost unit ambiguity
+        run: python -m unittest discover -s scripts -p 'test_kku2018_hay_cost_basis.py' -v
