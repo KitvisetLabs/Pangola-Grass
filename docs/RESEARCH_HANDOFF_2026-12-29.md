@@ -218,3 +218,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [KKU2013 primary Nakhon Sawan source conflicts](../research/operations/PG_KKU2013_NAKHON_SAWAN_SOURCE_DISCREPANCIES_2026-12-29.md); historical only, no actual lot.
 
 2026-12-29 [KKU2013 leaf/stem unit scope](../research/operations/PG_KKU2013_LEAF_STEM_UNIT_SCOPE_2026-12-29.md); source labels unresolved, no actual quality.
+
+2026-12-29 [KKU2013 alternate CP product scope](../research/operations/PG_KKU2013_ALTERNATE_CP_PRODUCT_SCOPE_2026-12-29.md); not measured CPY or current lot.

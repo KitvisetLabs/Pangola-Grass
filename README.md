@@ -276,3 +276,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software and record the exact commit SHA used. It credits the repository research owner, not the authorship or rights of third-party reports, data, or images. Cite each primary source, creator, edition and applicable rights separately at point of use; existing license and source restrictions remain unchanged. [CFF 1.2.0 schema](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json) validated locally with PyYAML and jsonschema. No DOI, release version or date invented.
 
 2026-12-29 [KKU2013 leaf/stem unit scope](research/operations/PG_KKU2013_LEAF_STEM_UNIT_SCOPE_2026-12-29.md); source labels unresolved, no actual quality.
+
+2026-12-29 [KKU2013 alternate CP product scope](research/operations/PG_KKU2013_ALTERNATE_CP_PRODUCT_SCOPE_2026-12-29.md); not measured CPY or current lot.

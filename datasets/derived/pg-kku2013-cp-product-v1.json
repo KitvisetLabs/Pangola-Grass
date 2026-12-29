@@ -1,0 +1,27 @@
+{
+  "source": "https://ag2.kku.ac.th/kaj/PDF.cfm?filename=63P-ANI-003.pdf&id=892&keeptrack=9#page=4",
+  "rows": [
+    {
+      "age": 25,
+      "dm": "4865",
+      "cp": "14.1"
+    },
+    {
+      "age": 35,
+      "dm": "5350",
+      "cp": "13.4"
+    },
+    {
+      "age": 45,
+      "dm": "5385",
+      "cp": "11.4"
+    },
+    {
+      "age": 60,
+      "dm": "5497",
+      "cp": "7.2"
+    }
+  ],
+  "cp45_alternate": "10.4",
+  "actual_acceptance": null
+}
