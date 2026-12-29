@@ -62,3 +62,5 @@ PG-TASK-015: blank evidence register and practical buyer/specification checklist
 See [all-direction round grid](RESEARCH_ROUND_2026-12-29_EVIDENCE_GRID.md) for explicit progress and blockers across all 18 directions. This increment remains M0 and does not establish a market opportunity, profitability, crop performance or validated industrial process.
 
 [Next milestone and edition-specific correction](PG_LM026_EDITION_MARKET_HANDOFF_2026-12-29.md): one de-identified eligible already-occurring inquiry/quote/sale, no new market observation, contact or current price.
+
+[Synthetic intake gate](PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests distinguish inquiry from quote/sale, template unchanged; no actual data.

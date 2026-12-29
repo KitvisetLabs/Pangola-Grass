@@ -126,3 +126,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Historical hay moisture basis](operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) not evidence for current residue availability.
 
 [Historical group economics](operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) no free inputs or current residue value assumed.
+
+[Market intake gate](operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) no current residue buyer evidence.

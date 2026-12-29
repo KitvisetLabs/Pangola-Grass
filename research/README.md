@@ -118,3 +118,5 @@
 [ตรวจฐานมวลแห้งหญ้าแห้งลำปาง พ.ศ.2553](operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่ผลล็อตปัจจุบันหรือคำแนะนำอาหาร.
 
 [ตรวจรายได้สุทธิในงานกรมปศุสัตว์ 2553](operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) 6 tests; ตัวเลขต่างจากการหักต้นทุน ไม่ใช่ราคาปัจจุบัน.
+
+[ประตูหลักฐานตลาดแบบทดสอบ](operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) 7 tests; ยังไม่มีข้อมูลตลาดจริงและไม่ติดต่อใคร.

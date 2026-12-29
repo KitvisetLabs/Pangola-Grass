@@ -91,3 +91,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 16:50 ICT
 [Historical DLD cost/net source audit](../research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) six tests, independent source reconciliation next; Na Phu actual eligible market evidence still pending. All 18, no outreach or field.
+
+## Second 16:50 packet
+[Synthetic market intake](../research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests; actual eligible deidentified already-occurring local inquiry/quote/sale still pending, all 18. No outreach or price invention.

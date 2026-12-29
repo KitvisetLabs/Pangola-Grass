@@ -146,3 +146,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 16:50 ICT historical DLD group economics
 [Primary source](research/operations/PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) six tests, printed profit-change sign vs arithmetic reversed, no current claims.
+
+## Second 16:50 packet — synthetic market intake
+[Gate](research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests on stage/source/privacy/price-basis; real evidence milestone pending.
