@@ -106,3 +106,5 @@
 [Chainat 2010 DLD historical cash-only hay cost, denominator and hypothetical moisture/loss stress, six local tests. Not current price or full paid cost.](operations/PG_CHAINAT2010_CASH_COST_BASIS_AUDIT_2026-12-29.md)
 
 [DLD 2015 historical Chainat 2009 dairy trial cost denominator and ranking discrepancy, six local tests, no actual market/feed recommendation.](operations/PG_CHAINAT2009_DAIRY_COST_DENOMINATOR_AUDIT_2026-12-29.md)
+
+[Saraburi 2006–07 historical aggregate commercial sales and cost source, six local checks; not present local market data or feed recommendation.](operations/PG_SARABURI2007_SILAGE_AGGREGATE_SALES_AUDIT_2026-12-29.md)
