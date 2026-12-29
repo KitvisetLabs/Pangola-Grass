@@ -185,3 +185,5 @@ This log records material changes to the public research knowledge base. It is n
 [AW-G03I reciprocal paid displacement evidence cap, six synthetic condition tests; no actual meter/price/field.](research/operations/PG_AWG_G03I_DISPLACEMENT_EVIDENCE_CONDITION_2026-12-29.md)
 
 [R4919 2004 historical 45-farmer survey fresh/hay returns and product-of-means audit, six tests; not current market.](research/operations/PG_R4919_2004_GROWER_RETURN_SCOPE_2026-12-29.md)
+
+[KKU 2007 survey production-purpose denominator + LM025 owner model conditional economics; six local tests, source-pinned LM002/015/025/026, no current market.](research/operations/PG_KKU2007_OWNER_CORPUS_ECONOMIC_SCOPE_2026-12-29.md)

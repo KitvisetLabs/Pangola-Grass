@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "source": "Chahomchuen, Prakongsri, Pholsen, KKU Res J GS 9(1) 2009 pp89-97, survey 2007",
+      "url": "https://ph02.tci-thaijo.org/index.php/gskku/article/download/24236/20610/53184#page=4",
+      "rights": "No explicit reuse license found; selected facts only",
+      "n": 130,
+      "pct_both_sales_and_feed": 50.8,
+      "pct_feed_only": 46.1,
+      "pct_sales_only": 3.1,
+      "cash_revenue_THB_rai_year": 6914.55,
+      "cash_cost_THB_rai": 4237.11
+    },
+    {
+      "source": "Owner LM025 public corpus p2-3 rows2-3 proposal",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/business/LM-025-trade-innovation.jsonl#L2-L3",
+      "rights": "Source-specific terms; selected model inputs only",
+      "area_rai": 250,
+      "assumed_bales": 60,
+      "assumed_hay_sale_bale": 100,
+      "assumed_hay_cost_bale": 35,
+      "assumed_fresh_receipts_rai": 4000
+    }
+  ]
+}
