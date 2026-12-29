@@ -354,3 +354,6 @@ jobs:
 
       - name: Loei 2026 plot conversion boundary
         run: python -m unittest discover -s scripts -p 'test_lru2026_plot_conversion.py' -v
+
+      - name: Loei 2026 fresh CV boundary
+        run: python -m unittest discover -s scripts -p 'test_lru2026_fresh_cv_scope.py' -v

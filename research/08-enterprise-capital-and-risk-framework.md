@@ -278,3 +278,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - [Loei 2026 conditional paid establishment threshold](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_PAID_ESTABLISHMENT_THRESHOLD_2026-12-30.md): selected two-cut mean gap320/200=1.6 descriptive ratio, actual paid and accepted inputs absent; quality acceptance can reverse.
 
 - [Loei2026 plot conversion discrepancy](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_PLOT_CONVERSION_DISCREPANCY_2026-12-30.md): selected fresh second-cut conversion 5644 vs reported5780, residual136 exceeds simple rounding; source not corrected or used for economic water claim.
+
+- [Loei2026 fresh CV scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_FRESH_CV_SCOPE_2026-12-30.md): second cut CV13.90 vs19.13 differs5.23pp despite simple scale invariance, raw observations needed; no corrected data.
