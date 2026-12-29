@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "evidence_class": "calculation",
+  "record_id": "PG-TASK-016-ECON-AUDIT-2026-12-29",
+  "source_inputs_file": "pg-task-016-economic-scenarios-v1.json",
+  "baseline_commit": "894997c8ec81325978d6298a3b950e36d3419a47",
+  "source_commit": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+  "source_blob_sha": "186fc95f57805cb2c15b1e930f25213f50f8e5aa",
+  "local_execution": {
+    "python": "3.12.16",
+    "methods_pass": 7,
+    "methods_fail": 0,
+    "limitations": "Exact proposed model and fixture via stdin; file imports adapted in read-only local environment."
+  },
+  "historical_arithmetic": {
+    "gross_thb_rai_year": "64800.00",
+    "paddy_gross_equivalence_thb_kg": "92.57",
+    "cassava_gross_equivalence_thb_kg": "12.96",
+    "cane_gross_equivalence_thb_t": "6480.00",
+    "cattle_feed_cost_equivalence_thb_kg": "2.74",
+    "paddy_57_reverse_implied_gross_thb_rai": "39900.00",
+    "paddy_57_reverse_implied_grass_price_thb_kg": "1.66"
+  },
+  "illustrative_only": [
+    {
+      "id": "PG-SYN-FRESH-BASE",
+      "product_sold_kg_rai_year": "7200.00",
+      "dm_sold_kg_rai_year": "1800.00",
+      "gross_thb_rai_year": "18000.00",
+      "modeled_cost_thb_rai_year": "14280.00",
+      "modeled_margin_before_unlisted_finance_tax_thb_rai_year": "3720.00",
+      "cost_thb_per_kg_dm_sold": "7.93",
+      "product_break_even_thb_kg": "1.98",
+      "paddy_threshold": "13.70"
+    },
+    {
+      "id": "PG-SYN-FRESH-DOWNSIDE",
+      "product_sold_kg_rai_year": "5400.00",
+      "dm_sold_kg_rai_year": "1350.00",
+      "gross_thb_rai_year": "10800.00",
+      "modeled_cost_thb_rai_year": "12860.00",
+      "modeled_margin_before_unlisted_finance_tax_thb_rai_year": "-2060.00",
+      "cost_thb_per_kg_dm_sold": "9.53",
+      "product_break_even_thb_kg": "2.38",
+      "paddy_threshold": "4.07"
+    },
+    {
+      "id": "PG-SYN-DRY-BASE",
+      "product_sold_kg_rai_year": "1905.88",
+      "dm_sold_kg_rai_year": "1620.00",
+      "gross_thb_rai_year": "15247.06",
+      "modeled_cost_thb_rai_year": "15543.53",
+      "modeled_margin_before_unlisted_finance_tax_thb_rai_year": "-296.47",
+      "cost_thb_per_kg_dm_sold": "9.59",
+      "product_break_even_thb_kg": "8.16",
+      "paddy_threshold": "7.01"
+    },
+    {
+      "id": "PG-SYN-DRY-DOWNSIDE",
+      "product_sold_kg_rai_year": "1270.59",
+      "dm_sold_kg_rai_year": "1080.00",
+      "gross_thb_rai_year": "7623.53",
+      "modeled_cost_thb_rai_year": "14316.47",
+      "modeled_margin_before_unlisted_finance_tax_thb_rai_year": "-6692.94",
+      "cost_thb_per_kg_dm_sold": "13.26",
+      "product_break_even_thb_kg": "11.27",
+      "paddy_threshold": "-3.65"
+    }
+  ],
+  "not_observed": "No current prices, measured yields, sales or farm/lab data."
+}

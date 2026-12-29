@@ -76,3 +76,8 @@ The template is blank and contains no trial results. Do not treat generic litera
 
 ## 2026-12-29 source-alignment handoff
 [PG-SCOPE-R01](../research/operations/OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) compares original LM-026 historical economic claims and highlights unresolved source discrepancies. The raw knowledge CSV and field template remain unchanged; no conflicting historical claim is promoted into a new observed measurement. Start from its locators and use versioned derived records for future verified findings.
+
+## PG-TASK-015/016 research results — 2026-12-29
+- [Historical source inputs and synthetic scenarios](derived/pg-task-016-economic-scenarios-v1.json), [computed results](derived/pg-task-016-economic-results-v1.json): derived, source-pinned arithmetic and arbitrary illustration, not actual farm, buyer, cost or market measurements.
+- [Market evidence template](market-evidence-template-v1.csv): header only, zero observations. Use dated sources, consent/publication rights, evidence classes and no private information.
+- [Methods and validation](../research/operations/PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md). Raw knowledge dataset and field template unchanged.

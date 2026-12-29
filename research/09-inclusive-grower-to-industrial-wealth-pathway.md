@@ -313,3 +313,6 @@
 ดู [Research Direction 11 — คู่มือ How-to หญ้าหมักและหญ้าอัดเม็ด](11-silage-and-forage-pellet-howto.md) และ [แบบฟอร์มเก็บข้อมูลทดลอง](../datasets/silage-pellet-observation-template.csv)
 
 เพิ่มขอบเขต WP2 ให้ครอบคลุม fermentation quality, DM recovery, aerobic stability, pellet durability, fines, nutrient retention, energy intensity และ feed safety. ค่ากระบวนการทั่วไปจากแหล่งอ้างอิงไม่ใช่ค่ามาตรฐานเฉพาะหญ้าแพงโกล่า ต้องทดลองและยืนยันในพื้นที่จริง
+
+## แบบฝึกหัด Level 0–2 และแผนวิจัยต่อ (2026-12-29)
+[PG-TASK-015/016](operations/PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md) ช่วยวางแผนสำหรับผู้ปลูกเองขายเอง ตั้งแต่สำรวจตลาดและพันธุ์หญ้า เก็บต้นทุนจริง ตัดสินใจบนต้นทุน/กก. DM และทดสอบกรณีเสียหายโดยไม่พึ่งของฟรี แบบจำลองใช้ข้อมูลสมมติ ไม่ใช่ราคาในตลาดหรือผลตอบแทนคาดการณ์; ข้อจำกัดและขั้นตอนเก็บข้อมูลจริงระบุในเอกสาร

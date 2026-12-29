@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "description": "Original source claims preserved separately from arbitrary illustrative inputs; no current prices or field data.",
+  "historical_inputs": {
+    "evidence_class": "source_manual_claim",
+    "source_id": "LM-026",
+    "source_commit": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+    "source_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/agriculture/LM-026-pangola-grass.jsonl",
+    "source_pages": [
+      3,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "input_locators": {
+      "pangola_annual_fresh_kg_rai": "p13 L13",
+      "assumed_grass_price_thb_kg": "p13 L13",
+      "paddy_annual_kg_rai": "p13 L13",
+      "cassava_annual_kg_rai": "p14 L14",
+      "cane_annual_kg_rai": "p14 L14",
+      "cattle_value_less_stated_other_cost_thb_year": "p13 L13",
+      "assumed_cattle_fresh_intake_kg_year": "p13 L13",
+      "paddy_threshold_page3_thb_kg": "p3 L3",
+      "paddy_threshold_reported_thb_kg": "p13 L13",
+      "cassava_threshold_reported_thb_kg": "p14 L14"
+    },
+    "pangola_annual_fresh_kg_rai": "24000",
+    "assumed_grass_price_thb_kg": "2.70",
+    "paddy_annual_kg_rai": "700",
+    "cassava_annual_kg_rai": "5000",
+    "cane_annual_kg_rai": "10000",
+    "cattle_value_less_stated_other_cost_thb_year": "20000",
+    "assumed_cattle_fresh_intake_kg_year": "7300",
+    "paddy_threshold_page3_thb_kg": "57",
+    "paddy_threshold_reported_thb_kg": "92",
+    "cassava_threshold_reported_thb_kg": "12",
+    "source_blob_sha": "186fc95f57805cb2c15b1e930f25213f50f8e5aa"
+  },
+  "illustrative_alternative": {
+    "evidence_class": "synthetic_scenario",
+    "saleable_kg_rai_year": "600",
+    "annual_cost_thb_rai": "4500",
+    "origin": "Arbitrary exercise input, not observation or current crop price."
+  },
+  "illustrative_routes": [
+    {
+      "evidence_class": "synthetic_scenario",
+      "fresh_kg_rai_year": "8000",
+      "initial_moisture_wb_fraction": "0.75",
+      "saleable_fraction": "0.9",
+      "annual_fixed_cost_thb_rai": "5000",
+      "variable_cost_thb_per_kg_harvested_fresh": "0.8",
+      "delivery_cost_thb_per_kg_sold": "0.4",
+      "processing_cost_thb_rai_year": "0",
+      "scenario_id": "PG-SYN-FRESH-BASE",
+      "route": "fresh",
+      "sale_price_thb_per_kg_product": "2.5",
+      "origin": "Arbitrary teaching example; not current quotes, measured yields or investment forecast."
+    },
+    {
+      "evidence_class": "synthetic_scenario",
+      "fresh_kg_rai_year": "6000",
+      "initial_moisture_wb_fraction": "0.75",
+      "saleable_fraction": "0.9",
+      "annual_fixed_cost_thb_rai": "5000",
+      "variable_cost_thb_per_kg_harvested_fresh": "0.95",
+      "delivery_cost_thb_per_kg_sold": "0.4",
+      "processing_cost_thb_rai_year": "0",
+      "scenario_id": "PG-SYN-FRESH-DOWNSIDE",
+      "route": "fresh",
+      "sale_price_thb_per_kg_product": "2",
+      "origin": "Arbitrary teaching example; not current quotes, measured yields or investment forecast."
+    },
+    {
+      "evidence_class": "synthetic_scenario",
+      "fresh_kg_rai_year": "8000",
+      "initial_moisture_wb_fraction": "0.75",
+      "saleable_fraction": "0.9",
+      "annual_fixed_cost_thb_rai": "5000",
+      "variable_cost_thb_per_kg_harvested_fresh": "0.8",
+      "delivery_cost_thb_per_kg_sold": "0.6",
+      "processing_cost_thb_rai_year": "3000",
+      "scenario_id": "PG-SYN-DRY-BASE",
+      "route": "dry",
+      "dm_retention_fraction": "0.9",
+      "final_moisture_wb_fraction": "0.15",
+      "sale_price_thb_per_kg_product": "8",
+      "origin": "Arbitrary teaching example; not current quotes, measured yields or investment forecast."
+    },
+    {
+      "evidence_class": "synthetic_scenario",
+      "fresh_kg_rai_year": "6000",
+      "initial_moisture_wb_fraction": "0.75",
+      "saleable_fraction": "0.9",
+      "annual_fixed_cost_thb_rai": "5000",
+      "variable_cost_thb_per_kg_harvested_fresh": "0.8",
+      "delivery_cost_thb_per_kg_sold": "0.8",
+      "processing_cost_thb_rai_year": "3500",
+      "scenario_id": "PG-SYN-DRY-DOWNSIDE",
+      "route": "dry",
+      "dm_retention_fraction": "0.8",
+      "final_moisture_wb_fraction": "0.15",
+      "sale_price_thb_per_kg_product": "6",
+      "origin": "Arbitrary teaching example; not current quotes, measured yields or investment forecast."
+    }
+  ]
+}

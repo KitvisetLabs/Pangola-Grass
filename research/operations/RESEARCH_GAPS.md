@@ -44,3 +44,6 @@ Gap ID; domain; precise unknown; literature/repository search performed; why it 
 
 ## Owner-intent source audit — 2026-12-29
 [PG-SCOPE-R01](OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md) records historically conflicting paddy comparison thresholds and gross-versus-net assumptions in LM-026. No new contemporary price or field value has been established. GAP-013/014 remain open; prioritize PG-TASK-015 dated market/planting-material evidence and PG-TASK-016 desk model/source reconciliation while field measurements remain gated. No source claim overwritten.
+
+## PG-TASK-015/016 documentary increment — 2026-12-29
+[GAP-013/014 source arithmetic and illustrative model](PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md): 57/92 remains an unresolved historical context conflict; 92.57, 12.96, 6,480 and 2.74 are reproduced gross-value arithmetic, not market/field observations. Blank market template and tested synthetic model are available. Both gaps remain open pending independently verifiable actual costs, demand and field data.

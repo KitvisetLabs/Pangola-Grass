@@ -90,3 +90,6 @@
 
 ## 10. ข้อสรุป
 กลยุทธ์ที่ยั่งยืนไม่ใช่เพียงซื้อให้ถูกและขายให้แพง แต่ต้องสร้างความได้เปรียบจากข้อมูลคุณภาพ ความสม่ำเสมอ การจัดรถเต็มเที่ยว การหมุนเวียนเงินสด และความสัมพันธ์กับผู้ผลิตและผู้ใช้ปลายทาง
+
+## Source-economic reconciliation and synthetic calculator — 2026-12-29
+[PG-TASK-015/016](operations/PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md) reconstructs LM-026 historical arithmetic separately from net-profit comparison and documents unresolved 57/92 THB/kg paddy claims. Python model/four synthetic routes compare costs per sold kg DM, product break-even and downside without current price claims. Next collect actual full cost and dated market evidence; not a field result.
