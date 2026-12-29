@@ -216,3 +216,6 @@ jobs:
 
       - name: Conditional CPY joint versus independent scenarios
         run: python -m unittest discover -s scripts -p 'test_pg_r14_cpy_joint_scenarios.py' -v
+
+      - name: Conditional R15 CPY cost normalization invariant
+        run: python -m unittest discover -s scripts -p 'test_pg_r15_cpy_normalization.py' -v

@@ -212,3 +212,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [R14 robust accepted CPY interval](../research/operations/PG_R14_CPY_ACCEPTANCE_ROBUST_INTERVAL_2026-12-29.md); unknown/overlap unresolved, no actual lot.
 
 2026-12-29 [R14 paired scenario dependence](../research/operations/PG_R14_CPY_JOINT_SCENARIO_SCOPE_2026-12-29.md); matching margins not joint evidence.
+
+2026-12-29 [R15 CPY normalization invariant](../research/operations/PG_R15_CPY_COST_RENORMALIZATION_INVARIANT_2026-12-29.md); common numerator/denominator, no actual price.
