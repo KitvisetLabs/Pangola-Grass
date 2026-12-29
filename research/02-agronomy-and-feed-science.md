@@ -79,3 +79,6 @@ Feedipedia แสดงค่าเฉลี่ยตัวอย่าง:
 
 ## 9. ข้อควรระวังด้านอาหารสัตว์
 หญ้าเป็นอาหารหยาบ ไม่ควรสื่อสารว่าหญ้าแพงโกล่าเพียงอย่างเดียวเป็นอาหารครบถ้วนสำหรับสัตว์ทุกชนิดและทุกระยะการผลิต สูตรอาหารต้องคำนึงถึงพลังงาน โปรตีน แร่ธาตุ น้ำสะอาด และความต้องการเฉพาะของสัตว์ ควรให้ผู้เชี่ยวชาญโภชนศาสตร์สัตว์ช่วยกำหนดสูตรในฟาร์มเชิงพาณิชย์
+
+## 15:00 ICT primary-source detail
+[PG-TASK-001/003/015/016 primary evidence audit](operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) distinguishes DLD historical observations, LM-026 manual claims, calculations and current evidence gaps. No new field results. DLD R4907 abstract/table discrepancies and CP context are preserved; no equivalence/optimum claim.

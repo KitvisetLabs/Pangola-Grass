@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "task_ids": [
+    "PG-TASK-001",
+    "PG-TASK-003",
+    "PG-TASK-015",
+    "PG-TASK-016"
+  ],
+  "access_date": "2026-12-29",
+  "baseline_commit": "da5d1f99940cbb71ba77c63814d30092e60c533e",
+  "rights": "Selected factual numeric observations and original calculations only; no source PDF, table image, or copied prose. DLD rights not independently confirmed; source remains subject to original terms.",
+  "evidence_class": "published_research",
+  "source": {
+    "id": "DLD-R4907",
+    "url": "https://nutrition.dld.go.th/images/research/research2549/R4907.pdf",
+    "version": "Research report 2549 (2006), project 45(1)-0514-016, printed pp90–103",
+    "context": "Sukhothai lowland, Kamphaeng Saen soil, April 2002–December 2005, randomized complete block, four replicates, broadcast stem cuttings, eight planting rates"
+  },
+  "owner_source": {
+    "id": "LM-026-p10",
+    "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/agriculture/LM-026-pangola-grass.jsonl#L10",
+    "rate_kg_rai": [
+      400,
+      500
+    ],
+    "evidence_class": "source_manual",
+    "rights": "Owner-provided public historical manual record; paraphrased numeric claim only."
+  },
+  "selected_facts": [
+    {
+      "id": "DLD-150",
+      "rate_kg_rai": 150,
+      "y2_dm_kg_rai": 4357,
+      "annual_mean_dm_kg_rai": 4611,
+      "initial_cost_thb_rai": 1740,
+      "cp_pct_dm": 6.45
+    },
+    {
+      "id": "DLD-350",
+      "rate_kg_rai": 350,
+      "y2_dm_kg_rai": 4372,
+      "annual_mean_dm_kg_rai": 4554
+    },
+    {
+      "id": "DLD-500",
+      "rate_kg_rai": 500,
+      "y2_dm_kg_rai": 5084,
+      "annual_mean_dm_kg_rai": 5257,
+      "initial_cost_thb_rai": 2090,
+      "cp_pct_dm": 6.48
+    }
+  ],
+  "field_locators": {
+    "rate_kg_rai": "Table 4 p99",
+    "y2_dm_kg_rai": "Table 4 p99",
+    "annual_mean_dm_kg_rai": "Table 4 p99",
+    "initial_cost_thb_rai": "Table 7 p101",
+    "cp_pct_dm": "Table 6 p100"
+  },
+  "abstract_reported_minimums": {
+    "locator": "Thai abstract p90",
+    "y2_dm_kg_rai": 4372,
+    "annual_mean_dm_kg_rai": 4611
+  },
+  "historical_cost": {
+    "locator": "Table 7 p101",
+    "stem_thb_kg": 1,
+    "non_stem_thb_rai": 1590,
+    "scope": "Initial establishment only; historical source inputs, not current quotes."
+  },
+  "trial_inference": {
+    "locator": "pp98–101, Table 4 p99",
+    "annual_mean": "no significant difference P>0.05 as reported; not proof of equivalence",
+    "source_recommendation_kg_rai": 150
+  },
+  "market_observations": [],
+  "local_field_observations": []
+}

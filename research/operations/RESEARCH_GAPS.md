@@ -47,3 +47,6 @@ Gap ID; domain; precise unknown; literature/repository search performed; why it 
 
 ## PG-TASK-015/016 documentary increment — 2026-12-29
 [GAP-013/014 source arithmetic and illustrative model](PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md): 57/92 remains an unresolved historical context conflict; 92.57, 12.96, 6,480 and 2.74 are reproduced gross-value arithmetic, not market/field observations. Blank market template and tested synthetic model are available. Both gaps remain open pending independently verifiable actual costs, demand and field data.
+
+## 15:00 ICT planting-rate audit
+[Primary-source discrepancy and economics](PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) establishes historical source evidence but leaves local establishment, lot quality, market and cost gaps open. No field or current market data.

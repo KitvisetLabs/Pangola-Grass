@@ -93,3 +93,6 @@
 
 ## Source-economic reconciliation and synthetic calculator — 2026-12-29
 [PG-TASK-015/016](operations/PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md) reconstructs LM-026 historical arithmetic separately from net-profit comparison and documents unresolved 57/92 THB/kg paddy claims. Python model/four synthetic routes compare costs per sold kg DM, product break-even and downside without current price claims. Next collect actual full cost and dated market evidence; not a field result.
+
+## Establishment historical cost audit and grower decisions
+[PG-TASK-001/003/015/016 primary evidence audit](operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) distinguishes DLD historical observations, LM-026 manual claims, calculations and current evidence gaps. No new field results. Historical one-time cost difference is not current price or net margin. Compare actual delivered material and full costs on the same time/mass basis.

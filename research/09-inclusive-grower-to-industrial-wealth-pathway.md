@@ -316,3 +316,6 @@
 
 ## แบบฝึกหัด Level 0–2 และแผนวิจัยต่อ (2026-12-29)
 [PG-TASK-015/016](operations/PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md) ช่วยวางแผนสำหรับผู้ปลูกเองขายเอง ตั้งแต่สำรวจตลาดและพันธุ์หญ้า เก็บต้นทุนจริง ตัดสินใจบนต้นทุน/กก. DM และทดสอบกรณีเสียหายโดยไม่พึ่งของฟรี แบบจำลองใช้ข้อมูลสมมติ ไม่ใช่ราคาในตลาดหรือผลตอบแทนคาดการณ์; ข้อจำกัดและขั้นตอนเก็บข้อมูลจริงระบุในเอกสาร
+
+## 15:00 ICT — Level 0–2 practical planting and selling evidence
+[PG-TASK-001/003/015/016 primary evidence audit](operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) distinguishes DLD historical observations, LM-026 manual claims, calculations and current evidence gaps. No new field results. Independent grower paid exchange, site-specific validation, actual quotes and lot quality gates precede expansion.

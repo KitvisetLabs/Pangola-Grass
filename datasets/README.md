@@ -81,3 +81,6 @@ The template is blank and contains no trial results. Do not treat generic litera
 - [Historical source inputs and synthetic scenarios](derived/pg-task-016-economic-scenarios-v1.json), [computed results](derived/pg-task-016-economic-results-v1.json): derived, source-pinned arithmetic and arbitrary illustration, not actual farm, buyer, cost or market measurements.
 - [Market evidence template](market-evidence-template-v1.csv): header only, zero observations. Use dated sources, consent/publication rights, evidence classes and no private information.
 - [Methods and validation](../research/operations/PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md). Raw knowledge dataset and field template unchanged.
+
+## 15:00 ICT — source facts and calculation fixture
+- [Selected DLD R4907 source facts and original LM-026 planting rate](derived/pg-task-001-015-planting-rate-source-audit-v1.json) — historical research, abstract/table discrepancies retained, source locators and rights, no current observation. [Method](../research/operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md); original CSV and empty templates unchanged.

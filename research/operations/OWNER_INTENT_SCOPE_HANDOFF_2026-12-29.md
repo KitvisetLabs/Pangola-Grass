@@ -56,3 +56,6 @@ The [task registry](RESEARCH_TASK_REGISTRY.csv), [evidence validation standard](
 
 ## Same-day desk research continuation
 [PG-TASK-015/016](PG-TASK-015_016_GROWER_ECONOMICS_2026-12-29.md) now records reproduced source arithmetic, synthetic fresh/dry and downside cost sensitivity, practical plant-grow-sell checklist, and blank dated market evidence template. Local calculation tests passed 7/7; no new measurements or buyer contact. Next evidence collection and source context reconciliation remain M0; see [all-direction evidence grid](RESEARCH_ROUND_2026-12-29_EVIDENCE_GRID.md).
+
+## 15:00 ICT continuation
+[Verified primary-source and grower decision audit](PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md), eight calculation tests and [18-direction grid](RESEARCH_ROUND_2026-12-29_1500_EVIDENCE_GRID.md). DLD historical study is not universal planting guidance. Next independent source reread, local plot/lot protocol, current paid market evidence only when authorized.
