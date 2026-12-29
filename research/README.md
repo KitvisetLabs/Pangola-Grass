@@ -328,3 +328,5 @@
 - [Loei2026 fresh CV scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_FRESH_CV_SCOPE_2026-12-30.md): second cut CV13.90 vs19.13 differs5.23pp despite simple scale invariance, raw observations needed; no corrected data.
 
 - [Historical DLD 20→8 participant attrition](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_FARMER_TRIAL_ATTRITION_SCOPE_2026-12-30.md): actual retention40%, missing success unknown; no generalization of paid outcomes.
+
+- [Historical DLD consignment/purchase distinction](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CONSIGNMENT_PURCHASE_SCOPE_2026-12-30.md): actual reported consignment vs member purchase, physical stock not ownership and cash not net profit; paid lot absent.
