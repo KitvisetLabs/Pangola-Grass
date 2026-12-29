@@ -142,3 +142,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [DLD June2010 historical machine fee revenue-versus-surplus interpretation and no verified payback, six tests; not current pricing advice.](../research/operations/PG_DLD2010_MACHINE_FEE_SURPLUS_SCOPE_2026-12-29.md)
 
 [KU 2005 field machinery-process cost indexed 2007, historical nominal bale/DM basis and missing complete case; six tests.](../research/operations/PG_KU2005_MACHINE_PROCESS_COST_BASIS_2026-12-29.md)
+
+[KU2005 machine-stage bottleneck and abstract/body moisture distinction, six historical arithmetic tests; not actual throughput or procurement.](../research/operations/PG_KU2005_STAGE_BOTTLENECK_CONDITION_2026-12-29.md)

@@ -1,0 +1,22 @@
+{
+  "source": "Tangwongkit et al. KU2007 conference 2005 Chainat machine study pp5–6, Table1 and process capacities",
+  "url": "https://kukr.lib.ku.ac.th/kukr_es/KPS/search_detail/dowload_digital_file/10145/100091#page=6",
+  "rights": "KU publisher CC BY-NC-ND 3.0 Thailand; selected facts and original arithmetic only",
+  "cases": [
+    {
+      "id": "A",
+      "mow": 321.21,
+      "rake": 266.6,
+      "bale": 275.2
+    },
+    {
+      "id": "B",
+      "mow": 56.76,
+      "rake": 279.07,
+      "bale": 135.02
+    }
+  ],
+  "nominal_mass": 19.5,
+  "abstract_moisture": 0.2,
+  "body_moisture": 0.195
+}
