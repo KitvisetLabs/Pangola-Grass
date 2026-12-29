@@ -337,3 +337,5 @@ This log records material changes to the public research knowledge base. It is n
 - Lamphun DLD 2025 historical warehouse report [audit](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2025_LAMPHUN_STORAGE_PERIOD_SCOPE_2026-12-30.md): 120,000 THB ambiguous period, conditional 12x annual cost, no current price or actual accepted paid volume; ownership funding not assumed free.
 
 - Chainat 2010 [postharvest cash audit](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CHAINAT_POSTHARVEST_COST_SCOPE_2026-12-30.md): visually checked original 3/5-round tables, harvest+inward transport shares 36.09%/54.62%; not accepted buyer delivery or full cost.
+
+- [DLD 2010 historical group machine pool](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_MACHINE_POOL_CAPITAL_SCOPE_2026-12-30.md): 10×434,770 grant pool closes, not earned capital; paid machinery, working reserve, accepted actual revenue required for independent autonomy.

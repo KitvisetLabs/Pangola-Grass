@@ -321,3 +321,6 @@ jobs:
 
       - name: Historical Chainat postharvest cost boundary
         run: python -m unittest discover -s scripts -p 'test_dld2010_chainat_postharvest.py' -v
+
+      - name: Historical group machine pool boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2010_machine_pool_capital.py' -v
