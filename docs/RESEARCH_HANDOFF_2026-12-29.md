@@ -1,0 +1,19 @@
+# Research continuity handoff — 2026-12-29
+
+- Scope: Pangola-Grass; maintenance task CI-APACHE-20261229; repository operations.
+- Status: documentation and deterministic CI guard repair, not scientific/engineering validation; next research task open.
+- Input: [prior canonical main](https://github.com/KitvisetLabs/Pangola-Grass/commit/a202897095d85b10e10dc399f50e51a1f59365b4), existing [Apache-2.0 adoption](https://github.com/KitvisetLabs/Pangola-Grass/commit/6c30182f9f0ec33b54b7cbe1797efb2266a45cdb), [prior MITNC-1.1](https://github.com/KitvisetLabs/Pangola-Grass/commit/591beb28ffdff5509f08198e3574d062a4b39af6); no private source or paid action. Root LICENSE unchanged.
+- Changed: `scripts/open_source_guard.py`, `.github/workflows/open-source-records.yml`, `LICENSE-MIGRATION-PROPOSAL.md`, `OPEN_SOURCE_PRINCIPLES.md`, `NOTICE`, `docs/OPEN_SOURCE_PROTECTION_SYSTEM.md`, README pointer and this handoff. The provenance and third-party inventory remain templates, not audited.
+- Baseline: obsolete guard required MITNC-1.1 in the root LICENSE, despite Apache adoption. Corrected current/historical distinctions, project NOTICE heading, workflow reference and record checks; preserve historical links and existing grants.
+- Reproduce: from repository root, run `python scripts/open_source_guard.py --self-test`; expected positive baseline plus deliberate missing-record/marker, tampered-license and wrong-NOTICE tests. Review GitHub Actions for this particular commit. The guard is only a documentation-integrity gate; passing does not certify ownership, legal compliance, or full provenance. Historical records are linked by SHA; this handoff's own main SHA is obtained with `git log -1 --format=%H -- docs/RESEARCH_HANDOFF_2026-12-29.md`.
+- Open blocker: complete component/source inventory and rights review before any release claims; preserve unknown values and third-party terms.
+
+## Next independent research task (PG-TASK-001, M0)
+- Start at [task registry](../research/operations/RESEARCH_TASK_REGISTRY.csv), [agronomy evidence](../research/02-agronomy-and-feed-science.md), [evidence standard](../research/operations/EVIDENCE_VALIDATION_STANDARD.md), [field template](../datasets/field-observation-template.csv) and [dictionary](../datasets/02-data-dictionary-and-provenance.md).
+- Hypothesis: establishment practices may change time to crop cover and dry-matter yield under local conditions; preserve null results. The repo's source comparison reports variable planting-rate results, not a universal optimum.
+- Next action: design a matched, replicated plot sampling protocol with cultivars, plot area, soil and weather, planting method, harvest date, fresh mass and representative moisture samples. Test row validation and unit conversion using explicitly synthetic data only until approved/consented measurements exist: dry-matter mass = fresh mass × (1 − moisture percent wet basis / 100), DM kg/rai = DM mass kg × 1600 / plot area m². The example is calculation specification, not measured biomass.
+- Deliverable: versioned protocol and template validation; then an approved field team's calibrated weights, replicate data, uncertainty, source IDs, methods and consent/publication fields, leading to PG-TASK-002 and PG-TASK-016. No field trial or crop performance measurement happened here.
+- Blockers: farm consent, plot availability, actual calibrated scales, lab/moisture methods and safety/permission for any field work. Do not invent private farm locations or values.
+
+## Continuation instructions
+A new contributor/AI agent should fetch current main, read README and linked canonical entrypoints, inspect CI and prior work, choose the bounded next task, record the actual method and result with provenance and limits, then publish a small traceable commit with explicit next action. Do not treat unexecuted protocols, synthetic examples or passing policy CI as empirical findings.

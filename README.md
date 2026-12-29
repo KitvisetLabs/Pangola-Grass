@@ -85,6 +85,7 @@ Contributors must preserve provenance, distinguish measurements from estimates a
 - [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
 - [Provenance register](PROVENANCE.yml)
 - Automated records check: `.github/workflows/open-source-records.yml`
+- [Research continuity handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md)
 
 The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
 
