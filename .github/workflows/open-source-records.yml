@@ -186,3 +186,6 @@ jobs:
 
       - name: Historical R4907 fresh versus dry denominator scope
         run: python -m unittest discover -s scripts -p 'test_r4907_fresh_dm_basis.py' -v
+
+      - name: Na Phu water proposal independent paid farmer scope
+        run: python -m unittest discover -s scripts -p 'test_na_phu_proposal_scope.py' -v

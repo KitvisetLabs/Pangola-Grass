@@ -192,3 +192,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [Historical R4907 early coverage discrepancy](../research/operations/PG_R4907_EARLY_COVERAGE_SOURCE_CONFLICT_2026-12-29.md); establishment timing not annual equivalence, no real local data.
 
 2026-12-29 [R4907 fresh/DM denominator audit](../research/operations/PG_R4907_FRESH_DM_DENOMINATOR_SCOPE_2026-12-29.md); historical mean discrepancy, no local evidence.
+
+2026-12-29 [Na Phu proposed supply and paid autonomy](../research/operations/PG_NA_PHU_PROPOSED_SUPPLY_PAID_AUTONOMY_2026-12-29.md); official survey not actual capacity or entitlement.
