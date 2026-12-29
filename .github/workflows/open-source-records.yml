@@ -180,3 +180,6 @@ jobs:
 
       - name: Historical conditional paid cost headroom
         run: python -m unittest discover -s scripts -p 'test_r5013_paid_headroom.py' -v
+
+      - name: Historical R4907 early coverage source discrepancy
+        run: python -m unittest discover -s scripts -p 'test_r4907_early_coverage.py' -v

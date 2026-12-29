@@ -188,3 +188,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [AW-G03X reciprocal acceptance dependence](../research/operations/PG_AWG_G03X_ACCEPTANCE_DEPENDENCY_SCOPE_2026-12-29.md); identical ranges not evidence of common acceptance; no actual market.
 
 2026-12-29 [Conditional additional paid cost headroom](../research/operations/PG_R5013_ACCEPTANCE_PAID_COST_HEADROOM_2026-12-29.md); historical denominator only, no actual price.
+
+2026-12-29 [Historical R4907 early coverage discrepancy](../research/operations/PG_R4907_EARLY_COVERAGE_SOURCE_CONFLICT_2026-12-29.md); establishment timing not annual equivalence, no real local data.

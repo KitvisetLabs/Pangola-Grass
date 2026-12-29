@@ -1,0 +1,32 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2549/R4907.pdf#page=9",
+  "table3": {
+    "low_rate": 150,
+    "high_rate": 500,
+    "low_early": [
+      612,
+      655,
+      3119
+    ],
+    "high_early": [
+      1660,
+      2018,
+      4070
+    ],
+    "low_later": [
+      2862,
+      3917,
+      3973,
+      3418
+    ],
+    "reported_mean": 2650,
+    "prose_second": 615
+  },
+  "table4": {
+    "low_first": 4865,
+    "high_first": 5430,
+    "low_second": 4357,
+    "high_second": 5084
+  },
+  "actual_local_acceptance": null
+}
