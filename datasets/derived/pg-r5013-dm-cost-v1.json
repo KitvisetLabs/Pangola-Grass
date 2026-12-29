@@ -1,0 +1,24 @@
+{
+  "source": "DLD2007 R5013 Table2 printed176 PDF12, historical trial note costs, composition",
+  "url": "https://nutrition.dld.go.th/images/research/research2550/R5013.pdf#page=12",
+  "cases": [
+    {
+      "id": "fresh",
+      "dm": 0.2149,
+      "cp": 0.0811,
+      "unit": 0.8
+    },
+    {
+      "id": "silage",
+      "dm": 0.25,
+      "cp": 0.071,
+      "unit": 1.25
+    },
+    {
+      "id": "hay",
+      "dm": 0.8852,
+      "cp": 0.0666,
+      "unit": 2.5
+    }
+  ]
+}

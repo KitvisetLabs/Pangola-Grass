@@ -228,3 +228,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 2026-12-29 [KKU2018 historical buyer hay cost basis audit](research/operations/PG_KKU2018_HAY_BUYER_COST_BASIS_2026-12-29.md); conflicting unit labels and no current price.
 
 2026-12-29 [R5013 historical buyer return reconciliation](research/operations/PG_R5013_HISTORICAL_RETURN_RECONCILIATION_2026-12-29.md); partial reported aggregate, no local actual sale evidence.
+
+2026-12-29 [R5013 historical dry-mass cost condition](research/operations/PG_R5013_HISTORICAL_DM_COST_RECONCILIATION_2026-12-29.md); conditional conversion only, no market or feed advice.
