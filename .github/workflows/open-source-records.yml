@@ -273,3 +273,6 @@ jobs:
 
       - name: Historical Chiang Mai oxide element source scope
         run: python -m unittest discover -s scripts -p 'test_cmu2009_oxide_element.py' -v
+
+      - name: Historical Chiang Mai elemental nutrient denominator
+        run: python -m unittest discover -s scripts -p 'test_cmu2009_elemental_efficiency.py' -v
