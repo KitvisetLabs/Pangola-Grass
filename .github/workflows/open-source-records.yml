@@ -285,3 +285,6 @@ jobs:
 
       - name: Historical Chiang Mai conditional paid accepted threshold
         run: python -m unittest discover -s scripts -p 'test_cmu2009_paid_accepted.py' -v
+
+      - name: Historical DLD Had Asa margin source discrepancy
+        run: python -m unittest discover -s scripts -p 'test_dld2010_had_asa_margin.py' -v

@@ -1,0 +1,34 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=164",
+  "rows": [
+    {
+      "id": "had_usual",
+      "cost": "928.70",
+      "gross": "1713.30",
+      "net": "783.70",
+      "yield": "662.50"
+    },
+    {
+      "id": "had_trial",
+      "cost": "1141.40",
+      "gross": "1889.60",
+      "net": "885.40",
+      "yield": "729.70"
+    },
+    {
+      "id": "pg11_usual",
+      "cost": "1420",
+      "gross": "2322",
+      "net": "902",
+      "yield": "834.20"
+    },
+    {
+      "id": "pg11_trial",
+      "cost": "1479.40",
+      "gross": "2100.90",
+      "net": "654.80",
+      "yield": "756.50"
+    }
+  ],
+  "actual_market": null
+}

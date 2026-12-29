@@ -258,3 +258,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [CMU2009 conditional product mass](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_PRODUCT_MASS_PERIOD_PAID_SCOPE_2026-12-29.md): establishment scope changes paid-input coefficients; six-month manure distinct from annual label, no actual quantity or price advice.
 
 [CMU2009 conditional paid accepted threshold](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_PAID_ACCEPTED_THRESHOLD_SCOPE_2026-12-29.md): cost/accepted mass can reverse apparent yield ranking; ratio limits conditional only, no actual paid observation.
+
+[DLD2010 new historical grower economics](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_REPORTED_MARGIN_REVERSAL_2026-12-29.md): visually verified Table5 Had Asa reported +101.70 margin versus gross-minus-cost −36.40 change; no correction/current price.
