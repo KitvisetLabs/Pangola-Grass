@@ -117,3 +117,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 16:00 packet — historical goat cost denominator audit
 [Wiyabot 2018 visual p448 Table 3/4](research/operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) six tests preserve discrepant growth/time and cost/kg denominator; no significant feed-cost difference as reported, no current ranch economics or ration advice.
+
+## 16:10 ICT historical soil and AWG reciprocal residue gate
+[Primary DLD 2018 soil context and AWG source boundary](research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md); six tests check SOC layer/aggregate rounding and synthetic retained feed/soil allocation, no actual material, water, credit or price. All 18 directions preserved.

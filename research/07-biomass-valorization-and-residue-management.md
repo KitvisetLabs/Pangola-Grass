@@ -106,3 +106,6 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 
 ---
 เอกสารนี้เป็นกรอบวิจัย ไม่ใช่การรับรองความพร้อมเชิงพาณิชย์ของเทคโนโลยีใด
+
+## 16:10 opportunity-cost and source boundary
+[Soil/AWG residue audit](operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) preserves historical surface carbon decline despite positive aggregate and separates feed/soil return before hypothetical material allocation; no local sorbent or actual residue diversion proof.

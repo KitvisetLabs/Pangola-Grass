@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Effects of continuous grazing of native cattle of Pangola pastures on physical properties and carbon sequestration of lowland soils in the central region, Thailand",
+    "authors": [
+      "Ornvimol Kaeokliang",
+      "Kumpee Pakdeethai",
+      "Thumrongsakd Pholbumrung"
+    ],
+    "edition": "DLD research report 2561 (2018), project 57(1)-0214-021, abstract pp151–152, Table 3 p159 and discussion p160",
+    "url": "https://nutrition.dld.go.th/images/research/research2561.pdf#page=159",
+    "accessed": "2026-12-29",
+    "context": "Three land-use forms; one-group pretest/posttest, three-year study, lowland Central Thailand. Historical observations, not controlled causal removal estimate.",
+    "rights": "Selected numeric facts only, original arithmetic; DLD rights not independently confirmed; no full paper/table/prose reproduced."
+  },
+  "hay_soil_soc_MgC_rai": {
+    "0-10": "-0.001",
+    "10-20": "0.013",
+    "20-30": "0.001",
+    "printed_total_0_30": "0.012"
+  },
+  "hay_soil_available_nutrient_total_kg_rai": {
+    "P": "-0.48",
+    "K": "-1.02"
+  },
+  "current_field_observations": [],
+  "current_market_observations": []
+}

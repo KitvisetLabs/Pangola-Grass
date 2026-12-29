@@ -107,3 +107,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [R4909 historical selected fact fixture](derived/pg-r4909-silage-source-conditions-v1.json), [method](../research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md), source rights/locators and internal discrepancies explicit. No current field/market observation.
 
 [Selected historical goat cost/gain facts](derived/pg-wiyabot-goat-cost-source-v1.json), [method](../research/operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md). Source CC BY-NC-ND respected, no reproduction/relicense; actual/current observations absent.
+
+[DLD 2018 selected historical soil observations](derived/pg-dld-2018-soil-residue-source-v1.json), [method](../research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md), rights and depth rounding caveat. Original data unchanged; no field/market evidence.

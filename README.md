@@ -131,3 +131,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [DLD R4909 silage source consistency audit](research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) six tests preserve abstract/table lactate difference and pH/butyrate counterexamples. No safety release, feeding recipe or market claim.
 
 [Historical goat feed cost denominator audit](research/operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) six tests, visually verified source discrepancies and no current economic/feeding advantage claim.
+
+[Pangola soil/AWG residue opportunity gate](research/operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) six tests preserve historical depth/carbon caveat and synthetic feed/soil reservation. No local material/water proof or current cost.

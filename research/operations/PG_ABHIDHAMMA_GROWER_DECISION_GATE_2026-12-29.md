@@ -66,3 +66,6 @@ Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-T
 
 ## 15:50 second applied-method result
 [R5008 historical silage endpoint](PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md): reject elapsed-days-only stability assumption, preserve time and unit conditions, no unsafe feed or sales claim. All 18 gates remain.
+
+## 16:10 applied method
+[Soil and residue cross-repo gate](PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) challenges aggregate-only inference and free waste assumption, with explicit resource reservations/negative tests and no unauthorized diversion. All 18 direction gates intact.

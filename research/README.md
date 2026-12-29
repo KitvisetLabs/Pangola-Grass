@@ -100,3 +100,5 @@
 [16:00 ตรวจความสอดคล้องของหลักฐาน R4909](operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) 6 tests จากตารางปฐมภูมิ ไม่ใช่สูตรหมักหรือการรับรองคุณภาพ.
 
 [ตรวจตัวหารต้นทุนแพะจาก Wiyabot 2018](operations/PG_WIYABOT_GOAT_COST_DENOMINATOR_AUDIT_2026-12-29.md) 6 tests; ไม่อ้างราคาปัจจุบันหรือสูตรอาหาร.
+
+[16:10 คาร์บอนดินและเศษชีวมวลเชื่อม AWG](operations/PG_RESIDUE_SOIL_AWG_OPPORTUNITY_GATE_2026-12-29.md) 6 tests, แยกอาหารสัตว์/คืนดิน/ค่าเสียโอกาส ไม่อ้างเศษวัสดุฟรีหรือผลวัสดุจริง.
