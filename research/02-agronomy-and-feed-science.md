@@ -88,3 +88,6 @@ Feedipedia แสดงค่าเฉลี่ยตัวอย่าง:
 
 ## Primary edition correction and scope — 15:40 ICT
 [Full source audit](operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) prefers printed Journal of Agriculture 32(1):118–125 (2559/2016), TCI portal displays 2020. Table 1 p121 and methods clarify selected total DM is five cuts not annual, abstract CP threshold mismatch; null ruminal degradability retained. No universal N recommendation.
+
+## Split nitrogen timing counterexample (1999 primary source)
+[Condition audit](operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) shows selected matched treatment/day contrast signs differ; no universal recommendation, no causal extrapolation or current farm result.

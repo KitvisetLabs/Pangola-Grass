@@ -47,3 +47,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 15:40 ICT
 [Primary nitrogen conditionality audit](../research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) 6 tests, explicit method baseline/conditions/negatives/revision/non-harm. Next qualified soil/plot context and measured cost/quality/water, no recommendation; all 18 gates retained.
+
+## Second 15:40 packet
+[Split-N conditionality counterexample](../research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) six tests, historical primary source and exact conditions. Next qualified local soil/plot/harvest timing protocol and independently verified quality/water/cost; no dose recommendation. All 18 lanes remain.

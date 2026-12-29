@@ -97,3 +97,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Paired plot comparison template](paired-plot-comparison-template-v1.csv) header only; joins plot/meter records. [Method](../research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md). Synthetic comparison is not water productivity or actual quality/cost.
 
 [Selected nitrogen trial source facts](derived/pg-isuwan-chobtang-nitrogen-source-v1.json) exact edition/locators, abstract/table ambiguity and rights boundary; [audit](../research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md), no current data.
+
+[1999 split nitrogen selected factual contrast fixture](derived/pg-tudsri-split-nitrogen-counterexample-v1.json), [method](../research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md); CC BY-NC-ND source rights noted, no copied article/table or adapted prose, no current observations.

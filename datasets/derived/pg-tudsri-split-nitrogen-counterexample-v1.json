@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Productivity and Quality of CP-Pangola (Digitaria decumbens cv. CP-1) under Different Managements III Effect of Split Nitrogen Application",
+    "authors": [
+      "Sayan Tudsri",
+      "Niran Bumrung",
+      "Yang Jingnay"
+    ],
+    "edition": "Kasetsart Journal (Natural Science) 33(3):303–309 (1999; published 30 Sep 1999)",
+    "article_url": "https://li01.tci-thaijo.org/index.php/anres/article/view/240446",
+    "pdf_url": "https://li01.tci-thaijo.org/index.php/anres/article/download/240446/163983/824687",
+    "accessed": "2026-12-29",
+    "rights": "Article page states CC BY-NC-ND 4.0 and copyright 2022. Only limited numeric facts and independently written comparisons cited; no PDF, original text, table, figures, adapted article, or commercial source redistribution; source is not relicensed.",
+    "context": "CP-1 cultivar, Charoen Pokphand Seeds Company farm, Kamphaeng Phet, randomized complete block three replicates, 1995 experiment setup per Thai PDF p304; repeated sampling days, not additive harvests. Source headings use Urea kg/rai while methods describe kg N/rai; retain treatment IDs, no dose conversion/recommendation."
+  },
+  "locators": {
+    "treatment_labels": "Methods pp304–305",
+    "selected_yield": "Table 1 p305",
+    "recovery_note": "Table 3 p307 says no statistical analysis despite abstract broad claim"
+  },
+  "selected_matched_pairs": [
+    {
+      "pair": "T2-T3",
+      "day_after_cutting": 56,
+      "single_dm_kg_rai": 975,
+      "split_dm_kg_rai": 858,
+      "groups": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "pair": "T2-T3",
+      "day_after_cutting": 67,
+      "single_dm_kg_rai": 882,
+      "split_dm_kg_rai": 1199,
+      "groups": [
+        "c",
+        "a"
+      ]
+    },
+    {
+      "pair": "T6-T7",
+      "day_after_cutting": 67,
+      "single_dm_kg_rai": 1182,
+      "split_dm_kg_rai": 1162,
+      "groups": [
+        "a",
+        "a"
+      ]
+    }
+  ],
+  "current_market_observations": [],
+  "local_field_observations": []
+}

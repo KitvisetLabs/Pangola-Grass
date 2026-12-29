@@ -121,3 +121,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Paired plot water/DM protocol](research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) seven synthetic arithmetic/boundary tests and blank linked design template; no real water, price or causal effect.
 
 [Nitrogen primary-source condition audit](research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) applies Abhidhamma-inspired dependency and negative-evidence method: original printed date/CP discrepancy, five-cut arithmetic and six tests; no rate recommendation or current price.
+
+[Split-N counterexample source audit](research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) applies conditional falsification to 1999 matched-day data; six tests reject 'always better', no universal dose or current price.

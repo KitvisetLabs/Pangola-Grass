@@ -102,3 +102,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 15:40 ICT primary nitrogen conditionality audit
 [Isuwan/Chobtang printed PDF verification](research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) distinguishes printed 2016 vs portal 2020, abstract 6.17% and Table 1 discrepancy, rounded five-cut reconstruction, null digestibility result and historical total differences. Six local tests; no recommended dose or contemporary price/field result.
+
+## Second 15:40 packet — split-N primary counterexample
+[1999 source audit and six arithmetic tests](research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) matched treatment/day −117,+317,−20 kg DM/rai and printed group differences; universal assumption rejected, no actual local effect or current price. Rights CC BY-NC-ND source respected, source facts only.
