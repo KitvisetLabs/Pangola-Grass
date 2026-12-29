@@ -240,3 +240,5 @@
 [CMU2009 period-total visual verification](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_PERIOD_TOTAL_CONFLICT_2026-12-29.md): four regular rates recover Table4, first+3 does not; original PDF confirms earlier oxide conflict; paid lot absent.
 
 [CMU2009 conditional product mass](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_PRODUCT_MASS_PERIOD_PAID_SCOPE_2026-12-29.md): establishment scope changes paid-input coefficients; six-month manure distinct from annual label, no actual quantity or price advice.
+
+[CMU2009 conditional paid accepted threshold](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_PAID_ACCEPTED_THRESHOLD_SCOPE_2026-12-29.md): cost/accepted mass can reverse apparent yield ranking; ratio limits conditional only, no actual paid observation.

@@ -282,3 +282,6 @@ jobs:
 
       - name: Historical Chiang Mai product mass period scope
         run: python -m unittest discover -s scripts -p 'test_cmu2009_product_mass.py' -v
+
+      - name: Historical Chiang Mai conditional paid accepted threshold
+        run: python -m unittest discover -s scripts -p 'test_cmu2009_paid_accepted.py' -v
