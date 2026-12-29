@@ -94,3 +94,5 @@
 [ตรวจผลค้านสมมติฐานการแบ่งไนโตรเจน](operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md) 6 tests จากงานวิจัย 1999 แยกช่วงเวลาและเงื่อนไข ไม่ใช่คำแนะนำปุ๋ย.
 
 [15:50 ตรวจสมดุลพลังงาน JIRCAS](operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) พบความขัดแย้งเครื่องหมายในแหล่งเดิมและทดสอบ 5 รายการ; ไม่ใช่ผลทดสอบล็อตใหม่.
+
+[ผลการตรวจปลายช่วงหมัก R5008](operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) 6 tests; ไม่รับรองความพร้อมขายหรือเลี้ยงสัตว์.

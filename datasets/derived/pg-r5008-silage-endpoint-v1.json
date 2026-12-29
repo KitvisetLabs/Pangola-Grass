@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "The Study on Silage Quality of Ruzi, Thapra Stylo, Pangola and Cavalcade at Different Stages of Fermentation",
+    "authors": [
+      "Rumphrai Namsele",
+      "Phrawphan Khuamangkorn",
+      "Pimpaporn Pholsen",
+      "Somphan Martosot"
+    ],
+    "edition": "DLD 2550 (2007) research report pp87–102, project 47(1)(47:7)-0514-050",
+    "url": "https://nutrition.dld.go.th/images/research/research2550/R5008.pdf",
+    "accessed": "2026-12-29",
+    "context": "Experiment 3 Nakhonratchasima Animal Nutrition Research and Development Center, 40-day Pangola; randomized experiment 4 replicates, sampled 0 through 21 days. No later endpoint; report judges fermentation medium and possibly unfinished.",
+    "rights": "Selected factual observations and original arithmetic only; DLD rights not independently confirmed; no copied table, source prose, recipe or PDF."
+  },
+  "locators": {
+    "ph": "Table 4 p97 / results p97",
+    "lactate_pct_dm": "Table 4 p97",
+    "dm_percent": "Table 4 p97",
+    "endpoint": "abstract pp87–88 and discussion p97"
+  },
+  "selected": [
+    {
+      "day": 0,
+      "dm_pct": "30.0"
+    },
+    {
+      "day": 18,
+      "ph": "4.35",
+      "ph_group": "e",
+      "lactate_pct_dm": "3.85",
+      "lactate_group": "b"
+    },
+    {
+      "day": 21,
+      "ph": "4.25",
+      "ph_group": "f",
+      "lactate_pct_dm": "4.28",
+      "lactate_group": "a",
+      "dm_pct": "24.6"
+    }
+  ],
+  "actual_matched_bag_mass_kg": null,
+  "current_lot_observations": [],
+  "current_market_observations": []
+}

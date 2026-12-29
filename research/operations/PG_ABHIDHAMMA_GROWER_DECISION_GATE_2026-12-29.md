@@ -63,3 +63,6 @@ Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-T
 
 ## Owner method continuation — 15:40
 [Nitrogen primary condition audit](PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) shows applied method: read source, isolate conditions, inspect negative and inconsistent data, revise prior summary, withhold universal dosing, preserve voluntary grower choice and evidence boundaries. All 18 lanes remain.
+
+## 15:50 second applied-method result
+[R5008 historical silage endpoint](PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md): reject elapsed-days-only stability assumption, preserve time and unit conditions, no unsafe feed or sales claim. All 18 gates remain.

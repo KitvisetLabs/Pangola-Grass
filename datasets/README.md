@@ -101,3 +101,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [1999 split nitrogen selected factual contrast fixture](derived/pg-tudsri-split-nitrogen-counterexample-v1.json), [method](../research/operations/PG_SPLIT_NITROGEN_COUNTEREXAMPLE_2026-12-29.md); CC BY-NC-ND source rights noted, no copied article/table or adapted prose, no current observations.
 
 [Selected JIRCAS historical energy balance fixture](derived/pg-jircas-energy-balance-source-v1.json), [method](../research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md), publisher rights and exact locators, discrepancy unchanged, no current lot observations.
+
+[R5008 selected historical silage endpoint facts](derived/pg-r5008-silage-endpoint-v1.json), [method](../research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md); source rights and exact locators, no actual bag mass/current lot/market.

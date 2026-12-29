@@ -108,3 +108,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 15:50 ICT JIRCAS energy balance source consistency audit
 [Primary 2008 source, visual table and arithmetic](research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) retains sign conflict (printed 35.7, calculated −35.8 kJ/MBS/day, narrative negative). Five tests pass local. No current market/lot/ration/biogas claim, no source reproduction.
+
+## Second 15:50 packet — Pangola silage historical endpoint
+[Primary DLD 2007 R5008 source audit](research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) six tests, day18–21 change, DM concentration vs mass and no current stability or price/release proof. Applied conditionality, negative evidence, revised claim and non-harm.

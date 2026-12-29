@@ -351,3 +351,6 @@ Do not infer missing moisture, pH, DM, additive dose or process temperature. Do 
 - Feed production and sale must comply with Thai feed, labeling, facility and consumer-protection requirements.
 - Silage and pellet products require quality control; neither visual appearance nor pellet shape proves safety or nutritional value.
 - All machinery needs guarding, electrical protection, dust/fire controls and operator training.
+
+## 15:50 ICT Pangola-specific historical endpoint evidence
+[DLD R5008 primary audit](operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) last observed day21 pH/lactate still changing versus day18, author moderate/unsettled conclusion. No lot safety, endpoint or universal process recommendation. A DM percentage change is not measured DM mass loss.
