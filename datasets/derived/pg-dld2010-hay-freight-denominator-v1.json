@@ -1,0 +1,12 @@
+{
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=50",
+  "author": "นพวรรณ ชมชัย",
+  "published": "2010-06",
+  "historical_approx_distance_km": 200,
+  "historical_approx_freight_percent": 20,
+  "denominator": "not explicit",
+  "conditional_base_from_separate_warehouse_example_thb_per_kg": 5,
+  "actual_paid_freight": null,
+  "actual_delivered_accepted_mass": null,
+  "rights": "unconfirmed; selected numerical facts and paraphrase"
+}

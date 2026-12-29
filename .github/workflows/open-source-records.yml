@@ -342,3 +342,6 @@ jobs:
 
       - name: Historical warehouse working capital boundary
         run: python -m unittest discover -s scripts -p 'test_dld2010_warehouse_working_capital.py' -v
+
+      - name: Historical hay freight denominator boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2010_hay_freight_denominator.py' -v

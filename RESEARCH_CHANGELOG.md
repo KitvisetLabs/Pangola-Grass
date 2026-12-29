@@ -351,3 +351,5 @@ This log records material changes to the public research knowledge base. It is n
 - [Historical DLD machine fee scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_MACHINE_SERVICE_FEE_SCOPE_2026-12-30.md): trial cost8.57/bale versus proposed17–18 fee, gross spread8.43–9.43; actual payment/payback absent.
 
 - [Historical warehouse capacity vs working capital](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_WAREHOUSE_WORKING_CAPITAL_SCOPE_2026-12-30.md): conditional full grade-A stock gap250–500k, historical proposal not actual paid stock or capital.
+
+- [Historical hay freight denominator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAY_FREIGHT_DENOMINATOR_SCOPE_2026-12-30.md): approximate 200km/20% account, conditional denominator changes delivered6 vs6.25, no current rate or actual matched freight.
