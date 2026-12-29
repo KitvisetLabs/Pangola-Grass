@@ -263,3 +263,5 @@ This log records material changes to the public research knowledge base. It is n
 2026-12-29 [DLD2017 TDN/RFV precision](research/operations/PG_DLD2017_SARABURI_TDN_RFV_PRECISION_2026-12-29.md); formula-of-means discrepancy, no actual lot.
 
 2026-12-29 [R13 accepted output sensitivity](research/operations/PG_R13_CPY_ACCEPTED_OUTPUT_SENSITIVITY_2026-12-29.md); conditional only, no actual lot.
+
+2026-12-29 [R14 robust accepted CPY interval](research/operations/PG_R14_CPY_ACCEPTANCE_ROBUST_INTERVAL_2026-12-29.md); unknown/overlap unresolved, no actual lot.

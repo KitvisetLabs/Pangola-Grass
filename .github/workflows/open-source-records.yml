@@ -210,3 +210,6 @@ jobs:
 
       - name: R13 conditional relative accepted CPY sensitivity
         run: python -m unittest discover -s scripts -p 'test_pg_r13_accepted_cpy_q.py' -v
+
+      - name: Conditional robust CPY acceptance and paid cost intervals
+        run: python -m unittest discover -s scripts -p 'test_pg_r14_cpy_acceptance_interval.py' -v
