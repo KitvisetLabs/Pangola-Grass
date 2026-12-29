@@ -243,3 +243,6 @@ jobs:
 
       - name: Historical Tikam conserved forage energy mass basis
         run: python -m unittest discover -s scripts -p 'test_tikam2015_energy_basis.py' -v
+
+      - name: Historical Tikam energy method as-is reversal
+        run: python -m unittest discover -s scripts -p 'test_tikam2015_me_method.py' -v

@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1016/j.smallrumres.2015.05.002",
+  "rows": [
+    {
+      "id": "fresh",
+      "dm": "0.226",
+      "me_vivo": "8.3",
+      "me_vitro": "8.5"
+    },
+    {
+      "id": "hay",
+      "dm": "0.852",
+      "me_vivo": "7.9",
+      "me_vitro": "8.1"
+    },
+    {
+      "id": "silage",
+      "dm": "0.220",
+      "me_vivo": "8.5",
+      "me_vitro": "8.8"
+    }
+  ],
+  "actual_market": null
+}

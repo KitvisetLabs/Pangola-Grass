@@ -230,3 +230,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [Historical sheep mixture mass basis](../research/operations/PG_KKU2013_SHEEP_MIXTURE_DM_BASIS_2026-12-29.md); uncertain source denominator not a recipe.
 
 2026-12-29 [Tikam2015 as-is energy mass basis](../research/operations/PG_TIKAM2015_AS_IS_ENERGY_SCOPE_2026-12-29.md); historical primary endpoint distinction, no actual lot.
+
+2026-12-29 [Tikam2015 energy method reversal](../research/operations/PG_TIKAM2015_ME_METHOD_AS_IS_REVERSAL_2026-12-29.md); point ranking not actual lot or price.
