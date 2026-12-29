@@ -304,3 +304,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 [Tikam2014 cattle CP reconstruction](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_TIKAM2014_CATTLE_RATION_CP_RECONSTRUCTION_2026-12-29.md): whole-ration CP includes purchased supplements, rounded range matches paper prose; hay CP table/prose conflict retained, no actual paid acceptance.
 
 [CMU2009 nutrient efficiency scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_EFFICIENCY_DENOMINATOR_2026-12-29.md): higher R total yield, ST/R efficiency >2 by mixed nutrient labels but <1.4 by nitrogen-only; not paid cost or advice.
+
+[CMU2009 partial N accounting](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_REMOVAL_SCOPE_2026-12-29.md): ST applied minus mean harvest N sign varies by site; not full soil balance, actual prices or application guidance.

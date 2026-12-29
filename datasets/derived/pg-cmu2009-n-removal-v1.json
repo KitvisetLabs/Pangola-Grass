@@ -1,0 +1,20 @@
+{
+  "source": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409#page=9",
+  "rows": [
+    {
+      "site": "Chaiprakarn",
+      "R_apply": "51.8",
+      "ST_apply": "31.3",
+      "R_remove_cut": "12.74",
+      "ST_remove_cut": "8.33"
+    },
+    {
+      "site": "Sankamphaeng",
+      "R_apply": "51.8",
+      "ST_apply": "31.3",
+      "R_remove_cut": "11.05",
+      "ST_remove_cut": "6.89"
+    }
+  ],
+  "actual_market": null
+}
