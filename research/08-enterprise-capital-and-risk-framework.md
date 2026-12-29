@@ -118,3 +118,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 [KU 2005 field machinery-process cost indexed 2007, historical nominal bale/DM basis and missing complete case; six tests.](operations/PG_KU2005_MACHINE_PROCESS_COST_BASIS_2026-12-29.md)
 
 [KU2005 machine-stage bottleneck and abstract/body moisture distinction, six historical arithmetic tests; not actual throughput or procurement.](operations/PG_KU2005_STAGE_BOTTLENECK_CONDITION_2026-12-29.md)
+
+2026-12-29: [DLD2017 historical silage cost condition](operations/PG_DLD2017_SILAGE_COST_CONDITION_2026-12-29.md); utilization and precision tested, no full cost or market/field evidence.

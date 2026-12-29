@@ -5,3 +5,5 @@
 [Selected facts](../../datasets/derived/pg-ku2005-machine-cost-basis-v1.json); `python scripts/ku_machine_cost_basis.py`, `python -m unittest discover -s scripts -p 'test_ku_machine_cost_basis.py' -v`, six local tests. All18: 01 source,02 production,03/04 paid cost,05 field measurement gap,06 moisture quality,07 residues,08 paid inputs/capital,09 grower jobs/autonomy,10 provenance,11–13 harvest/conservation/machinery,14 safety,15/16 energy/material unproved,17 arithmetic,18 local actual demand pending. Next actual deidentified already-occurring local inquiry/quote/sale with paid machinery expenses/quality, no contact or private publication, register stays header-only.
 
 [KU2005 machine-stage bottleneck and abstract/body moisture distinction, six historical arithmetic tests; not actual throughput or procurement.](PG_KU2005_STAGE_BOTTLENECK_CONDITION_2026-12-29.md)
+
+2026-12-29: [DLD2017 historical silage cost condition](PG_DLD2017_SILAGE_COST_CONDITION_2026-12-29.md); utilization and precision tested, no full cost or market/field evidence.

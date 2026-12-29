@@ -1,0 +1,22 @@
+{
+  "source": "DLD 2560, 57(1)-(57:01)-0214-007 Table2 p50/PDF56, study 2013–15",
+  "url": "https://nutrition.dld.go.th/images/research/research2560.pdf#page=56",
+  "annual_fresh_kg": 26700,
+  "listed_input_cost": 11980,
+  "display_fresh_unit": 0.45,
+  "process_display": [
+    0.3,
+    0.1,
+    0.2,
+    0.2
+  ],
+  "display_silage": 1.25,
+  "container_cost": 600,
+  "container_years": 10,
+  "uses_per_year": 4,
+  "nominal_kg_use": 75,
+  "chop_labor": 300,
+  "chop_fuel_liters": 4,
+  "chop_fuel_unit": 30,
+  "chop_kg": 4000
+}
