@@ -146,3 +146,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [KU2005 machine-stage bottleneck and abstract/body moisture distinction, six historical arithmetic tests; not actual throughput or procurement.](../research/operations/PG_KU2005_STAGE_BOTTLENECK_CONDITION_2026-12-29.md)
 
 2026-12-29: [DLD2017 historical silage cost condition](../research/operations/PG_DLD2017_SILAGE_COST_CONDITION_2026-12-29.md); utilization and precision tested, no full cost or market/field evidence.
+
+2026-12-29 [DLD2017 historical physical/acid quality and DM denominator audit](../research/operations/PG_DLD2017_SILAGE_QUALITY_SCOPE_2026-12-29.md); paired masses missing, no actual market or safety proof.

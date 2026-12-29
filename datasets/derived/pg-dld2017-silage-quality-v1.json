@@ -1,0 +1,33 @@
+{
+  "source": "DLD 2560 study 57(1)-(57:01)-0214-007 Tables3–6 printed pp51–54, PDF57–60",
+  "url": "https://nutrition.dld.go.th/images/research/research2560.pdf#page=59",
+  "pangola": {
+    "pre_dm": 31.57,
+    "post_dm": 30.53,
+    "ph": 3.78,
+    "physical_score": 22,
+    "acid_score": 24,
+    "acid_grade": "พอใช้",
+    "acids": [
+      1.51,
+      0.84,
+      0.63
+    ],
+    "printed_shares": [
+      50.67,
+      28.19,
+      21.14
+    ]
+  },
+  "printed_ph_range": [
+    3.68,
+    3.77
+  ],
+  "table_other_ph": [
+    3.77,
+    3.57,
+    3.48,
+    3.68
+  ],
+  "historical_silage_cost": 1.25
+}
