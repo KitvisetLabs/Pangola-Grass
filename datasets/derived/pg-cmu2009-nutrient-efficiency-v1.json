@@ -1,0 +1,22 @@
+{
+  "source": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409#page=8",
+  "rows": [
+    {
+      "site": "Chaiprakarn",
+      "R_y": "2827.5",
+      "ST_y": "2290.6",
+      "R_total": "81.8",
+      "ST_total": "31.3",
+      "R_n": "51.8"
+    },
+    {
+      "site": "Sankamphaeng",
+      "R_y": "2431.4",
+      "ST_y": "1889.2",
+      "R_total": "81.8",
+      "ST_total": "31.3",
+      "R_n": "51.8"
+    }
+  ],
+  "actual_market": null
+}
