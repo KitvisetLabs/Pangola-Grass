@@ -222,3 +222,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 2026-12-29 [KKU2013 alternate CP product scope](../research/operations/PG_KKU2013_ALTERNATE_CP_PRODUCT_SCOPE_2026-12-29.md); not measured CPY or current lot.
 
 2026-12-29 [KKU2007 cash vs fresh denominator](../research/operations/PG_KKU2007_CASH_FRESH_DENOMINATOR_SCOPE_2026-12-29.md); historical means not matched marketed output.
+
+2026-12-29 [Historical Prachuap buyer intake scope](../research/operations/PG_DLD_Prachuap_BUYER_INTAKE_SCOPE_2026-12-29.md); abstract-only evidence, no actual producer sale.
