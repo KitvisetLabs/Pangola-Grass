@@ -44,3 +44,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 15:30 packet
 [Matched plot protocol and tests](../research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) seven synthetic cases; next consented agronomic protocol, calibration, randomized replicated matched design and actual independently verified costs. All 18 lanes retained.
+
+## 15:40 ICT
+[Primary nitrogen conditionality audit](../research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) 6 tests, explicit method baseline/conditions/negatives/revision/non-harm. Next qualified soil/plot context and measured cost/quality/water, no recommendation; all 18 gates retained.

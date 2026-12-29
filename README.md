@@ -119,3 +119,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [15:30 field-inlet water evidence interface](research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md) links blank plot meter schema with AWG research; seven synthetic tests keep missing vs zero, calibration, quality/price unknown. No actual water volume or recommendation.
 
 [Paired plot water/DM protocol](research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) seven synthetic arithmetic/boundary tests and blank linked design template; no real water, price or causal effect.
+
+[Nitrogen primary-source condition audit](research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) applies Abhidhamma-inspired dependency and negative-evidence method: original printed date/CP discrepancy, five-cut arithmetic and six tests; no rate recommendation or current price.

@@ -60,3 +60,6 @@ Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-T
 
 ## 15:30 continuation
 [Field meter/AWG reciprocity](PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md): non-duplicate water evidence and voluntary grower questions, seven tested synthetic calculations, no field measurements. All 18 gates retained.
+
+## Owner method continuation — 15:40
+[Nitrogen primary condition audit](PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) shows applied method: read source, isolate conditions, inspect negative and inconsistent data, revise prior summary, withhold universal dosing, preserve voluntary grower choice and evidence boundaries. All 18 lanes remain.

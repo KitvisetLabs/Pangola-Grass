@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Influence of Nitrogen Fertilizer on Ruminal Degradability and Chemical Composition of Pangola Grass",
+    "authors": [
+      "Auraiwan Isuwan",
+      "Jeerasak Chobtang"
+    ],
+    "edition": "Journal of Agriculture / วารสารเกษตร 32(1):118–125 (2559/2016), printed PDF; portal lists 2020 and 119–126, retained as display discrepancy",
+    "url": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245733/167983",
+    "portal": "https://www.tci-thaijo.org/en/articles/life01-245733",
+    "accessed": "2026-12-29",
+    "context": "Phetchaburi Animal Nutrition Research Center, Hub-Kapong soil, Oct 2009–Sep 2011, randomized complete block four replicates, five treatments, first cut and four regrowth cuts; not annual yield. Selected rows only; no full table or copied prose. Rights unconfirmed."
+  },
+  "locators": {
+    "nitrogen_rate_kg_N_rai": "Table 1 p121",
+    "first_dm_kg_rai": "Table 1 p121",
+    "regrowth_mean_dm_kg_rai": "Table 1 p121 footnote 2",
+    "total_dm_kg_rai": "Table 1 p121",
+    "cp_regrowth_pct": "Table 1 p121"
+  },
+  "selected": [
+    {
+      "rate": 0,
+      "first": 368,
+      "regrowth": 155,
+      "total": 987
+    },
+    {
+      "rate": 16,
+      "first": 500,
+      "regrowth": 260,
+      "total": 1540,
+      "cp": 6.17
+    },
+    {
+      "rate": 32,
+      "first": 584,
+      "regrowth": 263,
+      "total": 1637
+    },
+    {
+      "rate": 64,
+      "first": 590,
+      "regrowth": 393,
+      "total": 2162,
+      "cp": 7.42
+    }
+  ],
+  "source_discrepancy": "Abstract refers to rates below 16 and 6.17%; Table 1 gives 6.17 at 16 exactly. Preserve ambiguity; no generalized threshold inference.",
+  "regrowth_cuts": 4,
+  "current_market_observations": [],
+  "local_field_observations": []
+}

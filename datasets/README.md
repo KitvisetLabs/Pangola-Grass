@@ -95,3 +95,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Blank field water meter template](field-water-meter-template-v1.csv), [method and reciprocal AWG interface](../research/operations/PG_AWG_FIELD_METER_PROTOCOL_2026-12-29.md). Header only, zero observations; meter arithmetic is not verified usable volume or current value.
 
 [Paired plot comparison template](paired-plot-comparison-template-v1.csv) header only; joins plot/meter records. [Method](../research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md). Synthetic comparison is not water productivity or actual quality/cost.
+
+[Selected nitrogen trial source facts](derived/pg-isuwan-chobtang-nitrogen-source-v1.json) exact edition/locators, abstract/table ambiguity and rights boundary; [audit](../research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md), no current data.

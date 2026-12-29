@@ -85,3 +85,6 @@ Feedipedia แสดงค่าเฉลี่ยตัวอย่าง:
 
 ## 15:20 ICT primary-source audit
 [PG-TASK-003/004/016](operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) verifies DLD R4924 Table 1 p320 and Table 3 p322 CP/digestibility values; age and winter/normal-season management confounding explicit. No current lot claim.
+
+## Primary edition correction and scope — 15:40 ICT
+[Full source audit](operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) prefers printed Journal of Agriculture 32(1):118–125 (2559/2016), TCI portal displays 2020. Table 1 p121 and methods clarify selected total DM is five cuts not annual, abstract CP threshold mismatch; null ruminal degradability retained. No universal N recommendation.

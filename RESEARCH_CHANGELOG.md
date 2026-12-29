@@ -99,3 +99,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 15:30 packet — paired plot field design
 [Paired plot/DM protocol](research/operations/PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) seven synthetic tests and blank linked template; matches treatment contexts, rejects missing/mixed evidence; no causal, price or field observation.
+
+## 15:40 ICT primary nitrogen conditionality audit
+[Isuwan/Chobtang printed PDF verification](research/operations/PG_NITROGEN_PRIMARY_CONDITION_AUDIT_2026-12-29.md) distinguishes printed 2016 vs portal 2020, abstract 6.17% and Table 1 discrepancy, rounded five-cut reconstruction, null digestibility result and historical total differences. Six local tests; no recommended dose or contemporary price/field result.
