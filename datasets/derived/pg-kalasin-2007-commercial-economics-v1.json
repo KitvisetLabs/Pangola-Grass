@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "task_ids": [
+    "PG-TASK-001",
+    "PG-TASK-015",
+    "PG-TASK-016",
+    "PG-TASK-018"
+  ],
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Return from Commercial Grass Production of Small Holder Farmers in Kalasin Province",
+    "authors": [
+      "Ratchaneevan Vorachinda",
+      "Jirat Bunsanpan",
+      "Nukul Khanchan",
+      "Suttipong Budsapun",
+      "Pichet Mahasan",
+      "Bunsong Lerdratanapong"
+    ],
+    "edition": "RMUTP Research Journal Special Issue, 4th Rajamangala University of Technology International Conference, printed pp294–301; 2007 records",
+    "url": "https://journal.rmutp.ac.th/wp-content/uploads/2014/06/Special-Food_Agriculture-Inter-35.pdf",
+    "accessed": "2026-12-29",
+    "rights": "Selected factual numeric observations and original calculations only; rights of source not independently established, no entire table, PDF or copied prose.",
+    "context": "Eight willing farmers, 24 paddocks across three grasses × two management schemes; natural rain vs supplemented treated cassava mill wastewater in dry period with more weeding, fertilizer and cutting. Costs derived from interviews, revenues calculated from yield and selling price; no metered water amount."
+  },
+  "locators": {
+    "dry_t_ha": "Table 2 p298",
+    "cost_thb_ha": "Table 1 p297",
+    "revenue_kthb_ha": "Table 2 p298",
+    "reported_profit_kthb_ha": "Table 2 p298"
+  },
+  "selected_pangola_facts": [
+    {
+      "scheme": "rainfed",
+      "dry_t_ha": "9.98",
+      "cost_thb_ha": "36271.31",
+      "revenue_kthb_ha": "93.88",
+      "reported_profit_kthb_ha": "57.61"
+    },
+    {
+      "scheme": "intensive_bundle",
+      "dry_t_ha": "57.34",
+      "cost_thb_ha": "57132.81",
+      "revenue_kthb_ha": "646.02",
+      "reported_profit_kthb_ha": "588.89"
+    }
+  ],
+  "metered_supplemental_water_m3_ha": null,
+  "current_market_observations": [],
+  "local_field_observations": []
+}

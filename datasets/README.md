@@ -89,3 +89,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Source-grounded research lens and market evidence gate](../research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) links scholarly citations and original questions, not scripture data or training corpus. The market template is still empty. Metadata passing structure does not certify market data/price. No actual observations or raw dataset modifications.
 
 [R4924 selected historical source fixture](derived/pg-r4924-historical-cp-digestibility-v1.json) — attribution/edition/locators/rights and context. No source full tables or current observations. [Method](../research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md).
+
+[Kalasin 2007 selected historical facts](derived/pg-kalasin-2007-commercial-economics-v1.json) source title, authors, locators, rights and current data null. [Method](../research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md); original records unchanged.

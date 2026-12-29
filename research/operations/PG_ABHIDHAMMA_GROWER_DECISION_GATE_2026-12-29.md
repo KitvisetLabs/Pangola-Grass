@@ -54,3 +54,6 @@ Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-T
 
 ## 15:20 source increment
 [R4924 digestibility source audit](PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) tests selected historical quality arithmetic while maintaining age/season confounding. The 18-direction gates and D/I/E separation remain.
+
+## Second 15:20 packet
+[Kalasin source and accounting reconciliation](PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) distinguishes historical scheme bundle, selected costs and unmeasured water/current market. All 18 lane gates remain.

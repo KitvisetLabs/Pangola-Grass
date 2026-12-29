@@ -113,3 +113,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [PG-ABH-R01B quality basis audit](research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) — five tests normalize historical source CP values on DM; current quality/cost/price unknown, all 18-direction R01 matrix gates remain.
 
 [15:20 primary hay digestibility audit](research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) — selected 2006 DLD R4924 observations and six normalized-basis tests, current lot, price and costs unknown; all 18 lanes' empirical gates retained.
+
+[Kalasin 2007 historical grower cost and return audit](research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) — seven tests reconcile reported historical costs/revenue/profit and dry-mass units; no current prices, measured water or water value.

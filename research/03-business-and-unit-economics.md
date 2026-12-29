@@ -96,3 +96,6 @@
 
 ## Establishment historical cost audit and grower decisions
 [PG-TASK-001/003/015/016 primary evidence audit](operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) distinguishes DLD historical observations, LM-026 manual claims, calculations and current evidence gaps. No new field results. Historical one-time cost difference is not current price or net margin. Compare actual delivered material and full costs on the same time/mass basis.
+
+## Historical Kalasin primary-source audit, 15:20
+[2007 commercial Pangola study](operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) checks selected historical reported cost/returns and kg DM arithmetic; intensive management includes co-interventions, no metered volume. Not today's price, true full net cost or causal water effect.

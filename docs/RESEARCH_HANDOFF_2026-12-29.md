@@ -35,3 +35,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 15:20 ICT
 [PG-TASK-003/004/016](../research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) six arithmetic tests against actual cited historical R4924; next independent source audit and approved matched sampling of local lot/season/age, then verified costs. No new assay, price or contact.
+
+## Second 15:20 packet
+[Kalasin 2007 historical grower economics](../research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) seven local tests and primary source locators. Next real metered water/local lot/dated market evidence and full costs; no invented water volume or market value, no wastewater recommendation.

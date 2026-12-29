@@ -90,3 +90,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 15:20 ICT — historical hay digestibility audit
 [Primary report R4924 and six normalized digestible CP tests](research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) separate age, season, study context and current unknowns. New derived selected-fact JSON, not new lab/animal result or marketplace quote. 18 lane gates preserved.
+
+## Second 15:20 packet — Kalasin grower economics primary audit
+[2007 source and seven arithmetic tests](research/operations/PG_KALASIN_2007_HISTORICAL_GROWER_ECONOMICS_2026-12-29.md) reconstruct historical cost/revenue/profit and kg DM/rai. No current price, water volume/value or wastewater recommendation. All 18 lane handoff and scope preserved.
