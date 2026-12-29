@@ -1,0 +1,34 @@
+{
+  "source": "Harrison et al DLD2019 registry58(1)-0214-024 printed p80 PDF103 Table4, method p68 PDF91",
+  "url": "https://nutrition.dld.go.th/images/research/research2562.pdf#page=103",
+  "n": 180,
+  "r": 0.62,
+  "r2": 0.39,
+  "see": 5.69,
+  "reported_methods": [
+    "enter",
+    "stepwise"
+  ],
+  "reported_full_predictors": 8,
+  "reported_equation_predictors": 3,
+  "selected": [
+    {
+      "id": "attitude",
+      "b": 0.55,
+      "se": 0.08,
+      "t": 6.63
+    },
+    {
+      "id": "knowledge",
+      "b": 0.33,
+      "se": 0.12,
+      "t": 2.77
+    },
+    {
+      "id": "household",
+      "b": -0.7,
+      "se": 0.27,
+      "t": -2.65
+    }
+  ]
+}

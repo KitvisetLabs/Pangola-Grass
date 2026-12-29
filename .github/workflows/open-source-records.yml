@@ -126,3 +126,6 @@ jobs:
 
       - name: Historical DLD GAP attitude practice marginal audit
         run: python -m unittest discover -s scripts -p 'test_dld2019_gap_marginal.py' -v
+
+      - name: Historical GAP regression scope audit
+        run: python -m unittest discover -s scripts -p 'test_dld2019_regression_scope.py' -v
