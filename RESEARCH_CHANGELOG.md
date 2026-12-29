@@ -111,3 +111,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 15:50 packet — Pangola silage historical endpoint
 [Primary DLD 2007 R5008 source audit](research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) six tests, day18–21 change, DM concentration vs mass and no current stability or price/release proof. Applied conditionality, negative evidence, revised claim and non-harm.
+
+## 16:00 ICT R4909 additive source consistency
+[Historical source visual/negative audit](research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) six tests preserve lactate, pH and butyrate internal discrepancies; no feeding, sale, actual pricing, recipe or stability inference.

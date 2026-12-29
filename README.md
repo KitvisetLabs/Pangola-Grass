@@ -127,3 +127,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [JIRCAS primary energy balance audit](research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md) exposes source sign inconsistency (printed +35.7 vs arithmetic −35.8; prose negative) with five tests. No ration, actual lot, biogas or current price claim.
 
 [DLD R5008 silage endpoint audit](research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md) six tests show last observed pH/lactate still changed, DM concentration not mass loss, no safety/sale or current price claim.
+
+[DLD R4909 silage source consistency audit](research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md) six tests preserve abstract/table lactate difference and pH/butyrate counterexamples. No safety release, feeding recipe or market claim.

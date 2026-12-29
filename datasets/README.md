@@ -103,3 +103,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Selected JIRCAS historical energy balance fixture](derived/pg-jircas-energy-balance-source-v1.json), [method](../research/operations/PG_JIRCAS_ENERGY_BALANCE_CONTRADICTION_2026-12-29.md), publisher rights and exact locators, discrepancy unchanged, no current lot observations.
 
 [R5008 selected historical silage endpoint facts](derived/pg-r5008-silage-endpoint-v1.json), [method](../research/operations/PG_R5008_SILAGE_ENDPOINT_CONDITION_AUDIT_2026-12-29.md); source rights and exact locators, no actual bag mass/current lot/market.
+
+[R4909 historical selected fact fixture](derived/pg-r4909-silage-source-conditions-v1.json), [method](../research/operations/PG_R4909_ADDITIVE_CONSISTENCY_AUDIT_2026-12-29.md), source rights/locators and internal discrepancies explicit. No current field/market observation.

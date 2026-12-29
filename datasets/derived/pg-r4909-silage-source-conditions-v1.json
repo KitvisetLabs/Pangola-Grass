@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Effect of Using Additives on silage quality of Pangola grass",
+    "authors": [
+      "Phrawphan Khuamangkorn",
+      "Kiatisak Klum-em",
+      "Somphan Martosot"
+    ],
+    "edition": "DLD research report 2549 (2006), pp121–137, project 47(1)(47:3)-0514-046",
+    "url": "https://nutrition.dld.go.th/images/research/research2549/R4909.pdf",
+    "accessed": "2026-12-29",
+    "context": "Nakhonratchasima research center March 2004–February 2005, nine treatments, four replicates, 30-day historical endpoint, different forage and containers from R5008.",
+    "rights": "Limited numeric facts and independently authored comparisons only; source rights unconfirmed; no PDF/table/full prose or recipe copied."
+  },
+  "locators": {
+    "abstract": "pp121–122",
+    "table_selected": "Table 3 p128 visually inspected",
+    "ph_claim": "p128 paragraph above Table 3",
+    "butyrate_claim": "p131 discussion"
+  },
+  "selected": {
+    "lactate_abstract_pct_dm": "5.07",
+    "lactate_table_matching_row_pct_dm": "5.34",
+    "ph_other_additive_row": "4.23",
+    "ph_prose_upper_strict": "4.2",
+    "butyrate_table_matching_row_pct_dm": "0.23",
+    "butyrate_discussion_upper": "0.2"
+  },
+  "current_lot_observations": [],
+  "current_market_observations": []
+}
