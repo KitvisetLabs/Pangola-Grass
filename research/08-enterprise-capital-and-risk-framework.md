@@ -248,3 +248,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 [DOAE2025 reported historical harvest ranges](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DOAE2025_SUPHANBURI_REPORTED_HARVEST_SCOPE_2026-12-30.md): dated official interview, conditional revenue bounds not measured gross or actual paid accepted lot, non-identifying data.
 
 [OAE2014 Napier other-species chain comparator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_OAE2014_NAPIER_MARKET_CHAIN_COMPARATOR_2026-12-30.md): primary marketing spread discrepancy, explicitly no Pangola transfer or actual current price.
+
+[DLD2021 commercial-area denominator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2021_COMMERCIAL_AREA_DENOMINATOR_SCOPE_2026-12-30.md): administrative planted area not sale volumes; item extraction gap retained, no local paid market claim.
