@@ -132,3 +132,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 16:30 ICT historical source IV timing
 [Primary evidence](research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) six tests, matched-day sign reversal, main effect NS and CP descriptive; no dose/current price.
+
+## Second 16:30 packet — 2009 historical grower on-farm denominator
+[Primary evidence](research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) six tests; table totals/replication scope and mixed denominator, actual costs missing.

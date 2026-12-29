@@ -77,3 +77,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 16:30 ICT
 [Historical N source IV](../research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) six tests, next cohort/source/time consistency check and actual saleable DM cost protocol, all 18. No actual field/feed/market.
+
+## Second 16:30 packet
+[2009 on-farm source audit](../research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) six tests, next independent total/replicate/denominator review and actual paid cost protocol, all 18 lanes. No actual activity.
