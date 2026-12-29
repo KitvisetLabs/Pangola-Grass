@@ -357,3 +357,6 @@ jobs:
 
       - name: Loei 2026 fresh CV boundary
         run: python -m unittest discover -s scripts -p 'test_lru2026_fresh_cv_scope.py' -v
+
+      - name: Historical participant attrition boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2010_farmer_trial_attrition.py' -v

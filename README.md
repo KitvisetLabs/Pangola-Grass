@@ -364,3 +364,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - [Loei2026 plot conversion discrepancy](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_PLOT_CONVERSION_DISCREPANCY_2026-12-30.md): selected fresh second-cut conversion 5644 vs reported5780, residual136 exceeds simple rounding; source not corrected or used for economic water claim.
 
 - [Loei2026 fresh CV scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_FRESH_CV_SCOPE_2026-12-30.md): second cut CV13.90 vs19.13 differs5.23pp despite simple scale invariance, raw observations needed; no corrected data.
+
+- [Historical DLD 20→8 participant attrition](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_FARMER_TRIAL_ATTRITION_SCOPE_2026-12-30.md): actual retention40%, missing success unknown; no generalization of paid outcomes.
