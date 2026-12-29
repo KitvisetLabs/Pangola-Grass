@@ -248,3 +248,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [CMU2009 nutrient efficiency scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_EFFICIENCY_DENOMINATOR_2026-12-29.md): higher R total yield, ST/R efficiency >2 by mixed nutrient labels but <1.4 by nitrogen-only; not paid cost or advice.
 
 [CMU2009 partial N accounting](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_REMOVAL_SCOPE_2026-12-29.md): ST applied minus mean harvest N sign varies by site; not full soil balance, actual prices or application guidance.
+
+[CMU2009 oxide-element conflict](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_OXIDE_ELEMENT_SOURCE_CONFLICT_2026-12-29.md): first-crop extracted parentheticals incompatible with FAO conversions; later values round correctly. No source correction or actual paid input.

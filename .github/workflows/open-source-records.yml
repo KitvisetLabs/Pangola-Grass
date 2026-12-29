@@ -270,3 +270,6 @@ jobs:
 
       - name: Historical partial nitrogen accounting
         run: python -m unittest discover -s scripts -p 'test_cmu2009_n_removal.py' -v
+
+      - name: Historical Chiang Mai oxide element source scope
+        run: python -m unittest discover -s scripts -p 'test_cmu2009_oxide_element.py' -v

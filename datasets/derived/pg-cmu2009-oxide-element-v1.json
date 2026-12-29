@@ -1,0 +1,21 @@
+{
+  "source": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409#page=8",
+  "factor_source": "https://www.fao.org/4/aq348e/aq348e.pdf#page=74",
+  "p_factor": ".4364",
+  "k_factor": ".8302",
+  "rows": [
+    {
+      "id": "first",
+      "oxide": "7.5",
+      "reported_p": "8.18",
+      "reported_k": "15.56"
+    },
+    {
+      "id": "later",
+      "oxide": "3.75",
+      "reported_p": "1.64",
+      "reported_k": "3.11"
+    }
+  ],
+  "actual_market": null
+}
