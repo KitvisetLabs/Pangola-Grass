@@ -312,3 +312,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 [CMU2009 elemental nutrient efficiency](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_ELEMENTAL_NUTRIENT_EFFICIENCY_2026-12-29.md): apparent >2× mixed-label ratio becomes <2× on elemental basis, not a paid economic ratio.
 
 [CMU2009 period-total visual verification](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_NUTRIENT_PERIOD_TOTAL_CONFLICT_2026-12-29.md): four regular rates recover Table4, first+3 does not; original PDF confirms earlier oxide conflict; paid lot absent.
+
+[CMU2009 conditional product mass](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_PRODUCT_MASS_PERIOD_PAID_SCOPE_2026-12-29.md): establishment scope changes paid-input coefficients; six-month manure distinct from annual label, no actual quantity or price advice.

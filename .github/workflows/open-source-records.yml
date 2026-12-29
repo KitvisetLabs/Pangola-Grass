@@ -279,3 +279,6 @@ jobs:
 
       - name: Historical Chiang Mai period total scope
         run: python -m unittest discover -s scripts -p 'test_cmu2009_period_total.py' -v
+
+      - name: Historical Chiang Mai product mass period scope
+        run: python -m unittest discover -s scripts -p 'test_cmu2009_product_mass.py' -v
