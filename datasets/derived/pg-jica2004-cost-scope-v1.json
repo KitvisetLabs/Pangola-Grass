@@ -1,0 +1,39 @@
+{
+  "source": "JICA Project Team / DLD, Technical Paper Series 15 TP-15-5, published 2013, comparison 2004/05 attributed Chainat Center",
+  "url": "https://openjicareport.jica.go.jp/pdf/12128914.pdf#page=188",
+  "rights": "Public official report; explicit redistribution license unconfirmed; selected facts only",
+  "cases": [
+    {
+      "id": "irrigated_pangola",
+      "variable": 3965.89,
+      "fixed": 1340.59,
+      "fixed_depreciation": 38.65,
+      "total": 5267.83,
+      "gross": 8612.31
+    },
+    {
+      "id": "irrigated_paddy",
+      "variable": 5049,
+      "fixed": 1332.91,
+      "fixed_depreciation": 94.59,
+      "total": 6287.32,
+      "gross": 8994.25
+    },
+    {
+      "id": "nonirrigated_pangola",
+      "variable": 1324.46,
+      "fixed": 420.2,
+      "fixed_depreciation": 141.21,
+      "total": 1603.45,
+      "gross": 2699.3
+    },
+    {
+      "id": "nonirrigated_paddy",
+      "variable": 1707.01,
+      "fixed": 412.05,
+      "fixed_depreciation": 110.92,
+      "total": 2008.14,
+      "gross": 2551.58
+    }
+  ]
+}

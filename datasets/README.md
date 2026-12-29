@@ -163,3 +163,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [KKU 2007 survey production-purpose denominator + LM025 owner model conditional economics; six local tests, source-pinned LM002/015/025/026, no current market.](../research/operations/PG_KKU2007_OWNER_CORPUS_ECONOMIC_SCOPE_2026-12-29.md)
 
 [Yasothon 2008 primary purple guinea grower comparator (not Pangola), household denominator and cost scope, six tests.](../research/operations/PG_YASOTHON2008_OTHER_SPECIES_MARKET_SCOPE_2026-12-29.md)
+
+[JICA 2004/05 Chainat DLD historical comparison shows printed totals exclude fixed depreciation in all four cells; six arithmetic tests, not current or corrected profit.](../research/operations/PG_JICA2004_COST_DEPRECIATION_SCOPE_2026-12-29.md)
