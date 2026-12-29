@@ -202,3 +202,5 @@
 2026-12-29 [R5014 historical composition/model scope](operations/PG_R5014_HISTORICAL_COMPOSITION_MODEL_SCOPE_2026-12-29.md); extrapolation and abstract conflict, no actual quality approval.
 
 2026-12-29 [R07 conditional accepted-DM robust interval](operations/PG_R5013_ACCEPTED_DM_INTERVAL_SCOPE_2026-12-29.md); no actual local confidence interval or price.
+
+2026-12-29 [R5014/R4924 historical shared witness](operations/PG_R5014_R4924_SHARED_WITNESS_SCOPE_2026-12-29.md); prediction and measured endpoints not independent.

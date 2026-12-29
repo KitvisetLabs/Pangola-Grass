@@ -1,0 +1,32 @@
+{
+  "source": "DLD R5014 Table6 and discussion printed196/PDF11, R4924 same batch 82 days paper2006",
+  "url": "https://nutrition.dld.go.th/images/research/research2550/R5014.pdf#page=11",
+  "prior_url": "https://nutrition.dld.go.th/images/research/research2549/R4924.pdf#page=2",
+  "same_batch": true,
+  "r5014_prediction": {
+    "tdn": 59.16,
+    "cp_digestibility": 46.16,
+    "n_balance": 5.05
+  },
+  "r4924_measured": {
+    "tdn": 59.23,
+    "cp_digestibility": 30.64,
+    "n_balance": 2.33
+  },
+  "n_examples": [
+    {
+      "id": "first",
+      "intake": 85.17,
+      "fecal": 31.71,
+      "urine": 28.59,
+      "reported_retention": 24.86
+    },
+    {
+      "id": "last",
+      "intake": 149.28,
+      "fecal": 32.78,
+      "urine": 67.32,
+      "reported_retention": 49.19
+    }
+  ]
+}
