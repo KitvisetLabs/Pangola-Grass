@@ -288,3 +288,5 @@
 [DLD2010 quality/economic period scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_QUALITY_PERIOD_SCOPE_2026-12-29.md): Table4/5 yield differences distinct; no matched CP payment premium or actual lot.
 
 [KU2008 historical interview sale scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_KU2008_NONG_SUA_HISTORICAL_SALE_SCOPE_2026-12-30.md): reported one grower using/selling hay per bale, no matched paid mass or current price, non-identifying only.
+
+[KU2008 economic adoption stage scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_KU2008_NONG_SUA_ADOPTION_STAGE_ECONOMIC_SCOPE_2026-12-30.md): ordinal interest/late-stage counts, not actual paid cost reduction or transactions.

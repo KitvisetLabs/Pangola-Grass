@@ -300,3 +300,6 @@ jobs:
 
       - name: Historical KU Nong Sua sale evidence scope
         run: python -m unittest discover -s scripts -p 'test_ku2008_nong_sua_sale.py' -v
+
+      - name: Historical KU adoption economic stage scope
+        run: python -m unittest discover -s scripts -p 'test_ku2008_adoption_economic.py' -v

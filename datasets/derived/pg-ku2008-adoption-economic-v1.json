@@ -1,0 +1,40 @@
+{
+  "source": "https://doi.nrct.go.th/ListDoi/Download/79535?Resolve_DOI=10.14457%2FKU.the.2008.340#page=98",
+  "n": 69,
+  "rows": [
+    {
+      "id": "investment",
+      "counts": [
+        20,
+        19,
+        25,
+        0,
+        5
+      ],
+      "reported": "2.29"
+    },
+    {
+      "id": "cost_reduction",
+      "counts": [
+        19,
+        22,
+        24,
+        0,
+        4
+      ],
+      "reported": "2.25"
+    },
+    {
+      "id": "sale",
+      "counts": [
+        29,
+        11,
+        26,
+        2,
+        1
+      ],
+      "reported": "2.06"
+    }
+  ],
+  "actual_market": null
+}
