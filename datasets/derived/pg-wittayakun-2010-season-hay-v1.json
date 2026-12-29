@@ -1,0 +1,20 @@
+{
+  "source": "Wittayakun, Saengdee, Kong-ngeon, Tancharoenrat (2010) Journal of Agriculture 26(2):179–188 https://li01.tci-thaijo.org/index.php/joacmu/article/download/246132/168273/847853",
+  "rights": "Publisher rights unconfirmed; selected historical numeric facts",
+  "hay_dm_pct": [
+    96.43,
+    87.99,
+    78.3
+  ],
+  "hay_dm_p": 0.0085,
+  "hay_cp_p": 0.4275,
+  "hay_cf_p": 0.5493,
+  "hay_phosphorus_p": 0.0003,
+  "energy_label": "Mcal/kg",
+  "energy_printed": [
+    3865,
+    3935,
+    3785
+  ],
+  "design": "observational"
+}

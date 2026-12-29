@@ -145,3 +145,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical on-farm nutrient cost denominator audit](research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) six tests, mismatched source totals, F-rate uncertainty, mixed nutrient ratio not financial return.
 
 [Historical sulfur/N balance study](research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests; printed N carrier balance and time contrast, no fertilizer/feed recommendation.
+
+[Historical Lampang hay dry-matter basis audit](research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) six tests distinguish equal wet mass and unequal dry mass, unit ambiguity; no current price/feeding.

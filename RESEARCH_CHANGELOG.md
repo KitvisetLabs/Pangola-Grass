@@ -138,3 +138,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 16:40 ICT historical sulfur treatment
 [Primary study](research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests, nominal N mismatch and distinct time/quality outcomes, no actual dose.
+
+## Second 16:40 packet — 2010 seasonal hay evidence
+[Primary source audit](research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) six tests, moisture basis and unit ambiguity, no current lot.

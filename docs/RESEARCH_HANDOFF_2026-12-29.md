@@ -83,3 +83,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 16:40 ICT
 [Historical sulfur study](../research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests, next source N carrier/time and qualified local cost/quality protocol, all 18. No actual activity.
+
+## Second 16:40 packet
+[Historical hay seasonal mass audit](../research/operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) six tests; next qualified lot measure and cost protocol, all 18, no actual activity.

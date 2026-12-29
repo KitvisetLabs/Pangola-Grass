@@ -122,3 +122,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Historical on-farm nutrient denominator](operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) does not establish current residue, soil return or free inputs.
 
 [Historical sulfur/N balance](operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) no current residue or quality proof.
+
+[Historical hay moisture basis](operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) not evidence for current residue availability.

@@ -114,3 +114,5 @@
 [พื้นที่เกษตรกรเชียงใหม่ ปี 2552 ตัวหารผลผลิต/ธาตุอาหาร](operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่ต้นทุน/ราคาปัจจุบัน.
 
 [ตรวจสมดุลไนโตรเจนงานกำมะถัน พ.ศ.2550](operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) 6 tests; แยกผลช่วงเวลา ไม่ใช่คำแนะนำปัจจุบัน.
+
+[ตรวจฐานมวลแห้งหญ้าแห้งลำปาง พ.ศ.2553](operations/PG_SEASON_HAY_2010_DRY_MATTER_BASIS_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่ผลล็อตปัจจุบันหรือคำแนะนำอาหาร.

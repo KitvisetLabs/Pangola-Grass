@@ -64,3 +64,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_onfarm_source_audit.py' -v
       - name: Test historical sulfur treatment nitrogen balance
         run: python -m unittest discover -s scripts -p 'test_sulfur_source_audit.py' -v
+      - name: Test historical seasonal hay dry-matter basis
+        run: python -m unittest discover -s scripts -p 'test_season_hay_source_audit.py' -v
