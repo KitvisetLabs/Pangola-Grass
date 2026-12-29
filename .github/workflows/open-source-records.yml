@@ -366,3 +366,6 @@ jobs:
 
       - name: Historical group development outcome boundary
         run: python -m unittest discover -s scripts -p 'test_dld2010_group_development_outcome.py' -v
+
+      - name: Historical bank loan and lease continuity
+        run: python -m unittest discover -s scripts -p 'test_dld2010_bank_loan_lease_continuity.py' -v
