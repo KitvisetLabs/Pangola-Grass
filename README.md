@@ -318,3 +318,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 [CMU2009 conditional paid accepted threshold](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_CMU2009_PAID_ACCEPTED_THRESHOLD_SCOPE_2026-12-29.md): cost/accepted mass can reverse apparent yield ranking; ratio limits conditional only, no actual paid observation.
 
 [DLD2010 new historical grower economics](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_REPORTED_MARGIN_REVERSAL_2026-12-29.md): visually verified Table5 Had Asa reported +101.70 margin versus gross-minus-cost −36.40 change; no correction/current price.
+
+[DLD2010 historical itemized cost closure](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAD_ASA_ITEMIZED_COST_CLOSURE_2026-12-29.md): printed totals differ from five shown cost categories; no corrected invoices or market claim.
