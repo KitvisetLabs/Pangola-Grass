@@ -1,0 +1,18 @@
+{
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=12",
+  "author": "นพวรรณ ชมชัย",
+  "publication": "2010-06",
+  "grade_a_member_buy_thb_per_kg": [
+    4,
+    4.5
+  ],
+  "grade_a_member_buy_thb_per_bale": [
+    80,
+    90
+  ],
+  "storage_sell_thb_per_kg": 5,
+  "storage_sell_thb_per_bale": 100,
+  "delivery_excluded": true,
+  "matched_paid_actual": null,
+  "rights": "unconfirmed; selected historical numeric facts"
+}

@@ -327,3 +327,6 @@ jobs:
 
       - name: Historical fresh group cash-chain boundary
         run: python -m unittest discover -s scripts -p 'test_dld2010_fresh_group_cash_chain.py' -v
+
+      - name: Historical hay grade spread boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2010_hay_grade_spread.py' -v
