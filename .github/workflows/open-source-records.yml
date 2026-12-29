@@ -183,3 +183,6 @@ jobs:
 
       - name: Historical R4907 early coverage source discrepancy
         run: python -m unittest discover -s scripts -p 'test_r4907_early_coverage.py' -v
+
+      - name: Historical R4907 fresh versus dry denominator scope
+        run: python -m unittest discover -s scripts -p 'test_r4907_fresh_dm_basis.py' -v

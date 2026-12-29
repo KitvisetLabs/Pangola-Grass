@@ -1,0 +1,24 @@
+{
+  "source": "https://nutrition.dld.go.th/images/research/research2549/R4907.pdf#page=14",
+  "rows": [
+    {
+      "rate": 150,
+      "fresh1": 13103,
+      "fresh2": 12760,
+      "fresh_printed": 12873,
+      "dm1": 4865,
+      "dm2": 4357,
+      "dm_pct_printed": 35.82
+    },
+    {
+      "rate": 500,
+      "fresh1": 14004,
+      "fresh2": 14954,
+      "fresh_printed": 14551,
+      "dm1": 5430,
+      "dm2": 5084,
+      "dm_pct_printed": 36.13
+    }
+  ],
+  "actual_local_market": null
+}
