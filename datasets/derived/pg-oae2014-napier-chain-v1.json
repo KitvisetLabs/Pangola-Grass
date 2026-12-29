@@ -1,0 +1,34 @@
+{
+  "source": "https://www.oae.go.th/assets/portals/1/files/parkchongoflivestock.pdf#page=1",
+  "publication": "2014-10-02",
+  "species": "Napier Pak Chong 1 (not Pangola)",
+  "sample": 151,
+  "provinces": 24,
+  "rows": [
+    {
+      "id": "self",
+      "price": "1.40",
+      "production": "0.47",
+      "printed_margin": "0.93",
+      "marketing": "0.13",
+      "return": "0.80"
+    },
+    {
+      "id": "sale",
+      "price": "1.51",
+      "production": "0.41",
+      "printed_margin": "1.00",
+      "marketing": "0.72",
+      "return": "0.38"
+    }
+  ],
+  "route_percent": [
+    "8.11",
+    "7.35",
+    "6.08",
+    "0.20"
+  ],
+  "self_percent": "78.26",
+  "sale_percent": "21.74",
+  "actual_market": null
+}

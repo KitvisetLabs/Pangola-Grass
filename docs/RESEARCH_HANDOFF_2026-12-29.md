@@ -272,3 +272,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 [KU2008 economic adoption stage scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_KU2008_NONG_SUA_ADOPTION_STAGE_ECONOMIC_SCOPE_2026-12-30.md): ordinal interest/late-stage counts, not actual paid cost reduction or transactions.
 
 [DOAE2025 reported historical harvest ranges](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DOAE2025_SUPHANBURI_REPORTED_HARVEST_SCOPE_2026-12-30.md): dated official interview, conditional revenue bounds not measured gross or actual paid accepted lot, non-identifying data.
+
+[OAE2014 Napier other-species chain comparator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_OAE2014_NAPIER_MARKET_CHAIN_COMPARATOR_2026-12-30.md): primary marketing spread discrepancy, explicitly no Pangola transfer or actual current price.

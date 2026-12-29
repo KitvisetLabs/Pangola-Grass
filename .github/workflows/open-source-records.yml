@@ -306,3 +306,6 @@ jobs:
 
       - name: Dated official reported harvest scope
         run: python -m unittest discover -s scripts -p 'test_doae2025_reported_harvest.py' -v
+
+      - name: Historical OAE Napier market chain comparator
+        run: python -m unittest discover -s scripts -p 'test_oae2014_napier_chain.py' -v
