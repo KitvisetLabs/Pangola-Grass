@@ -270,3 +270,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 2026-12-29 [R15 CPY normalization invariant](research/operations/PG_R15_CPY_COST_RENORMALIZATION_INVARIANT_2026-12-29.md); common numerator/denominator, no actual price.
 
 2026-12-29 [KKU2013 primary Nakhon Sawan source conflicts](research/operations/PG_KKU2013_NAKHON_SAWAN_SOURCE_DISCREPANCIES_2026-12-29.md); historical only, no actual lot.
+
+## Citation and reuse
+
+Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software and record the exact commit SHA used. It credits the repository research owner, not the authorship or rights of third-party reports, data, or images. Cite each primary source, creator, edition and applicable rights separately at point of use; existing license and source restrictions remain unchanged. [CFF 1.2.0 schema](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json) validated locally with PyYAML and jsonschema. No DOI, release version or date invented.

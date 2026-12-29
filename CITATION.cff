@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this owner-led research repository and the exact commit used. Cite third-party source authors and editions separately under their original terms."
+authors:
+  - given-names: Kanutsanan
+    family-names: Pongpanna
+title: "Pangola-Grass: Owner-led research repository"
+repository-code: https://github.com/KitvisetLabs/Pangola-Grass
+type: software
