@@ -255,3 +255,5 @@ This log records material changes to the public research knowledge base. It is n
 2026-12-29 [R11 shared capacity non-duplication](research/operations/PG_R11_SHARED_CAPACITY_NON_DUPLICATION_2026-12-29.md); no actual allocation or free water.
 
 2026-12-29 [DLD2017 Saraburi cut-age source scope](research/operations/PG_DLD2017_SARABURI_CUT_AGE_SOURCE_SCOPE_2026-12-29.md); fresh/dry ranking, source discrepancies, no actual lot.
+
+2026-12-29 [DLD2017 Saraburi CPY mean scope](research/operations/PG_DLD2017_SARABURI_CPY_MEAN_SCOPE_2026-12-29.md); English author names confirmed from PDF180, use that exact attribution; no actual lot or price.
