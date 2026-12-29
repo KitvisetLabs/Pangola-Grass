@@ -112,3 +112,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 17:20 packet
 [Historical methane denominator audit](../research/operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md) six tests; next full source footnote, qualified lot/animal and energy scope; no actual activity or market data. All 18.
+
+[R5017 2007: six local historical arithmetic checks; ADF narrative63.04 vs table63.40; daily energy closure11.23 Mcal, intake denominator unresolved. No actual feed/market.](../research/operations/PG_R5017_ENERGY_BASIS_AUDIT_2026-12-29.md)

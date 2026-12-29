@@ -141,3 +141,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [2026 Loei selected facts](derived/pg-boonpok-2026-two-cut-source-v1.json), [method](../research/operations/PG_LOEI_2026_TWO_CUT_SCOPE_AUDIT_2026-12-29.md), rights and source locators; no actual local record.
 
 [Historical methane basis facts](derived/pg-chobtang-2012-methane-basis-v1.json), [method](../research/operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md), source license/locator and limited PDF access, no actual observations.
+
+[R5017 2007: six local historical arithmetic checks; ADF narrative63.04 vs table63.40; daily energy closure11.23 Mcal, intake denominator unresolved. No actual feed/market.](../research/operations/PG_R5017_ENERGY_BASIS_AUDIT_2026-12-29.md)

@@ -82,3 +82,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_loei_two_cut_source_audit.py' -v
       - name: Test 2012 methane intake denominator source sensitivity
         run: python -m unittest discover -s scripts -p 'test_methane_basis_source_audit.py' -v
+      - name: R5017 historical energy basis audit
+        run: python -m unittest discover -s scripts -p 'test_r5017_energy_audit.py' -v

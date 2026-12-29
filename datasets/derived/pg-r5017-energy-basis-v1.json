@@ -1,0 +1,21 @@
+{
+  "source": "Pitaksinsuk et al. DLD 2007 project 50(2)-0214-109",
+  "url": "https://nutrition.dld.go.th/images/research/research2550/R5017.pdf#page=8",
+  "rights": "No explicit reuse license located; selected facts and independent arithmetic only",
+  "experiment_year": 2005,
+  "animals": 4,
+  "ADF_digestibility_body_percent": 63.04,
+  "ADF_digestibility_table_percent": 63.4,
+  "DE_Mcal_kg_DM": 2.64,
+  "ME_hood_Mcal_kg_DM": 2.12,
+  "ME_formula_Mcal_kg_DM": 2.17,
+  "energy_daily_Mcal": {
+    "intake": 24.24,
+    "feces": 10.28,
+    "urine": 0.56,
+    "methane": 2.17,
+    "remainder_reported": 11.23
+  },
+  "voluntary_DMI_kg_day": 6.94394,
+  "collection_fraction_voluntary": 0.8
+}
