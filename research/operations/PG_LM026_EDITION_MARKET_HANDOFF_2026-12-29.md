@@ -10,3 +10,5 @@ Owner goal: local independent merchants bringing revenue and jobs into Na Phu; p
 Historical comparator [DLD 2010 net-income audit](PG_DLD_2010_NET_INCOME_SOURCE_AUDIT_2026-12-29.md) is public aggregate research, not the required actual local inquiry/quote/sale. Register still empty.
 
 [Synthetic intake gate](PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests, no actual record, reinforces reviewed eligibility.
+
+[AWG reciprocal historical budget](PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) no current supplier tariff or actual market observation; actual milestone unchanged.

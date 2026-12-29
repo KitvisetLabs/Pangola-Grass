@@ -152,3 +152,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 17:00 ICT historical cluster/quality evidence
 [Primary source](research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, sampling concentration, age overlap/CP counterexample and DDM prediction residual.
+
+## Second 17:00 packet — AWG reciprocal historical budget
+[Paid supplemental water stress](research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests, retain margin, keep existing cost, no local measurements/price.

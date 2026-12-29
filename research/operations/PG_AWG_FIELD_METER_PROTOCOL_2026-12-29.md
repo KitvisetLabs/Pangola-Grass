@@ -19,3 +19,5 @@ All 18 lanes: 01/02 primary context/plot requirements; 03/04 cost/transport inte
 
 ## Bounded next packet
 [Paired plot protocol](PG_PAIRED_PLOT_WATER_DM_PROTOCOL_2026-12-29.md) links plot/DM and meter observations without estimating marginal water productivity. No actual field/market result.
+
+[AWG reciprocal budget stress](PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) distinguishes guidance from measured irrigation and paid supplemental margin context. No actual water data.

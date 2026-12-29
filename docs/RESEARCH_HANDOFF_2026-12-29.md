@@ -97,3 +97,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 17:00 ICT
 [Historical cluster source](../research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, source/quality basis review; actual eligible Na Phu market observation pending. All 18.
+
+## Second 17:00 packet
+[AWG reciprocal budget stress](../research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests; direct primary access blocked this run, actual meter and paid terms unresolved; all 18, no action.

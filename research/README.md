@@ -122,3 +122,5 @@
 [ประตูหลักฐานตลาดแบบทดสอบ](operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) 7 tests; ยังไม่มีข้อมูลตลาดจริงและไม่ติดต่อใคร.
 
 [ตรวจหลักฐานการจัดกลุ่มคุณภาพ ปี 2553](operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) 6 tests; ไม่ใช่การรับรองคุณภาพล็อตจริง.
+
+[วิเคราะห์ตัวอย่างงบค่าน้ำแบบจ่ายจริงร่วม AWG](operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) 7 tests; ไม่ใช่ราคาน้ำหรือปริมาตรจริง.

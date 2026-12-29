@@ -1,0 +1,23 @@
+{
+  "source": "AW-G03C c5163cb6e0140cf49a653663cf47534eca6dd596 https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/c5163cb6e0140cf49a653663cf47534eca6dd596/docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md; primary DLD contribution April 2567 printed pp77–79 https://phrae.web.cpd.go.th/images/2024/sheet/Career%20Menu.pdf#page=82",
+  "source_access": "pinned reciprocal AWG source verified; direct primary PDF independently inaccessible this pass",
+  "rights": "source rights unconfirmed; selected facts only",
+  "harvests": [
+    4,
+    6
+  ],
+  "annual_revenue_thb_rai": [
+    12800,
+    19200
+  ],
+  "annual_cost_thb_rai": [
+    12260,
+    11940
+  ],
+  "existing_irrigation_line_thb_rai": 400,
+  "guidance_m3_rai_cycle": [
+    250,
+    300
+  ],
+  "actual_metered": null
+}

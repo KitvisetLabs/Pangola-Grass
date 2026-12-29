@@ -156,3 +156,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Synthetic market intake gate](research/operations/PG_MARKET_EVIDENCE_INTAKE_FIXTURE_2026-12-29.md) seven tests of evidence stage/publication conditions, no actual data or contact.
 
 [Historical DLD quality cluster proxy limits](research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, sampling imbalance and DDM proxy residual, no current grade.
+
+[AWG reciprocal paid water budget stress](research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests, historical illustrative retained margin, not tariff or local water claim.
