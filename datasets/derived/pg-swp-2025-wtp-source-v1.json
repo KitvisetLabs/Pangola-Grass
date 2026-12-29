@@ -1,0 +1,32 @@
+{
+  "source": "Luangchosiri, Chaichana, Yalangkan, Dumlao, Okumura, Ishihara, Water17(6)858 (2025), https://doi.org/10.3390/w17060858, Sec2.3/2.6 Table2",
+  "rights": "CC BY 4.0 authors 2025",
+  "survey_period": "August–September 2022",
+  "north_respondents": 127,
+  "northeast_respondents": 83,
+  "north_yes": 96,
+  "northeast_yes": 64,
+  "north_share_yes": 11,
+  "northeast_share_yes": 27,
+  "north_counts": [
+    12,
+    62,
+    17,
+    5
+  ],
+  "northeast_counts": [
+    21,
+    17,
+    14,
+    12
+  ],
+  "bin_values_usd": [
+    429,
+    1286,
+    2286,
+    2857
+  ],
+  "north_reported_mean": 1438,
+  "northeast_reported_mean": 1518,
+  "overall_reported_mean": 1470
+}

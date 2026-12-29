@@ -5,3 +5,5 @@
 [Selected reciprocal historical facts](../../datasets/derived/pg-awg-dld-2024-water-budget-v1.json); `python scripts/awg_water_budget_stress.py` and `python -m unittest discover -s scripts -p 'test_awg_water_budget_stress.py' -v`; seven local tests passed. All 18: 01 source, 02 production, 03/04 quality/market, 05 metered field protocol, 06 quality, 07 soil/residue, 08 budget, 09 grower/local jobs, 10 provenance, 11–13 conservation/machinery, 14 safety, 15–16 energy/material blocked, 17 conditional arithmetic, 18 demand; no actual field/feed/price/market or water action. Next primary access/review and qualified paired plot rainfall/soil/meters and actual paid supplier terms only if authorized, keep AWG reciprocal source distinct.
 
 [Historical NIRS source]( PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md ) no actual quality/yield result for water budget.
+
+[Thai SWP 2025 survey denominator audit](PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) not an AWG tariff, current water price or actual supplier terms.

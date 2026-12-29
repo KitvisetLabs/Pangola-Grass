@@ -160,3 +160,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [AWG reciprocal paid water budget stress](research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests, historical illustrative retained margin, not tariff or local water claim.
 
 [Historical DLD NIRS calibration audit](research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests preserve source discrepancies; not current grade/QA.
+
+[Thai SWP 2025 willingness-to-pay source]( research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md ) six tests, respondents' hypothetical consent denominator, no quote or local price.

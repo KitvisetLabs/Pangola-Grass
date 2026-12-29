@@ -158,3 +158,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 17:10 ICT historical NIRS source
 [Primary calibration audit](research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests, mean/bias, selection threshold and treatment conflicts preserved.
+
+## Second 17:10 packet — Thai SWP stated preference
+[Primary survey denominator audit](research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) six tests, conditional vs all respondent sharing, no actual quote.

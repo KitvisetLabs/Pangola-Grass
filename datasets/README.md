@@ -135,3 +135,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Selected AWG reciprocal historical facts](derived/pg-awg-dld-2024-water-budget-v1.json), [method](../research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md), no current field or quote.
 
 [Historical NIRS selected facts](derived/pg-dld-2010-nirs-source-v1.json), [method](../research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md), rights and source locators, no actual observations.
+
+[SWP survey aggregate selected facts](derived/pg-swp-2025-wtp-source-v1.json), [method](../research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md), CC BY source, no actual local record.

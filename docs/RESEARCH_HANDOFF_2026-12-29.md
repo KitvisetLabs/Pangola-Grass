@@ -103,3 +103,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 17:10 ICT
 [Historical NIRS calibration audit](../research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests, independent source review and qualified lot QA design; market register still empty. All 18.
+
+## Second 17:10 packet
+[SWP survey source audit](../research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md) six tests, not actual demand or quote; Na Phu eligible market record pending. All 18.
