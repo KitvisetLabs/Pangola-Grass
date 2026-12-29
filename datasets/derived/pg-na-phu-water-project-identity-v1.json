@@ -1,0 +1,29 @@
+{
+  "notices": [
+    {
+      "id": "946-402",
+      "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/946-402",
+      "date": "2026-12-11",
+      "place": "Ban Pa Pho Moo10 to Nong Chum",
+      "purpose": "public-water-storage",
+      "stage": "survey-preparation"
+    },
+    {
+      "id": "925-390",
+      "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/925-390",
+      "date": "2026-11-27",
+      "place": "Nong Yai",
+      "purpose": "community-planning-water-and-landscape",
+      "stage": "consultation"
+    },
+    {
+      "id": "902-f5",
+      "url": "https://www.tambolnaphu.go.th/index.php/announcement-of-bid-winners/902-f5",
+      "date": "2026-10-22",
+      "place": "Ban Pa Chik Moo6",
+      "purpose": "domestic-surface-water-distribution",
+      "stage": "winner-announcement"
+    }
+  ],
+  "actual_farm_eligibility": null
+}

@@ -249,3 +249,5 @@ This log records material changes to the public research knowledge base. It is n
 2026-12-29 [R4907 fresh/DM denominator audit](research/operations/PG_R4907_FRESH_DM_DENOMINATOR_SCOPE_2026-12-29.md); historical mean discrepancy, no local evidence.
 
 2026-12-29 [Na Phu proposed supply and paid autonomy](research/operations/PG_NA_PHU_PROPOSED_SUPPLY_PAID_AUTONOMY_2026-12-29.md); official survey not actual capacity or entitlement.
+
+2026-12-29 [Distinct Na Phu primary project stage scope](research/operations/PG_NA_PHU_WATER_PROJECT_IDENTITY_SCOPE_2026-12-29.md); award of other project not farm supply.
