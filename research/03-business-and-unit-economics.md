@@ -286,3 +286,5 @@
 - [New 2026 Loei Pangola trial two-harvest scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_TWO_HARVEST_SCOPE_2026-12-30.md): second-cut vs cumulative wording, conditional totals1940/1860 reverse second-only ranking, no statistical claim or local dose recommendation.
 
 - [Loei 2026 conditional paid establishment threshold](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_PAID_ESTABLISHMENT_THRESHOLD_2026-12-30.md): selected two-cut mean gap320/200=1.6 descriptive ratio, actual paid and accepted inputs absent; quality acceptance can reverse.
+
+- [Loei2026 plot conversion discrepancy](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_PLOT_CONVERSION_DISCREPANCY_2026-12-30.md): selected fresh second-cut conversion 5644 vs reported5780, residual136 exceeds simple rounding; source not corrected or used for economic water claim.

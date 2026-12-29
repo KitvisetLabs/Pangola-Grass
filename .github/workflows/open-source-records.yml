@@ -351,3 +351,6 @@ jobs:
 
       - name: Loei 2026 conditional paid establishment threshold
         run: python -m unittest discover -s scripts -p 'test_lru2026_paid_establishment_threshold.py' -v
+
+      - name: Loei 2026 plot conversion boundary
+        run: python -m unittest discover -s scripts -p 'test_lru2026_plot_conversion.py' -v
