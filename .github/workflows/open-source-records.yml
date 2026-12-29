@@ -336,3 +336,6 @@ jobs:
 
       - name: Historical cost source dependency
         run: python -m unittest discover -s scripts -p 'test_dld2010_chainat_cost_source_dependency.py' -v
+
+      - name: Historical machine service fee boundary
+        run: python -m unittest discover -s scripts -p 'test_dld2010_machine_service_fee.py' -v

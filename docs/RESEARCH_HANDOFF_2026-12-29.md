@@ -292,3 +292,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - [Historical Chainat/Sing Buri protein aggregate](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2005_2008_HAY_PROTEIN_AGGREGATE_SCOPE_2026-12-30.md): source mean4.30±1.91 vs historical reference8–10.9; no actual sample grade pass or paid acceptance, conditional mathematical bound only.
 
 - [Chainat cash-cost source dependency](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_CHAINAT_COST_SOURCE_DEPENDENCY_2026-12-30.md): historical tables match across two DLD manuals, one dependent evidence group; establishment1510 already counted, no actual paid/accepted lot.
+
+- [Historical DLD machine fee scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_MACHINE_SERVICE_FEE_SCOPE_2026-12-30.md): trial cost8.57/bale versus proposed17–18 fee, gross spread8.43–9.43; actual payment/payback absent.

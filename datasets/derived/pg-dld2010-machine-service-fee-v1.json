@@ -1,0 +1,15 @@
+{
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=48",
+  "author": "นพวรรณ ชมชัย",
+  "published": "2010-06",
+  "historical_test_cost_thb_per_bale": 8.57,
+  "proposed_member_fee_thb_per_bale": [
+    17,
+    18
+  ],
+  "claimed_payback_years": 5,
+  "actual_paid_fee": null,
+  "actual_capex": null,
+  "actual_utilization": null,
+  "rights": "unconfirmed; selected numeric facts"
+}
