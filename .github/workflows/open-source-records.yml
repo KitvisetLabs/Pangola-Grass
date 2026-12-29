@@ -228,3 +228,6 @@ jobs:
 
       - name: Historical KKU alternate CP product scope
         run: python -m unittest discover -s scripts -p 'test_kku2013_cp_product.py' -v
+
+      - name: Historical KKU physical output versus cash receipt scope
+        run: python -m unittest discover -s scripts -p 'test_kku2007_cash_fresh_scope.py' -v

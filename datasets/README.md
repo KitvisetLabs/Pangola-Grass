@@ -249,3 +249,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 2026-12-29 [KKU2013 leaf/stem unit scope](../research/operations/PG_KKU2013_LEAF_STEM_UNIT_SCOPE_2026-12-29.md); source labels unresolved, no actual quality.
 
 2026-12-29 [KKU2013 alternate CP product scope](../research/operations/PG_KKU2013_ALTERNATE_CP_PRODUCT_SCOPE_2026-12-29.md); not measured CPY or current lot.
+
+2026-12-29 [KKU2007 cash vs fresh denominator](../research/operations/PG_KKU2007_CASH_FRESH_DENOMINATOR_SCOPE_2026-12-29.md); historical means not matched marketed output.
