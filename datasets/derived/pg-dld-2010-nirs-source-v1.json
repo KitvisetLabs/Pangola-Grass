@@ -1,0 +1,16 @@
+{
+  "source": "Arananant, Pitaksinsuk, Noiuthai, DLD technical document53(2)-0214-076 (2010) PDF302–305, https://nutrition.dld.go.th/images/research/research2553.pdf#page=302",
+  "rights": "Public research, source-specific rights unconfirmed; selected numeric facts",
+  "adf_eq3_lab_mean": 36.11,
+  "adf_eq3_nirs_mean": 16.12,
+  "adf_eq3_bias_printed": -0.01,
+  "adf_eq6_sec": 0.5643,
+  "adf_eq6_sepc": 0.766,
+  "criteria_sepc_multiplier": 1.29,
+  "ndf_eq5_secv": 1.1836,
+  "ndf_eq6_secv": 1.1884,
+  "adl_eq4_r2": 0.697,
+  "adl_eq6_r2": 0.693,
+  "adl_abstract_treatment_index": 5,
+  "adl_discussion_treatment_index": 3
+}

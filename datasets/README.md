@@ -133,3 +133,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Historical cluster selected facts](derived/pg-dld-2010-cluster-source-v1.json), [method](../research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md), source rights and locator; no actual/current market data.
 
 [Selected AWG reciprocal historical facts](derived/pg-awg-dld-2024-water-budget-v1.json), [method](../research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md), no current field or quote.
+
+[Historical NIRS selected facts](derived/pg-dld-2010-nirs-source-v1.json), [method](../research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md), rights and source locators, no actual observations.

@@ -100,3 +100,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 17:00 packet
 [AWG reciprocal budget stress](../research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests; direct primary access blocked this run, actual meter and paid terms unresolved; all 18, no action.
+
+## 17:10 ICT
+[Historical NIRS calibration audit](../research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests, independent source review and qualified lot QA design; market register still empty. All 18.

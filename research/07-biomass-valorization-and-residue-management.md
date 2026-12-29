@@ -132,3 +132,5 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [Historical quality proxy limits](operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) no residue/current feed claim.
 
 [Reciprocal water budget stress](operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) no free inputs or current material/water performance.
+
+[Historical NIRS source consistency](operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) no current material/quality proof.

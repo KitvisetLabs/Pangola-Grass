@@ -155,3 +155,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 17:00 packet — AWG reciprocal historical budget
 [Paid supplemental water stress](research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests, retain margin, keep existing cost, no local measurements/price.
+
+## 17:10 ICT historical NIRS source
+[Primary calibration audit](research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests, mean/bias, selection threshold and treatment conflicts preserved.

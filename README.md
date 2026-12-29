@@ -158,3 +158,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical DLD quality cluster proxy limits](research/operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) six tests, sampling imbalance and DDM proxy residual, no current grade.
 
 [AWG reciprocal paid water budget stress](research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) seven tests, historical illustrative retained margin, not tariff or local water claim.
+
+[Historical DLD NIRS calibration audit](research/operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) six tests preserve source discrepancies; not current grade/QA.

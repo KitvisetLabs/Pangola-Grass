@@ -124,3 +124,5 @@
 [ตรวจหลักฐานการจัดกลุ่มคุณภาพ ปี 2553](operations/PG_DLD_2010_CLUSTER_PROXY_LIMITS_2026-12-29.md) 6 tests; ไม่ใช่การรับรองคุณภาพล็อตจริง.
 
 [วิเคราะห์ตัวอย่างงบค่าน้ำแบบจ่ายจริงร่วม AWG](operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md) 7 tests; ไม่ใช่ราคาน้ำหรือปริมาตรจริง.
+
+[ตรวจสมการ NIRS งานกรมปศุสัตว์ 2553](operations/PG_DLD_2010_NIRS_CALIBRATION_SOURCE_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่การรับรองคุณภาพจริง.
