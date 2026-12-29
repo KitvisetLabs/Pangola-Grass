@@ -1,0 +1,36 @@
+{
+  "source": "Angthong et al. DLD Annual Research 2014 Project 56(1)-0214-016",
+  "url": "https://nutrition.dld.go.th/images/research/research2557.pdf#page=121",
+  "rights": "No explicit license located, selected facts and arithmetic only",
+  "energy_retention_table3": {
+    "F1": 2.1,
+    "F2": -20.2,
+    "F3": 15.68,
+    "F4": 57.87
+  },
+  "english_abstract_negative_energy": "F1",
+  "thai_conclusion_negative_energy": "F2",
+  "energy_retention_p": 0.578,
+  "methane_L_day": {
+    "F1": 107.2,
+    "F4": 160.1
+  },
+  "methane_L_kg_consumed": {
+    "F1": 41.6,
+    "F4": 51.2
+  },
+  "methane_L_kg_digestible": {
+    "F1": 71,
+    "F4": 76.7
+  },
+  "methane_p": {
+    "daily": 0.064,
+    "consumed": 0.219,
+    "digestible": 0.756
+  },
+  "digestibility_pct": {
+    "F1": 58.6,
+    "F4": 66.7
+  },
+  "digestibility_p_printed": 0
+}

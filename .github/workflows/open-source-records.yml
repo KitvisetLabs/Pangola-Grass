@@ -84,3 +84,5 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_methane_basis_source_audit.py' -v
       - name: R5017 historical energy basis audit
         run: python -m unittest discover -s scripts -p 'test_r5017_energy_audit.py' -v
+      - name: DLD 2014 historical methane scope audit
+        run: python -m unittest discover -s scripts -p 'test_dld2014_methane_scope.py' -v

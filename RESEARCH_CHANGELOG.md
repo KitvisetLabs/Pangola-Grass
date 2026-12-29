@@ -169,3 +169,5 @@ This log records material changes to the public research knowledge base. It is n
 [Primary text audit](research/operations/PG_CHOBTANG_2012_METHANE_DENOMINATOR_AUDIT_2026-12-29.md) six tests, possible digestible basis, unresolved footnote, no current claim.
 
 [R5017 2007: six local historical arithmetic checks; ADF narrative63.04 vs table63.40; daily energy closure11.23 Mcal, intake denominator unresolved. No actual feed/market.](research/operations/PG_R5017_ENERGY_BASIS_AUDIT_2026-12-29.md)
+
+[DLD 2014 project 56(1)-0214-016: six historical source tests, methane denomination and English/Thai energy-retention treatment discrepancy; no actual feed/price/carbon claim.](research/operations/PG_DLD2014_METHANE_SCOPE_CONTRADICTION_2026-12-29.md)
