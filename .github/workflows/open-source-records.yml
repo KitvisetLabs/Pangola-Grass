@@ -348,3 +348,6 @@ jobs:
 
       - name: Loei 2026 two harvest scope
         run: python -m unittest discover -s scripts -p 'test_lru2026_two_harvest_scope.py' -v
+
+      - name: Loei 2026 conditional paid establishment threshold
+        run: python -m unittest discover -s scripts -p 'test_lru2026_paid_establishment_threshold.py' -v
