@@ -143,3 +143,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 [Historical fertilizer type/timing IV source audit](research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) six tests refute universal split superiority, no rate or price.
 
 [Historical on-farm nutrient cost denominator audit](research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) six tests, mismatched source totals, F-rate uncertainty, mixed nutrient ratio not financial return.
+
+[Historical sulfur/N balance study](research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests; printed N carrier balance and time contrast, no fertilizer/feed recommendation.

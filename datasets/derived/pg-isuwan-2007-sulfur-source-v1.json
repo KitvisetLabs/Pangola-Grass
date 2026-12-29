@@ -1,0 +1,30 @@
+{
+  "source": "Isuwan, Saelim, Poathong (2007) Silpakorn U Science & Tech J 1(2):13–19 https://li01.tci-thaijo.org/index.php/sehs/article/download/7256/6274/14399",
+  "rights": "Publisher rights not confirmed; selected factual inputs only",
+  "methods_n_kg_per_rai": 21,
+  "ammonium_sulfate_n_fraction": 0.21,
+  "urea_n_fraction": 0.46,
+  "ammonium_sulfate_kg_rai": [
+    0,
+    50,
+    100
+  ],
+  "urea_kg_rai": [
+    45.7,
+    20.7,
+    0
+  ],
+  "dm_6week": [
+    661.65,
+    745.69,
+    744
+  ],
+  "cp_6week": [
+    6.1,
+    8.22,
+    10.25
+  ],
+  "linear_p_dm_6week": 0.3141,
+  "linear_p_cp_6week": 0.0012,
+  "linear_p_dm_2week": 0.0218
+}

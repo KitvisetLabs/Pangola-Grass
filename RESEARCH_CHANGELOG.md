@@ -135,3 +135,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## Second 16:30 packet — 2009 historical grower on-farm denominator
 [Primary evidence](research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) six tests; table totals/replication scope and mixed denominator, actual costs missing.
+
+## 16:40 ICT historical sulfur treatment
+[Primary study](research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests, nominal N mismatch and distinct time/quality outcomes, no actual dose.

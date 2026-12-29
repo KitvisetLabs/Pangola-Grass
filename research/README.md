@@ -112,3 +112,5 @@
 [ตรวจงานชนิดปุ๋ยและช่วงใส่ พ.ศ.2542 IV](operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md) 6 tests แยกช่วงเวลาและต้นทุนจริง ไม่แนะนำอัตรา.
 
 [พื้นที่เกษตรกรเชียงใหม่ ปี 2552 ตัวหารผลผลิต/ธาตุอาหาร](operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) 6 tests; ไม่ใช่ต้นทุน/ราคาปัจจุบัน.
+
+[ตรวจสมดุลไนโตรเจนงานกำมะถัน พ.ศ.2550](operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) 6 tests; แยกผลช่วงเวลา ไม่ใช่คำแนะนำปัจจุบัน.

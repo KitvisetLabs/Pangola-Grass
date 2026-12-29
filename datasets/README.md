@@ -119,3 +119,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 [Selected historical IV timing facts](derived/pg-tudsri-1999-n-source-iv-v1.json), [method](../research/operations/PG_N_SOURCE_IV_1999_TIMING_COUNTEREXAMPLE_2026-12-29.md), source rights/locators and no current observations.
 
 [Historical on-farm selected facts](derived/pg-virunrat-2009-onfarm-source-v1.json), [method](../research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md), rights unconfirmed, no copied tables/current records.
+
+[Selected sulfur historical source facts](derived/pg-isuwan-2007-sulfur-source-v1.json), [method](../research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md), rights unconfirmed, no current data.

@@ -80,3 +80,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## Second 16:30 packet
 [2009 on-farm source audit](../research/operations/PG_ONFARM_2009_NUTRIENT_DENOMINATOR_AUDIT_2026-12-29.md) six tests, next independent total/replicate/denominator review and actual paid cost protocol, all 18 lanes. No actual activity.
+
+## 16:40 ICT
+[Historical sulfur study](../research/operations/PG_SULFUR_2007_N_BALANCE_PRIMARY_AUDIT_2026-12-29.md) six tests, next source N carrier/time and qualified local cost/quality protocol, all 18. No actual activity.
