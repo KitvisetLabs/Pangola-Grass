@@ -82,3 +82,6 @@ Feedipedia แสดงค่าเฉลี่ยตัวอย่าง:
 
 ## 15:00 ICT primary-source detail
 [PG-TASK-001/003/015/016 primary evidence audit](operations/PG-TASK-001_015_016_PLANTING_RATE_PRIMARY_AUDIT_2026-12-29.md) distinguishes DLD historical observations, LM-026 manual claims, calculations and current evidence gaps. No new field results. DLD R4907 abstract/table discrepancies and CP context are preserved; no equivalence/optimum claim.
+
+## 15:20 ICT primary-source audit
+[PG-TASK-003/004/016](operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) verifies DLD R4924 Table 1 p320 and Table 3 p322 CP/digestibility values; age and winter/normal-season management confounding explicit. No current lot claim.

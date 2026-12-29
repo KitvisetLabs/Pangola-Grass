@@ -87,3 +87,6 @@ This log records material changes to the public research knowledge base. It is n
 
 ## 15:10 second bounded packet PG-ABH-R01B
 [Quality basis audit](research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) five tests passed locally, explicit DLD Table 6 p100 and Abhidhamma lens; no new market or lot observations, no change of raw records.
+
+## 15:20 ICT — historical hay digestibility audit
+[Primary report R4924 and six normalized digestible CP tests](research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) separate age, season, study context and current unknowns. New derived selected-fact JSON, not new lab/animal result or marketplace quote. 18 lane gates preserved.

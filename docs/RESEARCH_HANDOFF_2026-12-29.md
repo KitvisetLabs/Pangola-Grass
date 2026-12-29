@@ -32,3 +32,6 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 
 ## 15:10 second packet
 [PG-ABH-R01B](../research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) five quality basis tests; next actual lot sampling and measured CP, delivered cost and buyer evidence. No simulated price or religious quality classification.
+
+## 15:20 ICT
+[PG-TASK-003/004/016](../research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) six arithmetic tests against actual cited historical R4924; next independent source audit and approved matched sampling of local lot/season/age, then verified costs. No new assay, price or contact.

@@ -48,3 +48,6 @@ M0 literature framework; M1 sampling/lab methods; M2 replicated feed trials; M3 
 
 ## Open questions
 Prioritize local cultivar identity, seasonal variability, digestibility, mineral profile, conservation loss and delivered cost per useful nutrient. New claims require source page/table or complete field/laboratory method.
+
+## 15:20 ICT evidence continuation
+[PG-TASK-003/004/016 historical digestibility audit](operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) on 2006 DLD R4924 selected values and normalized arithmetic only, not a ration recommendation or a new animal trial.

@@ -111,3 +111,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 **15:10 ICT:** [Abhidhamma-informed grower decisions and 18 directions](research/operations/PG_ABHIDHAMMA_GROWER_DECISION_GATE_2026-12-29.md) separates canonical doctrine, ethical/conditional questions and evidence; tests refuse to treat historical/decontextualized offers as contemporary verified prices. No belief-based classification, customer contact or trade.
 
 [PG-ABH-R01B quality basis audit](research/operations/PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) — five tests normalize historical source CP values on DM; current quality/cost/price unknown, all 18-direction R01 matrix gates remain.
+
+[15:20 primary hay digestibility audit](research/operations/PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) — selected 2006 DLD R4924 observations and six normalized-basis tests, current lot, price and costs unknown; all 18 lanes' empirical gates retained.

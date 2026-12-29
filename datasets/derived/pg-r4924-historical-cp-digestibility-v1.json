@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "task_ids": [
+    "PG-TASK-003",
+    "PG-TASK-004",
+    "PG-TASK-016"
+  ],
+  "evidence_class": "published_research",
+  "source": {
+    "title": "Nutritive Values of Different Growth Pangola Hay (Digitaria eriantha)",
+    "authors": [
+      "Wanna Angthong",
+      "Suranant Noiuthai",
+      "Wiwat Chaichaum",
+      "Noppawan Chomchai"
+    ],
+    "edition": "DLD 2006 research report pp315–326, technical document 49(3)-0514-040",
+    "url": "https://nutrition.dld.go.th/images/research/research2549/R4924.pdf",
+    "accessed": "2026-12-29",
+    "context": "Chainat Animal Nutrition Research and Development Center, Oct 2004–Sep 2005, four male Brahman crossbred cattle; normal-season 45-day and winter growth-suppressed 82-day hay; differences confounded by age, season and management.",
+    "rights": "Selected numeric factual observations only with attribution; DLD rights not independently confirmed; no complete table, copied prose or PDF redistribution."
+  },
+  "locators": {
+    "age_days": "Table 1 p320, Table 3 p322",
+    "cp_pct_dm": "Table 1 p320",
+    "cp_digest_pct": "Table 3 p322"
+  },
+  "selected_facts": [
+    {
+      "age_days": 45,
+      "cp_pct_dm": "10.46",
+      "cp_digest_pct": "61.99"
+    },
+    {
+      "age_days": 82,
+      "cp_pct_dm": "4.04",
+      "cp_digest_pct": "30.64"
+    }
+  ],
+  "current_market_observations": [],
+  "local_lot_observations": []
+}

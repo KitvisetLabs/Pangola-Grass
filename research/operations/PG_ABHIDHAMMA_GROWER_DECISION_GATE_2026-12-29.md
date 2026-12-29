@@ -51,3 +51,6 @@ Read A1/A2 sources and existing directions 02, 03, 09, 10 with owner scope. PG-T
 
 ## Next bounded packet
 [PG-ABH-R01B](PG_ABH_R01B_QUALITY_BASIS_2026-12-29.md) separates historical CP percentage and normalized mass, current evidence unknown. All 18 gates retained; next qualified actual assay and authorized dated cost evidence.
+
+## 15:20 source increment
+[R4924 digestibility source audit](PG_TASK_003_004_R4924_HAY_DIGESTIBILITY_AUDIT_2026-12-29.md) tests selected historical quality arithmetic while maintaining age/season confounding. The 18-direction gates and D/I/E separation remain.
