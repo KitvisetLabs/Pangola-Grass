@@ -356,3 +356,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - [Historical warehouse capacity vs working capital](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_WAREHOUSE_WORKING_CAPITAL_SCOPE_2026-12-30.md): conditional full grade-A stock gap250–500k, historical proposal not actual paid stock or capital.
 
 - [Historical hay freight denominator](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_HAY_FREIGHT_DENOMINATOR_SCOPE_2026-12-30.md): approximate 200km/20% account, conditional denominator changes delivered6 vs6.25, no current rate or actual matched freight.
+
+- [New 2026 Loei Pangola trial two-harvest scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_LRU2026_TWO_HARVEST_SCOPE_2026-12-30.md): second-cut vs cumulative wording, conditional totals1940/1860 reverse second-only ranking, no statistical claim or local dose recommendation.
