@@ -405,3 +405,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD2010 Pangola warehouse working-capital denominator](../research/operations/PG_DLD2010_PANGOLA_WAREHOUSE_WORKING_CAPITAL_SCOPE_2026-12-30.md); proposed25k capacity and1.75m imply conditional70 per slot, not actual price or paid stock.
 
 - 2026-12-30 [DLD2010 Pangola historical freight share denominator](../research/operations/PG_DLD2010_PANGOLA_HISTORICAL_FREIGHT_DENOMINATOR_SCOPE_2026-12-30.md); reported20%/200km, synthetic normalized base/delivered alternatives, no actual freight quote.
+
+- 2026-12-30 [DLD2010 Pangola product-format proposal](../research/operations/PG_DLD2010_PANGOLA_PRODUCT_FORMAT_PROPOSAL_SCOPE_2026-12-30.md); historical proposals/foreign examples distinct from verified conversion, synthetic acceptance sensitivity only.
