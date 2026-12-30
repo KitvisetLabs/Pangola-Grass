@@ -708,3 +708,6 @@ jobs:
 
       - name: Audit Bui 2019 drying cost
         run: python -m unittest discover -s scripts -p 'test_bui2019_historical_drying_cost.py' -v
+
+      - name: Audit Bui 2019 storage composition
+        run: python -m unittest discover -s scripts -p 'test_bui2019_storage_composition.py' -v

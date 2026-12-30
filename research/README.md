@@ -565,3 +565,5 @@
 - 2026-12-30 [2009 historical mushroom comparison](operations/PG_COELLO2009_MUSHROOM_COMPARATOR_SCOPE_2026-12-30.md), no accepted market output.
 
 - 2026-12-30 [Vietnam 2019 historical drying cost scope](operations/PG_BUI2019_HISTORICAL_DRYING_COST_SCOPE_2026-12-30.md), estimated stage cost not local market.
+
+- 2026-12-30 [Vietnam 2019 storage composition scope](operations/PG_BUI2019_STORAGE_COMPOSITION_SCOPE_2026-12-30.md), not physical loss or accepted stock.
