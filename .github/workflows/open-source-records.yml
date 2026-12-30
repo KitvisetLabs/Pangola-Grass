@@ -645,3 +645,6 @@ jobs:
 
       - name: Audit DLD 2003 program aggregate mass period scope
         run: python -m unittest discover -s scripts -p 'test_dld2003_program_mass_period_scope.py' -v
+
+      - name: Audit DLD 2003 as-of and annual program scope
+        run: python -m unittest discover -s scripts -p 'test_dld2003_program_asof_annual_scope.py' -v

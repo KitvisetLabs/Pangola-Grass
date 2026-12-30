@@ -482,3 +482,5 @@
 - 2026-12-30 [DLD 2004 Pangola annual/cycle mean compatibility](operations/PG_DLD2004_COMMERCIAL_PANGOLA_CYCLE_ANNUAL_COMPATIBILITY_2026-12-30.md), historical scope only.
 
 - 2026-12-30 [DLD 2003 program aggregate quoted by 2004 survey, mass and period](operations/PG_DLD2003_PROGRAM_AGGREGATE_MASS_PERIOD_SCOPE_2026-12-30.md), underlying report unavailable.
+
+- 2026-12-30 [DLD 2003 as-of vs later annual series source scope](operations/PG_DLD2003_PROGRAM_ASOF_ANNUAL_SOURCE_SCOPE_2026-12-30.md), unmatched period and coverage.
