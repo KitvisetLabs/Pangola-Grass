@@ -522,3 +522,6 @@ jobs:
 
       - name: Historical DLD Pangola dairy estimated energy scope
         run: python -m unittest discover -s scripts -p 'test_dld2015_pangola_dairy_estimated_energy.py' -v
+
+      - name: Historical DLD Pangola dairy as-is protein denominator
+        run: python -m unittest discover -s scripts -p 'test_dld2015_pangola_dairy_as_is_protein_denominator.py' -v

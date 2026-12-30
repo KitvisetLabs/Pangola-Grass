@@ -400,3 +400,5 @@
 - 2026-12-30 [DLD2015 Pangola dairy experimental grade label scope](operations/PG_DLD2015_PANGOLA_DAIRY_GRADE_LABEL_SCOPE_2026-12-30.md); trial ≥5 cutoff, measured7.91 vs historical good8–10 distinct, no current grade/acceptance.
 
 - 2026-12-30 [DLD2015 Pangola dairy estimated energy formula](operations/PG_DLD2015_PANGOLA_DAIRY_ESTIMATED_ENERGY_SCOPE_2026-12-30.md); rounded input estimate vs printed, no direct energy/paid evidence or prescriptions.
+
+- 2026-12-30 [DLD2015 Pangola dairy as-is protein basis](operations/PG_DLD2015_PANGOLA_DAIRY_AS_IS_PROTEIN_DENOMINATOR_SCOPE_2026-12-30.md); conditional as-is conversion and normalized cost denominator, no current paid/accepted invoice.
