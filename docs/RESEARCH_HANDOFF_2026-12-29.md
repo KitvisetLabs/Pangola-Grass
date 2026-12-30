@@ -501,3 +501,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD 2004 Pangola gross mean versus mean-product](../research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_GROSS_MEAN_PRODUCT_SCOPE_2026-12-30.md), historical reconciliation only.
 
 - 2026-12-30 [DLD 2004 Pangola annual/cycle mean compatibility](../research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_CYCLE_ANNUAL_COMPATIBILITY_2026-12-30.md), historical scope only.
+
+- 2026-12-30 [DLD 2003 program aggregate quoted by 2004 survey, mass and period](../research/operations/PG_DLD2003_PROGRAM_AGGREGATE_MASS_PERIOD_SCOPE_2026-12-30.md), underlying report unavailable.
