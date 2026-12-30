@@ -375,3 +375,6 @@ jobs:
 
       - name: Historical BCE water power boundary
         run: python -m unittest discover -s scripts -p 'test_bce2025_water_power_scope.py' -v
+
+      - name: Historical calf cost component scope
+        run: python -m unittest discover -s scripts -p 'test_dld2006_calf_cost_component_scope.py' -v

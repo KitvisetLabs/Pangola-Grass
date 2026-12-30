@@ -343,3 +343,5 @@
 - [Provisional 2025 BCE public spend/projection scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_BCE2025_PROJECT_SPEND_IMPACT_SCOPE_2026-12-30.md): indexed primary report actual demonstration5→10rai vs projected150rai gross, public spend167,520 not paid business cost; no actual accepted settlement, direct original access unresolved.
 
 - [Provisional BCE2025 water and pump scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_BCE2025_WATER_POWER_SCOPE_2026-12-30.md): nominal550W, separate 1/12m³/h claims not matched simultaneous meter; conditional physical bound only, no actual paid energy or water rate.
+
+- [DLD2006 directly verified calf buyer-cost components](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2006_CALF_COST_COMPONENT_SCOPE_2026-12-30.md): historical aggregate five-species hay, first-stage cost gap6; no current price, Pangola-only sale or feeding advice.
