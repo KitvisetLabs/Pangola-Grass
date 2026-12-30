@@ -585,3 +585,5 @@
 - 2026-12-30 [2005 historical seed payment timing scope](operations/PG_DLD2005_SEED_PAYMENT_TIMING_SCOPE_2026-12-30.md), distinct product not current market.
 
 - 2026-12-30 [2005 historical non-Pangola seed cost accounting](operations/PG_DLD2005_SEED_COST_ACCOUNTING_SCOPE_2026-12-30.md), not pure cash/current market.
+
+- 2026-12-30 [2005 historical seed area weighting scope](operations/PG_DLD2005_SEED_AREA_WEIGHTING_SCOPE_2026-12-30.md), distinct product and not current market.
