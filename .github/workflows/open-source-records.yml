@@ -669,3 +669,6 @@ jobs:
 
       - name: Audit Loei2026 two-stage acceptance threshold scope
         run: python -m unittest discover -s scripts -p 'test_loei2026_two_stage_acceptance_scope.py' -v
+
+      - name: Audit historical R4907 analytical fraction overlap
+        run: python -m unittest discover -s scripts -p 'test_r4907_material_fraction_overlap.py' -v
