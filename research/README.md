@@ -637,3 +637,5 @@
 - 2026-12-30 [Taiwan 2024 historical valuation basis](operations/PG_TAIWAN2024_PANGOLA_VALUATION_BASIS_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan 2015 valuation revision in 2016/17](operations/PG_TAIWAN2016_PANGOLA_2015_REVISION_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan revised valuation bridge 2015–2024](operations/PG_TAIWAN2015_2024_REVISED_VALUATION_BRIDGE_SCOPE_2026-12-30.md), historical only.

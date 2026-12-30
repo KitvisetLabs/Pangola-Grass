@@ -816,3 +816,6 @@ jobs:
 
       - name: Audit Taiwan 2015 valuation revision
         run: python -m unittest discover -s scripts -p 'test_taiwan2016_pangola_2015_revision.py' -v
+
+      - name: Audit Taiwan 2015 to 2024 revised valuation bridge
+        run: python -m unittest discover -s scripts -p 'test_taiwan2015_2024_revised_valuation_bridge.py' -v
