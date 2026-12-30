@@ -515,3 +515,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Historical seed assistance and assessed opportunity scope](research/operations/PG_DLD2015_MOMBASA_SEED_SUPPORT_OPPORTUNITY_COST_SCOPE_2026-12-30.md), no independent cash payment or current rates.
 
 - 2026-12-30 [Historical Mombasa protein yield aggregation](research/operations/PG_DLD2015_MOMBASA_PROTEIN_YIELD_AGGREGATION_2026-12-30.md), matched products vs aggregate product, not Pangola or feeding guidance.
+
+- 2026-12-30 [Historic Mombasa fresh/dry/protein denominator](research/operations/PG_DLD2015_MOMBASA_FRESH_DRY_PROTEIN_BASIS_SCOPE_2026-12-30.md), different species, no dry sale rate or feeding advice.
