@@ -365,3 +365,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [DLD2010 historical mixed program output/value](operations/PG_DLD2010_PANGOLA_PROGRAM_AGGREGATE_SCOPE_2026-12-30.md); aggregate value/output not Pangola-only price, separate area/target scope.
 
 - 2026-12-30 [DLD2010 Pangola historical group cash-cycle interruption](operations/PG_DLD2010_PANGOLA_GROUP_CASH_CYCLE_INTERRUPTION_SCOPE_2026-12-30.md); source reported machinery/nonpayment interaction, synthetic cash vs booked counterexample not actual amount.
+
+- 2026-12-30 [DLD2010 Pangola grade gross spread](operations/PG_DLD2010_PANGOLA_GRADE_GROSS_SPREAD_SCOPE_2026-12-30.md); historical warehouse quoted spread excludes transport and actual paid accepted quantity; hypothetical collection threshold not observed.

@@ -480,3 +480,6 @@ jobs:
 
       - name: Historical DLD Pangola group cash cycle scope
         run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_group_cash_cycle_interruption.py' -v
+
+      - name: Historical DLD Pangola grade gross spread scope
+        run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_grade_gross_spread.py' -v
