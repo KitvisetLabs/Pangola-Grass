@@ -476,3 +476,5 @@
 - 2026-12-30 [DLD 2004 Pangola harvest/transport handover scope](operations/PG_DLD2004_COMMERCIAL_PANGOLA_LOGISTICS_SCOPE_2026-12-30.md), no matched paid denominator.
 
 - 2026-12-30 [DLD 2004 Pangola conflicting historical mean source values](operations/PG_DLD2004_COMMERCIAL_PANGOLA_PRICE_SOURCE_CONFLICT_2026-12-30.md), no current quote.
+
+- 2026-12-30 [DLD 2004 Pangola gross mean versus mean-product](operations/PG_DLD2004_COMMERCIAL_PANGOLA_GROSS_MEAN_PRODUCT_SCOPE_2026-12-30.md), historical reconciliation only.
