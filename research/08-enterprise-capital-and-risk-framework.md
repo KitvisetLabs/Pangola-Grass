@@ -521,3 +521,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [Vietnam 2019 storage composition scope](operations/PG_BUI2019_STORAGE_COMPOSITION_SCOPE_2026-12-30.md), not physical loss or accepted stock.
 
 - 2026-12-30 [Vietnam 2019 dry mass cost scope](operations/PG_BUI2019_DRY_MASS_COST_SCOPE_2026-12-30.md), conditional not measured accepted stock.
+
+- 2026-12-30 [Vietnam 2019 conditional accepted cost](operations/PG_BUI2019_ACCEPTANCE_COST_REVERSAL_SCOPE_2026-12-30.md), hypothetical fraction not measured stock.
