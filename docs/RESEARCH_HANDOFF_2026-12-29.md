@@ -367,3 +367,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD2008 Saraburi direct historical silage cost range](../research/operations/PG_DLD2008_SARABURI_SILAGE_COST_RANGE_SCOPE_2026-12-30.md); abstract vs Table4 discrepancy, no corrected/current price or process guidance.
 
 - 2026-12-30 [DLD2008 Saraburi reported historical revenue and acceptance scope](../research/operations/PG_DLD2008_SARABURI_SILAGE_REVENUE_ACCEPTANCE_SCOPE_2026-12-30.md); actual source survey aggregate vs conditional product means, subjective buyer quality not paid matched grade.
+
+- 2026-12-30 [DLD2008 Saraburi production vs future intent](../research/operations/PG_DLD2008_SARABURI_SILAGE_INTENT_SCOPE_2026-12-30.md); 121 reported vs198 intended, not future stock/demand/payment.
