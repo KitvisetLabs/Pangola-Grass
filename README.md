@@ -413,3 +413,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [KKU2020 cattle cash return denominator scope](research/operations/PG_KKU2020_CATTLE_CASH_RETURN_SCOPE_2026-12-30.md); primary PDF text + indexed detail, difference of means not reported net cash, no corrected or current market claim.
 
 - 2026-12-30 [KKU2020 cattle component means and own roughage scope](research/operations/PG_KKU2020_CATTLE_COST_COMPONENT_SCOPE_2026-12-30.md); provisional indexed detailed source, component sum gap118.01, own-grown not free or paid lot.
+
+- 2026-12-30 [JARQ2008 actual energy-balance sign scope](research/operations/PG_JARQ2008_ENERGY_BALANCE_SCOPE_2026-12-30.md); direct visual trial table and prose discrepancy, no corrected source/market/feeding claim.
