@@ -454,3 +454,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [DLD2010 historical Pangola quality survey mean](research/operations/PG_DLD2010_PANGOLA_HISTORICAL_QUALITY_SURVEY_SCOPE_2026-12-30.md); 4.30±1.91 vs reference8–10.9, spread type/sample n absent and no compliance count.
 
 - 2026-12-30 [DLD2010 Pangola historical seasonal service gap](research/operations/PG_DLD2010_PANGOLA_SEASONAL_SERVICE_AVAILABILITY_SCOPE_2026-12-30.md); equal synthetic total output different service timing, actual reserve/accepted paid orders unknown.
+
+- 2026-12-30 [DLD2010 Pangola shared machinery proposed fee and reserve](research/operations/PG_DLD2010_PANGOLA_MACHINE_RESERVE_ACCOUNTING_SCOPE_2026-12-30.md); assessed8.57 vs proposed17–18, revenue multiple not surplus double, actual payback unknown.
