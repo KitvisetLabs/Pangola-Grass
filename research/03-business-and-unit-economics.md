@@ -380,3 +380,5 @@
 - 2026-12-30 [DLD2010 Pangola historical seasonal service gap](operations/PG_DLD2010_PANGOLA_SEASONAL_SERVICE_AVAILABILITY_SCOPE_2026-12-30.md); equal synthetic total output different service timing, actual reserve/accepted paid orders unknown.
 
 - 2026-12-30 [DLD2010 Pangola shared machinery proposed fee and reserve](operations/PG_DLD2010_PANGOLA_MACHINE_RESERVE_ACCOUNTING_SCOPE_2026-12-30.md); assessed8.57 vs proposed17–18, revenue multiple not surplus double, actual payback unknown.
+
+- 2026-12-30 [DLD2010 Pangola warehouse working-capital denominator](operations/PG_DLD2010_PANGOLA_WAREHOUSE_WORKING_CAPITAL_SCOPE_2026-12-30.md); proposed25k capacity and1.75m imply conditional70 per slot, not actual price or paid stock.

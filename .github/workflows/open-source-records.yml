@@ -492,3 +492,6 @@ jobs:
 
       - name: Historical DLD Pangola machine reserve accounting
         run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_machine_reserve_accounting.py' -v
+
+      - name: Historical DLD Pangola warehouse working capital scope
+        run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_warehouse_working_capital.py' -v
