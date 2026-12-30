@@ -597,3 +597,6 @@ jobs:
 
       - name: Audit dated Pangola lot sampling scope
         run: python -m unittest discover -s scripts -p 'test_tas8801_2012_pangola_lot_sampling_scope.py' -v
+
+      - name: Audit dated Pangola lot label acceptance linkage
+        run: python -m unittest discover -s scripts -p 'test_tas8801_2012_pangola_lot_label_acceptance.py' -v

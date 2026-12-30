@@ -526,3 +526,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Official dated Pangola standard numeric boundary](research/operations/PG_TAS8801_2012_PANGOLA_GRADE_BOUNDARY_2026-12-30.md), synthetic cell not certification/current quality.
 
 - 2026-12-30 [Official dated Pangola lot sampling scope](research/operations/PG_TAS8801_2012_PANGOLA_LOT_SAMPLING_SCOPE_2026-12-30.md), composite/selection not individual clearance or paid acceptance.
+
+- 2026-12-30 [Official dated lot label and acceptance/payment linkage](research/operations/PG_TAS8801_2012_PANGOLA_LOT_LABEL_ACCEPTANCE_LINK_2026-12-30.md), synthetic only, no actual sale or certification.
