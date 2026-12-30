@@ -597,3 +597,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [R4824 planted-area denominator scope](../research/operations/PG_DLD2005_R4824_AREA_DENOMINATOR_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [R4824 yield class scope](../research/operations/PG_DLD2005_R4824_YIELD_CLASS_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [R4824 zero marginal overlap scope](../research/operations/PG_DLD2005_R4824_ZERO_MARGINAL_OVERLAP_SCOPE_2026-12-30.md), historical only.
