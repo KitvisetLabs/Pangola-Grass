@@ -555,3 +555,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [2012 primary Pangola biomass stage mass denominator](../research/operations/PG_WONG2012_BIOMASS_STAGE_MASS_DENOMINATOR_SCOPE_2026-12-30.md), separate assay scope only.
 
 - 2026-12-30 [2012 Pangola downstream output denominator sensitivity](../research/operations/PG_WONG2012_DOWNSTREAM_OUTPUT_COST_DENOMINATOR_SCOPE_2026-12-30.md), no actual cost or price.
+
+- 2026-12-30 [2022 primary manure VS denominator scope](../research/operations/PG_CHAINETR2022_MANURE_VS_DENOMINATOR_SCOPE_2026-12-30.md), no direct plant or operational inference.
