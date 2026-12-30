@@ -549,3 +549,6 @@ jobs:
 
       - name: Audit historical satisfaction weighting scope
         run: python -m unittest discover -s scripts -p 'test_dld2015_chainat_satisfaction_weighting_scope.py' -v
+
+      - name: Audit historical non-grower counts
+        run: python -m unittest discover -s scripts -p 'test_dld2015_chainat_non_grower_counts.py' -v

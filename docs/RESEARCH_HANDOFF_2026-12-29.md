@@ -439,3 +439,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Historical labor overlap bounds](../research/operations/PG_DLD2015_CHAINAT_HIRED_OWN_LABOR_SCOPE_2026-12-30.md), own labor not free, no actual payment amount or local quote.
 
 - 2026-12-30 [Historical satisfaction weighting scope](../research/operations/PG_DLD2015_CHAINAT_SATISFACTION_WEIGHTING_SCOPE_2026-12-30.md), perception not price, measured quality or acceptance.
+
+- 2026-12-30 [Historical non-grower count discrepancies](../research/operations/PG_DLD2015_CHAINAT_NON_GROWER_COUNT_SCOPE_2026-12-30.md), scope resource/coping not actual paid demand.
