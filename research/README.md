@@ -461,3 +461,5 @@
 - 2026-12-30 [Historical satisfaction weighting scope](operations/PG_DLD2015_CHAINAT_SATISFACTION_WEIGHTING_SCOPE_2026-12-30.md), perception not price, measured quality or acceptance.
 
 - 2026-12-30 [Historical non-grower count discrepancies](operations/PG_DLD2015_CHAINAT_NON_GROWER_COUNT_SCOPE_2026-12-30.md), scope resource/coping not actual paid demand.
+
+- 2026-12-30 [Historical desired traits intersection bounds](operations/PG_DLD2015_CHAINAT_DESIRED_TRAIT_OVERLAP_2026-12-30.md), preference not actual accepted product/paid market.
