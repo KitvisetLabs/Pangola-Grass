@@ -551,3 +551,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Vietnam 2019 dry mass cost scope](../research/operations/PG_BUI2019_DRY_MASS_COST_SCOPE_2026-12-30.md), conditional not measured accepted stock.
 
 - 2026-12-30 [Vietnam 2019 conditional accepted cost](../research/operations/PG_BUI2019_ACCEPTANCE_COST_REVERSAL_SCOPE_2026-12-30.md), hypothetical fraction not measured stock.
+
+- 2026-12-30 [Vietnam 2019 historical drying component allocation](../research/operations/PG_BUI2019_DRYING_COMPONENT_COST_SCOPE_2026-12-30.md), estimated partial stage only.

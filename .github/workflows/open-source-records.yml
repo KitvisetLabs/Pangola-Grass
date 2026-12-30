@@ -717,3 +717,6 @@ jobs:
 
       - name: Audit Bui 2019 acceptance reversal
         run: python -m unittest discover -s scripts -p 'test_bui2019_acceptance_cost_reversal.py' -v
+
+      - name: Audit Bui 2019 cost components
+        run: python -m unittest discover -s scripts -p 'test_bui2019_drying_component_cost.py' -v
