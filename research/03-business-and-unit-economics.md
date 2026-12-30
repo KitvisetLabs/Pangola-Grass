@@ -430,3 +430,5 @@
 - 2026-12-30 [New historical different-species commerce comparator](operations/PG_DLD2015_MOMBASA_CASH_NONCASH_COMPARATOR_2026-12-30.md), noncash labor identified, no paid collection or current Pangola rate.
 
 - 2026-12-30 [Historical Mombasa break-even source conflict](operations/PG_DLD2015_MOMBASA_BREAK_EVEN_CONFLICT_2026-12-30.md), no current price or transfer.
+
+- 2026-12-30 [Historical Mombasa plot yield scope](operations/PG_DLD2015_MOMBASA_PLOT_YIELD_MEAN_SCOPE_2026-12-30.md), source mean discrepancy and provided seedlings, different species only.

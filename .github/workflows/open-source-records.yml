@@ -567,3 +567,6 @@ jobs:
 
       - name: Audit historical Mombasa break-even discrepancy
         run: python -m unittest discover -s scripts -p 'test_dld2015_mombasa_break_even_conflict.py' -v
+
+      - name: Audit historical Mombasa plot yield mean
+        run: python -m unittest discover -s scripts -p 'test_dld2015_mombasa_plot_yield_mean.py' -v
