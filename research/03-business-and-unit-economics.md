@@ -558,3 +558,5 @@
 - 2026-12-30 [2005 historical Pangola area cohort discrepancy](operations/PG_DLD2005_R4824_AREA_COHORT_SCOPE_2026-12-30.md), no area extrapolation.
 
 - 2026-12-30 [2005 historical national/provincial budget scope](operations/PG_DLD2005_R4824_NATIONAL_BUDGET_SCOPE_2026-12-30.md), no grant dependence or full cost inference.
+
+- 2026-12-30 [2005 historical Pangola satisfaction outcome scope](operations/PG_DLD2005_R4824_SATISFACTION_OUTCOME_SCOPE_2026-12-30.md), subjective rather than net revenue.
