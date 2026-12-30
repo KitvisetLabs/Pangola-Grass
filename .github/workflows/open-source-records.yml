@@ -699,3 +699,6 @@ jobs:
 
       - name: Audit Colmenares 2017 distinct controls
         run: python -m unittest discover -s scripts -p 'test_colmenares2017_distinct_control_scope.py' -v
+
+      - name: Audit Colmenares 2017 bag attrition
+        run: python -m unittest discover -s scripts -p 'test_colmenares2017_bag_attrition_scope.py' -v

@@ -518,3 +518,5 @@
 - 2026-12-30 [2008 mushroom historical output index](operations/PG_SANCHEZ2008_MUSHROOM_OUTPUT_INDEX_SCOPE_2026-12-30.md), no actual market denominator.
 
 - 2026-12-30 [2017 distinct historical mushroom controls](operations/PG_COLMENARES2017_DISTINCT_CONTROL_SCOPE_2026-12-30.md), no commercial inference.
+
+- 2026-12-30 [2017 bag attrition denominator](operations/PG_COLMENARES2017_BAG_ATTRITION_SCOPE_2026-12-30.md), no accepted market output.
