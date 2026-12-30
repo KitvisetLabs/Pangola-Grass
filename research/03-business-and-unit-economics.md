@@ -376,3 +376,5 @@
 - 2026-12-30 [DLD2010 Pangola grade gross spread](operations/PG_DLD2010_PANGOLA_GRADE_GROSS_SPREAD_SCOPE_2026-12-30.md); historical warehouse quoted spread excludes transport and actual paid accepted quantity; hypothetical collection threshold not observed.
 
 - 2026-12-30 [DLD2010 historical Pangola quality survey mean](operations/PG_DLD2010_PANGOLA_HISTORICAL_QUALITY_SURVEY_SCOPE_2026-12-30.md); 4.30±1.91 vs reference8–10.9, spread type/sample n absent and no compliance count.
+
+- 2026-12-30 [DLD2010 Pangola historical seasonal service gap](operations/PG_DLD2010_PANGOLA_SEASONAL_SERVICE_AVAILABILITY_SCOPE_2026-12-30.md); equal synthetic total output different service timing, actual reserve/accepted paid orders unknown.
