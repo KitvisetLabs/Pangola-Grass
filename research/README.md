@@ -465,3 +465,5 @@
 - 2026-12-30 [Historical desired traits intersection bounds](operations/PG_DLD2015_CHAINAT_DESIRED_TRAIT_OVERLAP_2026-12-30.md), preference not actual accepted product/paid market.
 
 - 2026-12-30 [Historical herd satisfaction nonmonotone source](operations/PG_DLD2015_CHAINAT_HERD_SATISFACTION_NONMONOTONE_2026-12-30.md), reported association not causal, no paid demand.
+
+- 2026-12-30 [Historical herd subgroup weighting ambiguity](operations/PG_DLD2015_CHAINAT_HERD_SUBGROUP_WEIGHTING_SCOPE_2026-12-30.md), conditional90 allocations not actual sample, no causal market claim.
