@@ -453,3 +453,6 @@ jobs:
 
       - name: Historical DLD Ruzi asking no sale scope
         run: python -m unittest discover -s scripts -p 'test_dld2008_ruzi_silage_asking_no_sales.py' -v
+
+      - name: Historical DLD Ruzi storage quality scope
+        run: python -m unittest discover -s scripts -p 'test_dld2008_ruzi_silage_storage_quality.py' -v

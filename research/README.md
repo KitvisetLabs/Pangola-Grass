@@ -395,3 +395,5 @@
 - 2026-12-30 [DLD2008 Saraburi group price interval](operations/PG_DLD2008_SARABURI_SILAGE_PRICE_GROUP_SCOPE_2026-12-30.md); historical reported mean at conditional grouped upper endpoint, rounding precludes certainty, no current actual price.
 
 - 2026-12-30 [DLD2008 Ruzi comparative asking price, no actual sales](operations/PG_DLD2008_RUZI_SILAGE_ASKING_PRICE_NO_SALES_SCOPE_2026-12-30.md); historical adverse example, assessed cash/noncash separate, no transfer to Pangola or current market.
+
+- 2026-12-30 [DLD2008 Ruzi comparative quality window](operations/PG_DLD2008_RUZI_SILAGE_STORAGE_QUALITY_SCOPE_2026-12-30.md); two downgrades and later measurements unavailable due own use; no shelf-life or Pangola transfer.
