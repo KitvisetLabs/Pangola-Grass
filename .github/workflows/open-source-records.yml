@@ -621,3 +621,6 @@ jobs:
 
       - name: Audit historical forage water and own use scope
         run: python -m unittest discover -s scripts -p 'test_sao2018_forage_water_own_use_scope.py' -v
+
+      - name: Audit DLD 2004 commercial Pangola means
+        run: python -m unittest discover -s scripts -p 'test_dld2004_commercial_mean_scope.py' -v
