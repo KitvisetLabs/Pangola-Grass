@@ -575,3 +575,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [2005 historical investment response denominator](../research/operations/PG_DLD2005_R4824_INVESTMENT_DENOMINATOR_SCOPE_2026-12-30.md), no actual missingness inferred.
 
 - 2026-12-30 [2005 historical grant and output scopes](../research/operations/PG_DLD2005_R4824_SUBSIDY_OUTPUT_SCOPE_2026-12-30.md), grants not earned revenue.
+
+- 2026-12-30 [2005 historical Pangola area cohort discrepancy](../research/operations/PG_DLD2005_R4824_AREA_COHORT_SCOPE_2026-12-30.md), no area extrapolation.
