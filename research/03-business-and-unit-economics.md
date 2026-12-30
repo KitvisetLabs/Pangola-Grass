@@ -394,3 +394,5 @@
 - 2026-12-30 [DLD2015 primary Pangola dairy assessed cost and conditional acceptance](operations/PG_DLD2015_PANGOLA_DAIRY_COST_ACCEPTANCE_SCOPE_2026-12-30.md); 2009 trial distinct daily costs, no proven paid lot or current rate.
 
 - 2026-12-30 [DLD2015 primary Pangola dairy unit cost denominator](operations/PG_DLD2015_PANGOLA_DAIRY_RATIO_DENOMINATOR_SCOPE_2026-12-30.md); ratio of displayed daily means differs printed unit cost, no correction/actual full profit.
+
+- 2026-12-30 [DLD2015 historical dairy cost component scope](operations/PG_DLD2015_PANGOLA_DAIRY_COST_COMPONENT_SCOPE_2026-12-30.md); displayed total/component difference and rounding order unresolved, no invoice or actual price.
