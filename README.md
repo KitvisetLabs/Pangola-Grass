@@ -375,3 +375,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 
 ## Cross-disciplinary and model research continuity (2026-12-30)
 [Research foundations, all 18 directions and versioned open-model intake](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/CROSS_DISCIPLINARY_MODEL_RESEARCH_2026-12-30.md). Math, physics, chemistry, biology, social/political science, money/economics, psychology, scriptures and historical occult beliefs distinctly scoped. Models unexecuted, deterministic baseline and source/rights gate; no fabricated current costs, paid lot, field observations or prescriptions; independent paid grower business remains central.
+
+- Supplemental open-model continuity: [central Kitviset registry](https://github.com/KitvisetLabs/Kitviset-AI-App/blob/f51ee233c3d51a89a8e41ed2b2051900441af4d3/docs/model-registry/open-model-registry-2026-12-30.json) and [DeepSeek V4.1-Flash-1214 verified publisher revision](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/commit/1589ebaad349c28fa53ee02584ff0b48c1728522) newer candidate, previous V4-Flash-0731 retained for comparison; local intake not run.
