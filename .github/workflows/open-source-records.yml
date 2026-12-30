@@ -798,3 +798,6 @@ jobs:
 
       - name: Audit DLD2018 density period and units
         run: python -m unittest discover -s scripts -p 'test_dld2018_sakon_nakhon_density_period_unit.py' -v
+
+      - name: Audit DLD2018 carbon aggregate limit
+        run: python -m unittest discover -s scripts -p 'test_dld2018_sakon_nakhon_carbon_aggregate_limit.py' -v
