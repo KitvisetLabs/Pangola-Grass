@@ -409,3 +409,5 @@
 - 2026-12-30 [DLD2008 Ruzi assessed labor day denominator](operations/PG_DLD2008_RUZI_SILAGE_IMPUTED_LABOR_DAY_SCOPE_2026-12-30.md); conditional 8h compatibility, alternate day changes imputation, no actual payroll/current price.
 
 - 2026-12-30 [DLD2010 Pangola industrial capital provenance](operations/PG_DLD2010_PANGOLA_INDUSTRIAL_CAPITAL_ORIGIN_SCOPE_2026-12-30.md); pooled historical grants not earned capital, separate acquisition/reserve unknown, no current price.
+
+- 2026-12-30 [DLD2010 historical mixed program output/value](operations/PG_DLD2010_PANGOLA_PROGRAM_AGGREGATE_SCOPE_2026-12-30.md); aggregate value/output not Pangola-only price, separate area/target scope.
