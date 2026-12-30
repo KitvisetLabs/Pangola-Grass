@@ -629,3 +629,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [2005 Chainat historical Pangola program target](research/operations/PG_DLD2005_R4824_CHAINAT_TARGET_SCOPE_2026-12-30.md), subsidized historical scope not independent net.
 
 - 2026-12-30 [2005 historical Pangola income distribution](research/operations/PG_DLD2005_R4824_CHAINAT_INCOME_DISTRIBUTION_SCOPE_2026-12-30.md), conditional counts not current market.
+
+- 2026-12-30 [2005 historical investment response denominator](research/operations/PG_DLD2005_R4824_INVESTMENT_DENOMINATOR_SCOPE_2026-12-30.md), no actual missingness inferred.
