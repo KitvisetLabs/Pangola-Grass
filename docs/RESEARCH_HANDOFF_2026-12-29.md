@@ -547,3 +547,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Vietnam 2019 historical drying cost scope](../research/operations/PG_BUI2019_HISTORICAL_DRYING_COST_SCOPE_2026-12-30.md), estimated stage cost not local market.
 
 - 2026-12-30 [Vietnam 2019 storage composition scope](../research/operations/PG_BUI2019_STORAGE_COMPOSITION_SCOPE_2026-12-30.md), not physical loss or accepted stock.
+
+- 2026-12-30 [Vietnam 2019 dry mass cost scope](../research/operations/PG_BUI2019_DRY_MASS_COST_SCOPE_2026-12-30.md), conditional not measured accepted stock.
