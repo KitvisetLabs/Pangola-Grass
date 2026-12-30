@@ -481,3 +481,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Isuwan2016 conditional CP period weighting](../research/operations/PG_ISUWAN2016_PANGOLA_CP_PERIOD_WEIGHTING_SCOPE_2026-12-30.md), estimator changes numeric threshold, no actual grade or feed advice.
 
 - 2026-12-30 [Isuwan2016 replicate hierarchy](../research/operations/PG_ISUWAN2016_PANGOLA_REPLICATION_SCOPE_2026-12-30.md), repeated measurements not independent units; no enterprise claim.
+
+- 2026-12-30 [Isuwan2016 stage-age and nonsignificance boundary](../research/operations/PG_ISUWAN2016_PANGOLA_DEGRADABILITY_STAGE_SCOPE_2026-12-30.md), assay ranges not equivalent/merchant outcome.
