@@ -635,3 +635,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [2005 historical grant and output scopes](research/operations/PG_DLD2005_R4824_SUBSIDY_OUTPUT_SCOPE_2026-12-30.md), grants not earned revenue.
 
 - 2026-12-30 [2005 historical Pangola area cohort discrepancy](research/operations/PG_DLD2005_R4824_AREA_COHORT_SCOPE_2026-12-30.md), no area extrapolation.
+
+- 2026-12-30 [2005 historical national/provincial budget scope](research/operations/PG_DLD2005_R4824_NATIONAL_BUDGET_SCOPE_2026-12-30.md), no grant dependence or full cost inference.

@@ -756,3 +756,6 @@ jobs:
 
       - name: Audit DLD 2005 R4824 area cohort
         run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_area_cohort.py' -v
+
+      - name: Audit DLD 2005 R4824 national budget
+        run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_national_budget.py' -v
