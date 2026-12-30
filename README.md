@@ -489,3 +489,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Historical FCM formula estimator boundary](research/operations/PG_DLD2015_PANGOLA_DAIRY_FCM_FORMULA_SCOPE_2026-12-30.md), ratio of means not paired estimator, no current market or feeding claim; next new primary or matched paid/accepted evidence.
 
 - 2026-12-30 [New historical Chainat household income/debt coverage](research/operations/PG_DLD2015_CHAINAT_UPLAND_INCOME_DEBT_MISSINGNESS_2026-12-30.md), 189–218 matched response count possible only; debt stock not expense or Pangola return.
+
+- 2026-12-30 [Historical nested Pangola adoption denominator](research/operations/PG_DLD2015_CHAINAT_PANGOLA_ADOPTION_DENOMINATORS_2026-12-30.md), 87/173 vs87/300; training overlap and merchant demand unobserved.
