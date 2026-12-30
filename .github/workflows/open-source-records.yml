@@ -543,3 +543,6 @@ jobs:
 
       - name: Audit historical area and water denominator conflict
         run: python -m unittest discover -s scripts -p 'test_dld2015_chainat_area_water_conflict.py' -v
+
+      - name: Audit historical hired versus own labor scope
+        run: python -m unittest discover -s scripts -p 'test_dld2015_chainat_hired_own_labor_scope.py' -v

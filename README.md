@@ -493,3 +493,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Historical nested Pangola adoption denominator](research/operations/PG_DLD2015_CHAINAT_PANGOLA_ADOPTION_DENOMINATORS_2026-12-30.md), 87/173 vs87/300; training overlap and merchant demand unobserved.
 
 - 2026-12-30 [Historical area/water denominator conflict](research/operations/PG_DLD2015_CHAINAT_AREA_WATER_DENOMINATOR_CONFLICT_2026-12-30.md), no volume or current price; source uncertainty retained.
+
+- 2026-12-30 [Historical labor overlap bounds](research/operations/PG_DLD2015_CHAINAT_HIRED_OWN_LABOR_SCOPE_2026-12-30.md), own labor not free, no actual payment amount or local quote.
