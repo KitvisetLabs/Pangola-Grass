@@ -385,3 +385,5 @@
 - 2026-12-30 [JARQ2008 historical cage recovery variance scope](operations/PG_JARQ2008_CAGE_RECOVERY_VARIATION_SCOPE_2026-12-30.md); source table/prose SD disagreement, no corrected calibration/carbon/feed/market claim.
 
 - 2026-12-30 [DLD2008 Saraburi direct historical silage cost range](operations/PG_DLD2008_SARABURI_SILAGE_COST_RANGE_SCOPE_2026-12-30.md); abstract vs Table4 discrepancy, no corrected/current price or process guidance.
+
+- 2026-12-30 [DLD2008 Saraburi reported historical revenue and acceptance scope](operations/PG_DLD2008_SARABURI_SILAGE_REVENUE_ACCEPTANCE_SCOPE_2026-12-30.md); actual source survey aggregate vs conditional product means, subjective buyer quality not paid matched grade.
