@@ -515,3 +515,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Historical visual physical grading scale scope](../research/operations/PG_DLD2010_PANGOLA_PHYSICAL_GRADING_SCALE_SCOPE_2026-12-30.md), no certification.
 
 - 2026-12-30 [Historical impurity rubric threshold overlap and gap](../research/operations/PG_DLD2010_PHYSICAL_GRADING_IMPURITY_THRESHOLD_SCOPE_2026-12-30.md), no grade certification.
+
+- 2026-12-30 [Loei2026 visual table scaling and mean adverse](../research/operations/PG_LOEI2026_VISUAL_TABLE_SCALING_MEAN_ADVERSE_2026-12-30.md), no actual cultivation or market.
