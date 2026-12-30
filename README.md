@@ -679,3 +679,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Taiwan revised valuation bridge 2015–2024](research/operations/PG_TAIWAN2015_2024_REVISED_VALUATION_BRIDGE_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan 2023 historical valuation gap closure](research/operations/PG_TAIWAN2023_PANGOLA_VALUATION_GAP_CLOSURE_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2022–23 valuation decomposition](research/operations/PG_TAIWAN2022_2023_PANGOLA_VALUE_DECOMPOSITION_SCOPE_2026-12-30.md), historical only.

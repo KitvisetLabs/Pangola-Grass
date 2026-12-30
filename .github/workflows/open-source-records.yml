@@ -822,3 +822,6 @@ jobs:
 
       - name: Audit Taiwan 2023 valuation row
         run: python -m unittest discover -s scripts -p 'test_taiwan2023_pangola_valuation_gap.py' -v
+
+      - name: Audit Taiwan 2022 to 2023 valuation decomposition
+        run: python -m unittest discover -s scripts -p 'test_taiwan2022_2023_pangola_value_decomposition.py' -v
