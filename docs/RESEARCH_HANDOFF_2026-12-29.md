@@ -469,3 +469,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Donsawai review dated price mass scope](../research/operations/PG_DONSAWAI2026_PANGOLA_DATED_PRICE_MASS_SCOPE_2026-12-30.md), Nov2021–Feb2022 historic, no current matching paid lot.
 
 - 2026-12-30 [Official dated Pangola standard numeric boundary](../research/operations/PG_TAS8801_2012_PANGOLA_GRADE_BOUNDARY_2026-12-30.md), synthetic cell not certification/current quality.
+
+- 2026-12-30 [Official dated Pangola lot sampling scope](../research/operations/PG_TAS8801_2012_PANGOLA_LOT_SAMPLING_SCOPE_2026-12-30.md), composite/selection not individual clearance or paid acceptance.
