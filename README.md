@@ -505,3 +505,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Historical herd satisfaction nonmonotone source](research/operations/PG_DLD2015_CHAINAT_HERD_SATISFACTION_NONMONOTONE_2026-12-30.md), reported association not causal, no paid demand.
 
 - 2026-12-30 [Historical herd subgroup weighting ambiguity](research/operations/PG_DLD2015_CHAINAT_HERD_SUBGROUP_WEIGHTING_SCOPE_2026-12-30.md), conditional90 allocations not actual sample, no causal market claim.
+
+- 2026-12-30 [New historical different-species commerce comparator](research/operations/PG_DLD2015_MOMBASA_CASH_NONCASH_COMPARATOR_2026-12-30.md), noncash labor identified, no paid collection or current Pangola rate.

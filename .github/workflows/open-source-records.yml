@@ -561,3 +561,6 @@ jobs:
 
       - name: Audit historical herd subgroup weighting ambiguity
         run: python -m unittest discover -s scripts -p 'test_dld2015_chainat_herd_subgroup_weighting.py' -v
+
+      - name: Audit historical Mombasa cash noncash comparator
+        run: python -m unittest discover -s scripts -p 'test_dld2015_mombasa_cash_noncash_comparator.py' -v
