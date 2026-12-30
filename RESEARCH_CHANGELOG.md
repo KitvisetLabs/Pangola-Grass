@@ -508,3 +508,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Historical Mombasa break-even source conflict](research/operations/PG_DLD2015_MOMBASA_BREAK_EVEN_CONFLICT_2026-12-30.md), no current price or transfer.
 
 - 2026-12-30 [Historical Mombasa plot yield scope](research/operations/PG_DLD2015_MOMBASA_PLOT_YIELD_MEAN_SCOPE_2026-12-30.md), source mean discrepancy and provided seedlings, different species only.
+
+- 2026-12-30 [Historical seed assistance and assessed opportunity scope](research/operations/PG_DLD2015_MOMBASA_SEED_SUPPORT_OPPORTUNITY_COST_SCOPE_2026-12-30.md), no independent cash payment or current rates.
