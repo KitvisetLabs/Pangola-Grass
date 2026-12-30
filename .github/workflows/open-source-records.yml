@@ -444,3 +444,6 @@ jobs:
 
       - name: Historical DLD Saraburi silage intent scope
         run: python -m unittest discover -s scripts -p 'test_dld2008_saraburi_silage_intent_scope.py' -v
+
+      - name: Historical DLD Saraburi silage conditional denominator
+        run: python -m unittest discover -s scripts -p 'test_dld2008_saraburi_silage_cost_denominator.py' -v

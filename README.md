@@ -427,3 +427,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [DLD2008 Saraburi reported historical revenue and acceptance scope](research/operations/PG_DLD2008_SARABURI_SILAGE_REVENUE_ACCEPTANCE_SCOPE_2026-12-30.md); actual source survey aggregate vs conditional product means, subjective buyer quality not paid matched grade.
 
 - 2026-12-30 [DLD2008 Saraburi production vs future intent](research/operations/PG_DLD2008_SARABURI_SILAGE_INTENT_SCOPE_2026-12-30.md); 121 reported vs198 intended, not future stock/demand/payment.
+
+- 2026-12-30 [DLD2008 Saraburi conditional cost denominator](research/operations/PG_DLD2008_SARABURI_SILAGE_COST_DENOMINATOR_2026-12-30.md); arithmetic aggregate606/5=121.2 consistent with rounded appendix121, not observed invoice or matched lot.
