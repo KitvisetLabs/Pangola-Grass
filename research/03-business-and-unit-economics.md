@@ -560,3 +560,5 @@
 - 2026-12-30 [2005 historical national/provincial budget scope](operations/PG_DLD2005_R4824_NATIONAL_BUDGET_SCOPE_2026-12-30.md), no grant dependence or full cost inference.
 
 - 2026-12-30 [2005 historical Pangola satisfaction outcome scope](operations/PG_DLD2005_R4824_SATISFACTION_OUTCOME_SCOPE_2026-12-30.md), subjective rather than net revenue.
+
+- 2026-12-30 [2005 historical Pangola service event denominator](operations/PG_DLD2005_R4824_SERVICE_EVENT_DENOMINATOR_SCOPE_2026-12-30.md), no sales or unique participant inference.

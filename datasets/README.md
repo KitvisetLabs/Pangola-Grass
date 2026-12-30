@@ -605,3 +605,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [2005 historical national/provincial budget scope](../research/operations/PG_DLD2005_R4824_NATIONAL_BUDGET_SCOPE_2026-12-30.md), no grant dependence or full cost inference.
 
 - 2026-12-30 [2005 historical Pangola satisfaction outcome scope](../research/operations/PG_DLD2005_R4824_SATISFACTION_OUTCOME_SCOPE_2026-12-30.md), subjective rather than net revenue.
+
+- 2026-12-30 [2005 historical Pangola service event denominator](../research/operations/PG_DLD2005_R4824_SERVICE_EVENT_DENOMINATOR_SCOPE_2026-12-30.md), no sales or unique participant inference.
