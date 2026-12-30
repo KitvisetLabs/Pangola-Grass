@@ -334,3 +334,6 @@
 - [Historical group development outcome](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_GROUP_DEVELOPMENT_OUTCOME_SCOPE_2026-12-30.md): 14 activities, 91/31 distinct event counts not retention, two pilot groups not all nine strong criteria after one year; paid autonomy unproven.
 
 - [Historical bank loan/lease continuity](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_BANK_LOAN_LEASE_CONTINUITY_SCOPE_2026-12-30.md): actual historical loan described, distinct equipment lease expired 2006; debt not earned revenue, no free access or current financing assumption.
+
+## Cross-disciplinary and model research continuity (2026-12-30)
+[Research foundations, all 18 directions and versioned open-model intake](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/CROSS_DISCIPLINARY_MODEL_RESEARCH_2026-12-30.md). Math, physics, chemistry, biology, social/political science, money/economics, psychology, scriptures and historical occult beliefs distinctly scoped. Models unexecuted, deterministic baseline and source/rights gate; no fabricated current costs, paid lot, field observations or prescriptions; independent paid grower business remains central.
