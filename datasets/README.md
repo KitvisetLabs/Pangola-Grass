@@ -369,3 +369,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [JICA2013 storage usable-volume scope](../research/operations/PG_JICA2013_STORAGE_USABLE_VOLUME_SCOPE_2026-12-30.md); conditional gross geometry does not prove usable capacity, model 90% counterexample, no safe layout/paid stock.
 
 - 2026-12-30 [JICA2013 provisional storage plan vs installed report](../research/operations/PG_JICA2013_STORAGE_PLAN_INSTALLED_SCOPE_2026-12-30.md); official indexed project sheet vs direct paper, conditional difference not paid cost/saving or independent enterprise.
+
+- 2026-12-30 [JICA2013 provisional equipment acceptance scope](../research/operations/PG_JICA2013_EQUIPMENT_ACCEPTANCE_SCOPE_2026-12-30.md); official indexed monitoring, aid provision/refusal/transferred distinct, no paid autonomous enterprise.

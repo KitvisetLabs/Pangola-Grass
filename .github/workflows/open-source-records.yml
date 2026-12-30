@@ -408,3 +408,6 @@ jobs:
 
       - name: Historical JICA storage plan installed scope
         run: python -m unittest discover -s scripts -p 'test_jica2013_storage_plan_installed_scope.py' -v
+
+      - name: Historical JICA equipment acceptance scope
+        run: python -m unittest discover -s scripts -p 'test_jica2013_equipment_acceptance_scope.py' -v
