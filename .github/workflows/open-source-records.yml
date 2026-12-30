@@ -678,3 +678,6 @@ jobs:
 
       - name: Audit 2012 Pangola downstream stage yield scope
         run: python -m unittest discover -s scripts -p 'test_wong2012_ethanol_stage_scope.py' -v
+
+      - name: Audit Chula2011 biomass methane species-stage scope
+        run: python -m unittest discover -s scripts -p 'test_chula2011_biomass_methane_scope.py' -v
