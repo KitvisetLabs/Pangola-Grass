@@ -347,3 +347,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [JICA2013 provisional storage plan vs installed report](../research/operations/PG_JICA2013_STORAGE_PLAN_INSTALLED_SCOPE_2026-12-30.md); official indexed project sheet vs direct paper, conditional difference not paid cost/saving or independent enterprise.
 
 - 2026-12-30 [JICA2013 provisional equipment acceptance scope](../research/operations/PG_JICA2013_EQUIPMENT_ACCEPTANCE_SCOPE_2026-12-30.md); official indexed monitoring, aid provision/refusal/transferred distinct, no paid autonomous enterprise.
+
+- 2026-12-30 [DLD2010 goat historical partial return scope](../research/operations/PG_DLD2010_GOAT_PARTIAL_RETURN_SCOPE_2026-12-30.md); direct Table3 selected facts close, omitted cost counterexample, no full profit/paid Pangola lot or feed guidance.

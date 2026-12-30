@@ -411,3 +411,6 @@ jobs:
 
       - name: Historical JICA equipment acceptance scope
         run: python -m unittest discover -s scripts -p 'test_jica2013_equipment_acceptance_scope.py' -v
+
+      - name: Historical DLD goat partial return scope
+        run: python -m unittest discover -s scripts -p 'test_dld2010_goat_partial_return_scope.py' -v
