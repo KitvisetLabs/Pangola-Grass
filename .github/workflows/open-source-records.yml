@@ -504,3 +504,6 @@ jobs:
 
       - name: Historical DLD Pangola sales channel payment scope
         run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_sales_channel_payment.py' -v
+
+      - name: Historical DLD Pangola traceability proposal scope
+        run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_traceability_proposal.py' -v
