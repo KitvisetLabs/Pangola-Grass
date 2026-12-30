@@ -330,3 +330,5 @@
 - 2026-12-30 [DLD2010 goat historical partial return scope](operations/PG_DLD2010_GOAT_PARTIAL_RETURN_SCOPE_2026-12-30.md); direct Table3 selected facts close, omitted cost counterexample, no full profit/paid Pangola lot or feed guidance.
 
 - 2026-12-30 [DLD2010 goat Pangola DM/cost implied mass scope](operations/PG_DLD2010_GOAT_PANGOLA_COST_MASS_SCOPE_2026-12-30.md); direct primary selected table values different conditional denominators, no matched actual paid lot or feed advice.
+
+- 2026-12-30 [KKU2020 cattle cash return denominator scope](operations/PG_KKU2020_CATTLE_CASH_RETURN_SCOPE_2026-12-30.md); primary PDF text + indexed detail, difference of means not reported net cash, no corrected or current market claim.

@@ -417,3 +417,6 @@ jobs:
 
       - name: Historical DLD goat Pangola cost mass scope
         run: python -m unittest discover -s scripts -p 'test_dld2010_goat_pangola_cost_mass_scope.py' -v
+
+      - name: Historical KKU cattle cash return scope
+        run: python -m unittest discover -s scripts -p 'test_kku2020_cattle_cash_return_scope.py' -v
