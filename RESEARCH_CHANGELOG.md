@@ -666,3 +666,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Taiwan historical Pangola production share](research/operations/PG_TAIWAN2014_PANGOLA_PRODUCTION_SHARE_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan 2007 district rounding scope](research/operations/PG_TAIWAN2007_PANGOLA_DISTRICT_ROUNDING_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2015 producer valuation scope](research/operations/PG_TAIWAN2015_PANGOLA_PRODUCER_VALUE_SCOPE_2026-12-30.md), historical only.

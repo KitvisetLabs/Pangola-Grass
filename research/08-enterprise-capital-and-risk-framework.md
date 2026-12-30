@@ -583,3 +583,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [Taiwan historical Pangola production share](operations/PG_TAIWAN2014_PANGOLA_PRODUCTION_SHARE_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan 2007 district rounding scope](operations/PG_TAIWAN2007_PANGOLA_DISTRICT_ROUNDING_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2015 producer valuation scope](operations/PG_TAIWAN2015_PANGOLA_PRODUCER_VALUE_SCOPE_2026-12-30.md), historical only.
