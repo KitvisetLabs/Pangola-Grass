@@ -395,3 +395,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [DLD2008 Saraburi production vs future intent](../research/operations/PG_DLD2008_SARABURI_SILAGE_INTENT_SCOPE_2026-12-30.md); 121 reported vs198 intended, not future stock/demand/payment.
 
 - 2026-12-30 [DLD2008 Saraburi conditional cost denominator](../research/operations/PG_DLD2008_SARABURI_SILAGE_COST_DENOMINATOR_2026-12-30.md); arithmetic aggregate606/5=121.2 consistent with rounded appendix121, not observed invoice or matched lot.
+
+- 2026-12-30 [DLD2008 Saraburi group price interval](../research/operations/PG_DLD2008_SARABURI_SILAGE_PRICE_GROUP_SCOPE_2026-12-30.md); historical reported mean at conditional grouped upper endpoint, rounding precludes certainty, no current actual price.
