@@ -616,3 +616,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [1970 historical observation window](research/operations/PG_BALBUENA1970_OBSERVATION_WINDOW_SCOPE_2026-12-30.md), not annual or accepted market inference.
 
 - 2026-12-30 [2005 historical forage seed economics comparator](research/operations/PG_DLD2005_SEED_ECONOMIC_DENOMINATOR_SCOPE_2026-12-30.md), no species/product transfer.
+
+- 2026-12-30 [2005 historical seed payment timing scope](research/operations/PG_DLD2005_SEED_PAYMENT_TIMING_SCOPE_2026-12-30.md), distinct product not current market.

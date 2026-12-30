@@ -732,3 +732,6 @@ jobs:
 
       - name: Audit DLD 2005 seed denominator
         run: python -m unittest discover -s scripts -p 'test_dld2005_seed_economic_denominator.py' -v
+
+      - name: Audit DLD 2005 seed payment timing
+        run: python -m unittest discover -s scripts -p 'test_dld2005_seed_payment_timing.py' -v
