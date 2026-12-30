@@ -329,3 +329,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [KKU2020 cattle component means and own roughage scope](operations/PG_KKU2020_CATTLE_COST_COMPONENT_SCOPE_2026-12-30.md); provisional indexed detailed source, component sum gap118.01, own-grown not free or paid lot.
 
 - 2026-12-30 [JARQ2008 actual energy-balance sign scope](operations/PG_JARQ2008_ENERGY_BALANCE_SCOPE_2026-12-30.md); direct visual trial table and prose discrepancy, no corrected source/market/feeding claim.
+
+- 2026-12-30 [JARQ2008 historical as-is energy cost denominator](operations/PG_JARQ2008_ENERGY_AS_IS_COST_SCOPE_2026-12-30.md); selected direct trial sample basis, normalized index only, no actual paid value or feed advice.
