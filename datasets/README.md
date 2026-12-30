@@ -657,3 +657,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [Chen2024 incomplete batch fuel-cost scope](../research/operations/PG_CHEN2024_PANGOLA_DRYER_INCOMPLETE_COST_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Chen2024 conditional dry-mass denominator](../research/operations/PG_CHEN2024_PANGOLA_DRYER_DRY_MASS_DENOMINATOR_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Chen2024 dry mass change scope](../research/operations/PG_CHEN2024_PANGOLA_DRYER_DRY_MASS_CHANGE_SCOPE_2026-12-30.md), historical only.
