@@ -505,3 +505,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD 2003 program aggregate quoted by 2004 survey, mass and period](../research/operations/PG_DLD2003_PROGRAM_AGGREGATE_MASS_PERIOD_SCOPE_2026-12-30.md), underlying report unavailable.
 
 - 2026-12-30 [DLD 2003 as-of vs later annual series source scope](../research/operations/PG_DLD2003_PROGRAM_ASOF_ANNUAL_SOURCE_SCOPE_2026-12-30.md), unmatched period and coverage.
+
+- 2026-12-30 [DLD May2010 area appendix count and concentration](../research/operations/PG_DLD2010_PANGOLA_AREA_APPENDIX_COUNT_SCOPE_2026-12-30.md), historical text-source scope only.
