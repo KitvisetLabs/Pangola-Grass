@@ -566,3 +566,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [DLD May2010 visual province appendix and totals](research/operations/PG_DLD2010_PANGOLA_AREA_APPENDIX_VISUAL_AUDIT_2026-12-30.md), historical scope.
 
 - 2026-12-30 [DLD May2010 region chart reconciliation and area denominator](research/operations/PG_DLD2010_PANGOLA_AREA_REGION_CHART_RECONCILIATION_2026-12-30.md), historical area only.
+
+- 2026-12-30 [Historical visual physical grading scale scope](research/operations/PG_DLD2010_PANGOLA_PHYSICAL_GRADING_SCALE_SCOPE_2026-12-30.md), no certification.
