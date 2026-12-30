@@ -645,3 +645,5 @@
 - 2026-12-30 [Taiwan 2022–23 valuation decomposition](operations/PG_TAIWAN2022_2023_PANGOLA_VALUE_DECOMPOSITION_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [TLRI 2010–11 machinery energy scope](operations/PG_TLRI2011_PANGOLA_MACHINERY_ENERGY_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2024 dryer fuel denominator scope](operations/PG_CHEN2024_PANGOLA_DRYER_FUEL_DENOMINATOR_SCOPE_2026-12-30.md), historical only.

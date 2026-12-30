@@ -828,3 +828,6 @@ jobs:
 
       - name: Audit TLRI historical machinery energy
         run: python -m unittest discover -s scripts -p 'test_tlri2011_pangola_machinery_energy.py' -v
+
+      - name: Audit Chen2024 dryer fuel denominator
+        run: python -m unittest discover -s scripts -p 'test_chen2024_pangola_dryer_fuel_denominator.py' -v
