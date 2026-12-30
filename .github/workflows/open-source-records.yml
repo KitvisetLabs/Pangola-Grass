@@ -825,3 +825,6 @@ jobs:
 
       - name: Audit Taiwan 2022 to 2023 valuation decomposition
         run: python -m unittest discover -s scripts -p 'test_taiwan2022_2023_pangola_value_decomposition.py' -v
+
+      - name: Audit TLRI historical machinery energy
+        run: python -m unittest discover -s scripts -p 'test_tlri2011_pangola_machinery_energy.py' -v
