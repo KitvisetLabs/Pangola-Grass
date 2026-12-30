@@ -427,3 +427,5 @@
 - 2026-12-30 [DLD2010 Pangola historical freight share denominator](operations/PG_DLD2010_PANGOLA_HISTORICAL_FREIGHT_DENOMINATOR_SCOPE_2026-12-30.md); reported20%/200km, synthetic normalized base/delivered alternatives, no actual freight quote.
 
 - 2026-12-30 [DLD2010 Pangola product-format proposal](operations/PG_DLD2010_PANGOLA_PRODUCT_FORMAT_PROPOSAL_SCOPE_2026-12-30.md); historical proposals/foreign examples distinct from verified conversion, synthetic acceptance sensitivity only.
+
+- 2026-12-30 [DLD2010 historical Pangola sales channels](operations/PG_DLD2010_PANGOLA_SALES_CHANNEL_PAYMENT_SCOPE_2026-12-30.md); synthetic gross vs collected net ranking reversal, no actual paid rates or required channel.
