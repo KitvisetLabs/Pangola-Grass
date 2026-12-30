@@ -589,3 +589,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [2005 historical sales ratio scope](../research/operations/PG_DLD2005_R4824_SALES_RATIO_SCOPE_2026-12-30.md), not actual unit price or matched sale.
 
 - 2026-12-30 [2005 historical ranked grower constraints](../research/operations/PG_DLD2005_R4824_RANKED_CONSTRAINT_SCOPE_2026-12-30.md), no prevalence or current market.
+
+- 2026-12-30 [2005 historical before/after denominator](../research/operations/PG_DLD2005_R4824_BEFORE_AFTER_DENOMINATOR_SCOPE_2026-12-30.md), no causal or paired inference.

@@ -609,3 +609,5 @@
 - 2026-12-30 [2005 historical sales ratio scope](operations/PG_DLD2005_R4824_SALES_RATIO_SCOPE_2026-12-30.md), not actual unit price or matched sale.
 
 - 2026-12-30 [2005 historical ranked grower constraints](operations/PG_DLD2005_R4824_RANKED_CONSTRAINT_SCOPE_2026-12-30.md), no prevalence or current market.
+
+- 2026-12-30 [2005 historical before/after denominator](operations/PG_DLD2005_R4824_BEFORE_AFTER_DENOMINATOR_SCOPE_2026-12-30.md), no causal or paired inference.
