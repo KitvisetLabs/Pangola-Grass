@@ -419,3 +419,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD2015 historical dairy cost component scope](../research/operations/PG_DLD2015_PANGOLA_DAIRY_COST_COMPONENT_SCOPE_2026-12-30.md); displayed total/component difference and rounding order unresolved, no invoice or actual price.
 
 - 2026-12-30 [DLD2015 Pangola dairy experimental grade label scope](../research/operations/PG_DLD2015_PANGOLA_DAIRY_GRADE_LABEL_SCOPE_2026-12-30.md); trial ≥5 cutoff, measured7.91 vs historical good8–10 distinct, no current grade/acceptance.
+
+- 2026-12-30 [DLD2015 Pangola dairy estimated energy formula](../research/operations/PG_DLD2015_PANGOLA_DAIRY_ESTIMATED_ENERGY_SCOPE_2026-12-30.md); rounded input estimate vs printed, no direct energy/paid evidence or prescriptions.
