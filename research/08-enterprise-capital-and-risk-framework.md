@@ -463,3 +463,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [DLD 2004 commercial Pangola primary survey and mean scope](operations/PG_DLD2004_COMMERCIAL_PANGOLA_MEAN_SCOPE_2026-12-30.md), no current claim.
 
 - 2026-12-30 [DLD 2004 Pangola assessed cost and household area scope](operations/PG_DLD2004_COMMERCIAL_PANGOLA_AREA_WEIGHT_SCOPE_2026-12-30.md), no verified paid cost or present rate.
+
+- 2026-12-30 [DLD 2004 Pangola establishment cost formula scope](operations/PG_DLD2004_COMMERCIAL_PANGOLA_ESTABLISHMENT_SCOPE_2026-12-30.md), missing costs not free.
