@@ -509,3 +509,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD May2010 area appendix count and concentration](../research/operations/PG_DLD2010_PANGOLA_AREA_APPENDIX_COUNT_SCOPE_2026-12-30.md), historical text-source scope only.
 
 - 2026-12-30 [DLD May2010 visual province appendix and totals](../research/operations/PG_DLD2010_PANGOLA_AREA_APPENDIX_VISUAL_AUDIT_2026-12-30.md), historical scope.
+
+- 2026-12-30 [DLD May2010 region chart reconciliation and area denominator](../research/operations/PG_DLD2010_PANGOLA_AREA_REGION_CHART_RECONCILIATION_2026-12-30.md), historical area only.
