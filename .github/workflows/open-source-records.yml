@@ -750,3 +750,6 @@ jobs:
 
       - name: Audit DLD 2005 R4824 investment denominator
         run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_investment_denominator.py' -v
+
+      - name: Audit DLD 2005 R4824 subsidy output
+        run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_subsidy_output.py' -v
