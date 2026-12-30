@@ -472,3 +472,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [DLD2015 primary Pangola dairy unit cost denominator](research/operations/PG_DLD2015_PANGOLA_DAIRY_RATIO_DENOMINATOR_SCOPE_2026-12-30.md); ratio of displayed daily means differs printed unit cost, no correction/actual full profit.
 
 - 2026-12-30 [DLD2015 historical dairy cost component scope](research/operations/PG_DLD2015_PANGOLA_DAIRY_COST_COMPONENT_SCOPE_2026-12-30.md); displayed total/component difference and rounding order unresolved, no invoice or actual price.
+
+- 2026-12-30 [DLD2015 Pangola dairy experimental grade label scope](research/operations/PG_DLD2015_PANGOLA_DAIRY_GRADE_LABEL_SCOPE_2026-12-30.md); trial ≥5 cutoff, measured7.91 vs historical good8–10 distinct, no current grade/acceptance.
