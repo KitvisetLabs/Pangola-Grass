@@ -485,3 +485,5 @@
 - 2026-12-30 [Historical Pangola bale mass sensitivity](operations/PG_DLD_CHAINAT2010_PANGOLA_BALE_MASS_SCOPE_2026-12-30.md), nominal20 vs hypothetical18kg, no actual paid accepted mass.
 
 - 2026-12-30 [Donsawai 2026 Pangola review cost-period scope](operations/PG_DONSAWAI2026_PANGOLA_REVIEW_COST_SCOPE_2026-12-30.md), exact full PDF review, not primary current price or actual payment.
+
+- 2026-12-30 [Donsawai review dated price mass scope](operations/PG_DONSAWAI2026_PANGOLA_DATED_PRICE_MASS_SCOPE_2026-12-30.md), Nov2021–Feb2022 historic, no current matching paid lot.
