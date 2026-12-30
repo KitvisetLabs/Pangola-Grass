@@ -495,3 +495,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Historical area/water denominator conflict](research/operations/PG_DLD2015_CHAINAT_AREA_WATER_DENOMINATOR_CONFLICT_2026-12-30.md), no volume or current price; source uncertainty retained.
 
 - 2026-12-30 [Historical labor overlap bounds](research/operations/PG_DLD2015_CHAINAT_HIRED_OWN_LABOR_SCOPE_2026-12-30.md), own labor not free, no actual payment amount or local quote.
+
+- 2026-12-30 [Historical satisfaction weighting scope](research/operations/PG_DLD2015_CHAINAT_SATISFACTION_WEIGHTING_SCOPE_2026-12-30.md), perception not price, measured quality or acceptance.
