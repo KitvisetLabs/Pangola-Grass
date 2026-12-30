@@ -607,3 +607,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD2018 density period and units](../research/operations/PG_DLD2018_SAKON_NAKHON_DENSITY_PERIOD_UNIT_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [DLD2018 carbon aggregate reconstruction limit](../research/operations/PG_DLD2018_SAKON_NAKHON_CARBON_AGGREGATE_LIMIT_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan historical Pangola production share](../research/operations/PG_TAIWAN2014_PANGOLA_PRODUCTION_SHARE_SCOPE_2026-12-30.md), historical only.

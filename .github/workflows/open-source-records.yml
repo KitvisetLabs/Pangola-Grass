@@ -801,3 +801,6 @@ jobs:
 
       - name: Audit DLD2018 carbon aggregate limit
         run: python -m unittest discover -s scripts -p 'test_dld2018_sakon_nakhon_carbon_aggregate_limit.py' -v
+
+      - name: Audit Taiwan historical Pangola production share
+        run: python -m unittest discover -s scripts -p 'test_taiwan2014_pangola_production_share.py' -v
