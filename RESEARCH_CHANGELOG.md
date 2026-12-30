@@ -576,3 +576,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Loei2026 two-stage acceptance threshold](research/operations/PG_LOEI2026_TWO_STAGE_ACCEPTANCE_THRESHOLD_SCOPE_2026-12-30.md), purely conditional no market evidence.
 
 - 2026-12-30 [R4907 measured material fraction overlap](research/operations/PG_R4907_MATERIAL_FRACTION_OVERLAP_SCOPE_2026-12-30.md), no recovered industrial output.
+
+- 2026-12-30 [R4907 conditional analytical cellulose and establishment scope](research/operations/PG_R4907_CELLULOSE_POTENTIAL_ESTABLISHMENT_SCOPE_2026-12-30.md), not usable industrial product.
