@@ -543,3 +543,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [2017 bag attrition denominator](../research/operations/PG_COLMENARES2017_BAG_ATTRITION_SCOPE_2026-12-30.md), no accepted market output.
 
 - 2026-12-30 [2009 historical mushroom comparison](../research/operations/PG_COELLO2009_MUSHROOM_COMPARATOR_SCOPE_2026-12-30.md), no accepted market output.
+
+- 2026-12-30 [Vietnam 2019 historical drying cost scope](../research/operations/PG_BUI2019_HISTORICAL_DRYING_COST_SCOPE_2026-12-30.md), estimated stage cost not local market.
