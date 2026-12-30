@@ -395,3 +395,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [KKU2007 historical fresh all-sold counterexample](research/operations/PG_KKU2007_GROWER_ALL_SOLD_COUNTEREXAMPLE_2026-12-30.md): product-of-means and hypothetical all-sold gross not reported cash or actual matched lot; no current price.
 
 - 2026-12-30 [KKU2007 mixed-use rounding scope](research/operations/PG_KKU2007_GROWER_USE_ROUNDING_SCOPE_2026-12-30.md): published percentage cannot reconstruct exact integer counts under conditional n=130; no raw counts or paid acceptance.
+
+- 2026-12-30 [KKU2007 learning attendance vs accounting capability](research/operations/PG_KKU2007_GROWER_TRAINING_ACCOUNTING_SCOPE_2026-12-30.md): historical reported activity, storage/accounting application gap, no causal financial effect or free input assumption.

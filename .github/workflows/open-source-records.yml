@@ -396,3 +396,6 @@ jobs:
 
       - name: Historical KKU use rounding scope
         run: python -m unittest discover -s scripts -p 'test_kku2007_grower_use_rounding_scope.py' -v
+
+      - name: Historical KKU training and accounting scope
+        run: python -m unittest discover -s scripts -p 'test_kku2007_grower_training_accounting_scope.py' -v
