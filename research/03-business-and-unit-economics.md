@@ -462,3 +462,5 @@
 - 2026-12-30 [Isuwan2016 replicate hierarchy](operations/PG_ISUWAN2016_PANGOLA_REPLICATION_SCOPE_2026-12-30.md), repeated measurements not independent units; no enterprise claim.
 
 - 2026-12-30 [Isuwan2016 stage-age and nonsignificance boundary](operations/PG_ISUWAN2016_PANGOLA_DEGRADABILITY_STAGE_SCOPE_2026-12-30.md), assay ranges not equivalent/merchant outcome.
+
+- 2026-12-30 [Independent 2018 forage program audit scope](operations/PG_SAO2018_FORAGE_PROGRAM_REPORTED_OBSERVED_SCOPE_2026-12-30.md), observed subset vs administrative area, not Pangola-specific or commercial paid evidence.
