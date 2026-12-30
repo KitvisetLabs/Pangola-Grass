@@ -517,3 +517,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [DLD 2004 Pangola assessed cost and household area scope](../research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_AREA_WEIGHT_SCOPE_2026-12-30.md), no verified paid cost or present rate.
 
 - 2026-12-30 [DLD 2004 Pangola establishment cost formula scope](../research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_ESTABLISHMENT_SCOPE_2026-12-30.md), missing costs not free.
+
+- 2026-12-30 [DLD 2004 Pangola harvest/transport handover scope](../research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_LOGISTICS_SCOPE_2026-12-30.md), no matched paid denominator.
