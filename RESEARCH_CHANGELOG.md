@@ -504,3 +504,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Historical herd subgroup weighting ambiguity](research/operations/PG_DLD2015_CHAINAT_HERD_SUBGROUP_WEIGHTING_SCOPE_2026-12-30.md), conditional90 allocations not actual sample, no causal market claim.
 
 - 2026-12-30 [New historical different-species commerce comparator](research/operations/PG_DLD2015_MOMBASA_CASH_NONCASH_COMPARATOR_2026-12-30.md), noncash labor identified, no paid collection or current Pangola rate.
+
+- 2026-12-30 [Historical Mombasa break-even source conflict](research/operations/PG_DLD2015_MOMBASA_BREAK_EVEN_CONFLICT_2026-12-30.md), no current price or transfer.
