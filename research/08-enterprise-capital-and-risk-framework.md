@@ -525,3 +525,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [Vietnam 2019 conditional accepted cost](operations/PG_BUI2019_ACCEPTANCE_COST_REVERSAL_SCOPE_2026-12-30.md), hypothetical fraction not measured stock.
 
 - 2026-12-30 [Vietnam 2019 historical drying component allocation](operations/PG_BUI2019_DRYING_COMPONENT_COST_SCOPE_2026-12-30.md), estimated partial stage only.
+
+- 2026-12-30 [1970 bilingual Dominican Pangola mass scope](operations/PG_MARTINEZ1970_BILINGUAL_MASS_SCOPE_2026-12-30.md), historical abstract discrepancy only.
