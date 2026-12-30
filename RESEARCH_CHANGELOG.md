@@ -642,3 +642,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [2005 historical buyer preference scope](research/operations/PG_DLD2005_R4824_BUYER_PREFERENCE_SCOPE_2026-12-30.md), unlike bases, no current quote.
 
 - 2026-12-30 [2005 historical sales ratio scope](research/operations/PG_DLD2005_R4824_SALES_RATIO_SCOPE_2026-12-30.md), not actual unit price or matched sale.
+
+- 2026-12-30 [2005 historical ranked grower constraints](research/operations/PG_DLD2005_R4824_RANKED_CONSTRAINT_SCOPE_2026-12-30.md), no prevalence or current market.

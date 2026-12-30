@@ -771,3 +771,6 @@ jobs:
 
       - name: Audit DLD 2005 R4824 sales ratio
         run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_sales_ratio.py' -v
+
+      - name: Audit DLD 2005 R4824 ranked constraints
+        run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_ranked_constraint.py' -v
