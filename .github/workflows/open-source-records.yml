@@ -393,3 +393,6 @@ jobs:
 
       - name: Historical KKU grower all-sold counterexample
         run: python -m unittest discover -s scripts -p 'test_kku2007_grower_all_sold_counterexample.py' -v
+
+      - name: Historical KKU use rounding scope
+        run: python -m unittest discover -s scripts -p 'test_kku2007_grower_use_rounding_scope.py' -v

@@ -307,3 +307,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [KKU2007 grower mixed-use cash scope](operations/PG_KKU2007_GROWER_CASH_SCOPE_2026-12-30.md): direct primary survey, conditional cash difference only, mixed own use/sale, no matched payment or current price.
 
 - 2026-12-30 [KKU2007 historical fresh all-sold counterexample](operations/PG_KKU2007_GROWER_ALL_SOLD_COUNTEREXAMPLE_2026-12-30.md): product-of-means and hypothetical all-sold gross not reported cash or actual matched lot; no current price.
+
+- 2026-12-30 [KKU2007 mixed-use rounding scope](operations/PG_KKU2007_GROWER_USE_ROUNDING_SCOPE_2026-12-30.md): published percentage cannot reconstruct exact integer counts under conditional n=130; no raw counts or paid acceptance.
