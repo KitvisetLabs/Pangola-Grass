@@ -315,3 +315,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [JICA2013 storage project capital estimate scope](operations/PG_JICA2013_STORAGE_CAPITAL_ESTIMATE_SCOPE_2026-12-30.md): direct original PDF text; installed model dimensions and estimated rate, no paid facility cost/current price/actual capacity.
 
 - 2026-12-30 [JICA2013 storage usable-volume scope](operations/PG_JICA2013_STORAGE_USABLE_VOLUME_SCOPE_2026-12-30.md); conditional gross geometry does not prove usable capacity, model 90% counterexample, no safe layout/paid stock.
+
+- 2026-12-30 [JICA2013 provisional storage plan vs installed report](operations/PG_JICA2013_STORAGE_PLAN_INSTALLED_SCOPE_2026-12-30.md); official indexed project sheet vs direct paper, conditional difference not paid cost/saving or independent enterprise.

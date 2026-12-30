@@ -405,3 +405,6 @@ jobs:
 
       - name: Historical JICA storage usable volume scope
         run: python -m unittest discover -s scripts -p 'test_jica2013_storage_usable_volume_scope.py' -v
+
+      - name: Historical JICA storage plan installed scope
+        run: python -m unittest discover -s scripts -p 'test_jica2013_storage_plan_installed_scope.py' -v
