@@ -369,3 +369,6 @@ jobs:
 
       - name: Historical bank loan and lease continuity
         run: python -m unittest discover -s scripts -p 'test_dld2010_bank_loan_lease_continuity.py' -v
+
+      - name: Historical BCE project spend impact scope
+        run: python -m unittest discover -s scripts -p 'test_bce2025_project_spend_impact_scope.py' -v

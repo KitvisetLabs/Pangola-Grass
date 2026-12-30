@@ -343,3 +343,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - [Historical group development outcome](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_GROUP_DEVELOPMENT_OUTCOME_SCOPE_2026-12-30.md): 14 activities, 91/31 distinct event counts not retention, two pilot groups not all nine strong criteria after one year; paid autonomy unproven.
 
 - [Historical bank loan/lease continuity](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2010_BANK_LOAN_LEASE_CONTINUITY_SCOPE_2026-12-30.md): actual historical loan described, distinct equipment lease expired 2006; debt not earned revenue, no free access or current financing assumption.
+
+- [Provisional 2025 BCE public spend/projection scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_BCE2025_PROJECT_SPEND_IMPACT_SCOPE_2026-12-30.md): indexed primary report actual demonstration5→10rai vs projected150rai gross, public spend167,520 not paid business cost; no actual accepted settlement, direct original access unresolved.

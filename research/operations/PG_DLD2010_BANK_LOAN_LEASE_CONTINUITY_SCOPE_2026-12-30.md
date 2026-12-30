@@ -5,3 +5,5 @@
 
 ## Cross-disciplinary and model research continuity (2026-12-30)
 [Research foundations, all 18 directions and versioned open-model intake](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/CROSS_DISCIPLINARY_MODEL_RESEARCH_2026-12-30.md). Math, physics, chemistry, biology, social/political science, money/economics, psychology, scriptures and historical occult beliefs distinctly scoped. Models unexecuted, deterministic baseline and source/rights gate; no fabricated current costs, paid lot, field observations or prescriptions; independent paid grower business remains central.
+
+- [Provisional 2025 BCE public spend/projection scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_BCE2025_PROJECT_SPEND_IMPACT_SCOPE_2026-12-30.md): indexed primary report actual demonstration5→10rai vs projected150rai gross, public spend167,520 not paid business cost; no actual accepted settlement, direct original access unresolved.
