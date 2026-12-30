@@ -567,3 +567,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [R4824 occupation and entry denominator scope](operations/PG_DLD2005_R4824_OCCUPATION_ENTRY_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [R4824 planted-area denominator scope](operations/PG_DLD2005_R4824_AREA_DENOMINATOR_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [R4824 yield class scope](operations/PG_DLD2005_R4824_YIELD_CLASS_SCOPE_2026-12-30.md), historical only.

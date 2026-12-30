@@ -783,3 +783,6 @@ jobs:
 
       - name: Audit R4824 area denominator
         run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_area_denominator.py' -v
+
+      - name: Audit R4824 yield class
+        run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_yield_class.py' -v
