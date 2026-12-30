@@ -372,3 +372,6 @@ jobs:
 
       - name: Historical BCE project spend impact scope
         run: python -m unittest discover -s scripts -p 'test_bce2025_project_spend_impact_scope.py' -v
+
+      - name: Historical BCE water power boundary
+        run: python -m unittest discover -s scripts -p 'test_bce2025_water_power_scope.py' -v
