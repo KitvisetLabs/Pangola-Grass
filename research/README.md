@@ -351,3 +351,5 @@
 - 2026-12-30 [DLD2006 observed calf choice share versus quantity](operations/PG_DLD2006_CALF_PANGOLA_SHARE_SCOPE_2026-12-30.md): historical small trial, relative share falls as quantity rises; no species-specific paid cost, acceptance or current market claim.
 
 - 2026-12-30 [DLD2006 chemical rank versus observed calf choice](operations/PG_DLD2006_CALF_QUALITY_RANK_SCOPE_2026-12-30.md); protein ranking reverses early intake ranking in small trial; no paid grade or market demand inference.
+
+- 2026-12-30 [KKU2007 grower mixed-use cash scope](operations/PG_KKU2007_GROWER_CASH_SCOPE_2026-12-30.md): direct primary survey, conditional cash difference only, mixed own use/sale, no matched payment or current price.

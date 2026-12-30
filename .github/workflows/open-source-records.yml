@@ -387,3 +387,6 @@ jobs:
 
       - name: Historical calf quality and choice rank scope
         run: python -m unittest discover -s scripts -p 'test_dld2006_calf_quality_rank_scope.py' -v
+
+      - name: Historical KKU grower cash scope
+        run: python -m unittest discover -s scripts -p 'test_kku2007_grower_cash_scope.py' -v
