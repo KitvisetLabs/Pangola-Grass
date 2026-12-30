@@ -387,3 +387,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD2008 Ruzi planned vs observed sampling](../research/operations/PG_DLD2008_RUZI_SILAGE_PLANNED_SAMPLE_SCOPE_2026-12-30.md);15 planned slots vs10 observed, 5 missing not zero/safe or Pangola transfer.
 
 - 2026-12-30 [DLD2008 Ruzi assessed labor day denominator](../research/operations/PG_DLD2008_RUZI_SILAGE_IMPUTED_LABOR_DAY_SCOPE_2026-12-30.md); conditional 8h compatibility, alternate day changes imputation, no actual payroll/current price.
+
+- 2026-12-30 [DLD2010 Pangola industrial capital provenance](../research/operations/PG_DLD2010_PANGOLA_INDUSTRIAL_CAPITAL_ORIGIN_SCOPE_2026-12-30.md); pooled historical grants not earned capital, separate acquisition/reserve unknown, no current price.
