@@ -481,3 +481,5 @@
 - 2026-12-30 [Historic Mombasa fresh/dry/protein denominator](operations/PG_DLD2015_MOMBASA_FRESH_DRY_PROTEIN_BASIS_SCOPE_2026-12-30.md), different species, no dry sale rate or feeding advice.
 
 - 2026-12-30 [Distinct official historical Pangola cash-cost periods](operations/PG_DLD_CHAINAT2010_PANGOLA_CASH_COST_PERIOD_2026-12-30.md), first-year weighted cash category vs later, no current market.
+
+- 2026-12-30 [Historical Pangola bale mass sensitivity](operations/PG_DLD_CHAINAT2010_PANGOLA_BALE_MASS_SCOPE_2026-12-30.md), nominal20 vs hypothetical18kg, no actual paid accepted mass.
