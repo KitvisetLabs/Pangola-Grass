@@ -457,3 +457,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [New historical Chainat household income/debt coverage](../research/operations/PG_DLD2015_CHAINAT_UPLAND_INCOME_DEBT_MISSINGNESS_2026-12-30.md), 189–218 matched response count possible only; debt stock not expense or Pangola return.
 
 - 2026-12-30 [Historical nested Pangola adoption denominator](../research/operations/PG_DLD2015_CHAINAT_PANGOLA_ADOPTION_DENOMINATORS_2026-12-30.md), 87/173 vs87/300; training overlap and merchant demand unobserved.
+
+- 2026-12-30 [Historical area/water denominator conflict](../research/operations/PG_DLD2015_CHAINAT_AREA_WATER_DENOMINATOR_CONFLICT_2026-12-30.md), no volume or current price; source uncertainty retained.
