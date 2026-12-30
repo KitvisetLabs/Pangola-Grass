@@ -629,3 +629,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Taiwan 2024 dryer fuel denominator scope](../research/operations/PG_CHEN2024_PANGOLA_DRYER_FUEL_DENOMINATOR_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Chen2024 pooled fuel denominator](../research/operations/PG_CHEN2024_PANGOLA_DRYER_WEIGHTED_FUEL_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Chen2024 incomplete batch fuel-cost scope](../research/operations/PG_CHEN2024_PANGOLA_DRYER_INCOMPLETE_COST_SCOPE_2026-12-30.md), historical only.

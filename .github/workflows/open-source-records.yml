@@ -834,3 +834,6 @@ jobs:
 
       - name: Audit Chen2024 pooled fuel denominator
         run: python -m unittest discover -s scripts -p 'test_chen2024_pangola_dryer_weighted_fuel.py' -v
+
+      - name: Audit Chen2024 incomplete cost denominator
+        run: python -m unittest discover -s scripts -p 'test_chen2024_pangola_dryer_incomplete_cost.py' -v
