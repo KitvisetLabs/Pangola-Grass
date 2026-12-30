@@ -342,3 +342,5 @@
 - 2026-12-30 [JARQ2008 historical energy ratio denominator](operations/PG_JARQ2008_ENERGY_RATIO_DENOMINATOR_SCOPE_2026-12-30.md); direct trial sample ratios vs animal aggregate, no corrected source/paid energy/feeding claim.
 
 - 2026-12-30 [JARQ2008 historical cage recovery variance scope](operations/PG_JARQ2008_CAGE_RECOVERY_VARIATION_SCOPE_2026-12-30.md); source table/prose SD disagreement, no corrected calibration/carbon/feed/market claim.
+
+- 2026-12-30 [DLD2008 Saraburi direct historical silage cost range](operations/PG_DLD2008_SARABURI_SILAGE_COST_RANGE_SCOPE_2026-12-30.md); abstract vs Table4 discrepancy, no corrected/current price or process guidance.
