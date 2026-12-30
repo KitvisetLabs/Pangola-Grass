@@ -512,3 +512,5 @@
 - 2026-12-30 [2012 Pangola downstream output denominator sensitivity](operations/PG_WONG2012_DOWNSTREAM_OUTPUT_COST_DENOMINATOR_SCOPE_2026-12-30.md), no actual cost or price.
 
 - 2026-12-30 [2022 primary manure VS denominator scope](operations/PG_CHAINETR2022_MANURE_VS_DENOMINATOR_SCOPE_2026-12-30.md), no direct plant or operational inference.
+
+- 2026-12-30 [2017 primary edible mushroom substrate mass scope](operations/PG_COLMENARES2017_MUSHROOM_SUBSTRATE_MASS_SCOPE_2026-12-30.md), historical experimental output only.
