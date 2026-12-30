@@ -624,3 +624,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [2005 historical seed area weighting scope](research/operations/PG_DLD2005_SEED_AREA_WEIGHTING_SCOPE_2026-12-30.md), distinct product and not current market.
 
 - 2026-12-30 [2005 Chainat historical Pangola program target](research/operations/PG_DLD2005_R4824_CHAINAT_TARGET_SCOPE_2026-12-30.md), subsidized historical scope not independent net.
+
+- 2026-12-30 [2005 historical Pangola income distribution](research/operations/PG_DLD2005_R4824_CHAINAT_INCOME_DISTRIBUTION_SCOPE_2026-12-30.md), conditional counts not current market.

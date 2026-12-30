@@ -744,3 +744,6 @@ jobs:
 
       - name: Audit DLD 2005 R4824 program target
         run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_target_scope.py' -v
+
+      - name: Audit DLD 2005 R4824 income distribution
+        run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_income_distribution.py' -v
