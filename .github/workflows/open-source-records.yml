@@ -693,3 +693,6 @@ jobs:
 
       - name: Audit 2017 Pangola mushroom substrate denominator
         run: python -m unittest discover -s scripts -p 'test_colmenares2017_mushroom_mass_scope.py' -v
+
+      - name: Audit Sanchez 2008 mushroom index scope
+        run: python -m unittest discover -s scripts -p 'test_sanchez2008_mushroom_index_scope.py' -v
