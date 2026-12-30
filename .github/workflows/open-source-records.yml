@@ -459,3 +459,6 @@ jobs:
 
       - name: Historical DLD Ruzi concentration retention scope
         run: python -m unittest discover -s scripts -p 'test_dld2008_ruzi_silage_concentration_retention.py' -v
+
+      - name: Historical DLD Ruzi missed cycle scope
+        run: python -m unittest discover -s scripts -p 'test_dld2008_ruzi_silage_missed_cycle.py' -v
