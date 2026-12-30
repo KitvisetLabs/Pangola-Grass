@@ -615,3 +615,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [1970 bilingual Dominican Pangola mass scope](research/operations/PG_MARTINEZ1970_BILINGUAL_MASS_SCOPE_2026-12-30.md), historical abstract discrepancy only.
 
 - 2026-12-30 [1970 historical two-plot mass](research/operations/PG_BALBUENA1970_PLOT_MASS_SCOPE_2026-12-30.md), no annual or accepted market inference.
+
+- 2026-12-30 [1970 historical observation window](research/operations/PG_BALBUENA1970_OBSERVATION_WINDOW_SCOPE_2026-12-30.md), not annual or accepted market inference.
