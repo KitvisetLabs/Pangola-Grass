@@ -596,3 +596,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [2017 distinct historical mushroom controls](research/operations/PG_COLMENARES2017_DISTINCT_CONTROL_SCOPE_2026-12-30.md), no commercial inference.
 
 - 2026-12-30 [2017 bag attrition denominator](research/operations/PG_COLMENARES2017_BAG_ATTRITION_SCOPE_2026-12-30.md), no accepted market output.
+
+- 2026-12-30 [2009 historical mushroom comparison](research/operations/PG_COELLO2009_MUSHROOM_COMPARATOR_SCOPE_2026-12-30.md), no accepted market output.
