@@ -639,3 +639,6 @@ jobs:
 
       - name: Audit DLD 2004 Pangola gross mean product scope
         run: python -m unittest discover -s scripts -p 'test_dld2004_commercial_gross_mean_product.py' -v
+
+      - name: Audit DLD 2004 Pangola annual cycle mean compatibility
+        run: python -m unittest discover -s scripts -p 'test_dld2004_commercial_cycle_annual.py' -v

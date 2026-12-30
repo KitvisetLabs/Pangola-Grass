@@ -554,3 +554,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [DLD 2004 Pangola conflicting historical mean source values](research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_PRICE_SOURCE_CONFLICT_2026-12-30.md), no current quote.
 
 - 2026-12-30 [DLD 2004 Pangola gross mean versus mean-product](research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_GROSS_MEAN_PRODUCT_SCOPE_2026-12-30.md), historical reconciliation only.
+
+- 2026-12-30 [DLD 2004 Pangola annual/cycle mean compatibility](research/operations/PG_DLD2004_COMMERCIAL_PANGOLA_CYCLE_ANNUAL_COMPATIBILITY_2026-12-30.md), historical scope only.
