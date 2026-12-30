@@ -495,3 +495,6 @@ jobs:
 
       - name: Historical DLD Pangola warehouse working capital scope
         run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_warehouse_working_capital.py' -v
+
+      - name: Historical DLD Pangola freight denominator scope
+        run: python -m unittest discover -s scripts -p 'test_dld2010_pangola_historical_freight_denominator.py' -v
