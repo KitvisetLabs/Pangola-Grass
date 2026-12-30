@@ -627,3 +627,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [DLD2018 Sakon Nakhon dry-output scope](../research/operations/PG_DLD2018_SAKON_NAKHON_DRY_YIELD_ABSTRACT_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [DLD2018 soil carbon stock scope](../research/operations/PG_DLD2018_SAKON_NAKHON_CARBON_STOCK_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [DLD2018 density period and units](../research/operations/PG_DLD2018_SAKON_NAKHON_DENSITY_PERIOD_UNIT_SCOPE_2026-12-30.md), historical only.
