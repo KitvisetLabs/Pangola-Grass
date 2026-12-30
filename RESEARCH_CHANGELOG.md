@@ -562,3 +562,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [DLD 2003 as-of vs later annual series source scope](research/operations/PG_DLD2003_PROGRAM_ASOF_ANNUAL_SOURCE_SCOPE_2026-12-30.md), unmatched period and coverage.
 
 - 2026-12-30 [DLD May2010 area appendix count and concentration](research/operations/PG_DLD2010_PANGOLA_AREA_APPENDIX_COUNT_SCOPE_2026-12-30.md), historical text-source scope only.
+
+- 2026-12-30 [DLD May2010 visual province appendix and totals](research/operations/PG_DLD2010_PANGOLA_AREA_APPENDIX_VISUAL_AUDIT_2026-12-30.md), historical scope.
