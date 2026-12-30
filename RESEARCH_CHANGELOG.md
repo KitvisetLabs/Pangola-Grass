@@ -682,3 +682,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [TLRI 2010–11 machinery energy scope](research/operations/PG_TLRI2011_PANGOLA_MACHINERY_ENERGY_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan 2024 dryer fuel denominator scope](research/operations/PG_CHEN2024_PANGOLA_DRYER_FUEL_DENOMINATOR_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Chen2024 pooled fuel denominator](research/operations/PG_CHEN2024_PANGOLA_DRYER_WEIGHTED_FUEL_SCOPE_2026-12-30.md), historical only.
