@@ -402,3 +402,5 @@
 - 2026-12-30 [DLD2015 Pangola dairy estimated energy formula](operations/PG_DLD2015_PANGOLA_DAIRY_ESTIMATED_ENERGY_SCOPE_2026-12-30.md); rounded input estimate vs printed, no direct energy/paid evidence or prescriptions.
 
 - 2026-12-30 [DLD2015 Pangola dairy as-is protein basis](operations/PG_DLD2015_PANGOLA_DAIRY_AS_IS_PROTEIN_DENOMINATOR_SCOPE_2026-12-30.md); conditional as-is conversion and normalized cost denominator, no current paid/accepted invoice.
+
+- 2026-12-30 [DLD2015 Pangola dairy intake ratio scope](operations/PG_DLD2015_PANGOLA_DAIRY_INTAKE_RATIO_SCOPE_2026-12-30.md); displayed ratio-of-means differs reported percentages, no merchant acceptance or feed prescription.
