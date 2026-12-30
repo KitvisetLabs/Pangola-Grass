@@ -377,3 +377,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [DLD2010 goat Pangola DM/cost implied mass scope](../research/operations/PG_DLD2010_GOAT_PANGOLA_COST_MASS_SCOPE_2026-12-30.md); direct primary selected table values different conditional denominators, no matched actual paid lot or feed advice.
 
 - 2026-12-30 [KKU2020 cattle cash return denominator scope](../research/operations/PG_KKU2020_CATTLE_CASH_RETURN_SCOPE_2026-12-30.md); primary PDF text + indexed detail, difference of means not reported net cash, no corrected or current market claim.
+
+- 2026-12-30 [KKU2020 cattle component means and own roughage scope](../research/operations/PG_KKU2020_CATTLE_COST_COMPONENT_SCOPE_2026-12-30.md); provisional indexed detailed source, component sum gap118.01, own-grown not free or paid lot.
