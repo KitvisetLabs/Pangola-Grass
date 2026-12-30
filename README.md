@@ -535,3 +535,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [Synthetic paid event deduplication scope](research/operations/PG_TAS8801_2012_PANGOLA_PAYMENT_EVENT_DEDUP_SCOPE_2026-12-30.md), no actual payment/accepted mass or certification.
 
 - 2026-12-30 [New Isuwan2016 station Pangola dry-matter period](research/operations/PG_ISUWAN2016_PANGOLA_DM_PERIOD_SCOPE_2026-12-30.md), five cut aggregate and rounding, not annual or paid lot.
+
+- 2026-12-30 [Isuwan2016 conditional CP period weighting](research/operations/PG_ISUWAN2016_PANGOLA_CP_PERIOD_WEIGHTING_SCOPE_2026-12-30.md), estimator changes numeric threshold, no actual grade or feed advice.

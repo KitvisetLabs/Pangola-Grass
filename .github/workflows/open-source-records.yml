@@ -606,3 +606,6 @@ jobs:
 
       - name: Audit Isuwan2016 Pangola dry matter period
         run: python -m unittest discover -s scripts -p 'test_isuwan2016_pangola_dm_period_scope.py' -v
+
+      - name: Audit Isuwan2016 conditional Pangola CP weighting
+        run: python -m unittest discover -s scripts -p 'test_isuwan2016_pangola_cp_period_weighting.py' -v
