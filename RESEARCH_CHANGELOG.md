@@ -582,3 +582,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [2012 primary Pangola downstream stage yield scope](research/operations/PG_WONGWATANAPAIBOON2012_ETHANOL_STAGE_YIELD_SCOPE_2026-12-30.md), experimental extrapolation only.
 
 - 2026-12-30 [Chula2011 Pangola lab methane species and stage scope](research/operations/PG_CHULA2011_BIOMASS_METHANE_SPECIES_STAGE_SCOPE_2026-12-30.md), no operational or market transfer.
+
+- 2026-12-30 [2012 primary Pangola biomass stage mass denominator](research/operations/PG_WONG2012_BIOMASS_STAGE_MASS_DENOMINATOR_SCOPE_2026-12-30.md), separate assay scope only.
