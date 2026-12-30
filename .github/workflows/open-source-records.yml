@@ -600,3 +600,6 @@ jobs:
 
       - name: Audit dated Pangola lot label acceptance linkage
         run: python -m unittest discover -s scripts -p 'test_tas8801_2012_pangola_lot_label_acceptance.py' -v
+
+      - name: Audit synthetic Pangola paid event deduplication
+        run: python -m unittest discover -s scripts -p 'test_pangola_paid_event_dedup_scope.py' -v
