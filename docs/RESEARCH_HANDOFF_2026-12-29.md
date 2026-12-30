@@ -377,3 +377,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [DLD2008 Ruzi comparative asking price, no actual sales](../research/operations/PG_DLD2008_RUZI_SILAGE_ASKING_PRICE_NO_SALES_SCOPE_2026-12-30.md); historical adverse example, assessed cash/noncash separate, no transfer to Pangola or current market.
 
 - 2026-12-30 [DLD2008 Ruzi comparative quality window](../research/operations/PG_DLD2008_RUZI_SILAGE_STORAGE_QUALITY_SCOPE_2026-12-30.md); two downgrades and later measurements unavailable due own use; no shelf-life or Pangola transfer.
+
+- 2026-12-30 [DLD2008 Ruzi concentration vs retained mass](../research/operations/PG_DLD2008_RUZI_SILAGE_CONCENTRATION_RETENTION_SCOPE_2026-12-30.md); conditional mean product, 98% hypothetical mass reverses; no actual retention or species transfer.
