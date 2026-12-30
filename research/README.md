@@ -347,3 +347,5 @@
 - [DLD2006 directly verified calf buyer-cost components](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2006_CALF_COST_COMPONENT_SCOPE_2026-12-30.md): historical aggregate five-species hay, first-stage cost gap6; no current price, Pangola-only sale or feeding advice.
 
 - [DLD2006 actual intake duration boundary](https://github.com/KitvisetLabs/Pangola-Grass/blob/main/research/operations/PG_DLD2006_CALF_INTAKE_DURATION_SCOPE_2026-12-30.md): total300.37/76 matches ratio3.95, daily2.725×150 differs total108.38; no actual buyer paid Pangola or feeding advice.
+
+- 2026-12-30 [DLD2006 observed calf choice share versus quantity](operations/PG_DLD2006_CALF_PANGOLA_SHARE_SCOPE_2026-12-30.md): historical small trial, relative share falls as quantity rises; no species-specific paid cost, acceptance or current market claim.
