@@ -819,3 +819,6 @@ jobs:
 
       - name: Audit Taiwan 2015 to 2024 revised valuation bridge
         run: python -m unittest discover -s scripts -p 'test_taiwan2015_2024_revised_valuation_bridge.py' -v
+
+      - name: Audit Taiwan 2023 valuation row
+        run: python -m unittest discover -s scripts -p 'test_taiwan2023_pangola_valuation_gap.py' -v

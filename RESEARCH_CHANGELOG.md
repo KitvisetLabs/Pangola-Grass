@@ -674,3 +674,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Taiwan 2015 valuation revision in 2016/17](research/operations/PG_TAIWAN2016_PANGOLA_2015_REVISION_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan revised valuation bridge 2015–2024](research/operations/PG_TAIWAN2015_2024_REVISED_VALUATION_BRIDGE_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2023 historical valuation gap closure](research/operations/PG_TAIWAN2023_PANGOLA_VALUATION_GAP_CLOSURE_SCOPE_2026-12-30.md), historical only.
