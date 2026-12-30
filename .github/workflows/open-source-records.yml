@@ -399,3 +399,6 @@ jobs:
 
       - name: Historical KKU training and accounting scope
         run: python -m unittest discover -s scripts -p 'test_kku2007_grower_training_accounting_scope.py' -v
+
+      - name: Historical JICA storage capital estimate scope
+        run: python -m unittest discover -s scripts -p 'test_jica2013_storage_capital_estimate.py' -v

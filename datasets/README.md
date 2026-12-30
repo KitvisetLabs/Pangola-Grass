@@ -363,3 +363,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [KKU2007 mixed-use rounding scope](../research/operations/PG_KKU2007_GROWER_USE_ROUNDING_SCOPE_2026-12-30.md): published percentage cannot reconstruct exact integer counts under conditional n=130; no raw counts or paid acceptance.
 
 - 2026-12-30 [KKU2007 learning attendance vs accounting capability](../research/operations/PG_KKU2007_GROWER_TRAINING_ACCOUNTING_SCOPE_2026-12-30.md): historical reported activity, storage/accounting application gap, no causal financial effect or free input assumption.
+
+- 2026-12-30 [JICA2013 storage project capital estimate scope](../research/operations/PG_JICA2013_STORAGE_CAPITAL_ESTIMATE_SCOPE_2026-12-30.md): direct original PDF text; installed model dimensions and estimated rate, no paid facility cost/current price/actual capacity.
