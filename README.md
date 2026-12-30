@@ -581,3 +581,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [R4907 measured material fraction overlap](research/operations/PG_R4907_MATERIAL_FRACTION_OVERLAP_SCOPE_2026-12-30.md), no recovered industrial output.
 
 - 2026-12-30 [R4907 conditional analytical cellulose and establishment scope](research/operations/PG_R4907_CELLULOSE_POTENTIAL_ESTABLISHMENT_SCOPE_2026-12-30.md), not usable industrial product.
+
+- 2026-12-30 [2012 primary Pangola downstream stage yield scope](research/operations/PG_WONGWATANAPAIBOON2012_ETHANOL_STAGE_YIELD_SCOPE_2026-12-30.md), experimental extrapolation only.
