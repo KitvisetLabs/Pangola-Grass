@@ -360,3 +360,5 @@
 - 2026-12-30 [DLD2008 Ruzi concentration vs retained mass](operations/PG_DLD2008_RUZI_SILAGE_CONCENTRATION_RETENTION_SCOPE_2026-12-30.md); conditional mean product, 98% hypothetical mass reverses; no actual retention or species transfer.
 
 - 2026-12-30 [DLD2008 Ruzi missed cycle and competing own use](operations/PG_DLD2008_RUZI_SILAGE_MISSED_CYCLE_SCOPE_2026-12-30.md); only two cycles, no full-area or third-cycle quantity, no species transfer.
+
+- 2026-12-30 [DLD2008 Ruzi actual supported bags and borrowed equipment](operations/PG_DLD2008_RUZI_SILAGE_SPONSORED_INPUT_SCOPE_2026-12-30.md); assessed costs not paid invoices or independent capital, no species transfer.
