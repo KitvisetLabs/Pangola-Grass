@@ -321,3 +321,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [JICA2013 provisional equipment acceptance scope](operations/PG_JICA2013_EQUIPMENT_ACCEPTANCE_SCOPE_2026-12-30.md); official indexed monitoring, aid provision/refusal/transferred distinct, no paid autonomous enterprise.
 
 - 2026-12-30 [DLD2010 goat historical partial return scope](operations/PG_DLD2010_GOAT_PARTIAL_RETURN_SCOPE_2026-12-30.md); direct Table3 selected facts close, omitted cost counterexample, no full profit/paid Pangola lot or feed guidance.
+
+- 2026-12-30 [DLD2010 goat Pangola DM/cost implied mass scope](operations/PG_DLD2010_GOAT_PANGOLA_COST_MASS_SCOPE_2026-12-30.md); direct primary selected table values different conditional denominators, no matched actual paid lot or feed advice.
