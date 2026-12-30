@@ -501,3 +501,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [Chula2011 Pangola lab methane species and stage scope](operations/PG_CHULA2011_BIOMASS_METHANE_SPECIES_STAGE_SCOPE_2026-12-30.md), no operational or market transfer.
 
 - 2026-12-30 [2012 primary Pangola biomass stage mass denominator](operations/PG_WONG2012_BIOMASS_STAGE_MASS_DENOMINATOR_SCOPE_2026-12-30.md), separate assay scope only.
+
+- 2026-12-30 [2012 Pangola downstream output denominator sensitivity](operations/PG_WONG2012_DOWNSTREAM_OUTPUT_COST_DENOMINATOR_SCOPE_2026-12-30.md), no actual cost or price.

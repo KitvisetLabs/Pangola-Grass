@@ -684,3 +684,6 @@ jobs:
 
       - name: Audit 2012 Pangola stage mass denominator
         run: python -m unittest discover -s scripts -p 'test_wong2012_biomass_stage_mass_scope.py' -v
+
+      - name: Audit 2012 Pangola downstream output-cost denominator
+        run: python -m unittest discover -s scripts -p 'test_wong2012_downstream_cost_denominator.py' -v
