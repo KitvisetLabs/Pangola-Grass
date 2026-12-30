@@ -639,3 +639,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [Taiwan 2015 producer valuation scope](../research/operations/PG_TAIWAN2015_PANGOLA_PRODUCER_VALUE_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan 2024 historical valuation basis](../research/operations/PG_TAIWAN2024_PANGOLA_VALUATION_BASIS_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2015 valuation revision in 2016/17](../research/operations/PG_TAIWAN2016_PANGOLA_2015_REVISION_SCOPE_2026-12-30.md), historical only.

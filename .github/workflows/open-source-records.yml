@@ -813,3 +813,6 @@ jobs:
 
       - name: Audit Taiwan 2024 historical valuation basis
         run: python -m unittest discover -s scripts -p 'test_taiwan2024_pangola_valuation_basis.py' -v
+
+      - name: Audit Taiwan 2015 valuation revision
+        run: python -m unittest discover -s scripts -p 'test_taiwan2016_pangola_2015_revision.py' -v
