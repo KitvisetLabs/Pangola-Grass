@@ -573,3 +573,6 @@ jobs:
 
       - name: Audit historical Mombasa seed support and opportunity scope
         run: python -m unittest discover -s scripts -p 'test_dld2015_mombasa_seed_support_opportunity.py' -v
+
+      - name: Audit historical Mombasa protein yield aggregation
+        run: python -m unittest discover -s scripts -p 'test_dld2015_mombasa_protein_yield_aggregation.py' -v
