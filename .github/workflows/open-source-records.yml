@@ -528,3 +528,6 @@ jobs:
 
       - name: Historical DLD Pangola dairy intake ratio scope
         run: python -m unittest discover -s scripts -p 'test_dld2015_pangola_dairy_intake_ratio.py' -v
+
+      - name: Historical DLD Pangola dairy FCR denominator
+        run: python -m unittest discover -s scripts -p 'test_dld2015_pangola_dairy_fcr_ratio.py' -v
