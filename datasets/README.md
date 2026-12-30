@@ -415,3 +415,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [DLD2010 Pangola industrial capital provenance](../research/operations/PG_DLD2010_PANGOLA_INDUSTRIAL_CAPITAL_ORIGIN_SCOPE_2026-12-30.md); pooled historical grants not earned capital, separate acquisition/reserve unknown, no current price.
 
 - 2026-12-30 [DLD2010 historical mixed program output/value](../research/operations/PG_DLD2010_PANGOLA_PROGRAM_AGGREGATE_SCOPE_2026-12-30.md); aggregate value/output not Pangola-only price, separate area/target scope.
+
+- 2026-12-30 [DLD2010 Pangola historical group cash-cycle interruption](../research/operations/PG_DLD2010_PANGOLA_GROUP_CASH_CYCLE_INTERRUPTION_SCOPE_2026-12-30.md); source reported machinery/nonpayment interaction, synthetic cash vs booked counterexample not actual amount.
