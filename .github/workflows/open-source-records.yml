@@ -378,3 +378,6 @@ jobs:
 
       - name: Historical calf cost component scope
         run: python -m unittest discover -s scripts -p 'test_dld2006_calf_cost_component_scope.py' -v
+
+      - name: Historical calf intake duration scope
+        run: python -m unittest discover -s scripts -p 'test_dld2006_calf_intake_duration.py' -v
