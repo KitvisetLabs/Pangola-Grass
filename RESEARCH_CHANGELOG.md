@@ -522,3 +522,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Donsawai 2026 Pangola review cost-period scope](research/operations/PG_DONSAWAI2026_PANGOLA_REVIEW_COST_SCOPE_2026-12-30.md), exact full PDF review, not primary current price or actual payment.
 
 - 2026-12-30 [Donsawai review dated price mass scope](research/operations/PG_DONSAWAI2026_PANGOLA_DATED_PRICE_MASS_SCOPE_2026-12-30.md), Nov2021–Feb2022 historic, no current matching paid lot.
+
+- 2026-12-30 [Official dated Pangola standard numeric boundary](research/operations/PG_TAS8801_2012_PANGOLA_GRADE_BOUNDARY_2026-12-30.md), synthetic cell not certification/current quality.

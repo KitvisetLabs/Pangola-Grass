@@ -591,3 +591,6 @@ jobs:
 
       - name: Audit Donsawai dated bale price and mass scope
         run: python -m unittest discover -s scripts -p 'test_donsawai2026_pangola_dated_price_mass_scope.py' -v
+
+      - name: Audit dated Pangola grade table boundary
+        run: python -m unittest discover -s scripts -p 'test_tas8801_2012_pangola_grade_boundary.py' -v
