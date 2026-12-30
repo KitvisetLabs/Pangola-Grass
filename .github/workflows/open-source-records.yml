@@ -696,3 +696,6 @@ jobs:
 
       - name: Audit Sanchez 2008 mushroom index scope
         run: python -m unittest discover -s scripts -p 'test_sanchez2008_mushroom_index_scope.py' -v
+
+      - name: Audit Colmenares 2017 distinct controls
+        run: python -m unittest discover -s scripts -p 'test_colmenares2017_distinct_control_scope.py' -v
