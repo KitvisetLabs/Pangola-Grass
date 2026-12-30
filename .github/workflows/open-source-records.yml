@@ -804,3 +804,6 @@ jobs:
 
       - name: Audit Taiwan historical Pangola production share
         run: python -m unittest discover -s scripts -p 'test_taiwan2014_pangola_production_share.py' -v
+
+      - name: Audit Taiwan 2007 district rounding
+        run: python -m unittest discover -s scripts -p 'test_taiwan2007_pangola_district_rounding.py' -v

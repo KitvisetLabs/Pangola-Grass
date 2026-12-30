@@ -667,3 +667,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [DLD2018 carbon aggregate reconstruction limit](research/operations/PG_DLD2018_SAKON_NAKHON_CARBON_AGGREGATE_LIMIT_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [Taiwan historical Pangola production share](research/operations/PG_TAIWAN2014_PANGOLA_PRODUCTION_SHARE_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [Taiwan 2007 district rounding scope](research/operations/PG_TAIWAN2007_PANGOLA_DISTRICT_ROUNDING_SCOPE_2026-12-30.md), historical only.
