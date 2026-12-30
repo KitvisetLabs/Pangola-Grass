@@ -463,3 +463,5 @@ Read [PG-TASK-001/003/015/016](../research/operations/PG-TASK-001_015_016_PLANTI
 - 2026-12-30 [Distinct official historical Pangola cash-cost periods](../research/operations/PG_DLD_CHAINAT2010_PANGOLA_CASH_COST_PERIOD_2026-12-30.md), first-year weighted cash category vs later, no current market.
 
 - 2026-12-30 [Historical Pangola bale mass sensitivity](../research/operations/PG_DLD_CHAINAT2010_PANGOLA_BALE_MASS_SCOPE_2026-12-30.md), nominal20 vs hypothetical18kg, no actual paid accepted mass.
+
+- 2026-12-30 [Donsawai 2026 Pangola review cost-period scope](../research/operations/PG_DONSAWAI2026_PANGOLA_REVIEW_COST_SCOPE_2026-12-30.md), exact full PDF review, not primary current price or actual payment.

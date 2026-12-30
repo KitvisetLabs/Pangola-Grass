@@ -585,3 +585,6 @@ jobs:
 
       - name: Audit historical Pangola bale mass scope
         run: python -m unittest discover -s scripts -p 'test_dld_chainat2010_pangola_bale_mass.py' -v
+
+      - name: Audit Donsawai review cost period scope
+        run: python -m unittest discover -s scripts -p 'test_donsawai2026_pangola_review_cost_scope.py' -v
