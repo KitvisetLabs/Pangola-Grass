@@ -580,3 +580,5 @@
 - 2026-12-30 [R4824 zero marginal overlap scope](operations/PG_DLD2005_R4824_ZERO_MARGINAL_OVERLAP_SCOPE_2026-12-30.md), historical only.
 
 - 2026-12-30 [DLD2018 Sakon Nakhon dry-output scope](operations/PG_DLD2018_SAKON_NAKHON_DRY_YIELD_ABSTRACT_SCOPE_2026-12-30.md), historical only.
+
+- 2026-12-30 [DLD2018 soil carbon stock scope](operations/PG_DLD2018_SAKON_NAKHON_CARBON_STOCK_SCOPE_2026-12-30.md), historical only.

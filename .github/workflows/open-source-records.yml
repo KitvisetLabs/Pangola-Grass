@@ -792,3 +792,6 @@ jobs:
 
       - name: Audit DLD2018 Sakon Nakhon dry yield
         run: python -m unittest discover -s scripts -p 'test_dld2018_sakon_nakhon_dry_yield.py' -v
+
+      - name: Audit DLD2018 soil carbon stock
+        run: python -m unittest discover -s scripts -p 'test_dld2018_sakon_nakhon_carbon_stock.py' -v
