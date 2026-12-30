@@ -615,3 +615,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [2005 historical ranked grower constraints](../research/operations/PG_DLD2005_R4824_RANKED_CONSTRAINT_SCOPE_2026-12-30.md), no prevalence or current market.
 
 - 2026-12-30 [2005 historical before/after denominator](../research/operations/PG_DLD2005_R4824_BEFORE_AFTER_DENOMINATOR_SCOPE_2026-12-30.md), no causal or paired inference.
+
+- 2026-12-30 [R4824 occupation and entry denominator scope](../research/operations/PG_DLD2005_R4824_OCCUPATION_ENTRY_SCOPE_2026-12-30.md), historical only.
