@@ -514,3 +514,5 @@ This log records material changes to the public research knowledge base. It is n
 - 2026-12-30 [Historical Mombasa protein yield aggregation](research/operations/PG_DLD2015_MOMBASA_PROTEIN_YIELD_AGGREGATION_2026-12-30.md), matched products vs aggregate product, not Pangola or feeding guidance.
 
 - 2026-12-30 [Historic Mombasa fresh/dry/protein denominator](research/operations/PG_DLD2015_MOMBASA_FRESH_DRY_PROTEIN_BASIS_SCOPE_2026-12-30.md), different species, no dry sale rate or feeding advice.
+
+- 2026-12-30 [Distinct official historical Pangola cash-cost periods](research/operations/PG_DLD_CHAINAT2010_PANGOLA_CASH_COST_PERIOD_2026-12-30.md), first-year weighted cash category vs later, no current market.
