@@ -624,3 +624,6 @@ jobs:
 
       - name: Audit DLD 2004 commercial Pangola means
         run: python -m unittest discover -s scripts -p 'test_dld2004_commercial_mean_scope.py' -v
+
+      - name: Audit DLD 2004 Pangola household and assessed cost scope
+        run: python -m unittest discover -s scripts -p 'test_dld2004_commercial_area_weight_scope.py' -v

@@ -509,3 +509,5 @@
 - 2026-12-30 [Historical forage audit water and own-use scope](operations/PG_SAO2018_FORAGE_PROGRAM_WATER_OWN_USE_SCOPE_2026-12-30.md), no Pangola-specific payment or water price.
 
 - 2026-12-30 [DLD 2004 commercial Pangola primary survey and mean scope](operations/PG_DLD2004_COMMERCIAL_PANGOLA_MEAN_SCOPE_2026-12-30.md), no current claim.
+
+- 2026-12-30 [DLD 2004 Pangola assessed cost and household area scope](operations/PG_DLD2004_COMMERCIAL_PANGOLA_AREA_WEIGHT_SCOPE_2026-12-30.md), no verified paid cost or present rate.
