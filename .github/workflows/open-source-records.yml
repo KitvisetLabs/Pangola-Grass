@@ -660,3 +660,6 @@ jobs:
 
       - name: Audit historical DLD physical grading scale
         run: python -m unittest discover -s scripts -p 'test_dld2010_physical_grading_scale_scope.py' -v
+
+      - name: Audit historical DLD impurity rubric ambiguity
+        run: python -m unittest discover -s scripts -p 'test_dld2010_impurity_threshold_scope.py' -v
