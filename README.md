@@ -417,3 +417,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led repository research/software 
 - 2026-12-30 [JARQ2008 actual energy-balance sign scope](research/operations/PG_JARQ2008_ENERGY_BALANCE_SCOPE_2026-12-30.md); direct visual trial table and prose discrepancy, no corrected source/market/feeding claim.
 
 - 2026-12-30 [JARQ2008 historical as-is energy cost denominator](research/operations/PG_JARQ2008_ENERGY_AS_IS_COST_SCOPE_2026-12-30.md); selected direct trial sample basis, normalized index only, no actual paid value or feed advice.
+
+- 2026-12-30 [JARQ2008 historical energy ratio denominator](research/operations/PG_JARQ2008_ENERGY_RATIO_DENOMINATOR_SCOPE_2026-12-30.md); direct trial sample ratios vs animal aggregate, no corrected source/paid energy/feeding claim.
