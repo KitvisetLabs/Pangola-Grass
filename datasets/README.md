@@ -451,3 +451,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [DLD2015 Pangola dairy intake ratio scope](../research/operations/PG_DLD2015_PANGOLA_DAIRY_INTAKE_RATIO_SCOPE_2026-12-30.md); displayed ratio-of-means differs reported percentages, no merchant acceptance or feed prescription.
 
 - 2026-12-30 [DLD2015 Pangola dairy FCR denominator](../research/operations/PG_DLD2015_PANGOLA_DAIRY_FCR_RATIO_SCOPE_2026-12-30.md); ordinary and corrected milk ratio-of-means differ printed, no correction or feed advice.
+
+- 2026-12-30 [Historical FCM formula estimator boundary](../research/operations/PG_DLD2015_PANGOLA_DAIRY_FCM_FORMULA_SCOPE_2026-12-30.md), ratio of means not paired estimator, no current market or feeding claim; next new primary or matched paid/accepted evidence.
