@@ -789,3 +789,6 @@ jobs:
 
       - name: Audit R4824 zero marginal overlap
         run: python -m unittest discover -s scripts -p 'test_dld2005_r4824_zero_marginal_overlap.py' -v
+
+      - name: Audit DLD2018 Sakon Nakhon dry yield
+        run: python -m unittest discover -s scripts -p 'test_dld2018_sakon_nakhon_dry_yield.py' -v
