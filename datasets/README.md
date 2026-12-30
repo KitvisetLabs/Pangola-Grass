@@ -583,3 +583,5 @@ The template is blank and contains no trial results. Do not treat generic litera
 - 2026-12-30 [1970 historical two-plot mass](../research/operations/PG_BALBUENA1970_PLOT_MASS_SCOPE_2026-12-30.md), no annual or accepted market inference.
 
 - 2026-12-30 [1970 historical observation window](../research/operations/PG_BALBUENA1970_OBSERVATION_WINDOW_SCOPE_2026-12-30.md), not annual or accepted market inference.
+
+- 2026-12-30 [2005 historical forage seed economics comparator](../research/operations/PG_DLD2005_SEED_ECONOMIC_DENOMINATOR_SCOPE_2026-12-30.md), no species/product transfer.
