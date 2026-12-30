@@ -496,3 +496,5 @@
 - 2026-12-30 [Historical impurity rubric threshold overlap and gap](operations/PG_DLD2010_PHYSICAL_GRADING_IMPURITY_THRESHOLD_SCOPE_2026-12-30.md), no grade certification.
 
 - 2026-12-30 [Loei2026 visual table scaling and mean adverse](operations/PG_LOEI2026_VISUAL_TABLE_SCALING_MEAN_ADVERSE_2026-12-30.md), no actual cultivation or market.
+
+- 2026-12-30 [Loei2026 two-stage acceptance threshold](operations/PG_LOEI2026_TWO_STAGE_ACCEPTANCE_THRESHOLD_SCOPE_2026-12-30.md), purely conditional no market evidence.
