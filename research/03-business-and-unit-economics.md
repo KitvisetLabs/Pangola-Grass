@@ -534,3 +534,5 @@
 - 2026-12-30 [Vietnam 2019 historical drying component allocation](operations/PG_BUI2019_DRYING_COMPONENT_COST_SCOPE_2026-12-30.md), estimated partial stage only.
 
 - 2026-12-30 [1970 bilingual Dominican Pangola mass scope](operations/PG_MARTINEZ1970_BILINGUAL_MASS_SCOPE_2026-12-30.md), historical abstract discrepancy only.
+
+- 2026-12-30 [1970 historical two-plot mass](operations/PG_BALBUENA1970_PLOT_MASS_SCOPE_2026-12-30.md), no annual or accepted market inference.
