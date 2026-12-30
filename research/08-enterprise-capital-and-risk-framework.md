@@ -333,3 +333,5 @@ Private Banking, Lombard lending, private credit, crowdfunding, การค้�
 - 2026-12-30 [JARQ2008 historical as-is energy cost denominator](operations/PG_JARQ2008_ENERGY_AS_IS_COST_SCOPE_2026-12-30.md); selected direct trial sample basis, normalized index only, no actual paid value or feed advice.
 
 - 2026-12-30 [JARQ2008 historical energy ratio denominator](operations/PG_JARQ2008_ENERGY_RATIO_DENOMINATOR_SCOPE_2026-12-30.md); direct trial sample ratios vs animal aggregate, no corrected source/paid energy/feeding claim.
+
+- 2026-12-30 [JARQ2008 historical cage recovery variance scope](operations/PG_JARQ2008_CAGE_RECOVERY_VARIATION_SCOPE_2026-12-30.md); source table/prose SD disagreement, no corrected calibration/carbon/feed/market claim.
