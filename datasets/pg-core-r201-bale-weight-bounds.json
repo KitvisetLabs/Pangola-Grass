@@ -1,0 +1,19 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 201,
+  "date": "2027-01-01",
+  "parent": "c10db24553e9a03804b0e82e35059fa05b077732",
+  "qualified_actual": null,
+  "id": "PG-CORE-R201",
+  "source": "research/operations/PG_CORE_R201_HISTORIC_BALE_WEIGHT_BOUNDS_2027-01-01.md",
+  "source_approx_bale_kg": [
+    18,
+    20
+  ],
+  "historical_separate_price_bale": 100,
+  "conditional_price_kg": [
+    5,
+    5.555555555555555
+  ],
+  "actual_sale_join": null
+}

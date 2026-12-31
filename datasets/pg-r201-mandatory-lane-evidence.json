@@ -1,0 +1,44 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 201,
+  "date": "2027-01-01",
+  "parent": "c10db24553e9a03804b0e82e35059fa05b077732",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R201",
+      "source": "research/operations/PG_R201_AIR_N_SOIL_LAYER_MASS_DENOMINATOR_2027-01-01.md",
+      "planted_soil_mg": [
+        1.688,
+        0.696,
+        1.845
+      ],
+      "soil_only_middle": 0.1645779144005675,
+      "system_middle": 0.1127856101118133,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R201",
+      "source": "research/operations/PG_R201_FUEL_END_OF_LIFE_CREDIT_AUDIT_2027-01-01.md",
+      "preprint_rights": "CC BY4.0",
+      "projected_total_credit_t": 52864.27,
+      "production_t": 13098.56,
+      "net_credit_t": 39765.71,
+      "conditional_volume_t": 13098.624,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R201",
+      "source": "research/operations/PG_R201_FOOD_STARCH_RATE_NOT_MASS_2027-01-01.md",
+      "indexed_approx_rate_ratio": 2,
+      "synthetic_total": [
+        10,
+        10
+      ],
+      "isolated_starch": null,
+      "hunter_original_table": false,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

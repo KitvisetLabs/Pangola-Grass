@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R201 (four distinct primary streams)
+- CORE historical bale weight range/price scope; AIR-N soil layer denominators and rank reversal; FUEL downstream credit reconciliation; FOOD starch rate/mass distinction and Hunter/Kenya holds. [Core](datasets/pg-core-r201-bale-weight-bounds.json), [special](datasets/pg-r201-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R200 (four distinct primary streams)
 - CORE historic local acreage denominator; AIR-N rice-only tracer mass; FUEL exact preprint GHG credit reconciliation and renewability discrepancy; FOOD tissue-local starch identity and Hunter/Kenya holds. [Core](datasets/pg-core-r200-local-market-area.json), [special](datasets/pg-r200-mandatory-lane-evidence.json). Actual endpoints held.
 

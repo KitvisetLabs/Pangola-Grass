@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R201 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R201](research/operations/PG_CORE_R201_HISTORIC_BALE_WEIGHT_BOUNDS_2027-01-01.md)
+- [PG-AIR-N-R201](research/operations/PG_R201_AIR_N_SOIL_LAYER_MASS_DENOMINATOR_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R201](research/operations/PG_R201_FUEL_END_OF_LIFE_CREDIT_AUDIT_2027-01-01.md)
+- [PG-FOOD-R201](research/operations/PG_R201_FOOD_STARCH_RATE_NOT_MASS_2027-01-01.md)
+- [Original core data](datasets/pg-core-r201-bale-weight-bounds.json); [three special lanes](datasets/pg-r201-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R200 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R200](research/operations/PG_CORE_R200_HISTORIC_LOCAL_MARKET_AREA_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R200](research/operations/PG_R200_AIR_N_RICE_ONLY_TRACER_MASS_2027-01-01.md)

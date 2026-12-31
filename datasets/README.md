@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R201 core agronomy evidence](pg-core-r201-bale-weight-bounds.json)
+- [R201 separate three special lanes](pg-r201-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R200 core agronomy evidence](pg-core-r200-local-market-area.json)
 - [R200 separate three special lanes](pg-r200-mandatory-lane-evidence.json) — qualified endpoints null.
 
