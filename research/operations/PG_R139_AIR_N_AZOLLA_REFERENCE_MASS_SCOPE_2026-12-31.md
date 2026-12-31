@@ -1,0 +1,8 @@
+# PG-AIR-N R139 — มวลไนโตรเจนตรึงขึ้นกับพืชอ้างอิงแม้ N-yield เท่ากัน
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/eeebdaa7e63f9b447fb357b1b980637f869f7c90). Desk evidence only.
+
+Kulasooriya et al. (1988), Isotopic Studies on N₂-Fixation in Azolla and the Availability of its Nitrogen to Rice, Symbiosis 6:151–166, [university-hosted primary PDF, Tables 1–2 p.158](https://dalspaceb.library.dal.ca/server/api/core/bitstreams/78de3766-f29a-4141-825f-724c09b62b98/content#page=8). Full original study inspected; exact reuse license unverified, limited factual arithmetic. Historical rice-associated field Azolla evidence from Sri Lanka, not Pangola.
+
+For A. pinnata in the same reported monoculture category, total N-yield 23.1 kg/ha with either reference plant. Using Salvinia comparator, fixed fraction61.5%→23.1×.615=14.2065 kg N/ha, consistent with reported14.2; using Lemna comparator 54.8%→12.6588, consistent with12.7. Conditional difference 1.5477 kg/ha or 6.7 percentage points despite same total N-yield. Reported uncertainties overlap; this is comparison of alternative source estimates, not extra fixed N or independent replicate difference. Cannot treat either estimate as rice/Pangola recovered N. Authors warn crop recovery comparisons can mix differently sized labeled reference pools, so preserve denominators.
+
+Next: matched source atmospheric fraction and crop-recovered label with reference and uncertainty. No agronomic application instructions, chemical synthesis or organism release. Accepted Pangola N yield null.

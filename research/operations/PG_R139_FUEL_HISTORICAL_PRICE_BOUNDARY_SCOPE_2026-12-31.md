@@ -1,0 +1,8 @@
+# PG-BIOMASS-FUEL R139 — ต้นทุนโรงกลั่น ราคาขาย และบริบทแบบจำลองเชื้อเพลิงไทยในอดีต
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/eeebdaa7e63f9b447fb357b1b980637f869f7c90). Desk evidence only.
+
+Kumar, Salam, Shrestha and Ackom (2013), An Assessment of Thailand’s Biofuel Development, Sustainability 5:1577–1597, [DOI](https://doi.org/10.3390/su5041577) [DTU-hosted version of record, Tables 5–6](https://orbit.dtu.dk/files/55339422/An_Assessment.pdf#page=11). Full article PDF; CC BY 3.0 [license](http://creativecommons.org/licenses/by/3.0/). Historical Thailand alternative mixed-residue fuel scenarios, not measured rice-straw/dry Pangola batch. 2011 national displacement estimates for ethanol as gasoline substitute and alternatively biomass diesel have distinct denominators and compete for the same residue pool; they cannot be added as a simultaneous outcome.
+
+Historical observed price-structure table on 5 Nov 2012 compares E10 and E20 gasohol retail36.73 vs31.28 THB/L: gap5.45. Ex-refinery23.0134 vs22.7818: gap0.2316; State Oil Fund contributions +2.3 vs −2.3: gap4.6. Conditional residual5.45−0.2316−4.6=0.6184 THB/L attributable only to other listed components/rounding combined (not producer profit). This illustrates that old retail fuel prices are not biomass production costs, market price today, or neat finished gasoline/diesel. Different blend energy contents also prevent equal-service inference.
+
+Next: independent current source-specific product qualification, price-date boundary, separate tax/subsidy and distribution, equivalent service comparison. No manufacturing, operating or blending recommendations. Qualified rice-straw/dry Pangola finished fuel/cost null.

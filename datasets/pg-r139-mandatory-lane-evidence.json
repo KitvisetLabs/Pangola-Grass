@@ -1,0 +1,50 @@
+{
+  "round": "R139",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "eeebdaa7e63f9b447fb357b1b980637f869f7c90",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://dalspaceb.library.dal.ca/server/api/core/bitstreams/78de3766-f29a-4141-825f-724c09b62b98/content#page=8",
+      "scope": "alternative Azolla Ndfa reference calculation same total N",
+      "calculations": {
+        "conditional_fixed_N_kg_ha": [
+          14.2065,
+          12.658800000000001
+        ],
+        "conditional_difference": 1.547699999999999,
+        "reference_share_difference_pp": 6.7
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.3390/su5041577",
+      "scope": "historical Thai gasohol price structure and alternate residue scenarios",
+      "calculations": {
+        "retail_gap_THB_L": 5.45,
+        "ex_refinery_gap_THB_L": 0.2316,
+        "fund_gap_THB_L": 4.6,
+        "conditional_residual_THB_L": 0.6184
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.1139/b82-166",
+      "scope": "original abstract direct leaf starch and isotope allocation, synthetic illustration only",
+      "calculations": {
+        "synthetic_total_ratio": 1.6,
+        "synthetic_starch_ratio": 2,
+        "synthetic_other_pool": [
+          60,
+          80
+        ]
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "Kumar et al CC BY3.0; other exact reuse licenses unverified; original facts and arithmetic",
+  "next": "independently validate qualified endpoint and preserve all remaining lanes"
+}

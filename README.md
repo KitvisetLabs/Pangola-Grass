@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R139 mandatory research outcomes / ผลวิจัยสามสาย
+- [R139 PG-AIR-N](research/operations/PG_R139_AIR_N_AZOLLA_REFERENCE_MASS_SCOPE_2026-12-31.md)
+- [R139 PG-BIOMASS-FUEL](research/operations/PG_R139_FUEL_HISTORICAL_PRICE_BOUNDARY_SCOPE_2026-12-31.md)
+- [R139 PG-FOOD-01](research/operations/PG_R139_FOOD_STARCH_PARTITION_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r139-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R138 mandatory research outcomes / ผลวิจัยสามสาย
 - [R138 PG-AIR-N](research/operations/PG_R138_AIR_N_GRAIN_RECOVERY_SCOPE_2026-12-31.md)
 - [R138 PG-BIOMASS-FUEL](research/operations/PG_R138_FUEL_COST_BOUNDARY_SCOPE_2026-12-31.md)

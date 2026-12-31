@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R139
+- Azolla N reference mass estimate, historical Thai fuel price boundary, Pangola starch partition and label scope. [Evidence](datasets/pg-r139-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R138
 - Rice grain vs whole-plant recovered label, Thai ethanol logistics/capital denominator, direct Pangola starch enzyme-band evidence. [Evidence](datasets/pg-r138-mandatory-lane-evidence.json). No physical trial.
 

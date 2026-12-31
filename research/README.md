@@ -1,5 +1,11 @@
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
+### R139 ผลตรวจหลักฐานสามสาย
+- [R139 PG-AIR-N](operations/PG_R139_AIR_N_AZOLLA_REFERENCE_MASS_SCOPE_2026-12-31.md)
+- [R139 PG-BIOMASS-FUEL](operations/PG_R139_FUEL_HISTORICAL_PRICE_BOUNDARY_SCOPE_2026-12-31.md)
+- [R139 PG-FOOD-01](operations/PG_R139_FOOD_STARCH_PARTITION_SCOPE_2026-12-31.md)
+- [ข้อมูลหลักฐาน](../datasets/pg-r139-mandatory-lane-evidence.json)
+
 ### R138 ผลตรวจหลักฐานสามสาย
 - [R138 PG-AIR-N](operations/PG_R138_AIR_N_GRAIN_RECOVERY_SCOPE_2026-12-31.md)
 - [R138 PG-BIOMASS-FUEL](operations/PG_R138_FUEL_COST_BOUNDARY_SCOPE_2026-12-31.md)
