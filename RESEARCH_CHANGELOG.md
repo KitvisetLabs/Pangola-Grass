@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R130
+- Residue source C:N consistency, diesel-labelled model LCA baseline, Thai dried animal-feed standard not human food. [Evidence](datasets/pg-r130-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R129
 - Rice N factorial contrast, co-product diesel ranking, pure versus mixed Pangola soluble-carbohydrate nonidentification. [Evidence](datasets/pg-r129-mandatory-lane-evidence.json). No physical trial.
 

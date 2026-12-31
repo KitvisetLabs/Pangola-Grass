@@ -73,3 +73,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R129 PG-BIOMASS-FUEL](PG_R129_FUEL_COPRODUCT_RANK_SCOPE_2026-12-31.md)
 - [R129 PG-FOOD-01](PG_R129_FOOD_SOLUBLE_CARBOHYDRATE_MIXTURE_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r129-mandatory-lane-evidence.json)
+
+
+## R130 substantive follow-up
+- [R130 PG-AIR-N](PG_R130_AIR_N_RESIDUE_CN_SCOPE_2026-12-31.md)
+- [R130 PG-BIOMASS-FUEL](PG_R130_FUEL_BIODIESEL_MODEL_BOUNDARY_SCOPE_2026-12-31.md)
+- [R130 PG-FOOD-01](PG_R130_FOOD_HAY_STANDARD_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r130-mandatory-lane-evidence.json)

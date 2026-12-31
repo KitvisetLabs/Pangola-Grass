@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R130 mandatory research outcomes
+- [R130 PG-AIR-N](research/operations/PG_R130_AIR_N_RESIDUE_CN_SCOPE_2026-12-31.md)
+- [R130 PG-BIOMASS-FUEL](research/operations/PG_R130_FUEL_BIODIESEL_MODEL_BOUNDARY_SCOPE_2026-12-31.md)
+- [R130 PG-FOOD-01](research/operations/PG_R130_FOOD_HAY_STANDARD_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r130-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R129 mandatory research outcomes
 - [R129 PG-AIR-N](research/operations/PG_R129_AIR_N_RESIDUE_INTERACTION_SCOPE_2026-12-31.md)
 - [R129 PG-BIOMASS-FUEL](research/operations/PG_R129_FUEL_COPRODUCT_RANK_SCOPE_2026-12-31.md)
