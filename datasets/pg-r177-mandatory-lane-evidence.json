@@ -1,0 +1,81 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R177",
+      "parent": "a57e28a14e7e93a7c98b5df6d461ca7f5bc20600",
+      "source": {
+        "url": "https://revistatsa.uady.mx/es/article/download/3195/1455/14133#page=1",
+        "doi": "10.56369/tsaes.3195",
+        "credit": "Oyange, Kanya, Chemining'wa, Njiruh (2020) Tropical Subtropical Agroecosystems 23:#70",
+        "rights": "CC BY4 explicitly PDF first page",
+        "additional": "https://revistatsa.uady.mx/en/article/view/3195"
+      },
+      "metrics": {
+        "scheme_count": 6,
+        "sampling_named_points": 8,
+        "polymorphic_chars": 9,
+        "total_chars": 13,
+        "ratio": 0.6923076923076923,
+        "filiculoides_reported_scheme_count": 4,
+        "filiculoides_named_location_count": 5,
+        "actual_n_uptake": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Distinct species-characterization paper, same research team as R174–176. Six schemes, eight named sampling points (Taveta and TARDA each two), nine polymorphic characters among 13 (9/13=.6923). Abstract lists five filiculoides-associated locations while calling them four schemes; Tana River/TARDA alias unclear, preserve scope conflict. Fulltext methods eight samples, discussion seven accessions; no sample disappearance inferred. Taxonomy alone cannot establish source of nitrogen or actual crop N uptake. R176 Table21 mismatches remain unresolved. Invasive hazard context; no cultivation recommendation."
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R177",
+      "parent": "a57e28a14e7e93a7c98b5df6d461ca7f5bc20600",
+      "source": {
+        "url": "https://elibrary.asabe.org/abstract.asp?aid=45100&redir=&redirType=&t=1",
+        "doi": "10.13031/trans.57.10507",
+        "credit": "Kim, Lee, Lee, Suh (2014) Transactions ASABE 57:1415–1424",
+        "rights": "publisher abstract only, copyright ASABE; facts only",
+        "additional": "https://experts.umn.edu/en/publications/environmental-and-economic-implications-of-bioethanol-blending-fo/"
+      },
+      "metrics": {
+        "blend_price_usd_l": 1.864,
+        "gasoline_price_usd_l": 1.87,
+        "price_gap_usd_l": 0.006,
+        "relative_price_gap_pct": 0.3208556149732589,
+        "domestic_ghg_g_l": 2614,
+        "import_ghg_g_l": 1907,
+        "gasoline_ghg_g_l": 2885,
+        "conditional_reductions_pct": [
+          9.393414211438477,
+          33.89948006932409
+        ],
+        "actual_fuel": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Historical South Korea modeled E5 blended-price 1.864 vs conventional1.870 USD/L; difference .006 (0.3209%), not pure ethanol cost or today's price. New denominator audit beyond prior R143 Kim source: domestic 2614/2885=.9061 and import1907/2885=.6610 are remaining fractions, reductions9.393% and33.899% (not 90.6% and66.1% removal). Abstract system boundary cradle-to-gate; no extrapolation to fuel-use tailpipe or actual compliant gasoline/diesel; no actual cost. Distinct new comparison from prior source, not independent replication; no process details."
+    },
+    {
+      "task": "PG-FOOD-R177",
+      "parent": "a57e28a14e7e93a7c98b5df6d461ca7f5bc20600",
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41047603/",
+        "doi": "10.1093/aob/mcaf212",
+        "credit": "Burton, Ceci, MacKinnon, Masters, Randrianarimanana, Ryan, Turnbull, Ulian and Vorontsova (2026), Ann Bot 137:141–157",
+        "rights": "CC BY4 at Imperial author deposit",
+        "additional": "https://spiral.imperial.ac.uk/entities/publication/966e2f1d-48a6-4091-a1c0-b7b7befcc994"
+      },
+      "metrics": {
+        "phylogeny_species": 46,
+        "crop_lineages": 4,
+        "food_species_fraction": 0.08695652173913043,
+        "reported_divergence_mya": [
+          2,
+          6
+        ],
+        "pangola_food_assay": null,
+        "r168_held": true,
+        "kenya_species": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Genus-level primary nuclear phylogeny 46 species, four named cereal crop species (D.exilis, D.iburua, D.compacta, D.sanguinalis) in four distinct lineages, 4/46=8.6957% sampled species, not fraction of all genus or edible species. Estimated crop/wild divergence 2–6 million years, not chronology of domestication. Related genus not proof of shared food use, grain not leaves/stems, no Pangola or Kenya material assay. R168 inferred trough170 and breakdown110 RVU held. Kabarak original news https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and graduation PDF https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 still indicate safety refinement; native https://ir.kabarak.ac.ke/search?query=grass%20ugali and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith+Wandia inaccessible; indexed KIPI/KEBS filing search no verified original. No proof of absence, no consumption or contact. Next obtain original voucher/part/analytical qualification."
+    }
+  ]
+}

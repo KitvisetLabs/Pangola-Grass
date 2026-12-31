@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R177 (four distinct primary streams)
+- CORE dry vs protein growth; AIR-N accession identity; FUEL blend price and remaining fractions; FOOD genus phylogeny and Kenya monitoring. [Core](datasets/pg-core-r177-harvest-interval-yield.json), [special](datasets/pg-r177-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R176 (four distinct primary streams)
 - CORE cutting dry/wet yield; AIR-N Table21 reconciliation supersedes R175 abstract matching; FUEL historic model sensitivity; FOOD native grain molecular identity and Kenya monitoring. [Core](datasets/pg-core-r176-cutting-dry-mass.json), [special](datasets/pg-r176-mandatory-lane-evidence.json). Actual endpoints held.
 
