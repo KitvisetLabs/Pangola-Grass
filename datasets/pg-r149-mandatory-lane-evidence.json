@@ -1,0 +1,73 @@
+{
+  "round": "R149",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "fea87d4b94a8f216e6da53269d49c240e91e3d4e",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1016/0378-4290(94)00097-V",
+      "scope": "Becker et al 1995 indexed author abstract, 1991–92 irrigated rice, Sesbania stand and historical costs",
+      "rights": "full paper and reuse license not established",
+      "reported": {
+        "denser_stand_plants_m2_lower_open": 100,
+        "comparison_range_plants_m2": [
+          20,
+          40
+        ],
+        "additional_historical_cost_USD_ha": 16
+      },
+      "computed": {
+        "conditional_min_ratio_open": 2.5,
+        "cost_USD_m2": 0.0016
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.biombioe.2024.107580",
+      "scope": "Deka et al 2025 Assam GIS potential; limited carbon footprint, not full lifecycle",
+      "rights": "CC BY 4.0 primary version of record",
+      "reported": {
+        "aggregate_CF_tCO2e_year": 421.84,
+        "straw_t_year": 4411,
+        "methanol_t_year_approx_lower": 1215
+      },
+      "computed": {
+        "CF_kg_per_kg_straw": 0.09563364316481524,
+        "conditional_CF_per_kg_methanol_at_1215": 0.34719341563786005
+      },
+      "excluded": [
+        "storage and preprocessing carbon/cost",
+        "gasification and syngas emission data unavailable"
+      ],
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.eng.2026.04.021",
+      "scope": "Shen et al 2026 primary abstract and section3.6 explicitly molar conversion from glucose to amylose",
+      "rights": "CC BY 4.0 confirmed publisher link",
+      "reported": {
+        "glucose_g_L": 5.4,
+        "starch_g_L": 3.5,
+        "conversion_molar_pct": 71.93
+      },
+      "computed": {
+        "mass_ratio_pct": 64.81481481481481,
+        "conditional_molar_repeat_ratio_pct": 72.0164609053498,
+        "molar_pp_difference": 0.08646090534979578
+      },
+      "kenya": {
+        "official_booklet": "https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9",
+        "pdf_page": 9,
+        "printed_page": 7,
+        "date": "2023-12-15",
+        "reported_status": "refining process toward requisite health/safety standards",
+        "IR_OPAC": "Edgar Ruto native query inaccessible",
+        "KIPI_KEBS": "indexed search no matching authoritative result"
+      },
+      "accepted": null
+    }
+  ]
+}
