@@ -1,0 +1,89 @@
+{
+  "round": "R125",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "a3f2ea78df9c9a4e2797f6b279ae62267a022a61",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R125_AIR_N_TRACER_SOURCE_DENOMINATOR_SCOPE_2026-12-31.md",
+      "sources": [
+        "https://doi.org/10.3389/fpls.2023.1271325",
+        "https://doi.org/10.1071/EA9800582"
+      ],
+      "rights": "Frontiers CC BY; CSIRO abstract restricted; factual arithmetic",
+      "fertilizer_tracer_direction_pct": [
+        45.44,
+        29.73,
+        24.83
+      ],
+      "within_plant_shares_pct": [
+        57.61,
+        42.39
+      ],
+      "conditional_total_input_shares_pct": [
+        26.177984,
+        19.262016
+      ],
+      "other_prose_series": [
+        29.48,
+        19.5,
+        51.02
+      ],
+      "pangola_field_dry_matter_t_ha": 26,
+      "air_origin_n": null,
+      "qualified_n": null,
+      "water_quality": null,
+      "cost": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R125_FUEL_ETHANOL_LCA_RANGE_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.biortech.2012.01.094",
+      "rights": "indexed primary abstract; redistribution unverified",
+      "modeled_energy_mj_L": [
+        10,
+        17.6
+      ],
+      "modeled_co2_kg_L": [
+        -0.5,
+        1.6
+      ],
+      "modeled_jpy_L": [
+        84.9,
+        144.3
+      ],
+      "synthetic_100L_cost_jpy": [
+        8490,
+        14430
+      ],
+      "matched_row": null,
+      "accepted_gasoline_diesel_mass": null,
+      "cost": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R125_FOOD_EXTRACTABLE_CARBOHYDRATE_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1071/AR9730309",
+      "rights": "CSIRO abstract; reuse unverified",
+      "approx_extractable_carbohydrate_pct": [
+        9,
+        7.2
+      ],
+      "difference_pp": 1.8,
+      "ratio": 1.25,
+      "synthetic_nonstarch_starch_examples": [
+        [
+          9,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "actual_starch": null,
+      "human_clearance": null
+    }
+  ]
+}

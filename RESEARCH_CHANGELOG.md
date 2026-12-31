@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R125
+- Fertilizer tracer denominator control, historical ethanol LCA range, Pangola extractable carbohydrate not starch. [Evidence](datasets/pg-r125-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R124
 - Soil tracer heterogeneity, historical straw logistics denominators, Pangola leaf/stem concentration and age ambiguity. [Evidence](datasets/pg-r124-mandatory-lane-evidence.json). Literature and calculations only.
 

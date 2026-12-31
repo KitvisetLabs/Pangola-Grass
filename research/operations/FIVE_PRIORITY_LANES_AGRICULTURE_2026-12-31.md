@@ -38,3 +38,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R124 PG-BIOMASS-FUEL](PG_R124_FUEL_STRAW_LOGISTICS_COST_SCOPE_2026-12-31.md)
 - [R124 PG-FOOD-01](PG_R124_FOOD_PANGOLA_CELL_WALL_PROXY_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r124-mandatory-lane-evidence.json)
+
+
+## R125 substantive follow-up
+- [R125 PG-AIR-N](PG_R125_AIR_N_TRACER_SOURCE_DENOMINATOR_SCOPE_2026-12-31.md)
+- [R125 PG-BIOMASS-FUEL](PG_R125_FUEL_ETHANOL_LCA_RANGE_SCOPE_2026-12-31.md)
+- [R125 PG-FOOD-01](PG_R125_FOOD_EXTRACTABLE_CARBOHYDRATE_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r125-mandatory-lane-evidence.json)
