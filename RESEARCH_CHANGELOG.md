@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R191 (four distinct primary streams)
+- CORE gross unit revenue scope; AIR-N original visual immediate tiller identities; FUEL Thai residue LCA discrepancy; FOOD native leaf retention accounting and Kenya monitoring. [Core](datasets/pg-core-r191-gross-unit-price.json), [special](datasets/pg-r191-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R190 (four distinct primary streams)
 - CORE harvest selection; AIR-N original Table IV/V visual partition resolves rounded abstract remainder; FUEL residue boundary; FOOD native leaf denominator and original Britz table. [Core](datasets/pg-core-r190-harvest-selection.json), [special](datasets/pg-r190-mandatory-lane-evidence.json). Actual endpoints held.
 

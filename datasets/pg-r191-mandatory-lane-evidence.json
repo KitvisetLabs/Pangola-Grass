@@ -1,0 +1,118 @@
+{
+  "round": 191,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "8985ef501a310bd284d701c322e16552d7332d7c",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6ddd/425887/231d904adc8e/plntphys00537-0056.png",
+      "additional": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6ddd/425887/27dd8ba969f3/plntphys00537-0057.png",
+      "doi": "10.1104/pp.68.1.48",
+      "scope": "Eskew et al1981 original visual p50 TableIII immediately harvested single tillers experiments3/4 distinct from remaining plants at maturity TablesIV/V p51; same lineage R190",
+      "rights": "ASPB1981 copyright scan read, no reproduction; factual numbers only. R188 Okamoto CC BY-NC-ND4 preserved.",
+      "observed": {
+        "experiment3_immediate_panicle_atom_excess": 0.065,
+        "experiment3_immediate_inner_sheath_atom_excess": 0.091,
+        "experiment4_immediate_panicle_atom_excess": 0.003,
+        "experiment4_immediate_second_leaf_atom_excess": -0.002,
+        "experiment3_maturity_panicle_atom_excess": 0.344,
+        "experiment3_early_panicle_atom_excess": 0.284,
+        "experiment4_maturity_panicle_atom_excess": 0.012
+      },
+      "computed": {
+        "experiment3_immediate_inner_to_panicle_ratio": 1.4,
+        "experiment3_maturity_to_immediate_panicle_ratio": 5.292307692307691,
+        "experiment4_maturity_to_immediate_panicle_ratio": 4
+      },
+      "negative": "immediate tiller removed, remaining part matured separately; not same tissue trajectory or additive amount; negative enrichment not zero/negative fixed mass. Ratios of atom% excess not tracer mass. No procedures.",
+      "next": "Recover matched whole-plant mass identities/uncertainty; no field/device inference.",
+      "task": "PG-AIR-N-R191",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.sciencedirect.com/science/article/pii/S2772826925000690",
+      "additional": "https://www.researchgate.net/publication/396093496_Carbon_Footprint_Reduction_through_Mobile_Pelletizing_of_Rice_Straw_in_Thailand",
+      "doi": "10.1016/j.scca.2025.100124",
+      "scope": "Kirasamutranon et al2025 author abstract plus full primary paper copy Table5 and prose; 204000kg straw common study region, cradle-to-gate residue management, not finished fuel",
+      "rights": "publisher states Creative Commons, precise license not verified; facts/arithmetic only, no tables copied",
+      "observed": {
+        "baseline_total": 228174,
+        "case2_total": 22382.3,
+        "case3_table_total": 11950.43,
+        "case3_prose_total": 12837.68,
+        "case3_scope_components": [
+          1242.56,
+          9280.69,
+          1604.92
+        ],
+        "case3_abstract_reduction": 94.4,
+        "case3_prose_relative_case2": 17.4
+      },
+      "computed": {
+        "case3_scope_sum": 12128.17,
+        "case3_scope_minus_table": 177.74,
+        "case3_table_baseline_reduction": 94.76258031151666,
+        "case3_prose_baseline_reduction": 94.37373232708372,
+        "case3_table_vs_case2_reduction": 46.60767660160037,
+        "case3_prose_vs_case2_reduction": 42.643606778570565,
+        "prose_minus_table": 887.25
+      },
+      "negative": "table vs prose emissions conflict; 17.4% relative claim not matched by either printed total. Different baseline management vs solid product; no correction/current recommendation or liquid fuel classification.",
+      "next": "Verify original publisher version Table5 and any corrigendum; preserve R183–190.",
+      "task": "PG-BIOMASS-FUEL-R191",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://academic.oup.com/plphys/article-pdf/78/4/710/35610717/plphys_v78_4_710.pdf#page=2",
+      "additional": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "doi": "10.1104/pp.78.4.710; 10.1111/j.1399-3054.1980.tb02642.x",
+      "scope": "Britz et al1985 original full-text TableI named Pangola native leaf physiology, separate Chatterton1980 Table2 direct mass endpoints R188; no matched stem or voucher",
+      "rights": "published primary preview; redistribution license unverified; facts/arithmetic only",
+      "observed": {
+        "net_photosynthesis": [
+          29.24,
+          29.92
+        ],
+        "starch_accumulation": [
+          4.98,
+          2.47
+        ],
+        "dry_weight_accumulation": [
+          6.66,
+          4.6
+        ],
+        "printed_starch_retention": [
+          17,
+          8.3
+        ],
+        "printed_export": [
+          77.2,
+          84.6
+        ]
+      },
+      "computed": {
+        "starch_retention": [
+          17.031463748290015,
+          8.255347593582888
+        ],
+        "export_conditional": [
+          77.22298221614227,
+          84.62566844919786
+        ],
+        "starch_rate_ratio": 0.4959839357429719,
+        "photosynthesis_rate_ratio": 1.0232558139534884
+      },
+      "negative": "conditional dry weight export accounting, not edible starch content; original Chatterton visual still unavailable, R188 direct dry leaf mass persists distinct; no food recipe/safety",
+      "next": "Find authenticated same lot fresh/dry leaf and stem starch mass and cellulose separate; Kenya original lead.",
+      "task": "PG-FOOD-R191",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183_R190": "unit,boundary and scope holds",
+    "R188_Okamoto": "CC BY-NC-ND4.0",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}
