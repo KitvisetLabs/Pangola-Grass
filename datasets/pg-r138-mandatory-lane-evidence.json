@@ -1,0 +1,52 @@
+{
+  "round": "R138",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "6e9c854bdf831bf816af1089af32bf53483682ba",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1080/17470765.1985.10555220",
+      "scope": "historical rice field organic source label; extracted PDF",
+      "calculations": {
+        "conditional_grain_share_of_plant_label": [
+          0.16539440203562342,
+          0.4716981132075472
+        ],
+        "conditional_grain_share_of_supplied_label": [
+          0.042671755725190844,
+          0.06650943396226415
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.3390/su14169885",
+      "scope": "historical mixed residue ethanol capital intensity and logistics model",
+      "calculations": {
+        "reported_range_widths": [
+          1.29,
+          5.76
+        ],
+        "rejected_mixed_dimension_sum_interval": [
+          2.34,
+          9.39
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.1016/0031-9422(73)80002-0",
+      "scope": "Pangola leaf starch enzyme-band identity historical abstract",
+      "calculations": {
+        "band_count_difference": 0,
+        "synthetic_signal_ratio": 1.1428571428571428
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "exact reusable rights not verified; factual summaries/own calculations only",
+  "next": "independent source-specific qualification; preserve all other lanes"
+}

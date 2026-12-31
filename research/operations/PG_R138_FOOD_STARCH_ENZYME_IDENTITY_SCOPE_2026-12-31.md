@@ -1,0 +1,8 @@
+# PG-FOOD-01 R138 — ชนิดเอนไซม์สลายแป้งกับกิจกรรมและปริมาณแป้งใบแพงโกล่า
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/6e9c854bdf831bf816af1089af32bf53483682ba). Desk evidence only.
+
+Carter, Garrard and West (1973), Effect of gibberellic acid on starch degrading enzymes in leaves of Digitaria decumbens, Phytochemistry 12:251–254, [DOI](https://doi.org/10.1016/0031-9422(73)80002-0) [publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/0031942273800020). Direct primary article preview, full text subscription required; exact reusable rights unknown; facts only. Pangola leaf analyte and enzyme evidence, no drying or human-food study.
+
+Authors report seven electrophoretic enzyme bands regardless of experimental group, but activity and starch/sucrose levels differed. Thus unchanged band count (difference 7−7=0) does not establish equal functional activity, chemical starch content, or product yield. Synthetic arithmetic: two seven-band signals with arbitrary per-band intensity vectors [1,1,1,1,1,1,1] and [2,1,1,1,1,1,1] have identical counts yet totals 7 and 8 (ratio 8/7); purely mathematical illustration, not observed enzyme activity or measurement calibration. No numerical starch concentration from this abstract; do not infer from R135 pooled carbohydrate, R136 flux or R137 localization. No experimental conditions or intervention guidance repeated.
+
+Next: verify starch mass per dry mass in paired fresh and dry Pangola plant-part samples via qualified analysis; independent contaminant and food-safety assessment, no ingestion or recipe. Accepted flour yield and bread/savory/sweet qualification null.

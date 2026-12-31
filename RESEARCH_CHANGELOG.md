@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R138
+- Rice grain vs whole-plant recovered label, Thai ethanol logistics/capital denominator, direct Pangola starch enzyme-band evidence. [Evidence](datasets/pg-r138-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R137
 - Reference-sensitive rice Ndfa intervals, modeled fuel purity and historical cost denominator, Pangola starch-stock versus concentration. [Evidence](datasets/pg-r137-mandatory-lane-evidence.json). No physical trial.
 

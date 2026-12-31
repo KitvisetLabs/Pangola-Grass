@@ -230,3 +230,8 @@ No actual usable fertilizer or finished fuel established.
 ## R137
 - [R137 PG-AIR-N](operations/PG_R137_AIR_N_REFERENCE_INTERVAL_SCOPE_2026-12-31.md)
 - [R137 PG-BIOMASS-FUEL](operations/PG_R137_FUEL_PURITY_COST_SCOPE_2026-12-31.md)
+
+
+## R138
+- [R138 PG-AIR-N](operations/PG_R138_AIR_N_GRAIN_RECOVERY_SCOPE_2026-12-31.md)
+- [R138 PG-BIOMASS-FUEL](operations/PG_R138_FUEL_COST_BOUNDARY_SCOPE_2026-12-31.md)

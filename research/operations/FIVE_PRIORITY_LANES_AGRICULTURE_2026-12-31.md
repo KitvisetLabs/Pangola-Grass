@@ -129,3 +129,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R137 PG-BIOMASS-FUEL](PG_R137_FUEL_PURITY_COST_SCOPE_2026-12-31.md)
 - [R137 PG-FOOD-01](PG_R137_FOOD_STARCH_STOCK_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r137-mandatory-lane-evidence.json)
+
+
+## R138 substantive follow-up
+- [R138 PG-AIR-N](PG_R138_AIR_N_GRAIN_RECOVERY_SCOPE_2026-12-31.md)
+- [R138 PG-BIOMASS-FUEL](PG_R138_FUEL_COST_BOUNDARY_SCOPE_2026-12-31.md)
+- [R138 PG-FOOD-01](PG_R138_FOOD_STARCH_ENZYME_IDENTITY_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r138-mandatory-lane-evidence.json)
