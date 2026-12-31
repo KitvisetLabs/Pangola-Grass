@@ -1,0 +1,8 @@
+# PG-FOOD-01 R133 — จำแนกส่วนของต้นแพงโกล่าสดก่อนประเมินแป้ง
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/8adace9c3f90ff6eac7ffbf1205b91ce05feb082). Desk evidence only.
+
+M. Chenost et al. (1975), La valeur alimentaire du pangola (Digitaria decumbens Stent.) et ses facteurs de variation, en zone tropicale humide, Annales de Zootechnie 24:327–349, [publisher PDF](https://animres.edpsciences.org/articles/animres/pdf/1975/03/Ann.Zootech._0003-424X_1975_24_3_ART0001.pdf). Full French text and English summary read; exact reuse license not established; factual excerpt in original wording only, no reproduced tables. Fresh Pangola historical goat-forage research, humid tropical climate, 2.5 years. Not a human study.
+
+ผู้วิจัยจำแนกใบ ก้านและกาบใบ ช่อ และส่วนเหี่ยว/ตาย. บทสรุปภาษาอังกฤษรายงาน Weende crude fibre 29.7–40.3% ขณะที่บทคัดย่อฝรั่งเศสกล่าวประมาณไม่น้อยกว่า 30%; ให้รักษาค่าละเอียดและหมายเหตุความต่าง 0.3 จุดเปอร์เซ็นต์โดยไม่ตีความว่าขัดแย้งชัดเจน. ส่วนประกอบที่ไม่ใช่ crude fibre คิดเชิงเลข 100−40.3=59.7% ถึง 100−29.7=70.3%, แต่ไม่ได้วัดแป้งโดยตรง: ส่วนที่เหลือรวมองค์ประกอบอื่นๆ และไม่ใช่ผลได้แป้ง. ข้อความภาษาฝรั่งเศสยังรายงานส่วนเหี่ยว/ตายเฉลี่ย 16% ที่อายุ 77 วัน; ถ้าตัวส่วนเป็นมวลก้อนเดียวกัน สมมุติ 100 หน่วยจะเหลือส่วนอื่น 84 หน่วย แต่ไม่ใช่ใบล้วนหรือมวลอาหารที่ยอมรับได้. Fresh-to-dry paired lot not established.
+
+Handoff: independently qualify plant-part and moisture basis, chemical starch identity, contaminant evidence and relevant food-safety assessment. Accepted Pangola flour yield and suitability for bread/savory/sweet null. No recipes, human tasting, feeding advice or clearance.

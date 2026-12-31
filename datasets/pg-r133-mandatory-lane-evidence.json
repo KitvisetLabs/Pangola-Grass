@@ -1,0 +1,44 @@
+{
+  "round": "R133",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "8adace9c3f90ff6eac7ffbf1205b91ce05feb082",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1128/mbio.01255-22",
+      "scope": "rice-root associated fixed N2, supplementary reported result; CC BY4.0",
+      "calculations": {
+        "conditional_total_umol_N2_g_day": 0.7538461538461538,
+        "conditional_other_umol_N2_g_day": 0.26384615384615384
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1080/15435070802498010",
+      "scope": "2008 Western North American straw/corn stover modeled avoided GHG",
+      "calculations": {
+        "reported_volume_contrast_gCO2e_L": 380,
+        "conditional_ratio": 1.1844660194174756,
+        "conditional_percent": 18.446601941747574
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://animres.edpsciences.org/articles/animres/pdf/1975/03/Ann.Zootech._0003-424X_1975_24_3_ART0001.pdf",
+      "scope": "fresh Pangola forage morphologic and analytical fractions, no human food",
+      "calculations": {
+        "conditional_non_crude_fibre_pct": [
+          59.7,
+          70.3
+        ],
+        "conditional_other_morphology_units": 84
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "facts/original calculations; no full source redistribution; Hara article CC BY4.0, remaining licenses unverified",
+  "next": "verify scope and qualified independent evidence; preserve all remaining lanes"
+}

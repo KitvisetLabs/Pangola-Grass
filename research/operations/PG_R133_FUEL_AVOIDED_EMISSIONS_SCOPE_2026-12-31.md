@@ -1,0 +1,8 @@
+# PG-BIOMASS-FUEL R133 — การลดก๊าซเรือนกระจกต่อปริมาตรเชื้อเพลิงคนละชนิด
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/8adace9c3f90ff6eac7ffbf1205b91ce05feb082). Desk evidence only.
+
+E. Searcy and P. C. Flynn (2008), Processing of Straw/Corn Stover: Comparison of Life Cycle Emissions, Int. J. Green Energy 5:423–437, [DOI](https://doi.org/10.1080/15435070802498010) and [author institution bibliographic record](https://inl.elsevierpure.com/en/publications/processing-of-strawcorn-stover-comparison-of-life-cycle-emissions/). Publisher-indexed abstract accessible; direct full-page open failed. License unknown; facts and original arithmetic only. Western North America historical modeled comparison, not a rice-straw-only or dry Pangola batch.
+
+Reported net avoided GHG per liter relative to respective business-as-usual comparators: modeled syndiesel 2440 g CO₂e/L vs ethanol 2060 g CO₂e/L. Conditional numerical difference 380 g CO₂e/L and ratio 1.184466, about 18.4466% greater per reported liter. แต่ปริมาตรของเชื้อเพลิงต่างชนิดไม่รับประกันบริการขนส่งหรือพลังงานเท่ากัน และเส้นฐานที่ใช้เปรียบเทียบต่างกัน จึงยังสรุปอันดับสิ่งแวดล้อมที่ปรับเทียบต่อ MJ หรือระยะทางไม่ได้. Negative control: electricity results reported per kWh are excluded from this per-liter arithmetic. Avoided GHG is not the same as absolute production emissions or sale price.
+
+Next: rice-straw and dry Pangola specific feedstock, same transport-service or energy boundary, comparator and independent finished fuel evidence. No operational or hardware methods. Accepted gasoline/diesel yield, current cost and Pangola LCA null.

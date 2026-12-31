@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R133
+- Root-associated atmospheric nitrogen share; historical fuel avoided-emissions volume comparator; Pangola fresh morphology and non-fibre fraction. [Evidence](datasets/pg-r133-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R132
 - Rice stage-specific N-rate time-denominator; rice liquid-product qualification and barrel-cost denominator; Thai Pangola hay composition and food regulatory source. [Evidence](datasets/pg-r132-mandatory-lane-evidence.json). No physical trial.
 
