@@ -87,3 +87,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R131 PG-BIOMASS-FUEL](PG_R131_FUEL_HISTORICAL_LGE_SCOPE_2026-12-31.md)
 - [R131 PG-FOOD-01](PG_R131_FOOD_REGROWTH_FRACTION_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r131-mandatory-lane-evidence.json)
+
+
+## R132 substantive follow-up
+- [R132 PG-AIR-N](PG_R132_AIR_N_STAGE_RATE_SCOPE_2026-12-31.md)
+- [R132 PG-BIOMASS-FUEL](PG_R132_FUEL_PRODUCT_EVIDENCE_SCOPE_2026-12-31.md)
+- [R132 PG-FOOD-01](PG_R132_FOOD_HAY_IDENTITY_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r132-mandatory-lane-evidence.json)

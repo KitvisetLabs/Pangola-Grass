@@ -1,0 +1,8 @@
+# PG-AIR-N R132 — อัตราตรึงไนโตรเจนรายช่วงวัยข้าวไม่ใช่ผลรวมตามฤดูกาล
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/2b2c045ab2c8786c8c2fb54177f907213d2e99e9). Desk evidence only.
+
+Wang et al. (2026), Phenological stage-specific DOM transformations sustain N₂ fixation during rice growth in paddy soil, Soil Biology and Biochemistry 218:110165, [DOI](https://doi.org/10.1016/j.soilbio.2026.110165). Publisher-indexed abstract and source data-availability excerpt observed; direct full article access failed, license not established. Facts only, no raw data replication. Rice rhizosphere measured by isotope-tracer approach; not Pangola or formulated fertilizer.
+
+Reported stage mean rates seedling 0.33, tillering 0.05, heading 0.07, maturity 0.13, harvest 0.14 nmol N g⁻¹ h⁻¹. Conditional seedling/tillering point ratio 6.6; equal-weight stage average (0.33+0.05+0.07+0.13+0.14)/5=0.144. It is not the seasonal rate: duration and sampled soil mass vary and observed stage means are not continuous measurements. Counterexample, hypothetical weights 1:4:1:1:1 give (0.33+4×0.05+0.07+0.13+0.14)/8=0.10875 on the same unit, not a treatment model. The abstract reports association of fixation with gene activity, not crop-source recovery. Data-availability excerpt lists SRA PRJNA1348985 and PRJNA1353063; accessions not retrieved or checked for reuse.
+
+Next: verify independent raw stage duration and source-specific crop N, soil pool, N retention/N loss. No chemistry or operational conditions; Pangola crop recovered atmospheric N remains null.

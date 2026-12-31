@@ -1,0 +1,44 @@
+{
+  "round": "R132",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "2b2c045ab2c8786c8c2fb54177f907213d2e99e9",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1016/j.soilbio.2026.110165",
+      "scope": "publisher-indexed abstract rice rhizosphere rates",
+      "calculations": {
+        "seedling_tillering_ratio": 6.6,
+        "equal_stage_average": 0.144,
+        "synthetic_weighted_average": 0.10875
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.joei.2024.101710",
+      "scope": "abstract only product property and modeled cost, no production method",
+      "calculations": {
+        "assumed_USD_per_L": 1.0773816524967716
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://li01.tci-thaijo.org/index.php/agritechjournal/article/download/254920/178189/1026846#page=4",
+      "additional_sources": [
+        "https://food.fda.moph.go.th/food-law/announ-moph-376",
+        "https://exfood.fda.moph.go.th/law/data/announ_moph/V.English/No.376_Re_Novel_food.pdf#page=1"
+      ],
+      "scope": "historical Thai animal forage composition and regulatory reference",
+      "calculations": {
+        "conditional_NDF_kg_per_100kg_hay": 63.66934899999999,
+        "conditional_ADF_kg_per_100kg_hay": 36.946183
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "limited facts/own calculations; no article/table redistribution",
+  "next": "independently validate data and qualification; preserve all other lanes"
+}
