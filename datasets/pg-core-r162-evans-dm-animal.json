@@ -1,0 +1,31 @@
+{
+  "task_id": "PG-CORE-R162",
+  "stream": "A",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+  "source": {
+    "authors": "T.R. Evans",
+    "year": 1969,
+    "url": "https://doi.org/10.1071/EA9690282",
+    "rights": "copyright CSIRO; facts only",
+    "scope": "author abstract historic field grazing"
+  },
+  "animal_output_lb_per_acre_year": [
+    1139,
+    1215
+  ],
+  "delta": 76,
+  "relative_increase_percent": 6.672519754170314,
+  "reported_DM_increase_percent_range": [
+    20,
+    30
+  ],
+  "conditional_economics": "76p at common price p, not actual receipt",
+  "accepted": {
+    "actual_current_price": null,
+    "actual_grower_cost": null,
+    "paid_lot": null,
+    "profit": null
+  },
+  "document": "research/operations/PG_CORE_R162_EVANS_DM_ANIMAL_ECONOMICS_SCOPE_2026-12-31.md"
+}

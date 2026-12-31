@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R162 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R162](research/operations/PG_CORE_R162_EVANS_DM_ANIMAL_ECONOMICS_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R162](research/operations/PG_R162_AIR_N_TRACER_COMPARTMENT_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R162](research/operations/PG_R162_FUEL_BALE_COST_DENOMINATOR_SCOPE_2026-12-31.md)
+- [PG-FOOD-R162](research/operations/PG_R162_FOOD_FONIO_PASTING_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](datasets/pg-core-r162-evans-dm-animal.json); [three special lanes](datasets/pg-r162-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R161 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R161](research/operations/PG_CORE_R161_ORD_GRAZING_DENOMINATOR_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R161](research/operations/PG_R161_AIR_N_CONTAMINANT_DILUTION_SCOPE_2026-12-31.md)

@@ -1,0 +1,104 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R162",
+      "source": "https://api.pageplace.de/preview/DT0400.9783736904682_A30609409/preview-9783736904682_A30609409.pdf#page=4",
+      "rights": "all rights reserved; facts only",
+      "system_recovery_percent": [
+        77,
+        99
+      ],
+      "rice_aboveground_percent": [
+        32,
+        61
+      ],
+      "conditional_unmatched_difference_bounds_pp": [
+        16,
+        67
+      ],
+      "reported_unaccounted_percent": [
+        0.01,
+        23
+      ],
+      "conditional_complement_percent": [
+        1,
+        23
+      ],
+      "uncovered_loss_percent": [
+        21,
+        49
+      ],
+      "accepted": {
+        "air_N_provenance": null,
+        "qualified_nutrient_output": null,
+        "retention_actual": null
+      },
+      "document": "research/operations/PG_R162_AIR_N_TRACER_COMPARTMENT_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R162",
+      "source": "https://doi.org/10.1016/j.apenergy.2014.08.101",
+      "rights": "unknown; facts only",
+      "logistics_cost_RM_per_bale": [
+        39.95,
+        65.8
+      ],
+      "spread": 25.85,
+      "max_min_ratio": 1.6470588235294117,
+      "reported_logistics_kgCO2e_bale": 23.4,
+      "synthetic_mass_examples_kg": [
+        20,
+        40
+      ],
+      "synthetic_kgCO2e_per_kgDM": [
+        1.17,
+        0.585
+      ],
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "actual_product_LCA": null,
+        "economics": null,
+        "bale_mass": null
+      },
+      "document": "research/operations/PG_R162_FUEL_BALE_COST_DENOMINATOR_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R162",
+      "source": "https://doi.org/10.3390/foods11020183",
+      "rights": "CC BY4",
+      "material": "Digitaria exilis grain flour, not Pangola",
+      "fonio_rice_BV": [
+        2.29,
+        3.03
+      ],
+      "BV_reduction_fraction": 0.24422442244224418,
+      "fonio_rice_PV": [
+        4.68,
+        5.22
+      ],
+      "PV_ratio": 0.896551724137931,
+      "fonio_rice_SP": [
+        7.7,
+        5.74
+      ],
+      "SP_ratio": 1.3414634146341464,
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no authoritative result; not absence"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R162_FOOD_FONIO_PASTING_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}

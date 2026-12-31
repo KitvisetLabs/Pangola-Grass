@@ -1,0 +1,7 @@
+# PG-CORE-R162: หญ้าแพงโกล่า: ผลผลิตหญ้ากับผลผลิตปศุสัตว์ในอดีต
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: 4dc3a5692a7a379f8d2f534649bbdc496fae8d0d
+
+**A original PG economic/agronomic research.** T.R. Evans (1969), Australian Journal of Experimental Agriculture and Animal Husbandry9(38):282–286 [DOI](https://doi.org/10.1071/EA9690282), [primary publisher abstract](https://connectsci.au/an/article-abstract/9/38/282/177002/Beef-production-from-nitrogen-fertilized-pangola?redirectedFrom=fulltext). CSIRO copyright, full text unavailable; facts only. Queensland 1965–67 historical Pangola field grazing; author reports 1139/1215 lb/acre/year animal production for two groups; higher group dry matter production generally +20–30% across periods. Relative annual animal output (1215−1139)/1139=6.672519754170314%; annual absolute delta76 lb/acre, not profit or DM. Yield period and output type differ so do not compute causal elasticities. Historical abstract reports winter liveweight loss reduction50%, but absolute loss unknown. At hypothetical equal output price p per lb, gross extra76p/acre/year; conditional break-even incremental cost equal to76p only if comparable paid outputs, no prices or input costs known. Not feeding advice, no actual commercial hay market/Thai price, paid lot, quality or realized income. 
+
+ส่งต่อ: retrieve full source if accessible, maintain time/output/cost distinctions. [ข้อมูล](../../datasets/pg-core-r162-evans-dm-animal.json).
