@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R195 (four distinct primary streams)
+- CORE historic per-rai/per-grower revenue scope; AIR-N independent cross-cultivar tracer contrast; FUEL ethanol net-energy denominator; FOOD hay composition analyte distinction and new Kabarak exhibition source. [Core](datasets/pg-core-r195-hay-sale-scope.json), [special](datasets/pg-r195-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R194 (four distinct primary streams)
 - CORE historic hay aggregate and invalid bins; AIR-N printed tracer partition disagreement; FUEL Thai DME energy denominator; FOOD Hunter leaf/stem stage source and Kenya inquiry. [Core](datasets/pg-core-r194-hay-cohort-join.json), [special](datasets/pg-r194-mandatory-lane-evidence.json). Actual endpoints held.
 

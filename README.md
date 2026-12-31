@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R195 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R195](research/operations/PG_CORE_R195_HAY_SALE_SCOPE_RECONCILIATION_2027-01-01.md)
+- [PG-AIR-N-R195](research/operations/PG_R195_AIR_N_CULTIVAR_TRACER_CONTRAST_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R195](research/operations/PG_R195_FUEL_ETHANOL_ENERGY_RATIO_SCOPE_2027-01-01.md)
+- [PG-FOOD-R195](research/operations/PG_R195_FOOD_HAY_COMPOSITION_AND_KENYA_SOURCE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r195-hay-sale-scope.json); [three special lanes](datasets/pg-r195-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R194 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R194](research/operations/PG_CORE_R194_HAY_COHORT_AGGREGATE_JOIN_2027-01-01.md)
 - [PG-AIR-N-R194](research/operations/PG_R194_AIR_N_PRINTED_PARTITION_DISCREPANCY_2027-01-01.md)

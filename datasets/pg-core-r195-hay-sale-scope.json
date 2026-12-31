@@ -1,0 +1,16 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 195,
+  "date": "2027-01-01",
+  "parent": "a8aea0eadec32654d8d6ee01fef163740183f46c",
+  "qualified_actual": null,
+  "id": "PG-CORE-R195",
+  "source": "research/operations/PG_CORE_R195_HAY_SALE_SCOPE_RECONCILIATION_2027-01-01.md",
+  "growers": 33,
+  "annual_output": 4094.7,
+  "gross_per_rai": 9065.36,
+  "reported_price": 2.24,
+  "conditional_gross_from_mean": 9172.128,
+  "conditional_qty": 4047.035714285714,
+  "actual_sale_join": null
+}
