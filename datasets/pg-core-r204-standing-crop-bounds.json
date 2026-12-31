@@ -1,0 +1,22 @@
+{
+  "round": 204,
+  "date_ict": "2027-01-01",
+  "parent": "5823790bfe2a309fc5136f2aea7cbaab6a64862e",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A",
+  "id": "PG-CORE-R204",
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=12",
+  "historical_unit_price": [
+    1.25,
+    1.5
+  ],
+  "historical_standing_price": [
+    1000,
+    2000
+  ],
+  "conditional_gross_equivalent_mass": [
+    666.6666666666666,
+    1600
+  ],
+  "qualified_actual": null
+}

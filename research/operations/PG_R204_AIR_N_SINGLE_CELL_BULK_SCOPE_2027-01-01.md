@@ -1,0 +1,5 @@
+# ไนโตรเจนจากอากาศ: สัญญาณเซลล์เดียวไม่เท่ากับมวลราก
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-AIR-N-R204 · B special · parent 5823790bfe2a309fc5136f2aea7cbaab6a64862e
+
+Hara and colleagues (2022), mBio [DOI10.1128/mbio.01255-22](https://doi.org/10.1128/mbio.01255-22) [indexed primary publisher Fig2D discussion](https://journals.asm.org/doi/10.1128/mbio.01255-22), CC BY4.0 article. Authors report single-cell isotope relationship average .76 mol labeled N per mol labeled C assimilated, compared with prior literature .25, quotient3.04; cited prior measurement not independently reopened and scopes may differ. More than100 cells analyzed overall; not number of confirmed active cells or total field nitrogen. Synthetic equal N/C .76 with C1 or10 arbitrary units implies .76 or7.6 N units; no bulk conversion without represented carbon mass and sampling weights. R203 root component ratio65% distinct denominator, not this single-cell slope. No procedural details. Next independently verify exact Fig2D numerical data and sample weights; qualified fertilizer/whole-season uptake null.
