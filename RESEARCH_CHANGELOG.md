@@ -1,5 +1,10 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 — R121 mandatory lanes
+- Verified new primary-source Azolla mass/estimated nitrogen discrepancy, distinct rice-straw intermediate maxima, and Pangola forage-versus-grain and synthetic dry-basis rank reversal.
+- [Machine-readable packet](datasets/pg-r121-mandatory-lane-evidence.json) retains accepted atmospheric source, finished-fuel and food clearance null. No new live experiments, claims of commercial viability, or procedural chemical/food instructions.
+
+
 This log records material changes to the public research knowledge base. It is not a record of every source-control event.
 
 ## 2026-12-28 — Consolidation release

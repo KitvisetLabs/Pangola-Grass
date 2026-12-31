@@ -1,5 +1,13 @@
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
+### R121 — ผลตรวจหลักฐานแยกสามสาย
+- [R121 PG-AIR-N: ต้นกำเนิด N และมวลแหนแดง](operations/PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md)
+- [R121 PG-BIOMASS-FUEL: แยกผลิตภัณฑ์สารกลางจากน้ำมันสำเร็จรูป](operations/PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md)
+- [R121 PG-FOOD-01: แยกชนิดพืชและฐานน้ำหนัก](operations/PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md)
+- [ข้อมูลหลักฐาน R121](../datasets/pg-r121-mandatory-lane-evidence.json)
+
+ไม่ใช่ผลทดลองหรือยืนยันการใช้จริง
+
 [เริ่มที่แผนและข้อค้นพบเบื้องต้น](operations/FIVE_PRIORITY_LANES_AGRICULTURE_2026-12-31.md) · [แผนรวมทั้งห้าสาย](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md). ทำสามสายแปรรูปและเชื่อมน้ำเกษตรทุกวงรอบ ไม่ลดงานวิจัย 18 ทิศทางเดิม.
 
 # คลังองค์ความรู้และงานวิจัยหญ้าแพงโกล่า

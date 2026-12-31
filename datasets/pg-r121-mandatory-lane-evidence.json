@@ -1,0 +1,119 @@
+{
+  "round": "R121",
+  "date": "2026-12-31",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "819f031da92eed3fabfe0b3646b3d26d3cfff4b3",
+  "scope": "desk evidence and arithmetic, no field, production, or consumption",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md",
+      "source": [
+        {
+          "doi": "10.3389/fsoil.2024.1378065",
+          "rights": "CC BY; factual derived scope only",
+          "access": "primary full HTML",
+          "locator": "Table 2 §3.3"
+        },
+        {
+          "doi": "10.1021/acssuschemeng.3c00208",
+          "rights": "copyright ACS, reuse unverified, citations only",
+          "access": "publisher indexed abstract; direct open failed"
+        }
+      ],
+      "rows": [
+        {
+          "year": 2022,
+          "conditional_tissue_n_kg_ha": 71.31048,
+          "table_estimate_sum": 71.42,
+          "prose_estimate": 71.4
+        },
+        {
+          "year": 2023,
+          "conditional_tissue_n_kg_ha": 68.192,
+          "table_estimate_sum": 68.19,
+          "prose_estimate": 68.68
+        }
+      ],
+      "accepted_atmospheric_origin_kg_ha": null,
+      "accepted_crop_retained_n": null,
+      "cost": null,
+      "next": "Independent crop N origin and matched comparator; no operating procedure"
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md",
+      "source": [
+        {
+          "doi": "10.1016/j.energy.2015.10.028",
+          "rights": "reuse unverified; facts only",
+          "access": "publisher indexed abstract; direct open failed"
+        }
+      ],
+      "separate_maxima": [
+        {
+          "product": "crude bio-oil",
+          "reported_yield_percent": 43,
+          "experimental_system": "A",
+          "reported_energy_share_percent": 47
+        },
+        {
+          "product": "char",
+          "reported_yield_percent": 48,
+          "experimental_system": "B"
+        }
+      ],
+      "combined_yield": null,
+      "finished_fuel_yield": null,
+      "qualified_lifecycle_cost": null,
+      "next": "Matched independent finished-product evidence; no experimental recipe"
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md",
+      "source": [
+        {
+          "doi": "10.6090/jarq.42.123",
+          "rights": "JIRCAS copyright; open license not verified",
+          "access": "full primary PDF",
+          "locator": "Table 2 printed p.128/PDF p.6"
+        },
+        {
+          "doi": "10.1081/JFP-200032971",
+          "rights": "reuse unverified; facts only",
+          "access": "publisher indexed abstract; direct open failed"
+        }
+      ],
+      "source_hay": {
+        "dm_percent": 90.1,
+        "ndf_percent_dm": 74.6,
+        "conditional_100kg_as_is_ndf_kg": 67.2146,
+        "conditional_non_ndf_kg": 22.8854,
+        "starch_kg": null
+      },
+      "fixture_class": "synthetic only",
+      "fixture": [
+        {
+          "id": "A",
+          "as_is_kg": 10,
+          "input_solids_fraction": 0.2,
+          "dry_candidate_kg": 0.6,
+          "as_is_yield": 0.06,
+          "dry_basis_yield": 0.3
+        },
+        {
+          "id": "B",
+          "as_is_kg": 10,
+          "input_solids_fraction": 0.9,
+          "dry_candidate_kg": 1.8,
+          "as_is_yield": 0.18,
+          "dry_basis_yield": 0.2
+        }
+      ],
+      "accepted_food_mass": null,
+      "accepted_food_cost": null,
+      "human_clearance": null,
+      "next": "Independent Pangola plant-part-specific evidence and food regulatory gate; no tasting"
+    }
+  ]
+}

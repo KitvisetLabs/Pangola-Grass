@@ -22,3 +22,8 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 
 - [Feedipedia — Pangola grass](https://www.feedipedia.org/node/461) ใช้ตรวจบริบทพืชอาหารสัตว์เท่านั้น
 - [กองอาหาร อย. ไทย — หลักฐานเกี่ยวกับวัตถุดิบนอกบัญชี](https://food.fda.moph.go.th/faqs/safety-21/) และ [ขอบเขตการประเมินอาหารใหม่](https://food.fda.moph.go.th/faqs/safety-09/) ใช้เป็นแนวทางตั้งคำถาม ยังไม่ได้วินิจฉัยสถานะของแพงโกล่า
+
+
+## รอบ R121: ตรวจสอบหลักฐานและตัวส่วน
+- [แป้งหญ้า: ชนิดพืช ส่วนพืช และผลกลับอันดับฐานน้ำหนัก](operations/PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md)
+หลักฐานสัตว์ไม่ใช่ความปลอดภัยอาหารคนและไม่มีการทดลองบริโภค.

@@ -9,3 +9,11 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 - **PG-AWG:** [Agro-Atmospheric Water](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research) integration for Pangola and rice plots; separate farmer-use water from potable water, climate, actual demand, soil/irrigation losses and paid lifetime cost.
 
 In every cycle log a distinct result or a precisely scoped negative finding for each mandatory lane and link exact source, license, data, result, limits, and next question; not a checklist-only update. Report separately every morning. No current product acceptance, costs, safety or actual field claims.
+
+
+## R121 substantive follow-up
+- [PG-AIR-N — Azolla source-origin audit](PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL — rice-straw product-class audit](PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md)
+- [PG-FOOD-01 — species and dry-basis control](PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md)
+- [Structured records](../../datasets/pg-r121-mandatory-lane-evidence.json)
+Each result is a source-scope or arithmetic finding; accepted physical/clinical/commercial results remain null.

@@ -144,3 +144,9 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 [R5017 2007: six local historical arithmetic checks; ADF narrative63.04 vs table63.40; daily energy closure11.23 Mcal, intake denominator unresolved. No actual feed/market.](operations/PG_R5017_ENERGY_BASIS_AUDIT_2026-12-29.md)
 
 [DLD 2014 project 56(1)-0214-016: six historical source tests, methane denomination and English/Thai energy-retention treatment discrepancy; no actual feed/price/carbon claim.](operations/PG_DLD2014_METHANE_SCOPE_CONTRADICTION_2026-12-29.md)
+
+
+## R121 evidence scope
+- [Air-derived nitrogen: dry-mass and origin audit](operations/PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md)
+- [Rice-straw product-class audit](operations/PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md)
+No actual usable fertilizer or finished fuel established.

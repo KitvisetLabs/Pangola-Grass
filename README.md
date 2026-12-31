@@ -1,5 +1,13 @@
 # Kitviset Pangola — multilingual static site
 
+## R121 • mandatory research lane evidence
+- [R121 PG-AIR-N: Azolla nitrogen origin and denominator audit](research/operations/PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md)
+- [R121 PG-BIOMASS-FUEL: rice-straw intermediate and product boundary](research/operations/PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md)
+- [R121 PG-FOOD-01: species and dry-basis rank reversal](research/operations/PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md)
+- [R121 machine-readable evidence](datasets/pg-r121-mandatory-lane-evidence.json)
+
+Desk research only; no field, manufacture, fuel certification or human food clearance.
+
 [PG-FOOD-01 • Fresh and dried Pangola flour for bread, savory foods and desserts](research/pangola-food-flour.md) — feasibility and safety research plan. Human consumption has not been validated.
 
 The source repository is public. The GitHub Pages site is at https://kitvisetlabs.github.io/Pangola-Grass/. At the latest public check, the root page, Thai page, stylesheet and all 16 archive images on the Thai page were reachable. Search indexing has not been checked.

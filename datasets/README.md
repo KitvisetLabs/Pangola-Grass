@@ -1,5 +1,7 @@
 # Pangola-Grass Dataset Catalogue
 
+- [R121 three mandatory lanes evidence and synthetic controls](pg-r121-mandatory-lane-evidence.json) — versioned source-fact and calculation records, no raw data or qualified products.
+
 This directory contains structured knowledge records and templates for reproducible Pangola research. It deliberately distinguishes published evidence from project-owner reports, source-manual statements, calculations, scenarios and proposals.
 
 ## Current datasets
