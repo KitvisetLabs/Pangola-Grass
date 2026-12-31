@@ -1,0 +1,4 @@
+# PG-BIOMASS-FUEL-R157 | น้ำในวัฏจักรชีวิตไม่เท่ากับน้ำหน้าเครื่อง
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline 3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e
+
+[Khoo, Ho, Tan (11 Aug 2026), Energies19(16),3772](https://doi.org/10.3390/en19163772), [primary section3.4/Figure6](https://www.mdpi.com/1996-1073/19/16/3772), CC BY. Model cradle-to-gate ต่อ 1kg ethanol: rice straw WF14.07 m³/kg ethanol รวมส่วน paddy13.64; conditional residual .43 และ share96.9439%. GWP rice straw12.71 vs corn stover−1.04 kgCO₂e/kg ethanol difference13.75; ไม่ใช่ค่าเฉลี่ยเทียบประเทศทุกแห่ง. Study excludes economics and small-material cutoffs; primary data mostly lab/pilot-derived. Negative control: WF ไม่เท่ากับปริมาณน้ำจริงที่เครื่องใช้หรือ AWG offset และ ethanol ไม่ใช่ finished gasoline/diesel; ไม่ใช้ต่อ Pangola. ต่อไป qualified end-product LCA, water boundary and matched economics. No manufacturing; qualified null.

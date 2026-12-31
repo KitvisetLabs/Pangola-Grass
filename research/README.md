@@ -3,6 +3,14 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## R157 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R157](operations/PG_CORE_R157_CP_PANGOLA_DATE_RANK_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R157](operations/PG_R157_AIR_N_NONLIMITING_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R157](operations/PG_R157_FUEL_WATER_FOOTPRINT_SCOPE_2026-12-31.md)
+- [PG-FOOD-R157](operations/PG_R157_FOOD_STARCH_MATRIX_KENYA_SCOPE_2026-12-31.md)
+- [Core evidence](../datasets/pg-core-r157-cp-date-rank.json) · [Special evidence](../datasets/pg-r157-mandatory-lane-evidence.json)
+No duplicate credit; actual qualified endpoints null.
+
 ## R156 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R156](operations/PG_CORE_R156_CHIANG_MAI_TABLE_RECONCILIATION_2026-12-31.md)
 - [PG-AIR-N-R156](operations/PG_R156_AIR_N_YIELD_COMPARATOR_SCOPE_2026-12-31.md)

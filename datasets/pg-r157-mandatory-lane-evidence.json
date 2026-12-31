@@ -1,0 +1,105 @@
+{
+  "round": "R157",
+  "date": "2026-12-31",
+  "baseline": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "parent_stream": "PG-AIR-N",
+      "task_id": "PG-AIR-N-R157",
+      "source": {
+        "authors": "Bazihizina et al.",
+        "year": 2025,
+        "doi": "10.1111/ppl.70158",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppl.70158",
+        "scope": "Primary author PDF Figures3–5 text, non-limiting N controlled experiment rice Kitaake",
+        "rights": "CC Attribution per PDF header"
+      },
+      "reported": {
+        "primary_branches_increase_pct": 13,
+        "secondary_branches_increase_pct": 26,
+        "grains_per_panicle_delta": 9,
+        "grain_weight_100_decline_pct": 8,
+        "grain_yield_difference": "not significant",
+        "zinc_decline_mean_pct": 33
+      },
+      "computed": {
+        "grain_weight_ratio": 0.92,
+        "grain_count_ratio_for_equal_mass": 1.0869565217391304,
+        "grain_count_increase_required_pct": 8.695652173913038
+      },
+      "accepted_air_N": null,
+      "accepted_fertilizer": null,
+      "next": "Match biomass/element source-specific tracing and field trials; no yield inference from panicle morphology."
+    },
+    {
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "task_id": "PG-BIOMASS-FUEL-R157",
+      "source": {
+        "authors": "Hsien H. Khoo, Eugene H. Z. Ho, Daren Z. L. Tan",
+        "year": 2026,
+        "doi": "10.3390/en19163772",
+        "url": "https://www.mdpi.com/1996-1073/19/16/3772",
+        "scope": "Primary modeled six feedstocks cradle-to-gate per kg ethanol, Figure6/section3.4",
+        "license": "CC BY, MDPI open article"
+      },
+      "reported": {
+        "rice_straw_WF_m3_kg_ethanol": 14.07,
+        "paddy_WF_m3_kg_ethanol": 13.64,
+        "rice_straw_GWP_kgCO2e_kg_ethanol": 12.71,
+        "corn_stover_GWP": -1.04,
+        "cost": "excluded"
+      },
+      "computed": {
+        "WF_residual": 0.43,
+        "paddy_share_pct": 96.94385216773276,
+        "GWP_difference": 13.75
+      },
+      "accepted_gasoline": null,
+      "accepted_diesel": null,
+      "accepted_Pangola": null,
+      "next": "Keep water footprint separate from direct water intake and finished fuel unit; source comparison."
+    },
+    {
+      "parent_stream": "PG-FOOD",
+      "task_id": "PG-FOOD-R157",
+      "source": {
+        "author": "Yingxin Zhong",
+        "year": 2019,
+        "url": "https://conservancy.umn.edu/bitstreams/e15ca5a3-dc4e-4a23-b7cf-a8f21676fb15/download",
+        "scope": "University of Minnesota primary thesis Table1.2 printed29–30, n=2; publication lineage DOI10.1002/cche.10156 not counted independent",
+        "rights": "Copyright Yingxin Zhong 2019; public PDF, reuse license unverified; facts only"
+      },
+      "reported": {
+        "Roseau_total_flour_starch_pct": 51.7,
+        "Rosemount_total_flour_starch_pct": 52.5,
+        "RS_Roseau_pct": 2.2,
+        "RS_Rosemount_pct": 4.3,
+        "extracted_starch_purity_pct": [
+          88.9,
+          94.1
+        ],
+        "n": 2
+      },
+      "computed": {
+        "total_starch_difference_pp": 0.8,
+        "resistant_starch_difference_pp": 2.1,
+        "resistant_starch_ratio": 1.9545454545454544,
+        "conditional_RS_share_of_total": [
+          0.0425531914893617,
+          0.0819047619047619
+        ]
+      },
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "IR": "grass flour query failed",
+        "OPAC": "Faith Wandia query failed",
+        "KIPI_KEBS": "indexed no authoritative matching new record; not absence"
+      },
+      "accepted_Pangola_starch": null,
+      "accepted_human_safety": null,
+      "next": "Require direct plant part starch identity and qualified safety; continue Kenya official source."
+    }
+  ],
+  "qualification": "Four independent streams; all actual qualified product endpoints null."
+}

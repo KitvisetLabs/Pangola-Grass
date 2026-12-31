@@ -1,0 +1,4 @@
+# PG-AIR-N-R157 | สถาปัตยกรรมรวงไม่เท่ากับผลผลิต N
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline 3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e
+
+[Bazihizina et al. (2025), Physiologia Plantarum177:e70158](https://doi.org/10.1111/ppl.70158), [primary PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ppl.70158), CC Attribution ตามหัวบทความ. ข้าว Kitaake ใน controlled condition ที่ N ไม่จำกัด; text Figure3–5: รวงกิ่ง primary +13%, secondary +26%, จำนวนเมล็ดเฉลี่ย +9 ต่อรวง แต่ 100-grain weight −8%, yield ไม่ต่าง significant; Zn concentration −33% เฉลี่ย. กรณีสมมติให้ total grain mass เท่าเดิมกับน้ำหนักต่อเมล็ด ratio .92 จำนวนเมล็ดต้องเพิ่ม 1/.92=1.0869565 เท่า (+8.6957%); ไม่ใช่การคำนวณผลผลิตจริงจาก +9 ซึ่งไม่มี baseline ที่ตรงกับจำนวนต่อ plant. Negative control: trait ไม่ใช่ yield; concentration Zn ไม่ใช่มวลหรือความปลอดภัย; N ไม่จำกัดจึงไม่ใช่ผลตรึง N จากอากาศ. ต่อไป source tracing และ field evidence. Qualified N/fertilizer null.

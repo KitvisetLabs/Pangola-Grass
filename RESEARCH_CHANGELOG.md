@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R157 (four distinct primary streams)
+- PG-CORE age-specific rank and cost gate; AIR-N non-limiting source scope; FUEL lifecycle water footprint; FOOD starch fractions and Kenya monitoring. [Core](datasets/pg-core-r157-cp-date-rank.json), [special](datasets/pg-r157-mandatory-lane-evidence.json). No accepted physical product.
+
 ## 2026-12-31 R156 (four distinct primary streams)
 - PG-CORE cross-table reconciliation; AIR-N yield comparator; FUEL electricity boundary; FOOD storage markers and Kenya monitoring. [Core](datasets/pg-core-r156-chiang-mai-tables.json), [special](datasets/pg-r156-mandatory-lane-evidence.json). No accepted physical product.
 

@@ -1,0 +1,48 @@
+{
+  "parent_stream": "PG-CORE",
+  "task_id": "PG-CORE-R157",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+  "source": {
+    "authors": "Tudsri, Bumrung, Jingnay",
+    "year": 1999,
+    "url": "https://li01.tci-thaijo.org/index.php/anres/article/view/240446",
+    "pdf": "https://li01.tci-thaijo.org/index.php/anres/article/download/240446/163983/824687#page=3",
+    "scope": "Part III distinct trial, Table1 printed305 historical CP-1, sampling dates not harvest series",
+    "license": "CC BY-NC-ND4.0; facts only"
+  },
+  "reported": {
+    "day56_DM_T2_T3": [
+      975,
+      858
+    ],
+    "day67_DM_T2_T3": [
+      882,
+      1199
+    ],
+    "day67_DM_T6_T7": [
+      1182,
+      1162
+    ],
+    "letter_day56_T2_T3": [
+      "b",
+      "c"
+    ],
+    "letter_day67_T2_T3": [
+      "c",
+      "a"
+    ],
+    "letter_day67_T6_T7": [
+      "a",
+      "a"
+    ]
+  },
+  "computed": {
+    "T3_minus_T2_day56": -117,
+    "T3_minus_T2_day67": 317,
+    "T7_minus_T6_day67": -20
+  },
+  "conditional_economic": "Incremental contribution = p*delta_DM-extra_cost under comparable marketable yield, not demonstrated profit.",
+  "accepted_current_profit": null,
+  "next": "Independent marketable hay/loss and realized cost; no current prescription."
+}
