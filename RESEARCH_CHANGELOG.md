@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R152 (four independently credited streams)
+- PG-CORE feed cost denominator discrepancy; AIR-N tracer system scope; FUEL dry tonne impact units; FOOD wheat protein matrix evidence and Kenya monitoring. [Core](datasets/pg-core-r152-goat-cost.json), [special](datasets/pg-r152-mandatory-lane-evidence.json). No accepted physical product.
+
 ## 2026-12-31 R151 (four separately credited primary streams)
 - PG-CORE historic account residual; AIR-N mineral input vs uptake; FUEL LCA rank conflict; FOOD amylose molecular-weight range and Kenya monitoring. [Core evidence](datasets/pg-core-r151-kalasin-account.json), [special evidence](datasets/pg-r151-mandatory-lane-evidence.json). No product accepted.
 

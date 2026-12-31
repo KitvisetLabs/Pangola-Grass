@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R152 separate core evidence](pg-core-r152-goat-cost.json)
+- [R152 three separate special lanes](pg-r152-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R151 independent evidence](pg-core-r151-kalasin-account.json)
 - [R151 three special evidence](pg-r151-mandatory-lane-evidence.json) — qualified endpoints null.
 

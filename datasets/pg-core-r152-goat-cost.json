@@ -1,0 +1,44 @@
+{
+  "parent_stream": "PG-CORE",
+  "task_id": "PG-CORE-R152",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "e95230aa08b1c71f699911fb7edda0efadcedfb1",
+  "source": {
+    "author": "T. Wiyabot",
+    "year": 2018,
+    "url": "https://li04.tci-thaijo.org/index.php/IJAT/article/view/5964",
+    "pdf": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/5964/632/37161#page=8",
+    "scope": "printed448 Tables 3/4, visual page verified, Thai native goats, 45 total",
+    "license": "CC BY-NC-ND 4.0; facts only"
+  },
+  "reported": {
+    "total_feed_cost_baht_head": [
+      257.75,
+      246.91,
+      260.75
+    ],
+    "total_gain_kg": [
+      14.48,
+      14.13,
+      15.01
+    ],
+    "cost_per_kg_gain_baht": [
+      66.42,
+      77.25,
+      50.51
+    ]
+  },
+  "computed": {
+    "conditional_cost_per_kg": [
+      17.800414364640883,
+      17.474168435951874,
+      17.371752165223185
+    ],
+    "conditional_rank_lowest": "TMR3",
+    "reported_rank_lowest": "TMR3",
+    "reported_total_cost_rank_highest": "TMR3"
+  },
+  "accepted_current_price": null,
+  "accepted_feed_savings": null,
+  "next": "Find matching time and cost denominators or author data; no current ration recommendation."
+}

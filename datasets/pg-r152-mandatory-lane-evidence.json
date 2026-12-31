@@ -1,0 +1,126 @@
+{
+  "round": "R152",
+  "date": "2026-12-31",
+  "baseline": "e95230aa08b1c71f699911fb7edda0efadcedfb1",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "parent_stream": "PG-AIR-N",
+      "task_id": "PG-AIR-N-R152",
+      "source": {
+        "author": "Junoo Kamal Tuladhar",
+        "year": 2003,
+        "url": "https://www.zef.de/fileadmin/webfiles/downloads/zefc_ecology_development/ecol_dev_13_text.pdf",
+        "scope": "Primary Nepal farmer field thesis, abstract and Tables4.14/4.15 narrative printed61–62",
+        "rights": "Public dissertation PDF, reuse license not verified; facts only"
+      },
+      "reported": {
+        "system_recovery_pct": [
+          95.2,
+          92.8
+        ],
+        "azolla_recovery_pct": [
+          4.5,
+          6.5
+        ],
+        "shoot_root_recovery_pct": [
+          [
+            66.2,
+            5.1
+          ],
+          [
+            60,
+            8
+          ]
+        ],
+        "label_source": "urea N tracer, not atmospheric fixation"
+      },
+      "computed": {
+        "rice_shoot_root_pct": [
+          71.3,
+          68
+        ],
+        "system_minus_rice_pct": [
+          23.9,
+          24.8
+        ],
+        "azolla_share_of_system_pct": [
+          4.726890756302521,
+          7.004310344827586
+        ]
+      },
+      "accepted_atmospheric_N": null,
+      "qualified_fertilizer": null,
+      "next": "Separate atmospheric origin tracer from retained mineral nitrogen."
+    },
+    {
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "task_id": "PG-BIOMASS-FUEL-R152",
+      "source": {
+        "authors": "Alengebawy et al.",
+        "year": 2022,
+        "doi": "10.1016/j.envres.2022.113404",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35568236/",
+        "scope": "Author abstract, Chinese rice-straw LCA dry tonne denominator",
+        "rights": "Publisher license unverified; facts only"
+      },
+      "reported": {
+        "briquette_net_energy_MJ_dry_t": 11115,
+        "syngas_net_GHG_kg_CO2e_dry_t": -2315,
+        "negative_impact_categories": [
+          9,
+          3,
+          0
+        ],
+        "impact_categories": 10
+      },
+      "computed": {
+        "briquette_net_energy_MJ_dry_kg": 11.115,
+        "syngas_net_GHG_kg_CO2e_dry_kg": -2.315,
+        "syngas_vs_biogas_negative_count_difference": 6
+      },
+      "accepted_finished_gasoline": null,
+      "accepted_finished_diesel": null,
+      "accepted_pangola": null,
+      "next": "Seek direct qualified finished fuel LCA at common product boundary."
+    },
+    {
+      "parent_stream": "PG-FOOD",
+      "task_id": "PG-FOOD-R152",
+      "source": {
+        "authors": "Muhammad Bilal et al.",
+        "year": 2025,
+        "doi": "10.1016/j.fochx.2025.102306",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11903949/pdf/#page=9",
+        "scope": "Table2, wheat seedling powder/ordinary wheat flour matrix; final bread control and research comparator",
+        "rights": "CC BY-NC-ND4.0 per author PDF header; facts only"
+      },
+      "reported": {
+        "control_final_SDS_I_pct": 95.54,
+        "comparison_final_SDS_I_pct": 93.69,
+        "control_final_SH_umol_g": 3.54,
+        "comparison_final_SH_umol_g": 7.21,
+        "SDs": [
+          0.99,
+          1.24,
+          0.09,
+          0.1
+        ]
+      },
+      "computed": {
+        "SDS_I_delta_pp": -1.85,
+        "SH_ratio": 2.036723163841808
+      },
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "native_IR": "failed",
+        "native_OPAC": "failed",
+        "patent_search": "KIPI exact application and KEBS indexed, no authoritative hit; no proof of absence"
+      },
+      "accepted_pangola_flour": null,
+      "accepted_human_safety": null,
+      "next": "Species plant part, qualified starch/protein composition and contamination safety; continue Kenya official search."
+    }
+  ],
+  "qualification": "All actual product endpoints null; independent streams; no duplicated core credit."
+}

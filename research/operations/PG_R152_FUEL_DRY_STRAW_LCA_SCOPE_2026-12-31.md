@@ -1,0 +1,4 @@
+# PG-BIOMASS-FUEL-R152 | หน่วยฟางแห้งกับหน่วยผลิตภัณฑ์
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline e95230aa08b1c71f699911fb7edda0efadcedfb1
+
+[Alengebawy et al., Environmental Research 212 (2022), 113404](https://doi.org/10.1016/j.envres.2022.113404), [author abstract](https://pubmed.ncbi.nlm.nih.gov/35568236/). สิทธิ์ใช้ซ้ำไม่ได้ยืนยัน; อ้างตัวเลขและการคำนวณเอง. LCA แบบจำลองจีนเปรียบเทียบ 3 สถานการณ์: briquette net energy สูงสุด 11,115 MJ/dry tonne straw = 11.115 MJ/dry kg; syngas net GHG −2,315 kg CO₂e/dry tonne = −2.315 kg/kg. Syngas มี 9 จาก 10 categories เป็น negative เทียบ biogas 3 และ briquette 0; ต่าง 6 หมวด ไม่ใช่คะแนนผลกระทบสุทธิขนาดเท่ากัน. ค่าพลังงานและ GHG มาจากคนละกรณี ห้ามรวมเป็นประสิทธิภาพเดียว. ผลิตภัณฑ์ทั้งสามไม่ใช่เบนซิน/ดีเซลสำเร็จรูปหรือข้อมูลแพงโกล่า. ต่อไปค้น qualified finished fuel unit และ uncertainty ที่เทียบได้. ไม่มีวิธีผลิตหรือปฏิบัติการ; null qualified fuels.
