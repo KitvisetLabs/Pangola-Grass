@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R188 (four distinct primary streams)
+- CORE group cost categories; AIR-N isotope/bulk rank and R187 source-rights correction; FUEL absolute normalization; FOOD direct native Pangola leaf starch mass and Kenya inquiry. [Core](datasets/pg-core-r188-group-category-delta.json), [special](datasets/pg-r188-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R187 (four distinct primary streams)
 - CORE Table5 visual cost closure; AIR-N same-stage pooled partition; FUEL paired modeled relative emissions; FOOD native leaf starch response and Kenya inquiry. [Core](datasets/pg-core-r187-table5-visual-closure.json), [special](datasets/pg-r187-mandatory-lane-evidence.json). Actual endpoints held.
 

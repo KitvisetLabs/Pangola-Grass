@@ -1,0 +1,60 @@
+{
+  "round": 188,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "bb2ce47a8cca9729f14f61934bc3ac3894787fcc",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=164",
+    "scope": "DLD2553 Chomchai et al Table5 visually verified R187; new category differences across paired groups, three historic harvests",
+    "rights": "public archive, no verified further reuse license; facts only",
+    "observed": {
+      "category_order": [
+        "water",
+        "fertilizer",
+        "harvest",
+        "transport",
+        "other"
+      ],
+      "had_asa_difference": [
+        5,
+        186.1,
+        9.6,
+        -0.4,
+        20.5
+      ],
+      "pangola11_difference": [
+        4.3,
+        124.9,
+        -60.5,
+        -12.5,
+        -0.9
+      ],
+      "reported_total_difference": [
+        212.7,
+        59.4
+      ]
+    },
+    "computed": {
+      "category_difference_sum": [
+        220.8,
+        55.3
+      ],
+      "reported_minus_category_delta": [
+        -8.1,
+        4.1
+      ],
+      "fertilizer_share_of_reported_increment": [
+        0.8749412317818523,
+        2.102693602693603
+      ],
+      "nonfertilizer_category_difference": [
+        34.7,
+        -69.6
+      ]
+    },
+    "negative": "category delta can exceed reported net increase when other costs offset; not a share of entire budget or recommendation, R186 sign reversal and R187 category closure remain held",
+    "next": "Find same-participant cost table, exact omitted-cost/weighting definition.",
+    "task": "PG-CORE-R188",
+    "qualified_actual": null
+  }
+}

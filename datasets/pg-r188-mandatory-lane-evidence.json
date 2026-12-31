@@ -1,0 +1,120 @@
+{
+  "round": 188,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "bb2ce47a8cca9729f14f61934bc3ac3894787fcc",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11757848/pdf/#page=7",
+      "additional": "https://link.springer.com/article/10.1186/s12284-025-00757-9",
+      "doi": "10.1186/s12284-025-00757-9",
+      "scope": "Okamoto2025 original Fig2 C/D, same 87-DAT sampled compartment comparison, approximate chart-read values not raw dataset. R187 same source new quantitative rank contrast.",
+      "rights": "CORRECTION R187 rights: publisher explicitly CC BY-NC-ND4.0, not CC BY4.0. No adapted/reproduced figure or wholesale data. Independent factual approximations only.",
+      "observed": {
+        "parts": [
+          "root",
+          "outer basal stem",
+          "inner basal stem",
+          "sheath",
+          "culm"
+        ],
+        "chart_fixed_N_ng_h_gDW_approx": [
+          220,
+          60,
+          12,
+          32,
+          2
+        ],
+        "chart_total_N_percent_approx": [
+          0.26,
+          0.31,
+          0.41,
+          0.45,
+          0.38
+        ]
+      },
+      "computed": {
+        "root_outer_specific_ratio_approx": 3.6666666666666665,
+        "root_sheath_specific_ratio_approx": 6.875,
+        "synthetic_outer_mass_ratio_for_equal_plant_total": 3.6666666666666665,
+        "root_sheath_total_N_concentration_ratio_approx": 0.5777777777777778
+      },
+      "negative": "root higher isotope rate but lower bulk N concentration; significance letters root a others b, do not infer order among b; dry mass unknown, hypothetical total equivalence only, chart approximate and no actual yield",
+      "next": "Obtain source numerical supplementary table (unretrieved); R176 retained.",
+      "task": "PG-AIR-N-R188",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://portal.research.lu.se/en/publications/global-warming-potential-and-energy-analysis-of-second-generation/",
+      "additional": "https://www.sciencedirect.com/science/article/abs/pii/S0306261916314738",
+      "doi": "10.1016/j.apenergy.2016.10.034",
+      "scope": "Soam et al2016 author abstract, modeled high-level paired study per t rice straw, FU 1MJ transport fuel; R126/R173 source lineage, distinct normalized per-L quantities",
+      "rights": "institutional author abstract publicly accessible, article redistribution rights unverified; facts only",
+      "observed": {
+        "scenario_outputs_L_per_t": [
+          239,
+          253
+        ],
+        "GHG_kgCO2e_per_t": [
+          292,
+          288
+        ]
+      },
+      "computed": {
+        "GHG_kgCO2e_per_L": [
+          1.2217573221757323,
+          1.1383399209486167
+        ],
+        "second_first_per_t_ratio": 0.9863013698630136,
+        "second_first_per_L_ratio": 0.9317234284476691,
+        "per_t_relative_change": -1.3698630136986356,
+        "per_L_relative_change": -6.827657155233091
+      },
+      "negative": "same-case normalization only; per t reduction differs per L, 1MJ fuel requires matched energy basis; no extrapolation Roy kg/L anomaly or Boro discrepancy; no finished gasoline/diesel",
+      "next": "Recover matched functional unit and absolute reference original full table; no processes.",
+      "task": "PG-BIOMASS-FUEL-R188",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "additional": "https://doi.org/10.1111/j.1399-3054.1980.tb02642.x",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x",
+      "scope": "Chatterton & Silvius 1980 Physiologia Plantarum49:141–144 author-hosted original article OCR Table2 p143; R142 lineage; named D.decumbens leaves dry-mass concentration and paired area basis, six plants per time; publisher direct blocked, voucher not established",
+      "rights": "author-hosted article preview; reuse license unverified; no copied full table, limited facts/calculation",
+      "observed": {
+        "leaf_starch_mg_per100mg_dry": [
+          8.6,
+          18
+        ],
+        "leaf_starch_mg_per_dm2": [
+          23.3,
+          45.8
+        ]
+      },
+      "computed": {
+        "dry_mass_content_ratio": 2.0930232558139537,
+        "area_content_ratio": 1.965665236051502,
+        "conditional_implied_leaf_dry_mass_mg_dm2": [
+          270.93023255813955,
+          254.44444444444443
+        ],
+        "dry_mass_difference_pp": 9.4,
+        "conditional_implied_mass_ratio": 0.9391511683357175
+      },
+      "negative": "named leaf only, not stem, not fresh mass batch; no authenticated voucher or human safety, independent original PDF visual not retrieved; starch concentration not isolation yield, treatment rates not recommended",
+      "next": "Obtain visual original Table2, voucher, matched fresh/dry stem/leaf assay and independently validated hazards. Kenya primary monitoring.",
+      "task": "PG-FOOD-R188",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183": "Roy kg/L unit",
+    "R184": "source replication",
+    "R185": "Boro component",
+    "R186": "scope",
+    "R187": "original raw data and license correction supersedes tentative label",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}
