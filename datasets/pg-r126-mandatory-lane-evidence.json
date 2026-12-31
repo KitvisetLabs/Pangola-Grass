@@ -1,0 +1,79 @@
+{
+  "round": "R126",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "f1a41d246924f1d19100dfddd4c2abd2a7a00915",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R126_AIR_N_TRANSFER_VS_TOTAL_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1007/s11104-021-05093-7",
+      "rights": "Springer abstract; reuse unverified",
+      "reported_suppression_percent": [
+        81,
+        86
+      ],
+      "conditional_residual_normalized": [
+        14,
+        19
+      ],
+      "synthetic_equal_total_100_crop_shares": [
+        10,
+        20
+      ],
+      "accepted_crop_n": null,
+      "water_quality": null,
+      "cost": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R126_FUEL_ETHANOL_PAIRED_LCA_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.apenergy.2016.10.034",
+      "rights": "indexed publisher abstract; reuse unverified",
+      "source_pairs": [
+        {
+          "ethanol_L_t": 239,
+          "GHG_kgCO2e_t": 292,
+          "conditional_kgCO2e_L": 1.2217573221757323
+        },
+        {
+          "ethanol_L_t": 253,
+          "GHG_kgCO2e_t": 288,
+          "conditional_kgCO2e_L": 1.1383399209486167
+        }
+      ],
+      "reported_gasoline_relative_reduction_pct": [
+        77,
+        89
+      ],
+      "accepted_gasoline_diesel_volume": null,
+      "accepted_cost": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R126_FOOD_STEM_POLYSACCHARIDE_CROSSOVER_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1071/AR9830241",
+      "rights": "CSIRO abstract; reuse unverified",
+      "synthetic_initial_polymer_masses": [
+        50,
+        50
+      ],
+      "synthetic_assay_fractions": [
+        [
+          0.6,
+          0.2
+        ],
+        [
+          0.2,
+          0.6
+        ]
+      ],
+      "synthetic_total_assay_losses": [
+        40,
+        40
+      ],
+      "accepted_starch_mass": null,
+      "human_clearance": null
+    }
+  ]
+}

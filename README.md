@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R126 mandatory research outcomes
+- [R126 PG-AIR-N](research/operations/PG_R126_AIR_N_TRANSFER_VS_TOTAL_SCOPE_2026-12-31.md)
+- [R126 PG-BIOMASS-FUEL](research/operations/PG_R126_FUEL_ETHANOL_PAIRED_LCA_SCOPE_2026-12-31.md)
+- [R126 PG-FOOD-01](research/operations/PG_R126_FOOD_STEM_POLYSACCHARIDE_CROSSOVER_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r126-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R125 mandatory research outcomes
 - [R125 PG-AIR-N](research/operations/PG_R125_AIR_N_TRACER_SOURCE_DENOMINATOR_SCOPE_2026-12-31.md)
 - [R125 PG-BIOMASS-FUEL](research/operations/PG_R125_FUEL_ETHANOL_LCA_RANGE_SCOPE_2026-12-31.md)

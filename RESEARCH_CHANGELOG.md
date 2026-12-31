@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R126
+- Nitrogen transfer vs total, paired ethanol LCA denominator, Pangola stem polysaccharide crossover. [Evidence](datasets/pg-r126-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R125
 - Fertilizer tracer denominator control, historical ethanol LCA range, Pangola extractable carbohydrate not starch. [Evidence](datasets/pg-r125-mandatory-lane-evidence.json). No physical trial.
 

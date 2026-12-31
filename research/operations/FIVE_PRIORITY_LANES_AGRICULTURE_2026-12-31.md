@@ -45,3 +45,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R125 PG-BIOMASS-FUEL](PG_R125_FUEL_ETHANOL_LCA_RANGE_SCOPE_2026-12-31.md)
 - [R125 PG-FOOD-01](PG_R125_FOOD_EXTRACTABLE_CARBOHYDRATE_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r125-mandatory-lane-evidence.json)
+
+
+## R126 substantive follow-up
+- [R126 PG-AIR-N](PG_R126_AIR_N_TRANSFER_VS_TOTAL_SCOPE_2026-12-31.md)
+- [R126 PG-BIOMASS-FUEL](PG_R126_FUEL_ETHANOL_PAIRED_LCA_SCOPE_2026-12-31.md)
+- [R126 PG-FOOD-01](PG_R126_FOOD_STEM_POLYSACCHARIDE_CROSSOVER_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r126-mandatory-lane-evidence.json)
