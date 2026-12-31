@@ -1,0 +1,86 @@
+{
+  "round": "R147",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "00ff3e6b13d7c99634dfcd2336aff7be8e45abc0",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1017/S0021859600081375",
+      "scope": "Singh et al 1988 publisher summary; field Azolla fresh mass and total N ranges across two rice settings",
+      "rights": "Cambridge copyright 1988, citation only",
+      "reported": {
+        "IR36_fresh_t_ha": [
+          46.7,
+          47.6
+        ],
+        "IR36_N_kg_ha": [
+          83.4,
+          92.2
+        ],
+        "Mahsuri_fresh_t_ha": [
+          36.4,
+          40.6
+        ],
+        "Mahsuri_N_kg_ha": [
+          64.7,
+          70.4
+        ]
+      },
+      "computed": {
+        "IR36_N_kg_per_fresh_t_bounds": [
+          1.7521008403361344,
+          1.974304068522484
+        ],
+        "Mahsuri_N_kg_per_fresh_t_bounds": [
+          1.5935960591133005,
+          1.9340659340659343
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.jclepro.2018.04.152",
+      "scope": "Rathnayake et al 2018 primary abstract; modeled cassava vs cane molasses vs rice straw ethanol",
+      "rights": "Elsevier access snippet; specific reuse license unverified",
+      "reported": {
+        "cassava_NER": 1.34,
+        "cassava_renewability": 5.16,
+        "cassava_GHG_kg_per_1000_L": 410,
+        "rice_straw_GHG": null
+      },
+      "computed": {
+        "cassava_GHG_kg_L": 0.41,
+        "conditional_cassava_GHG_g_L": 410
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.cej.2025.172048",
+      "scope": "Li et al CEJ dated 1 Jan 2026; publisher abstract; pretreated corn stover two coproduct concentration basis",
+      "rights": "full text and specific reuse license not confirmed; citation only",
+      "reported": {
+        "starch_g_L": 5.95,
+        "SCP_g_L": 5.79,
+        "reported_input_basis_g_L": 40,
+        "prior_Xu_starch_g_L": 3.75,
+        "prior_Xu_protein_g_L": 3.23
+      },
+      "computed": {
+        "starch_per_100_reported_mass": 14.875,
+        "SCP_per_100_reported_mass": 14.475,
+        "combined_per_100_reported_mass": 29.349999999999998,
+        "starch_concentration_ratio": 1.5866666666666667,
+        "SCP_concentration_ratio": 1.7925696594427245
+      },
+      "kenya": {
+        "IR": "Innocent Bahati native query inaccessible",
+        "OPAC": "Innocent Bahati native query inaccessible",
+        "KIPI_KEBS": "indexed official domain queries no matching result"
+      },
+      "accepted": null
+    }
+  ]
+}

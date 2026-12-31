@@ -127,3 +127,7 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 
 ## R146 Kenya follow-up and starch/protein co-products
 - [R146 PG-FOOD](operations/PG_R146_FOOD_STARCH_PROTEIN_KENYA_SCOPE_2026-12-31.md)
+
+
+## R147 Kenya follow-up and coproduct concentration comparison
+- [R147 PG-FOOD](operations/PG_R147_FOOD_COPRODUCT_COMPARISON_KENYA_SCOPE_2026-12-31.md)

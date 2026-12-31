@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R147
+- Azolla fresh mass/N interval, comparator-specific fuel LCA, Li2026 coproduct concentration and Kenya follow-up. [Evidence](datasets/pg-r147-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R146
 - Rice-wheat recovery discrepancy; India co-product counterfactual LCA; Xu2023 starch/protein and animal/human distinction, Kenya monitoring. [Evidence](datasets/pg-r146-mandatory-lane-evidence.json). No physical trial.
 
