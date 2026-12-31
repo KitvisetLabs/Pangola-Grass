@@ -1,0 +1,8 @@
+# PG-FOOD-01 R131 — อายุหญ้าแพงโกล่าสดกับสัดส่วนองค์ประกอบที่ยังไม่ใช่แป้ง
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/edf79e30f71aee7dfd74076d36aae7864553bc3d). Desk evidence only.
+
+Assoumaya, Boval, Sauvant, Xandé, Poncet and Archimède (2007), Intake and Digestive Processes in the Rumen of Rams Fed with Digitaria decumbens Harvested at Four Stages of Grass Regrowth Age, Asian-Aust. J. Anim. Sci. 20:925–932, [publisher PDF, printed p.927 Tables 1–2](https://www.animbiosci.org/upload/pdf/20-130.pdf#page=3). Historical six-ram forage study of fresh Pangola; no ingestion study in people; exact reusable rights not verified, facts and own arithmetic only.
+
+At 42 and 56 days both reported NDF values are 790 g/kg in Table 1, yet organic matter is 896 vs 879 g/kg. Arithmetic OM−NDF is 106 vs 89 g/kg, difference 17, not a measured starch fraction: analytical fractions can overlap in treatment of ash and protein; no starch assay reported in this comparison. Table 2 independent dimensional check, NDF intake/DM intake 808/1022=0.79060665 and 723/915=0.79016393, consistent with the rounded dry-matter basis inferred from Table 1. The identical NDF concentration cannot establish identical composition or flour function, and fresh mass denominator remains unavailable from these rows. Does not imply dried Pangola equivalence.
+
+Next: identify fresh and dry plant lots and qualified analytical starch identity and contaminant evidence separately, before any formal food suitability determination. No human recipes, trials, tasting, food clearance or flour yield. ผลผลิตแป้งและความปลอดภัยสำหรับขนมปัง อาหารคาวและหวานยังไม่ยืนยัน.

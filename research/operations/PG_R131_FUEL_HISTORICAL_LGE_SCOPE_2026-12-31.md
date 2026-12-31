@@ -1,0 +1,8 @@
+# PG-BIOMASS-FUEL R131 — ตัวส่วนลิตรเทียบเท่าน้ำมันเบนซินของต้นทุนในอดีต
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/edf79e30f71aee7dfd74076d36aae7864553bc3d). Desk evidence only.
+
+Anselm Eisentraut (2010), Sustainable Production of Second-Generation Biofuels, [official IEA/OECD report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2010/02/sustainable-production-of-second-generation-biofuels_g17a1e3f/5kmh3njpt6r0-en.pdf#page=197), Table A63 based on IEA Mobility Model 2009. Historical Thai theoretical cost scenario for generic straw/stalks (not a separated Pangola or even rice-only row). © OECD/IEA 2010; cite facts only; no open license claimed or source-table redistribution.
+
+For modeled BTL-diesel at oil USD60/bbl, historical cost range was USD0.67–0.72/lge; at USD120/bbl, 0.84–0.91/lge. Conditional unpaired interval difference [0.84−0.72,0.91−0.67]=[0.12,0.24] USD/lge; no claim that low/high endpoints represent same facility. Long-term projections 0.41–0.50 vs 0.53–0.58 similarly yield 0.03–0.17 USD/lge, not observed cost. lge is gasoline-energy-equivalent volume, not liters of delivered gasoline or diesel; no implicit cross-unit comparison to R130 USD/kg or CNY/kg. The cost range is neither a current quotation nor finished-fuel qualification.
+
+Next: collect recent source-specific price-year, cost boundary, energy-equivalent denominator, feedstock class and independent product provenance. Dry Pangola/relevant rice-straw gasoline/diesel output, fuel specification, market quote and actual cost remain null. No processing or operation details.

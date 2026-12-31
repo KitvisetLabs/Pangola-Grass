@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R131 mandatory research outcomes
+- [R131 PG-AIR-N](research/operations/PG_R131_AIR_N_LEGUME_RETENTION_SCOPE_2026-12-31.md)
+- [R131 PG-BIOMASS-FUEL](research/operations/PG_R131_FUEL_HISTORICAL_LGE_SCOPE_2026-12-31.md)
+- [R131 PG-FOOD-01](research/operations/PG_R131_FOOD_REGROWTH_FRACTION_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r131-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R130 mandatory research outcomes
 - [R130 PG-AIR-N](research/operations/PG_R130_AIR_N_RESIDUE_CN_SCOPE_2026-12-31.md)
 - [R130 PG-BIOMASS-FUEL](research/operations/PG_R130_FUEL_BIODIESEL_MODEL_BOUNDARY_SCOPE_2026-12-31.md)

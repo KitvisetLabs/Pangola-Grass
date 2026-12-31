@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R131
+- Crop N attribution and header ambiguity; historical Thai diesel-model gasoline-equivalent cost contrasts; fresh Pangola age and composition denominator. [Evidence](datasets/pg-r131-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R130
 - Residue source C:N consistency, diesel-labelled model LCA baseline, Thai dried animal-feed standard not human food. [Evidence](datasets/pg-r130-mandatory-lane-evidence.json). No physical trial.
 

@@ -1,0 +1,63 @@
+{
+  "round": "R131",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "edf79e30f71aee7dfd74076d36aae7864553bc3d",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1002/jpln.202000275",
+      "scope": "2014 field table cowpea, atmospheric attribution ambiguous",
+      "calculations": {
+        "conditional_Ndfa_percent": [
+          38.46153846153847,
+          31.57894736842105
+        ],
+        "rice_total_N_difference_kg_ha": [
+          29,
+          30
+        ],
+        "excess_relative_to_fixed_N": [
+          9,
+          6
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2010/02/sustainable-production-of-second-generation-biofuels_g17a1e3f/5kmh3njpt6r0-en.pdf#page=197",
+      "scope": "2010 Thai generic straw/stalks modeled cost USD/lge",
+      "calculations": {
+        "historical_contrast_USD_lge": [
+          0.12,
+          0.24
+        ],
+        "projected_contrast_USD_lge": [
+          0.03,
+          0.17
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://www.animbiosci.org/upload/pdf/20-130.pdf#page=3",
+      "scope": "fresh grass historical animal forage composition",
+      "calculations": {
+        "OM_minus_NDF_g_kg": [
+          106,
+          89
+        ],
+        "difference": 17,
+        "conditional_NDF_DM_ratios": [
+          0.7906066536203522,
+          0.7901639344262295
+        ]
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "limited facts/own calculations; no article/table redistribution",
+  "next": "reopen citations, resolve denominator/source identity and qualifications independently; preserve all other lanes"
+}
