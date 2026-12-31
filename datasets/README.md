@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R168 core agronomy evidence](pg-core-r168-puerto-rico-group.json)
+- [R168 separate three special lanes](pg-r168-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R167 core agronomy evidence](pg-core-r167-ghana-n-rank.json)
 - [R167 separate three special lanes](pg-r167-mandatory-lane-evidence.json) — qualified endpoints null.
 

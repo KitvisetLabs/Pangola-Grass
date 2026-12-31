@@ -3,6 +3,13 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## R168 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R168](operations/PG_CORE_R168_PUERTO_RICO_GROUP_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R168](operations/PG_R168_AIR_N_LOSS_RECOVERY_RANK_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R168](operations/PG_R168_FUEL_ECONOMIC_ALLOCATION_SCOPE_2026-12-31.md)
+- [PG-FOOD-R168](operations/PG_R168_FOOD_FONIO_FTIR_MASS_CLOSURE_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](../datasets/pg-core-r168-puerto-rico-group.json); [three special lanes](../datasets/pg-r168-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R167 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R167](operations/PG_CORE_R167_GHANA_N_YIELD_RANK_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R167](operations/PG_R167_AIR_N_TRACER_POOL_SCOPE_2026-12-31.md)

@@ -1,0 +1,110 @@
+{
+  "round": "R168",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "b5261129cc40a0359426fed5ed29f24fc26facf8",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R168",
+      "file": "PG_R168_AIR_N_LOSS_RECOVERY_RANK_SCOPE_2026-12-31.md",
+      "title": "อันดับลดการสูญเสียกับอันดับการกู้คืน N ต่างกัน",
+      "source": "Yang G, Ji H, Liu H, Feng Y, Zhang Y, Chen L, Guo Z (2021) PeerJ 9:e11077",
+      "doi": "10.7717/peerj.11077",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7986579/pdf/#page=1",
+      "rights": "Article CC BY 4.0, factual derived values only.",
+      "scope": "Rice study two reduced-N plus Azolla cover scenarios labelled A/B here; total ammonia loss reductions 50.3% and66.9%, apparent N recovery relative gains46.5% and39.1%; yield-scaled ammonia reduction52.3% and64.3%. Authors overlap Yang2020 R166, distinct study not independent replication.",
+      "inputs": {
+        "A_loss_reduction": 50.3,
+        "B_loss_reduction": 66.9,
+        "A_recovery_gain": 46.5,
+        "B_recovery_gain": 39.1
+      },
+      "derived": {
+        "A_remaining_loss": 49.7,
+        "B_remaining_loss": 33.1,
+        "A_recovery_index": 146.5,
+        "B_recovery_index": 139.1,
+        "loss_gap": 16.6,
+        "recovery_gap": 7.4
+      },
+      "control": "Ranking reverses between outcomes; no raw isotope source measurement. Synthetic reference recovery 20% ×1.465=29.3%, not actual study baseline, no percentage-point substitution. No fertilizer prescriptions or chemical production.",
+      "next": "Find directly measured field isotope source partition and uncertainty; distinguish apparent recovery and source nitrogen.",
+      "accepted": {
+        "air_fixed_recipient_N": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R168",
+      "file": "PG_R168_FUEL_ECONOMIC_ALLOCATION_SCOPE_2026-12-31.md",
+      "title": "เครดิตผลผลิตร่วมและขอบเขตบัญชี LCA ทำให้เครื่องหมายเปลี่ยน",
+      "source": "Sreekumar A, Shastri Y, Wadekar P, Patil M, Lali A (online 2019; issue 2020) Clean Technologies and Environmental Policy 22:409–422",
+      "doi": "10.1007/s10098-019-01791-0",
+      "url": "https://link.springer.com/article/10.1007/s10098-019-01791-0",
+      "rights": "Subscription preview author's abstract, reuse license not confirmed; facts and new calculations only.",
+      "scope": "India rice-straw ethanol cradle-to-gate model. Economic allocation GWP2.82kgCO2e/L, hydroelectricity scenario .07, added benefits −.392, alternative no-allocation/system expansion 3.35. Electricity share86%; source water-use lower bound507.4L/L. Not Pangola or gasoline/diesel.",
+      "inputs": {
+        "economic": 2.82,
+        "electricity_share": 0.86,
+        "hydropower": 0.07,
+        "additional_benefits": -0.392,
+        "system_expansion": 3.35
+      },
+      "derived": {
+        "electricity_attributed": 2.4252,
+        "not_electricity_residual": 0.39480000000000004,
+        "hydropower_gap": 2.75,
+        "system_expansion_gap": 0.5300000000000002,
+        "additional_benefits_gap": 3.2119999999999997
+      },
+      "control": "Replacing electricity with zero modeled impact alone would leave .3948, not .07; source scenarios differ/rounding, cannot identify marginal cause or add benefits a second time. No current price or finished-product LCA.",
+      "next": "Obtain full allocation, coproduct and uncertainty boundaries; seek independent finished fuel LCA.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_lca": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R168",
+      "file": "PG_R168_FOOD_FONIO_FTIR_MASS_CLOSURE_KENYA_SCOPE_2026-12-31.md",
+      "title": "สมดุลส่วนประกอบและสัญญาณ FTIR ไม่เท่ากับการแปรเป็นแป้ง",
+      "source": "Folasade, Akinsola Abiodun (2026) Asian Food Science Journal 25(6):27–41, published 18 May",
+      "doi": "10.9734/afsj/2026/v25i6880",
+      "url": "https://journalafsj.com/index.php/AFSJ/article/view/880",
+      "rights": "Publisher abstract accessible, footer all rights reserved; PDF inaccessible; no verified article license, facts only.",
+      "scope": "Nigeria Ekiti State University laboratory white fonio D. exilis grain flour. Report carbohydrate75.89%, protein7.61%, fat2.50%, moisture10.08%; characteristic FTIR starch/protein bands, TGA two phases. Abstract peak viscosity280 RVU, final485, setback315. Exact ash/fiber denominators and methods cannot be verified from abstract. Not raw Pangola or Kenya grass.",
+      "inputs": {
+        "carb": 75.89,
+        "protein": 7.61,
+        "fat": 2.5,
+        "moisture": 10.08,
+        "peak": 280,
+        "final": 485,
+        "setback": 315
+      },
+      "derived": {
+        "partial_sum": 96.08,
+        "conditional_residual": 3.9200000000000017,
+        "conditional_trough": 170,
+        "conditional_breakdown": 110
+      },
+      "control": "Conditional mass residual3.92% is not reported ash/fiber and may fail if mixed bases. Conditional trough170 and breakdown110 RVU assume conventional definitions; actual table/assay hold. FTIR bands do not quantify total starch or prove conversion. No human food advice.",
+      "next": "Full authorized assay tables, material-specific measured starch and contaminants; continue Kenya native sources and Ghana comparator separately.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "IR and OPAC inaccessible, indexed KIPI/KEBS no verified match this query. Not evidence of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati and Edgar Ruto per NACOSTI. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}
