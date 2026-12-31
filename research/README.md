@@ -1,5 +1,11 @@
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
+### R128 ผลตรวจหลักฐานสามสาย
+- [R128 PG-AIR-N](operations/PG_R128_AIR_N_BIOMASS_VS_CROP_N_SCOPE_2026-12-31.md)
+- [R128 PG-BIOMASS-FUEL](operations/PG_R128_FUEL_DIESEL_ECONOMIC_ENDPOINT_SCOPE_2026-12-31.md)
+- [R128 PG-FOOD-01](operations/PG_R128_FOOD_OM_DM_CELL_WALL_SCOPE_2026-12-31.md)
+- [ข้อมูลหลักฐาน](../datasets/pg-r128-mandatory-lane-evidence.json)
+
 ### R127 ผลตรวจหลักฐานสามสาย
 - [R127 PG-AIR-N](operations/PG_R127_AIR_N_CYANOBACTERIA_TRACER_SOURCE_SCOPE_2026-12-31.md)
 - [R127 PG-BIOMASS-FUEL](operations/PG_R127_FUEL_THAI_CANDIDATE_INTERSECTION_SCOPE_2026-12-31.md)

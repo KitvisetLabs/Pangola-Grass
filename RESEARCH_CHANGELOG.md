@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R128
+- Biomass versus crop N, rice straw diesel-model economic endpoint, Pangola OM/DM soluble metrics. [Evidence](datasets/pg-r128-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R127
 - Labeled source vs combined recovery, Thai ethanol candidate sets, matched-age forage matrix/source limits. [Evidence](datasets/pg-r127-mandatory-lane-evidence.json). No physical trial.
 

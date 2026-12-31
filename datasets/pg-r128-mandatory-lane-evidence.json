@@ -1,0 +1,59 @@
+{
+  "round": "R128",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "3b3b84e04863f3e33e3715ac3aefe07d0162ecd7",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R128_AIR_N_BIOMASS_VS_CROP_N_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1186/s40538-024-00555-3",
+      "rights": "CC BY 4.0",
+      "reported_biomass_change_pct": [
+        25,
+        85
+      ],
+      "conditional_index": [
+        125,
+        185
+      ],
+      "synthetic_total_n": [
+        2,
+        2
+      ],
+      "actual_pangola_crop_n": null,
+      "qualified_cost": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R128_FUEL_DIESEL_ECONOMIC_ENDPOINT_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.energy.2015.11.012",
+      "rights": "publisher abstract, no exact reuse license",
+      "reported_max_diesel_model_case_incremental_NPV_sign": "negative",
+      "synthetic_volume_scores": [
+        10,
+        12
+      ],
+      "synthetic_NPV_indices": [
+        1,
+        -1
+      ],
+      "qualified_fuel_volume": null,
+      "qualified_cost": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R128_FOOD_OM_DM_CELL_WALL_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1079/BJN19850073",
+      "rights": "publisher PDF; reuse unverified",
+      "pangola_OM_g_kgDM": 924,
+      "conditional_wall_g_kgDM": 711.48,
+      "conditional_soluble_g_kgDM": 212.52,
+      "separate_water_soluble_g_kgDM": 189,
+      "spear_conditional_soluble_g_kgDM": 151.753,
+      "spear_water_soluble_g_kgDM": 190,
+      "actual_starch_mass": null,
+      "human_clearance": null
+    }
+  ]
+}

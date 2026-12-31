@@ -59,3 +59,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R127 PG-BIOMASS-FUEL](PG_R127_FUEL_THAI_CANDIDATE_INTERSECTION_SCOPE_2026-12-31.md)
 - [R127 PG-FOOD-01](PG_R127_FOOD_CONSERVED_FORAGE_MATRIX_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r127-mandatory-lane-evidence.json)
+
+
+## R128 substantive follow-up
+- [R128 PG-AIR-N](PG_R128_AIR_N_BIOMASS_VS_CROP_N_SCOPE_2026-12-31.md)
+- [R128 PG-BIOMASS-FUEL](PG_R128_FUEL_DIESEL_ECONOMIC_ENDPOINT_SCOPE_2026-12-31.md)
+- [R128 PG-FOOD-01](PG_R128_FOOD_OM_DM_CELL_WALL_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r128-mandatory-lane-evidence.json)
