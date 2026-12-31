@@ -171,3 +171,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R143 PG-BIOMASS-FUEL](PG_R143_FUEL_E5_REDUCTION_SCOPE_2026-12-31.md)
 - [R143 PG-FOOD](PG_R143_FOOD_KABARAK_GRASS_UGALI_LEAD_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r143-mandatory-lane-evidence.json)
+
+
+## R144 substantive follow-up
+- [R144 PG-AIR-N](PG_R144_AIR_N_HARVEST_DENOMINATOR_SCOPE_2026-12-31.md)
+- [R144 PG-BIOMASS-FUEL](PG_R144_FUEL_HISTORICAL_COST_SCOPE_2026-12-31.md)
+- [R144 PG-FOOD](PG_R144_FOOD_CELLULOSE_AMYLOSE_2026_KENYA_FOLLOWUP_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r144-mandatory-lane-evidence.json)

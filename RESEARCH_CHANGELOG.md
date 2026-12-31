@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R144
+- Historic field N harvest denominator, Egypt cost/retail boundary, Zhang 2026 defined amylose comparator and Kenya monitoring. [Evidence](datasets/pg-r144-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R143
 - Owner video lead traced to Kabarak University and NACOSTI, agricultural N carryover correction and Korea E5 reduction semantics. [Evidence](datasets/pg-r143-mandatory-lane-evidence.json). No physical trial.
 

@@ -1,0 +1,94 @@
+{
+  "round": "R144",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "42dd9bf3a8b41ddfdc6e41c96f55d13b8e11a1d1",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1007/BF00007869",
+      "scope": "Rosenani and Azizah Chulan 1992 publisher abstract, field rice N label recoveries; stage vs harvest",
+      "rights": "subscription preview; reuse not established, citation only",
+      "reported": {
+        "Azolla_stage_pct": [
+          20.2,
+          30.2
+        ],
+        "urea_stage_pct": [
+          22.5,
+          38.6
+        ],
+        "total_harvest_pct": [
+          26.8,
+          30.7,
+          49.1
+        ],
+        "succeeding_crop_Azolla_pct": [
+          4,
+          4.9
+        ],
+        "succeeding_crop_urea_pct": [
+          1.9,
+          2.1
+        ]
+      },
+      "computed": {
+        "conditional_equal_stage_means_pct": [
+          25.2,
+          30.55
+        ],
+        "difference_from_reported_total_pp": [
+          1.6,
+          0.15
+        ],
+        "succeed_crop_cross_endpoint_ratio_bounds": [
+          1.9047619047619047,
+          2.578947368421053
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.21203/rs.3.rs-2800217/v1",
+      "scope": "Abulnour et al 2023 Research Square v1 primary preprint, Egypt straw ethanol modeled cost, Table16 historical June 2022 gasoline price",
+      "rights": "CC BY 4.0 explicitly on source PDF p1",
+      "reported": {
+        "ethanol_cost_USD_L_approx": 1.2,
+        "gasoline_retail_USD_L_Egypt_2022": 0.528,
+        "aggregate_investment_USD_approx": 115000000,
+        "straw_scope_t_per_year": 100000
+      },
+      "computed": {
+        "nominal_price_ratio": 2.2727272727272725,
+        "capital_per_t_per_year_feedstock_capacity": 1150
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.biortech.2026.134274",
+      "source_abstract": "https://pubmed.ncbi.nlm.nih.gov/41740939/",
+      "scope": "Zhang et al 2026 primary author abstract in PubMed; defined in vitro artificial amylose; no full yield definition or substrate composition inspected",
+      "rights": "Elsevier all rights reserved explicit in PubMed; citation only",
+      "reported": {
+        "amylose_yield_pct": 68.2,
+        "relative_improvement_pct": 22.4,
+        "fold_previous": 2.3,
+        "theoretical_old_pct": 50,
+        "theoretical_new_pct": 100
+      },
+      "computed": {
+        "implied_comparator_pct": 55.71895424836602,
+        "implied_previous_pct": 29.65217391304348
+      },
+      "kenya_followup": {
+        "Kabarak": "same official 2023 update; no verified later technical paper",
+        "KIPI": "indexed exact filing/name query no matching authoritative record",
+        "KEBS": "indexed name/product query no confirmed certificate"
+      },
+      "actual_yield_denominator": null,
+      "accepted": null
+    }
+  ]
+}

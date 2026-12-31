@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R144 mandatory research outcomes / ผลวิจัยสามสาย
+- [R144 PG-AIR-N](research/operations/PG_R144_AIR_N_HARVEST_DENOMINATOR_SCOPE_2026-12-31.md)
+- [R144 PG-BIOMASS-FUEL](research/operations/PG_R144_FUEL_HISTORICAL_COST_SCOPE_2026-12-31.md)
+- [R144 PG-FOOD](research/operations/PG_R144_FOOD_CELLULOSE_AMYLOSE_2026_KENYA_FOLLOWUP_2026-12-31.md)
+- [Structured evidence](datasets/pg-r144-mandatory-lane-evidence.json)
+Desk research only; Kenya source-monitoring ongoing.
+
 ## R143 owner-priority Kenya grass-to-flour lead and mandatory research outcomes
 - [R143 PG-AIR-N](research/operations/PG_R143_AIR_N_CARRYOVER_SCOPE_2026-12-31.md)
 - [R143 PG-BIOMASS-FUEL](research/operations/PG_R143_FUEL_E5_REDUCTION_SCOPE_2026-12-31.md)

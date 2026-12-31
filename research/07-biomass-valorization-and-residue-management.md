@@ -260,3 +260,8 @@ No actual usable fertilizer or finished fuel established.
 ## R143
 - [R143 PG-AIR-N](operations/PG_R143_AIR_N_CARRYOVER_SCOPE_2026-12-31.md)
 - [R143 PG-BIOMASS-FUEL](operations/PG_R143_FUEL_E5_REDUCTION_SCOPE_2026-12-31.md)
+
+
+## R144
+- [R144 PG-AIR-N](operations/PG_R144_AIR_N_HARVEST_DENOMINATOR_SCOPE_2026-12-31.md)
+- [R144 PG-BIOMASS-FUEL](operations/PG_R144_FUEL_HISTORICAL_COST_SCOPE_2026-12-31.md)

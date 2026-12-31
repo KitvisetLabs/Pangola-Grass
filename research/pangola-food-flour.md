@@ -115,3 +115,7 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 
 ## R143 owner-priority Kenya lead — monitor each round
 - [R143 PG-FOOD](operations/PG_R143_FOOD_KABARAK_GRASS_UGALI_LEAD_2026-12-31.md)
+
+
+## R144 Kenya follow-up and external 2026 comparator
+- [R144 PG-FOOD](operations/PG_R144_FOOD_CELLULOSE_AMYLOSE_2026_KENYA_FOLLOWUP_2026-12-31.md)
