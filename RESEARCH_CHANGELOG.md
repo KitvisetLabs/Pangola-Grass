@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R179 (four distinct primary streams)
+- CORE dry/protein cross-species margin; AIR-N Japonica denominator; FUEL fallow land economics; FOOD grain geometry and Kenya monitoring. [Core](datasets/pg-core-r179-forage-cross-species-margin.json), [special](datasets/pg-r179-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R178 (four distinct primary streams)
 - CORE aggregate forage/protein rank; AIR-N tiller denominator; FUEL joint modeled case scope; FOOD accession subsample and Kenya monitoring. [Core](datasets/pg-core-r178-forage-protein-aggregate.json), [special](datasets/pg-r178-mandatory-lane-evidence.json). Actual endpoints held.
 

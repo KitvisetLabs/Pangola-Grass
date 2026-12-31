@@ -1,0 +1,25 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A original",
+  "task": "PG-CORE-R179",
+  "parent": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+  "source": {
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/10697/9021#page=4",
+    "doi": "10.46429/jaupr.v58i1.10697",
+    "credit": "Sotomayor-Rios, Rodríguez-García and Silva (1974), J Agric Univ PR 58(1)",
+    "rights": "publisher PDF parsed previous R178, new cross-species scope; rights unverified, facts only",
+    "additional": "https://revistas.upr.edu/index.php/jaupr/article/download/10697/9021#page=5"
+  },
+  "metrics": {
+    "pangola_dry_lb": 18963,
+    "bermuda_dry_lb": 21515,
+    "pangola_CP_yield": 1740,
+    "bermuda_CP_yield": 1625,
+    "bermuda_dry_advantage_lb": 2552,
+    "pangola_CP_advantage_lb": 115,
+    "synthetic_quality_premium_ratio": 22.191304347826087,
+    "actual_paid_cost": null
+  },
+  "scope": "Same R178 primary Table2 (new cross-species scope, not replication): Bermuda dry21,515 vs Pangola18,963 lb/acre/year, difference2552; Pangola CP mass1740 vs1625, difference115 opposite rank. Hypothetical separate dry-mass and CP quality additive premiums (only if contractual terms non-overlapping) break-even premium/dry price=2552/115=22.1913. Not actual trade or recommended price, actual cost null. Table2 labels both CP groups overlap and source dry letters differ; no infer CP superiority. R178 product-of-means hold retained. Next matched historical producer accounts.",
+  "actual_qualified_endpoint": null
+}

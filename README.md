@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R179 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R179](research/operations/PG_CORE_R179_FORAGE_CROSS_SPECIES_MARGIN_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R179](research/operations/PG_R179_AIR_N_JAPONICA_DENOMINATOR_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R179](research/operations/PG_R179_FUEL_FALLOW_LAND_COST_SCOPE_2026-12-31.md)
+- [PG-FOOD-R179](research/operations/PG_R179_FOOD_GRAIN_GEOMETRY_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](datasets/pg-core-r179-forage-cross-species-margin.json); [three special lanes](datasets/pg-r179-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R178 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R178](research/operations/PG_CORE_R178_FORAGE_PROTEIN_AGGREGATE_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R178](research/operations/PG_R178_AIR_N_TR8_TILLER_SCOPE_2026-12-31.md)

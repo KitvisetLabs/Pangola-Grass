@@ -1,0 +1,88 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R179",
+      "parent": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+      "source": {
+        "url": "https://www.ijat-aatsea.com/pdf/v19_n6_2023_November/23_IJAT_19%286%29_2023_Suraphonphinit%2C%20A.%289%29.pdf#page=5",
+        "credit": "Suraphonphinit, Phakamas and Samart (2023), IJAT 19:2681–2692",
+        "rights": "CC BY-NC-ND 4.0 journal; facts only no adapted table",
+        "additional": "https://li04.tci-thaijo.org/index.php/IJAT/article/view/12144"
+      },
+      "metrics": {
+        "NUE_biomass": [
+          44.57,
+          28.68
+        ],
+        "NUE_grain": [
+          32.2,
+          30.14
+        ],
+        "grain_yield": [
+          2652.8,
+          2683.9
+        ],
+        "biomass_eff_ratio": 1.554044630404463,
+        "grain_eff_ratio": 1.0683477106834771,
+        "grain_yield_ratio": 0.988412384962182,
+        "grain_yield_significant": false,
+        "zero_N_efficiency": null,
+        "actual_air_N": null
+      },
+      "scope": "Historic Thailand Japonica two-variety means, DOA1/DOA2 biomass NUE44.57/28.68 (ratio1.554), grain NUE32.20/30.14 ratio1.068, grain yield2652.8/2683.9 kg/ha ratio0.9884; biomass difference significant, grain results nonsignificant. Zero-input efficiency explicitly unavailable, not zero. Definition gross output divided by N input; not isotope-confirmed atmospheric nitrogen nor incremental recovery. No input-rate instructions. R176 correction remains. Next tracer and paired balance.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R179",
+      "parent": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+      "source": {
+        "url": "https://www.jstage.jst.go.jp/article/jie/89/4/89_4_355/_pdf#page=7",
+        "doi": "10.3775/jie.89.355",
+        "credit": "Takahashi, Ohyama, Deguchi and Nakata (2010), J Japan Inst Energy 89:355–363",
+        "rights": "free publisher PDF, reuse rights unverified; historical economics facts only"
+      },
+      "metrics": {
+        "rice_straw_cost_jpy_l": 147,
+        "rice_plus_straw_cost_jpy_l": 365,
+        "rice_straw_output_kL": 5000,
+        "rice_plus_straw_output_kL": 13500,
+        "CO2_reduction_t": [
+          6300,
+          8700
+        ],
+        "conditional_CO2_reduction_kg_per_L": [
+          1.26,
+          0.6444444444444445
+        ],
+        "conditional_cost_ratio": 2.4829931972789114,
+        "actual_fuel": null
+      },
+      "scope": "Miyagi 2010 Table4 rice straw vs rice+straw models: 147/365 JPY per liter (ratio2.4830), 5000/13500kL and total avoided CO2 6300/8700t; normalized avoided CO2 1.26 vs0.64444 kg/L changes ranking vs total avoidance. Not carbon intensity, not product qualification, not current cost. No process details. Next matching source allocation and end-use boundary.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-FOOD-R179",
+      "parent": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+      "source": {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0023643826010546/pdf#page=1",
+        "doi": "10.1016/j.lwt.2026.120042",
+        "credit": "Babadoudou et al. (2026), LWT 258:120042",
+        "rights": "CC BY-NC-ND 4.0 publisher; facts only, same study R169 distinct new physical characterization",
+        "additional": "https://publications.cirad.fr/une_notice.php?dk=619596"
+      },
+      "metrics": {
+        "diameter_mm": 0.83,
+        "specific_surface_m_inv": 7598,
+        "porosity_pct": 7.7,
+        "spherical_SV_m_inv": 7228.915662650602,
+        "surface_ratio": 1.0510566666666668,
+        "starch_identity_pangola": null,
+        "r168_held": true
+      },
+      "scope": "Native D.exilis grain physical morphology, new metric distinct from R169 same study retention. Reported equivalent diameter0.83±0.05 mm, surface-to-volume7598±428 m^-1, porosity7.7±2.7%. Conditional ideal sphere 6/(0.00083)=7228.916 m^-1 and ratio1.05106 vs source; geometric proxy cannot establish pores, starch amount, water uptake or food safety. R168 inferred trough170/BV110 remain held. Kabarak https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and graduation https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 prior official project and health-safety refinement. Native https://ir.kabarak.ac.ke/search?query=grass%20ugali and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith+Wandia inaccessible; KIPI/KEBS indexed search no authoritative match not proof of absence. Next species/part and original analytical clearance; no human consumption or contact.",
+      "actual_qualified_endpoint": null
+    }
+  ]
+}
