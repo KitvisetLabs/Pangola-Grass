@@ -31,3 +31,7 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 
 ## R122
 - [R122 PG-FOOD-01](operations/PG_R122_FOOD_LEAF_STEM_PROXY_SCOPE_2026-12-31.md)
+
+
+## R123
+- [R123 PG-FOOD-01](operations/PG_R123_FOOD_CELLULOSE_AMYLOSE_IDENTITY_SCOPE_2026-12-31.md)

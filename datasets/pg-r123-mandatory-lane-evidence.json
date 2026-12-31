@@ -1,0 +1,76 @@
+{
+  "round": "R123",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "020d0def501f96004232b80b350466f8fc2d0f8c",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R123_AIR_N_CULTIVAR_TRACER_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/S1002-0160(19)60809-X",
+      "rights": "2019 Soil Science Society of China all rights reserved; publisher abstract",
+      "total_fixed_n_kg_ha": [
+        22.3,
+        38.9
+      ],
+      "plant_pool_share_pct_range": [
+        1,
+        2.5
+      ],
+      "conditional_combined_plant_pool_kg_ha": [
+        [
+          0.223,
+          0.5575
+        ],
+        [
+          0.389,
+          0.9725
+        ]
+      ],
+      "local_crop_retained_N": null,
+      "cost": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R123_FUEL_STRAW_PROFITABLE_POTENTIAL_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.jclepro.2019.04.369",
+      "rights": "publisher abstract, reuse unverified",
+      "modeled_profitable_feedstock_pct": [
+        46,
+        65
+      ],
+      "conditional_complement_pct": [
+        35,
+        54
+      ],
+      "qualified_fuel_mass": null,
+      "lca": null,
+      "cost": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R123_FOOD_CELLULOSE_AMYLOSE_IDENTITY_SCOPE_2026-12-31.md",
+      "sources": [
+        "https://doi.org/10.1073/pnas.1302420110",
+        "https://doi.org/10.1093/nsr/nwaf503"
+      ],
+      "rights": "publisher accessed; exact reuse and patent rights unverified",
+      "reported_corn_stover_amylose_yield_pct": [
+        23,
+        2.1
+      ],
+      "conditional_total_initial_cellulose_yield_pct": [
+        11.362,
+        0.3087
+      ],
+      "conditional_initial_dry_material_yield_pct": [
+        5.192434,
+        0.1657719
+      ],
+      "theoretical_newer_cellulose_conversion_pct": 100,
+      "reported_newer_pretreated_cellulose_conversion_pct": 97.1,
+      "pangola_qualified_food_mass": null,
+      "human_clearance": null
+    }
+  ]
+}

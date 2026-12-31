@@ -1,5 +1,7 @@
 # Pangola-Grass Dataset Catalogue
 
+- [R123 source and arithmetic packet](pg-r123-mandatory-lane-evidence.json) — no qualified products or physical trial.
+
 - [R122 three mandatory lane source and arithmetic evidence](pg-r122-mandatory-lane-evidence.json) — no physical observations or food clearance.
 
 - [R121 three mandatory lanes evidence and synthetic controls](pg-r121-mandatory-lane-evidence.json) — versioned source-fact and calculation records, no raw data or qualified products.

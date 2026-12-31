@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R123
+- Cultivar-specific fixation vs retained tracer; feedstock economic potential vs finished fuel; cellulose/amylose identity and denominator. [Evidence](datasets/pg-r123-mandatory-lane-evidence.json). No real field action.
+
 ## 2026-12-31 R122
 - Direct isotope pool scope, Thai bio-DME relative GHG baseline separation, Pangola/Rhodes plant-part proxy exclusion. [Evidence](datasets/pg-r122-mandatory-lane-evidence.json). No new physical trials or qualified products.
 
