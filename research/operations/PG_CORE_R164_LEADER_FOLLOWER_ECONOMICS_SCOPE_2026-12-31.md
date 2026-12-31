@@ -1,0 +1,7 @@
+# PG-CORE-R164: รายได้เกษตร: ผลผลิตกลุ่มสัตว์คนละฐาน
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: ff5372e6ad2560363242d5435957122fc92b214f
+
+**A original PG economy/agronomy.** Evans, Hacker (1992), Australian Journal of Experimental Agriculture32(1):29–37 [DOI](https://doi.org/10.1071/EA9920029), [primary author abstract](https://connectsci.au/an/article-abstract/32/1/29/155834/An-evaluation-of-the-production-potential-of-six?redirectedFrom=fulltext). Copyright CSIRO, full text unavailable; facts only. Distinct 1992 6-grass historical experiment, not 1969 Evans or 1991 Lowe. Reported leader annual liveweight gain135–159 kg/steer·yr and540–636 kg/ha·yr (annual p=.12), both endpoint ratios540/135=4 and636/159=4; this does not establish total actual number of animals or Pangola-specific leader gain. Follower group Pangola and splendida reported272 kg/ha·yr vs other varieties77–140; unmatched arithmetic advantage range132–195 kg/ha·yr, not confirmed total species gain or historical profit. Conditional gross differential132p–195p/ha if same paid unit price p, no price or matched costs. Matched leader-follower annual sum for Pangola unavailable. Study notes lower year3 gains with weather/digestibility changes, not overall mineral/protein deficiency. No stocking/feed advice, current Thai price, sold hay, actual paid lots or grower margin. 
+
+ส่งต่อ: recover matched grass-specific output/cost and grade evidence, maintain group/area denominators. [ข้อมูล](../../datasets/pg-core-r164-leader-follower.json).

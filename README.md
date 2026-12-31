@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R164 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R164](research/operations/PG_CORE_R164_LEADER_FOLLOWER_ECONOMICS_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R164](research/operations/PG_R164_AIR_N_RELATIVE_YIELD_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R164](research/operations/PG_R164_FUEL_CUBA_LCA_SCORE_SCOPE_2026-12-31.md)
+- [PG-FOOD-R164](research/operations/PG_R164_FOOD_FONIO_THERMAL_IDENTITY_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](datasets/pg-core-r164-leader-follower.json); [three special lanes](datasets/pg-r164-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R163 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R163](research/operations/PG_CORE_R163_MILK_COMPONENT_ECONOMICS_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R163](research/operations/PG_R163_AIR_N_REMOBILIZATION_SCOPE_2026-12-31.md)

@@ -1,0 +1,7 @@
+# PG-BIOMASS-FUEL-R164: Cuba LCA: ตรวจความสอดคล้องของคะแนนรวมผลกระทบ
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: ff5372e6ad2560363242d5435957122fc92b214f
+
+**B2** Bravo Amarante, Schulz, Romero Romero, Gil Unday, López Bastida, Güereca Hernández (2018), Journal of Agriculture and Environment for International Development112(2):297–320 [DOI](https://doi.org/10.12895/jaeid.20182.741), [publisher author abstract](https://www.jaeid.it/index.php/jaeid/article/view/11170). Journal copyright, noncommercial educational use with attribution; cite facts only. Four scenarios of rice straw valorization Cuba. Reported lower aggregated damage scores vs A1: A2/3 911450 points, A4 3033540 points; same-baseline implied A4−A2/3 advantage 3033540−911450=2122090 points vs article quoted2119390, residual2700 points. No correction without exact table and uncertainty/pathway boundaries. Aggregate ReCiPe points are not kgCO2e nor fuel quantity. Reported particulate impact A2/3 346561 kg PM10eq and reduction A4 186204 kg PM10eq; conditional subtract yields160357 only if same comparator, not an independently reported endpoint. Climate category delta separate, no finished gasoline/diesel or actual dry Pangola output. No process or operation details. All actual LCA product values/economics qualified null.
+
+ส่งต่อ: obtain exact table and clarify point basis/case-specific comparator. [ข้อมูล](../../datasets/pg-r164-mandatory-lane-evidence.json).

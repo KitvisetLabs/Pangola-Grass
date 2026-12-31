@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R164 (four distinct primary streams)
+- CORE leader/follower area denominators; AIR-N relative biomass indices; FUEL Cuba LCA score reconciliation; FOOD isolated fonio thermal identity and Kenya monitoring. [Core](datasets/pg-core-r164-leader-follower.json), [special](datasets/pg-r164-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R163 (four distinct primary streams)
 - CORE milk component economics; AIR-N remobilization denominators; FUEL LCA counterfactual scope; FOOD black fonio matrix bioaccessibility and Kenya monitoring. [Core](datasets/pg-core-r163-milk-component.json), [special](datasets/pg-r163-mandatory-lane-evidence.json). Actual endpoints held.
 

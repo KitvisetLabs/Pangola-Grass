@@ -1,0 +1,43 @@
+{
+  "task_id": "PG-CORE-R164",
+  "stream": "A",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "ff5372e6ad2560363242d5435957122fc92b214f",
+  "source": {
+    "authors": "Evans, Hacker",
+    "year": 1992,
+    "url": "https://doi.org/10.1071/EA9920029",
+    "rights": "copyright CSIRO; facts only",
+    "scope": "author abstract historic six-grass group comparison"
+  },
+  "leader_kg_per_steer_year_range": [
+    135,
+    159
+  ],
+  "leader_kg_per_ha_year_range": [
+    540,
+    636
+  ],
+  "endpoint_ratio": [
+    4,
+    4
+  ],
+  "annual_p": 0.12,
+  "follower_pangola_splendida": 272,
+  "other_follower_range": [
+    77,
+    140
+  ],
+  "conditional_unmatched_delta_range": [
+    132,
+    195
+  ],
+  "accepted": {
+    "actual_current_price": null,
+    "actual_grower_cost": null,
+    "paid_lot": null,
+    "profit": null,
+    "matched_pangola_total": null
+  },
+  "document": "research/operations/PG_CORE_R164_LEADER_FOLLOWER_ECONOMICS_SCOPE_2026-12-31.md"
+}

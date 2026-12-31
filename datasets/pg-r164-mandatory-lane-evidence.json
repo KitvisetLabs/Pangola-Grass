@@ -1,0 +1,80 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "ff5372e6ad2560363242d5435957122fc92b214f",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R164",
+      "source": "https://doi.org/10.3390/plants15121853",
+      "rights": "CC BY4",
+      "RY_Azolla": 1.41,
+      "RY_Lemna": 0.32,
+      "RYT_arithmetic": 1.73,
+      "synthetic_negative": {
+        "both_below_1": [
+          0.8,
+          0.8
+        ],
+        "RYT": 1.6
+      },
+      "plasticity_biomass": [
+        0.35,
+        0.71
+      ],
+      "accepted": {
+        "air_N_provenance": null,
+        "qualified_nutrient_output": null,
+        "direct_uptake": null
+      },
+      "document": "research/operations/PG_R164_AIR_N_RELATIVE_YIELD_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R164",
+      "source": "https://doi.org/10.12895/jaeid.20182.741",
+      "rights": "journal copyright; noncommercial educational use; facts only",
+      "reported_points_reduction_A2_3": 911450,
+      "reported_points_reduction_A4": 3033540,
+      "conditional_difference": 2122090,
+      "reported_difference": 2119390,
+      "residual": 2700,
+      "conditional_particle_kgPM10eq": 160357,
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "actual_product_LCA": null,
+        "economics": null
+      },
+      "document": "research/operations/PG_R164_FUEL_CUBA_LCA_SCORE_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R164",
+      "source": "https://doi.org/10.1016/j.lwt.2025.118749",
+      "rights": "unknown; indexed primary abstract facts only",
+      "material": "Digitaria exilis isolated starch; not Pangola",
+      "transition_enthalpy_J_g": [
+        7.1,
+        6.6,
+        1.3
+      ],
+      "sum": 15,
+      "shares": [
+        0.47333333333333333,
+        0.44,
+        0.08666666666666667
+      ],
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no authoritative result; not absence"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R164_FOOD_FONIO_THERMAL_IDENTITY_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}
