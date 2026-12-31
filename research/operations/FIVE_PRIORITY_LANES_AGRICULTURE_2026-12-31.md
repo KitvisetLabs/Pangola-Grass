@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R173 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R173](PG_CORE_R173_OROCOVIS_TDN_DENOMINATOR_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R173](PG_R173_AIR_N_POT_FIELD_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R173](PG_R173_FUEL_PRICE_LCA_SENSITIVITY_SCOPE_2026-12-31.md)
+- [PG-FOOD-R173](PG_R173_FOOD_MIXED_MATRIX_VISCOSITY_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](../../datasets/pg-core-r173-orocovis-digestibility.json); [three special lanes](../../datasets/pg-r173-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R172 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R172](PG_CORE_R172_TDN_TESTER_GAIN_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R172](PG_R172_AIR_N_METRIC_RANK_REVERSAL_SCOPE_2026-12-31.md)

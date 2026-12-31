@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R173 core agronomy evidence](pg-core-r173-orocovis-digestibility.json)
+- [R173 separate three special lanes](pg-r173-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R172 core agronomy evidence](pg-core-r172-puerto-rico-tester-gain.json)
 - [R172 separate three special lanes](pg-r172-mandatory-lane-evidence.json) — qualified endpoints null.
 

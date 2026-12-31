@@ -1,0 +1,105 @@
+{
+  "round": "R173",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "45ce38e5fa393be53d1a8b610442b59b77913c36",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R173",
+      "file": "PG_R173_AIR_N_POT_FIELD_SCOPE_2026-12-31.md",
+      "title": "ผลจากกระถางไม่รับรองผลในแปลงจริง",
+      "source": "Kimani SM et al. (issue2018; online2017) Soil Science and Plant Nutrition64:68–76, and Kimani2021 thesis chapter3 same experiment",
+      "doi": "10.1080/00380768.2017.1399775",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00380768.2017.1399775",
+      "other": "https://iwate-u.repo.nii.ac.jp/record/15217/files/Samuel-Munyaka-Kimani-2021-A.pdf#page=49",
+      "rights": "Indexed primary original and institutional author thesis; reuse license not confirmed. Facts only.",
+      "scope": "2016 Tsuruoka Japan single pot experiment, cover vs control cumulative methane36.2 vs55.4g C/m², source reduction34.7%, N2O not significantly different, plant growth not significantly different. Thesis chapter is same trial, not replication. Distinguish R169 2019 field result.",
+      "inputs": {
+        "cover_CH4_C": 36.2,
+        "control_CH4_C": 55.4,
+        "author_reduction_pct": 34.7
+      },
+      "derived": {
+        "absolute_difference_C": 19.199999999999996,
+        "reduction_pct": 34.65703971119133,
+        "retained_relative": 0.6534296028880867
+      },
+      "control": "Carbon mass in methane is not nitrogen mass or source fixed N. Relative result from pot trial cannot qualify field crop N. Nonsignificance not zero and later field results changed; no dosage or agronomic advice.",
+      "next": "Find directly measured atmospheric N transfer and field controls with comparable time boundaries.",
+      "accepted": {
+        "air_fixed_recipient_N": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R173",
+      "file": "PG_R173_FUEL_PRICE_LCA_SENSITIVITY_SCOPE_2026-12-31.md",
+      "title": "ความไวราคาวัตถุดิบต่อผล LCA เป็นคนละแกนกับต้นทุน",
+      "source": "Soam S, Kapoor M, Kumar R, Börjesson P, Gupta RP, Tuli DK (2016) Applied Energy184:353–364 new source-specific sensitivity follow-up to earlier PG R126",
+      "doi": "10.1016/j.apenergy.2016.10.034",
+      "url": "https://portal.research.lu.se/en/publications/global-warming-potential-and-energy-analysis-of-second-generation/",
+      "other": "https://www.sciencedirect.com/science/article/abs/pii/S0306261916314738",
+      "rights": "Author abstract on academic institution/publisher; reuse license unknown, new factual sensitivity arithmetic only.",
+      "scope": "India rice straw ethanol LCA author abstract price sensitivity: +12.5% rice straw price from base corresponds to +2.3% GHG. Scenario-specific model allocation sensitivity, not marginal physical emission from price alone. New sensitivity comparison, same source as earlier R126, not independent replication. No operations.",
+      "inputs": {
+        "source_price_change_pct": 12.5,
+        "source_GHG_change_pct": 2.3
+      },
+      "derived": {
+        "conditional_finite_ratio": 0.184,
+        "synthetic_base_price_index": 100,
+        "synthetic_changed_price_index": 112.5,
+        "synthetic_changed_GHG_index": 102.3
+      },
+      "control": "Finite normalized sensitivity .184 is not elasticity proven over range; cannot extrapolate by doubling or compounding without model. Price-only difference under fixed physical inventory could yield unchanged emission, depending on allocation; no actual finished fuel or Pangola price/impact.",
+      "next": "Validate price-related allocation basis and full model, independently compare finished fuel classes.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_lca": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R173",
+      "file": "PG_R173_FOOD_MIXED_MATRIX_VISCOSITY_KENYA_SCOPE_2026-12-31.md",
+      "title": "เมทริกซ์ผสมเปลี่ยนความหนืด แต่ไม่บอกแหล่งแป้งใหม่",
+      "source": "Aondoakaa IP, Arueya GL (2026) Applied Food Research6(1):101718, indexed original abstract",
+      "doi": "10.1016/j.afres.2026.101718",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2772502226000594",
+      "rights": "Publisher marks open access; direct open failed, exact license variant unverified. Facts and new arithmetic only.",
+      "scope": "Digitaria exilis cereal starch matrix combined with distinct Clerodendrum volubile leaf extract; sample B peak993 final1538 printed setback873cP; sample C peak1549 final2544 setback1577. No proportions, recipe or medical claims. Not vegetative Pangola",
+      "inputs": {
+        "B_peak": 993,
+        "B_final": 1538,
+        "B_setback": 873,
+        "C_peak": 1549,
+        "C_final": 2544,
+        "C_setback": 1577
+      },
+      "derived": {
+        "B_final_minus_peak": 545,
+        "C_final_minus_peak": 995,
+        "B_conditional_trough": 665,
+        "C_conditional_trough": 967,
+        "B_conditional_BV": 328,
+        "C_conditional_BV": 582
+      },
+      "control": "Neither final−peak equals reported setback, but inferred trough665/967 valid only under final−trough same basis. Actual trough table not obtained. R168 Folasade same caution, 170RVU conditional only; mixed leaf extract is not conversion of vegetative material into starch and no safety/consumption implication.",
+      "next": "Acquire explicit sample/table definitions and direct fresh/dry Pangola identity and qualified analytical/contaminant evidence.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "IR/OPAC inaccessible; indexed KIPI application-number/KEBS project query no verified hit, no claim of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati and Edgar Ruto. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}

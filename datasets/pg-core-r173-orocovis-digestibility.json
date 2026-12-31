@@ -1,0 +1,37 @@
+{
+  "round": "R173",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "45ce38e5fa393be53d1a8b610442b59b77913c36",
+  "stream": "A-CORE",
+  "evidence": {
+    "id": "PG-CORE-R173",
+    "file": "PG_CORE_R173_OROCOVIS_TDN_DENOMINATOR_SCOPE_2026-12-31.md",
+    "title": "ตรวจตัวหาร TDN ต่อหญ้าที่สัตว์กินและแหล่งข้อมูลรายปี",
+    "source": "Caro-Costas R, Vicente-Chandler J, Abruña F (1976) Journal Agriculture University Puerto Rico 60(2):179–185 Table2 p182",
+    "doi": "10.46429/jaupr.v60i2.10569",
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/10569/8895/10154#page=4",
+    "rights": "Original journal scan; reuse license not verified; facts only.",
+    "scope": "Historical Orocovis year-one Table2 Pangola TDN6996 lb/acre/year, forage consumed13687, apparent digestibility51.1%; Star TDN9008/16044 and56.2%, Congo6715/11978 and56.1%. Footnote OCR appears inverted ('Forage consumed X100 / TDN'); prose and numbers support TDN/forage. No visual confirmation of footnote orientation.",
+    "inputs": {
+      "pangola_TDN": 6996,
+      "pangola_consumed": 13687,
+      "star_TDN": 9008,
+      "star_consumed": 16044,
+      "congo_TDN": 6715,
+      "congo_consumed": 11978
+    },
+    "derived": {
+      "pangola_TDN_per_consumed_pct": 51.11419595236356,
+      "star_pct": 56.14559960109698,
+      "congo_pct": 56.06111203873768,
+      "inverse_pangola_pct": 195.6403659233848,
+      "pangola_area_gain_to_star": 0.716640502354788
+    },
+    "control": "Inverse gives >100% and contradicts printed apparent digestibility. In vitro metric distinct from calculated animal TDN. Year-two only weight gains measured; not two independent feed yield years. Consumption estimates not saleable lots or grower cost.",
+    "next": "Visual source footnote check and paired grower costs/market quantities; preserve first-year denominator.",
+    "accepted": {
+      "actual_grower_margin": null,
+      "actual_sale_price": null
+    }
+  }
+}
