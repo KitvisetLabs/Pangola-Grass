@@ -1,5 +1,7 @@
 # Kitviset Pangola — multilingual static site
 
+**[หลักการ 16 สายหลักและการขยาย sublane agents](research/operations/PRIMARY_16_PARALLEL_RESEARCH_POLICY_2026-12-31.md)** — ทั้ง 16 มีสถานะหลักเท่าเทียม; แยก parent/task/source/evidence/CI/next และบูรณาการโดยไม่นับงานซ้ำ.
+
 ## Dual-stream research / สองสายงานแยกกัน
 Original PG core: agronomy, forage yield/quality, producer economics/market and business evidence. Separately mandatory special PG AIR-N, BIOMASS-FUEL, FOOD lanes; each retains its own source, task, evidence, qualification and handoff. Never count a special output as core or vice versa. Each round report core and each special lane independently (actual outcome or hold; no duplicated progress).
 - [PG-CORE-R150](research/operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)

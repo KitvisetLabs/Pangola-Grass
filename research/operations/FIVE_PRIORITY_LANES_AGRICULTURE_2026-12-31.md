@@ -1,6 +1,8 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+**[หลักการ 16 สายหลักและการขยาย sublane agents](PRIMARY_16_PARALLEL_RESEARCH_POLICY_2026-12-31.md)** — ทั้ง 16 มีสถานะหลักเท่าเทียม; แยก parent/task/source/evidence/CI/next และบูรณาการโดยไม่นับงานซ้ำ.
+
 [Owner directive](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md) · [machine map](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.json). Preserve all 18 existing lanes and [owner scope](OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md). Source-based starting evidence, not a completed experimental round.
 
 - **PG-AIR-N:** air-derived agricultural nitrogen fertilizer. [Guo et al., Nat Commun 2026](https://doi.org/10.1038/s41467-026-70272-y) author article cites nitrogen species production; study energy metric is not the cost of delivered, verified nutrient. Evaluate product identity, agronomic efficacy, environmental impact and independent safety; no construction, operating instructions or hazardous chemical synthesis. Keep actual qualified fertilizer and cost unknown.

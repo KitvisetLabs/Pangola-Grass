@@ -3,6 +3,8 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+**[หลักการ 16 สายหลักและการขยาย sublane agents](operations/PRIMARY_16_PARALLEL_RESEARCH_POLICY_2026-12-31.md)** — ทั้ง 16 มีสถานะหลักเท่าเทียม; แยก parent/task/source/evidence/CI/next และบูรณาการโดยไม่นับงานซ้ำ.
+
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
 ### R150 ผลตรวจหลักฐานสามสาย
