@@ -1,0 +1,177 @@
+{
+  "round": 190,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "91e23872105b1b60a6f526c40bb95c6bfa43e256",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6ddd/425887/27dd8ba969f3/plntphys00537-0057.png",
+      "additional": "https://pmc.ncbi.nlm.nih.gov/articles/PMC425887/?page=1",
+      "doi": "10.1104/pp.68.1.48",
+      "scope": "Eskew Eaglesham App1981 original p51 Table IV experiment3 and V experiment4 visually inspected PMC page image, both harvested maturity, distinct historical sample IDs; R189 original residual newly resolved via displayed components",
+      "rights": "copyright original ASPB1981; publicly viewable scan; no reproduction, minimal facts/arithmetic only. R188 Okamoto CC BY-NC-ND4.0 rights corrected and retained.",
+      "observed": {
+        "experiment3_plant_pct": [
+          3.5,
+          7.8,
+          2.1,
+          0.4,
+          0.5,
+          0.1,
+          2.2
+        ],
+        "experiment3_soil_pct": [
+          2.8,
+          80.7
+        ],
+        "experiment3_plant_mg": [
+          0.156,
+          0.343,
+          0.092,
+          0.016,
+          0.021,
+          0.004,
+          0.097
+        ],
+        "experiment3_soil_mg": [
+          0.13,
+          3.57
+        ],
+        "experiment4_plant_pct": [
+          0.6,
+          2.6,
+          0.4,
+          0.6,
+          0.4,
+          0.4,
+          3
+        ],
+        "experiment4_soil_pct": [
+          13.5,
+          78.7
+        ],
+        "experiment4_plant_mg": [
+          0.003,
+          0.014,
+          0.002,
+          0.003,
+          0.002,
+          0.002,
+          0.016
+        ],
+        "experiment4_soil_mg": [
+          0.07,
+          0.43
+        ]
+      },
+      "computed": {
+        "experiment3_plant_pct": 16.6,
+        "experiment3_soil_pct": 83.5,
+        "experiment3_pct_sum": 100.1,
+        "experiment3_plant_mg": 0.729,
+        "experiment3_total_mg": 4.429,
+        "experiment3_plant_mg_share": 0.16459697448634003,
+        "experiment4_plant_pct": 8,
+        "experiment4_soil_pct": 92.2,
+        "experiment4_pct_sum": 100.2,
+        "experiment4_plant_mg": 0.042,
+        "experiment4_total_mg": 0.542,
+        "experiment4_plant_mg_share": 0.07749077490774908
+      },
+      "negative": "displayed % and rounded mass not exactly same division; slight rounding sums; different historical exposures/contexts not repeated-measures or field-scale transfer. R189 residual previously held now located components but no qualified actual endpoint.",
+      "next": "Check experiment3/4 source definitions and uncertainties; retain R176, no equipment or dosage.",
+      "task": "PG-AIR-N-R190",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.jstage.jst.go.jp/article/lca/5/4/5_501/_pdf#page=2",
+      "doi": "10.3370/lca.5.501",
+      "scope": "Yang/Sagisaka2009 original p502 narrative, national Japanese historical2006 residue resource estimate not fuel yield; links to R189 cultivation-excluded lifecycle",
+      "rights": "public article, reproduction license unverified; facts only",
+      "observed": {
+        "total_straw_million_t": 9.05,
+        "existing_use_percent": 20.7,
+        "burning_incorporation_percent": 78.6,
+        "reported_target_million_t": 7.11
+      },
+      "computed": {
+        "existing_use_million_t": 1.87335,
+        "other_management_million_t": 7.113300000000001,
+        "partial_pct": 99.3,
+        "unallocated_pct": 0.7,
+        "unallocated_million_t": 0.06335,
+        "model_target_rounding_delta": 0.0033000000000003027
+      },
+      "negative": "burning/incorporation category combines different counterfactual soil management; not commercially recoverable or zero cultivation burden; no fuel yield, prices or production advice. R183/R185 holds.",
+      "next": "Find farm-level sustainable residue withdrawal and exact reference/cultivation boundary; no device or process detail.",
+      "task": "PG-BIOMASS-FUEL-R190",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "additional": "https://academic.oup.com/plphys/article-pdf/78/4/710/35610717/plphys_v78_4_710.pdf#page=4",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x; 10.1104/pp.78.4.710",
+      "scope": "Chatterton/Silvius1980 author OCR Table2 p143, no original visual; independent Britz1985 primary original PDF text TableIII p713 D.decumbens native leaf starch rates. Different studies, no matched stem or voucher.",
+      "rights": "published primary previews, exact redistribution rights unverified; limited facts/arithmetic only",
+      "observed": {
+        "C_mass_endpoint": [
+          8.6,
+          18
+        ],
+        "C_area_endpoint": [
+          23.3,
+          45.8
+        ],
+        "C_mass_rate": [
+          0.65,
+          1.87
+        ],
+        "C_area_rate": [
+          2,
+          5.3
+        ],
+        "Britz_net_photosynthesis": [
+          20.9,
+          22.2
+        ],
+        "Britz_starch_rate": [
+          2.27,
+          4.94
+        ],
+        "Britz_retention_printed_percent": [
+          10.9,
+          22.3
+        ]
+      },
+      "computed": {
+        "C_implied_endpoint_leaf_mass": [
+          270.93023255813955,
+          254.44444444444443
+        ],
+        "C_implied_rate_leaf_mass": [
+          307.6923076923077,
+          283.4224598930481
+        ],
+        "C_rate_minus_endpoint_mass": [
+          36.76207513416813,
+          28.978015448603657
+        ],
+        "Britz_recomputed_retention_percent": [
+          10.861244019138756,
+          22.252252252252255
+        ]
+      },
+      "negative": "rate-derived density differs endpoint because interval vs endpoint and separate sample means; cannot replace direct mass. Britz separate rate endpoint not leaf starch mass. No stem/voucher/actual food clearance.",
+      "next": "Recover primary Table2 visual and separately native matched wax/leaf/stem assay; Kenya primary inquiry.",
+      "task": "PG-FOOD-R190",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183_R189": "unit,boundary and scope holds",
+    "R188_Okamoto": "CC BY-NC-ND4.0",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}

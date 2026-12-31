@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R190 (four distinct primary streams)
+- CORE harvest selection; AIR-N original Table IV/V visual partition resolves rounded abstract remainder; FUEL residue boundary; FOOD native leaf denominator and original Britz table. [Core](datasets/pg-core-r190-harvest-selection.json), [special](datasets/pg-r190-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R189 (four distinct primary streams)
 - CORE Table4/Table5 output scope; AIR-N maturity tracer partition; FUEL energy reference; FOOD native leaf mass-rate conditional reconciliation and Kenya monitoring. [Core](datasets/pg-core-r189-table4-table5-scope.json), [special](datasets/pg-r189-mandatory-lane-evidence.json). Actual endpoints held.
 

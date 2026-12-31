@@ -1,0 +1,49 @@
+{
+  "round": 190,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "91e23872105b1b60a6f526c40bb95c6bfa43e256",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=161",
+    "additional": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=162",
+    "scope": "Chomchai et al DLD2553 §2.3 and Table4, Had Asa historical last pre-program harvest and post-program group means; Pangola11 grower #2 irrigation delay identified, no individual yield row",
+    "rights": "public historical government PDF, reuse license unverified; facts only",
+    "observed": {
+      "had_asa_baseline_dry_kg_rai": 489.5,
+      "baseline_CP_range": [
+        2.61,
+        5.89
+      ],
+      "table4_dry": [
+        629.4,
+        717.8
+      ],
+      "actual_age_mean_days": 56,
+      "actual_age_range": [
+        45,
+        75
+      ],
+      "planned_age_range": [
+        45,
+        50
+      ],
+      "identified_grower_index": 2
+    },
+    "computed": {
+      "table4_delta_vs_prior_baseline": [
+        139.89999999999998,
+        228.29999999999995
+      ],
+      "relative_delta_vs_prior": [
+        0.2858018386108274,
+        0.4663942798774259
+      ],
+      "mean_days_over_planned_max": 6,
+      "max_days_over_planned_max": 25
+    },
+    "negative": "prior baseline different harvest and nonrandom weather/field selection, no causal treatment effect; incomplete records, grower2 narrative not weighted outcome or price",
+    "next": "Seek individual harvest log and participant keys, weather and delivery payment records; R186–189 holds.",
+    "task": "PG-CORE-R190",
+    "qualified_actual": null
+  }
+}
