@@ -1,0 +1,41 @@
+{
+  "parent_stream": "PG-CORE",
+  "task_id": "PG-CORE-R153",
+  "baseline": "c02c09640e14489057c7296463c6eb2b0cd464e6",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "authors": "Tudsri, Pachanawan, Sawadipanich, Bumrung, Jengnay",
+    "year": 1998,
+    "url": "https://li01.tci-thaijo.org/index.php/anres/article/view/240575",
+    "pdf": "https://li01.tci-thaijo.org/index.php/anres/article/download/240575/164056/825326",
+    "scope": "Tables1 and6 printed267 and271, field Kamphaeng Phet 180d CP-1",
+    "license": "CC BY-NC-ND4.0, factual computations only"
+  },
+  "reported": {
+    "interval_labels_days": [
+      30,
+      60
+    ],
+    "total_DM_kg_rai": [
+      2649,
+      3541
+    ],
+    "protein_yield_kg_rai": [
+      192,
+      170
+    ],
+    "abstract_direction": "increasing frequency raised herbage yield",
+    "table_direction": "30d lower total DM than 60d"
+  },
+  "computed": {
+    "DM_diff_60_minus_30": 892,
+    "protein_diff_30_minus_60": 22,
+    "conditional_protein_per_DM": [
+      0.072480181200453,
+      0.048009036995199095
+    ]
+  },
+  "accepted_current_yield": null,
+  "accepted_profit": null,
+  "next": "Resolve abstract direction and source conditions, obtain current local lot and cost data."
+}

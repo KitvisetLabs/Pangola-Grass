@@ -1,0 +1,117 @@
+{
+  "round": "R153",
+  "date": "2026-12-31",
+  "baseline": "c02c09640e14489057c7296463c6eb2b0cd464e6",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "parent_stream": "PG-AIR-N",
+      "task_id": "PG-AIR-N-R153",
+      "source": {
+        "authors": "Kasabuku, Shitindi, Marzouk, Nassary",
+        "year": 2026,
+        "doi": "10.66132/ngas020202",
+        "url": "https://ngenpub.com/index.php/ngas/article/view/ngas2202",
+        "pdf": "https://ngenpub.com/index.php/ngas/article/download/ngas2202/ngas2202/832#page=6",
+        "scope": "Table2 printed15, Kitere Tanzania field seasons 2023–24, 4 replicates",
+        "license": "CC BY4.0"
+      },
+      "reported": {
+        "control_grain_t_ha": [
+          2.4,
+          2
+        ],
+        "T4_grain_t_ha": [
+          4.4,
+          3
+        ],
+        "season_p_values": [
+          "<.001",
+          0.235
+        ],
+        "reported_mean_relative_increase_pct": 68
+      },
+      "computed": {
+        "control_mean": 2.2,
+        "T4_mean": 3.7,
+        "mean_ratio_relative_pct": 68.18181818181816,
+        "season_relative_pct": [
+          83.33333333333334,
+          50
+        ]
+      },
+      "accepted_air_N": null,
+      "accepted_fertilizer": null,
+      "next": "Check isotope/source N partition and multi-site recurrence; no site transfer."
+    },
+    {
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "task_id": "PG-BIOMASS-FUEL-R153",
+      "source": {
+        "authors": "Manswama Boro, Anil Kumar Verma",
+        "year": 2026,
+        "doi": "10.1016/j.jclepro.2026.149515",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.149515",
+        "scope": "Publisher indexed author abstract, experimentally derived inventory and modeled rice-straw ethanol LCA/TEA India",
+        "rights": "Reuse license not verified; facts only, direct tool open failed"
+      },
+      "reported": {
+        "GHG_kg_CO2e_L": 2.9,
+        "component_kg_CO2e_L": 1.16,
+        "component_share_pct": 38.5,
+        "MESP_INR_L": 81.6
+      },
+      "computed": {
+        "conditional_component_share_pct": 40,
+        "delta_pp": 1.5,
+        "implied_denominator_kg_CO2e_L": 3.0129870129870127
+      },
+      "accepted_gasoline": null,
+      "accepted_diesel": null,
+      "accepted_pangola": null,
+      "next": "Reconcile denominator from full inventory before any use; obtain qualified final product evidence."
+    },
+    {
+      "parent_stream": "PG-FOOD",
+      "task_id": "PG-FOOD-R153",
+      "source": {
+        "authors": "Grandal, Zettel, Rieder, Jekle, Tyl, Koga",
+        "year": 2025,
+        "doi": "10.1016/j.jcs.2025.104307",
+        "url": "https://nofima.com/publication/10282207/",
+        "scope": "Institutional author summary and publisher indexed abstract, intermediate wheatgrass grain gluten-like fraction vs wheat",
+        "rights": "Publisher full reuse license unverified; facts only"
+      },
+      "reported": {
+        "extensibility_mm": [
+          83.4,
+          82.9
+        ],
+        "resistance_N": [
+          0.176,
+          0.867
+        ],
+        "lacunarity": [
+          0.07,
+          0.11
+        ],
+        "protein_fraction_washed_pct": 76.1
+      },
+      "computed": {
+        "extensibility_ratio": 1.006031363088058,
+        "resistance_ratio": 0.2029988465974625,
+        "lacunarity_ratio": 0.6363636363636365
+      },
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "native_IR": "Salome Njeri query inaccessible",
+        "native_OPAC": "ugali query inaccessible",
+        "KIPI_KEBS": "indexed queries no authoritative hit; not proof of absence"
+      },
+      "accepted_pangola_flour": null,
+      "accepted_food_safety": null,
+      "next": "Seek direct leaf/stem plant-part fraction, functional matrix and qualified safety; continue Kenya original source tracking."
+    }
+  ],
+  "qualification": "All actual product and physical acceptance null; distinct primary streams."
+}

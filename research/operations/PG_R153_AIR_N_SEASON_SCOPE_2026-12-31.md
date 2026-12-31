@@ -1,0 +1,4 @@
+# PG-AIR-N-R153 | ผลต่างฤดูและการตีความ Azolla
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline c02c09640e14489057c7296463c6eb2b0cd464e6
+
+[Kasabuku, Shitindi, Marzouk, Nassary (2026), NG Agricultural Sciences 2(2),10–20](https://doi.org/10.66132/ngas020202), [Table2 primary PDF printed15](https://ngenpub.com/index.php/ngas/article/download/ngas2202/ngas2202/832#page=6), CC BY4.0. Kitere Tanzania 2023–24 สองฤดู 4 ซ้ำ. Control ผลผลิตเมล็ด 2.4/2.0 t/ha กับ T4 4.4/3.0; ค่าเฉลี่ย 2.2 กับ 3.7 → 68.1818% สอดคล้อง abstract 68% ปัดเศษ. แต่ผลต่างฤดู 83.3333%/50% และ p ของ treatment effect ในฤดู1 <.001 ฤดู2 .235; ห้ามอ้างผล significant ทั้งสองฤดูหรือใช้ค่าเฉลี่ยเป็นผลซ้ำอิสระ. T4 มีทั้ง Azolla และ N แร่; ไม่ได้ระบุปริมาณ N จากอากาศจากตัวเลขผลผลิต. สายนี้ต่างจาก PG-CORE. ค้น isotope/source partition และหลายพื้นที่ก่อนสรุปเครื่องผลิตปุ๋ย. Qualified N/fertilizer null.

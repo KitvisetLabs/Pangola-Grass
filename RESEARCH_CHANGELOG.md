@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R153 (four distinct primary streams)
+- PG-CORE dry matter vs protein rank; AIR-N seasonal yield contrast; FUEL carbon share denominator; FOOD perennial grain network and Kenya monitoring. [Core](datasets/pg-core-r153-cp-yield-rank.json), [special](datasets/pg-r153-mandatory-lane-evidence.json). No accepted physical product.
+
 ## 2026-12-31 R152 (four independently credited streams)
 - PG-CORE feed cost denominator discrepancy; AIR-N tracer system scope; FUEL dry tonne impact units; FOOD wheat protein matrix evidence and Kenya monitoring. [Core](datasets/pg-core-r152-goat-cost.json), [special](datasets/pg-r152-mandatory-lane-evidence.json). No accepted physical product.
 
