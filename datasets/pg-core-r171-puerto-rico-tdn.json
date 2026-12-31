@@ -1,0 +1,36 @@
+{
+  "round": "R171",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "f1d3df9bd3a570d9b65ef45496779816d68475f9",
+  "stream": "A-CORE",
+  "evidence": {
+    "id": "PG-CORE-R171",
+    "file": "PG_CORE_R171_PUERTO_RICO_TDN_RECONCILIATION_SCOPE_2026-12-31.md",
+    "title": "ผลผลิต TDN และความคลาดเคลื่อนตัวเลขประวัติศาสตร์",
+    "source": "Rivera-Brenes L, Rodriguez-Carbera A, Cestero H (1967) Journal of Agriculture of University of Puerto Rico 51(3):193–200, Table2 printed196; source OCR spelling retained",
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/11235/9486#page=2",
+    "rights": "Original journal PDF; license not verified, facts and new arithmetic only.",
+    "scope": "613-day historical Corozal trial, common Pangola, giant Pangola and Signal TDN per acre respectively12643.75,8914.50,12355.50lb. Printed/OCR common–giant3329.75lb,1695.12kg; common–Signal288.25lb marked NS. Source says Common and Signal significantly superior to Giant. Visual verification of OCR discrepancy pending.",
+    "inputs": {
+      "common": 12643.75,
+      "giant": 8914.5,
+      "signal": 12355.5,
+      "printed_common_giant": 3329.75,
+      "common_kg": 5747.16,
+      "giant_kg": 4052.04
+    },
+    "derived": {
+      "common_giant": 3729.25,
+      "common_signal": 288.25,
+      "printed_residual": 399.5,
+      "kg_difference": 1695.12,
+      "conditional_annual_common": 7528.497145187602
+    },
+    "control": "400lb residual not silently corrected; exact kg difference1695.12 supports source kg values but pound differences require scan. Annualization is conditional uniform distribution, not measured yearly yield or saleable forage.",
+    "next": "Visually inspect source table, distinguish animal calculated TDN from saleable grass and obtain matched producer accounting.",
+    "accepted": {
+      "actual_grower_margin": null,
+      "actual_sale_price": null
+    }
+  }
+}

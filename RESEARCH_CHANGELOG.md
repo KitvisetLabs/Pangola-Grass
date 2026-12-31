@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R171 (four distinct primary streams)
+- CORE Puerto Rico TDN reconciliation; AIR-N GHG intensity denominator; FUEL Vietnam scenario costs; FOOD native fonio two explicitly different setbacks and Kenya monitoring. [Core](datasets/pg-core-r171-puerto-rico-tdn.json), [special](datasets/pg-r171-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R170 (four distinct primary streams)
 - CORE eroded soil yield and margin scope; AIR-N multi-year trend; FUEL Thai residue value allocation; FOOD Benin grain setback definition and Kenya monitoring. [Core](datasets/pg-core-r170-eroded-soil-economy.json), [special](datasets/pg-r170-mandatory-lane-evidence.json). Actual endpoints held.
 

@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R171 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R171](research/operations/PG_CORE_R171_PUERTO_RICO_TDN_RECONCILIATION_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R171](research/operations/PG_R171_AIR_N_GHG_INTENSITY_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R171](research/operations/PG_R171_FUEL_VIETNAM_ECONOMIC_SCENARIO_SCOPE_2026-12-31.md)
+- [PG-FOOD-R171](research/operations/PG_R171_FOOD_NATIVE_FONIO_TWO_SETBACKS_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](datasets/pg-core-r171-puerto-rico-tdn.json); [three special lanes](datasets/pg-r171-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R170 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R170](research/operations/PG_CORE_R170_ERODED_SOIL_ECONOMY_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R170](research/operations/PG_R170_AIR_N_MULTIYEAR_YIELD_SCOPE_2026-12-31.md)

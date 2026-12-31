@@ -1,0 +1,107 @@
+{
+  "round": "R171",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "f1d3df9bd3a570d9b65ef45496779816d68475f9",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R171",
+      "file": "PG_R171_AIR_N_GHG_INTENSITY_SCOPE_2026-12-31.md",
+      "title": "ความเข้มการปล่อยก๊าซต่อผลผลิตไม่ใช่การตรึง N",
+      "source": "Bhatia A, Duc PA, Fagodiya RK, Kumar SS, Malyan SK, Pugazhendhi A (2019) Biocatalysis and Agricultural Biotechnology 20:101266",
+      "doi": "10.1016/j.bcab.2019.101266",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1878818119303706",
+      "other": "https://hero.epa.gov/reference/6275187/",
+      "rights": "Indexed primary author abstract and EPA bibliographic abstract; publisher copyright Elsevier2019; no verified reuse license. Facts only.",
+      "scope": "India three rice cultivar experiment with Azolla and N treatments. Reported GHGI reductions18.41%,16.88%,17.97%, yields not significantly lower in those comparisons. No fertilizer dosage or actual atmospheric N mass quantified.",
+      "inputs": {
+        "reduction_Pusa1509": 18.41,
+        "reduction_RH10": 16.88,
+        "reduction_Pusa44": 17.97
+      },
+      "derived": {
+        "index_Pusa1509": 81.59,
+        "index_RH10": 83.12,
+        "index_Pusa44": 82.03,
+        "unweighted_mean_reduction": 17.753333333333334,
+        "range": 1.5300000000000011
+      },
+      "control": "Unweighted average across cultivars not pooled intensity or treatment effect; hypothetical output ratio1.3 would yield total-emission ratio .8159×1.3=1.06067, even lower intensity can coexist with higher total. No actual 30% output increase implied.",
+      "next": "Seek paired total emissions and yield, plus N plant source tracer and retention, not process instructions.",
+      "accepted": {
+        "air_fixed_recipient_N": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R171",
+      "file": "PG_R171_FUEL_VIETNAM_ECONOMIC_SCENARIO_SCOPE_2026-12-31.md",
+      "title": "ต้นทุนแบบจำลองปัจจุบันและฉากอนาคตแยกกัน",
+      "source": "Diep NQ, Sakanishi K, Nakagoshi N, Fujimoto S, Minowa T (2015) Renewable Energy 74:456–463",
+      "doi": "10.1016/j.renene.2014.08.051",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0960148114005217",
+      "rights": "Publisher indexed original author abstract, reuse rights unknown. Facts only; no operation or equipment details.",
+      "scope": "Mekong Delta historical rice straw ethanol study; modeled production costs1.19USD/L reference and .45USD/L future scenario; delivered feedstock range20.5–65.4USD/dry tonne. Not current quote or actual plant output; publication classified Review on publisher page but contains original modeled economic analysis (abstract).",
+      "inputs": {
+        "reference_USD_L": 1.19,
+        "future_USD_L": 0.45,
+        "low_straw_USD_t": 20.5,
+        "high_straw_USD_t": 65.4
+      },
+      "derived": {
+        "scenario_gap": 0.74,
+        "relative_scenario_reduction": 0.6218487394957983,
+        "feedstock_range": 44.900000000000006,
+        "feedstock_ratio": 3.1902439024390246
+      },
+      "control": "Scenario cost gap not realized profit. Feedstock delivery costs are per dry tonne, cannot directly subtract from USD/L or transfer to dried Pangola. No finished gasoline/diesel quality evidence.",
+      "next": "Acquire source model boundaries and independent product-specific LCA/economics.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_lca": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R171",
+      "file": "PG_R171_FOOD_NATIVE_FONIO_TWO_SETBACKS_KENYA_SCOPE_2026-12-31.md",
+      "title": "งานทดลองเดียวแยก setback สองนิยามอย่างชัดเจน",
+      "source": "Omoteso OA, Adebisi AO, Kaialy W, Asare-Addo K, Odeniyi MA, British Journal of Pharmacy 4(2) article645; footer2019 and acceptance2020-02-21; Table3 p7–8",
+      "doi": "10.5920/bjpharm.645",
+      "url": "https://pdfs.semanticscholar.org/50be/230762ade9e1d3565fae8f6058407abf4a19.pdf#page=8",
+      "rights": "Original article PDF CC BY4.0 stated; publisher DOI page blocked, repository mirror exact primary article. Only native isolated starch analytical results, no preparation or medical claims.",
+      "scope": "Nigeria market grain D. exilis native isolated starch in pharmaceutical materials study. Table3 native peak2262, trough1837, final2609 cP; explicitly separate setback from trough772 and peak347. Native African rice comparator not used for Pangola.",
+      "inputs": {
+        "peak": 2262,
+        "trough": 1837,
+        "final": 2609,
+        "printed_SB_trough": 772,
+        "printed_SB_peak": 347,
+        "printed_BV": 425
+      },
+      "derived": {
+        "SB_trough": 772,
+        "SB_peak": 347,
+        "breakdown": 425,
+        "SB_difference": 425,
+        "ratio": 2.2247838616714697
+      },
+      "control": "Difference between setback definitions equals breakdown425; corroborates R170 Ballogou controls. R168 abstract remains nonidentifying: final485−reported315=170 only if trough definition; peak280 makes final−peak205, not315. Neither implies actual Folasade trough without table. No medicine, food safety, taste or consumption claim.",
+      "next": "Obtain Folasade source full assay definition and actual native Pangola identity/contaminants, retain Ghana and Kenya distinct.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "Native IR and OPAC unavailable. Indexed KIPI application-number and KEBS project query no verified result; official KEBS certificate number still unknown; not proof of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati, Edgar Ruto. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}
