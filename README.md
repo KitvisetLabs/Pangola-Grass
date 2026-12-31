@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R181 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R181](research/operations/PG_CORE_R181_DARWIN_MINERAL_SEASON_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R181](research/operations/PG_R181_AIR_N_BLACK_RICE_INDEX_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R181](research/operations/PG_R181_FUEL_TAIWAN_RESIDUE_DENOMINATOR_SCOPE_2027-01-01.md)
+- [PG-FOOD-R181](research/operations/PG_R181_FOOD_FONIO_CONTAMINATION_SCOPE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r181-darwin-mineral-season.json); [three special lanes](datasets/pg-r181-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R180 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R180](research/operations/PG_CORE_R180_DARWIN_SEASONAL_YIELD_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R180](research/operations/PG_R180_AIR_N_TANZANIA_POOL_RECONCILIATION_SCOPE_2027-01-01.md)

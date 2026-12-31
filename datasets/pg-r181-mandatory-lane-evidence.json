@@ -1,0 +1,76 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R181",
+      "parent": "c5709857cfdab42ecaf85cc5ae975250cd4a99fb",
+      "source": {
+        "url": "https://agris.fao.org/search/en/records/6705280fb1dfe472e145ade3",
+        "doi": "10.36953/ECJ.27522829",
+        "credit": "Puladas, Singh, Nawhal, Sanjeev and Minz (2024), Environment Conservation Journal 25:741–746",
+        "rights": "CC BY-NC4 per publisher-provided AGRIS record; direct journal page inaccessible, facts only",
+        "additional": "https://journal.environcj.in/index.php/ecj/article/view/2752"
+      },
+      "metrics": {
+        "grain_t_ha": 3.67,
+        "stover_t_ha": 6.7,
+        "computed_HI_pct": 35.39054966248794,
+        "reported_HI": 35.74,
+        "reported_gross_INR": 180551.4,
+        "reported_net_INR": 105496.3,
+        "conditional_cost_INR": 75055.09999999999,
+        "conditional_net_cost": 1.4055846971091905,
+        "actual_air_N": null
+      },
+      "scope": "India field 2023 black rice BPT-2841, publisher-provided author abstract indexed in FAO AGRIS. Group T9 grain3.67 t/ha, stover6.7, conventional output-share calculation3.67/(3.67+6.7)=35.3906% vs reported35.74%, residual0.3494pp could reflect rounded means or average-of-ratios, not correction without individual data. Gross180551.40 and net105496.30 INR/ha imply cost75055.10, net/cost1.4056 matches rounded stated1.41 B:C but gross/cost2.4056; denominator must be resolved. Not actual atmospheric N tracer or economic transfer. R176 hold. No rates or recommendation.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R181",
+      "parent": "c5709857cfdab42ecaf85cc5ae975250cd4a99fb",
+      "source": {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0960852411004494",
+        "doi": "10.1016/j.biortech.2011.02.116",
+        "credit": "Shie, Chang, Chen, Shaw, Chen, Kuan and Ma (2011), Bioresource Technology 102:6735–6741",
+        "rights": "publisher indexed abstract/section, rights unknown; facts only",
+        "additional": "https://www.sciencedirect.com/science/article/abs/pii/S0196890414006104"
+      },
+      "metrics": {
+        "area_ha": 9375,
+        "quoted_t_per_ha": 6,
+        "conditional_annual_t": 56250,
+        "source_stated_t": 563000,
+        "ratio": 10.008888888888889,
+        "actual_resource": null
+      },
+      "scope": "I-Lan 2007 published source section reports9375ha and6t/ha fresh wet straw, simple product56250t vs printed563000t/year; factor10.0089. Annual harvest frequency/area consistency not verified; same claim appears in later 2014 article cited as lineage, not corroboration. This is feedstock availability arithmetic only within energy LCA, not a qualified finished fuel, actual supply or production potential. No manufacturing details. Next source census and temporal boundary.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-FOOD-R181",
+      "parent": "c5709857cfdab42ecaf85cc5ae975250cd4a99fb",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3979445/pdf/#page=3",
+        "doi": "10.1080/21501203.2014.889769",
+        "credit": "Ezekiel et al. (2014), Mycology 5:16–22",
+        "rights": "PMC free article, exact reuse license not confirmed; facts only; food contamination evidence only",
+        "additional": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3979445/pdf/#page=4"
+      },
+      "metrics": {
+        "fonio_samples": 16,
+        "sesame_samples": 17,
+        "fonio_fungal_positive": 16,
+        "sesame_fungal_positive": 15,
+        "sesame_recomputed_pct": 88.23529411764706,
+        "sesame_printed_pct": 88.7,
+        "fonio_aflatoxin_positive": 13,
+        "fonio_aflatoxin_pct": 81.25,
+        "actual_pangola_food_safety": null,
+        "r168_held": true
+      },
+      "scope": "Nigeria Plateau State 2014 market grain contamination observation (not Pangola). Table1 fungal presence16/16 fonio vs15/17 sesame: recomputed sesame88.235% vs printed88.7% residual0.465pp. Table2 subsequent hazard detection 13/16 fonio aflatoxin positive=81.25%, distinct endpoint from fungal detection, not safe/unsafe determination for a different batch. No methods for organism cultivation or toxin production, no advice for consumption. Exact material and independent accredited contaminant documentation would be required for Pangola. R168 starch-viscosity definition hold. Kenya original Kabarak https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and graduation https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 safety refinement. Native https://ir.kabarak.ac.ke/search?query=grass%20ugali and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith+Wandia inaccessible; indexed KIPI/KEBS filing check no official match, not proof of absence. Next voucher/part and qualified lot-level documentation; no contact.",
+      "actual_qualified_endpoint": null
+    }
+  ]
+}
