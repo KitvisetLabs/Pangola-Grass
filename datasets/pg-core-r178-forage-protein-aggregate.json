@@ -1,0 +1,32 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A original",
+  "task": "PG-CORE-R178",
+  "parent": "cbf6a14ee53066b6251fec86780d30ca75ad1cb5",
+  "source": {
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/10697/9021#page=5",
+    "doi": "10.46429/jaupr.v58i1.10697",
+    "credit": "Yield Comparison of Four Forage Grasses at Two Cutting Heights and Three Harvest Intervals (1974), J Agric Univ PR 58(1)",
+    "rights": "publisher PDF parsed, reuse rights unverified; factual-only"
+  },
+  "metrics": {
+    "pangola_dry_lb": 18963,
+    "pangola_CP_pct": 10.5,
+    "pangola_CP_reported": 1740,
+    "conditional_CP_product": 1991.115,
+    "residual_cp_lb": 251.115,
+    "pooled_dry_30_60": [
+      15589,
+      23549
+    ],
+    "pooled_CP_30_60": [
+      1731,
+      1610
+    ],
+    "pooled_dry_gain_pct": 51.061646032458775,
+    "pooled_CP_change_pct": -6.990179087232818,
+    "paid_cost": null
+  },
+  "scope": "Corozal Table2 pooled Pangola dry yield18,963 lb/acre/year, CP content10.5%, reported CP yield1740. Multiplication gives1991.115, residual251.115; product of marginal means not same as weighted mean of products, no error claim. Table4 pooled four species at 30 and60 day groups: dry15,589→23,549 (+51.062%), CP yield1731→1610 (-6.990%); rank reversal is aggregate not Pangola-specific. Source reports significant species×interval interaction. OCR heading Table2 reads 8-year vs narrative 2-year; visual hold and no present-day cultivation advice or cost. Next direct table visual, actual farm cost.",
+  "actual_qualified_endpoint": null
+}

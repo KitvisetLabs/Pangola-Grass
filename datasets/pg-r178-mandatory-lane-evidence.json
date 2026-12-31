@@ -1,0 +1,81 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R178",
+      "parent": "cbf6a14ee53066b6251fec86780d30ca75ad1cb5",
+      "source": {
+        "url": "https://journal.unisza.edu.my/agrobiotechnology/index.php/agrobiotechnology/article/view/375",
+        "doi": "10.37231/jab.2024.15.S1.375",
+        "credit": "Narisa binti Ahmad, Clament Chin Fui Seung, Lum Mok Sam (2024), J Agrobiotechnol 15(S1):69–78",
+        "rights": "publisher abstract, reuse license unverified; factual-only"
+      },
+      "metrics": {
+        "treatment_count": 6,
+        "replications": 5,
+        "nominal_units": 30,
+        "tiller_counts": [
+          41,
+          27,
+          32
+        ],
+        "relative_vs_negative": 51.85185185185186,
+        "relative_vs_positive": 28.125,
+        "air_N": null
+      },
+      "scope": "Historical 2022 shelter study Sabah, TR8 rice, six groups and five replicates =30 nominal experimental units. Tiller means41 vs27 negative and32 positive controls yield+51.852% vs+28.125%. Authors rounded51/28. Denominator matters; abstract reports similar other yield traits vs positive, tiller count is not grain yield or isotope-confirmed new atmospheric N. No treatment quantities copied or recommendation. R176 Table21 correction retained. Next independently qualify crop N tracer evidence.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R178",
+      "parent": "cbf6a14ee53066b6251fec86780d30ca75ad1cb5",
+      "source": {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2590174525002272",
+        "doi": "10.1016/j.ecmx.2025.101095",
+        "credit": "Strobel, Bezama, Gheewala, Thrän (2025), Energy Conversion and Management X 27:101095",
+        "rights": "publisher open access Creative Commons unspecified type; factual-only, previous source R170 new set intersection"
+      },
+      "metrics": {
+        "all_cases": 71,
+        "price_competitive_cases": 47,
+        "high_potential_cases": 34,
+        "conditional_intersection_min": 10,
+        "conditional_intersection_max": 34,
+        "price_range": [
+          0.62,
+          3.5
+        ],
+        "actual_fuel": null
+      },
+      "scope": "Thailand 2025 primary abstract, R170 source new set coverage analysis not another study. 71 modeled mixed-feedstock cases, 47 price competitive and34 cross-regional high potential; overlap unknown. If same universe, intersection 10 to34 via max(0,47+34-71) and min(47,34). Cannot assert all34 satisfy both or infer 47+34 facilities. Gate price range0.62–3.50 USD/L historical scenarios, not Pangola, actual facilities, qualified fuel or current market. Next primary site-level IDs to establish joint eligibility; no manufacturing.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-FOOD-R178",
+      "parent": "cbf6a14ee53066b6251fec86780d30ca75ad1cb5",
+      "source": {
+        "url": "https://repository.naturalis.nl/pub/801186/Kaczmarek-2025-Independent-domestication.pdf#page=1",
+        "doi": "10.1038/s41467-025-59454-2",
+        "credit": "Kaczmarek et al. (2025), Nature Communications 16:4067",
+        "rights": "public primary paper, exact license not checked; factual-only",
+        "additional": "https://www.nature.com/articles/s41467-025-59454-2"
+      },
+      "metrics": {
+        "total_accessions": 265,
+        "topology_subsample": [
+          8,
+          6,
+          19,
+          21
+        ],
+        "subsample_total": 54,
+        "subsample_fraction": 0.2037735849056604,
+        "actual_pangola_starch": null,
+        "r168_held": true
+      },
+      "scope": "Kaczmarek et al. 265 genome accessions and four population topology-weighting subsample8+6+19+21=54 (20.377% of overall count conditional same universe); different analyses cannot be interpreted as equal population representation. Research found distinct domestication histories for white/black fonio and no gene flow in modeled histories; not general absence of crossing or Pangola identity. R177 phylogeny distinct study. No plant-organ starch/protein assays of Pangola, R168 inferred trough/BV held. Kenya Kabarak official news https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and graduation PDF https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 retain safety refinement; native https://ir.kabarak.ac.ke/search?query=Faith%20Wandia and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=grass+ugali inaccessible; indexed filing KIPI/KEBS no authoritative match, not proof of absence. Next original voucher, part, qualification; no contact or consumption.",
+      "actual_qualified_endpoint": null
+    }
+  ]
+}

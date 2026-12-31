@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R178 core agronomy evidence](pg-core-r178-forage-protein-aggregate.json)
+- [R178 separate three special lanes](pg-r178-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R177 core agronomy evidence](pg-core-r177-harvest-interval-yield.json)
 - [R177 separate three special lanes](pg-r177-mandatory-lane-evidence.json) — qualified endpoints null.
 
