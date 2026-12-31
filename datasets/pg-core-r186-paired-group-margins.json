@@ -1,0 +1,71 @@
+{
+  "round": 186,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "1110d5b1463541362d4cbf171ff691dcf7b112a7",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=164",
+    "scope": "Chomchai et al DLD research2553 no50(1)-0214-044 Table5, Nov2550–Apr2551 three observed harvests, group Had Asa and Pangola11 paired reported columns, not respondent rows",
+    "rights": "public government PDF, explicit reuse license unverified; factual limited numbers",
+    "observed": {
+      "cost": [
+        928.7,
+        1141.4,
+        1420,
+        1479.4
+      ],
+      "yield": [
+        662.5,
+        729.7,
+        834.2,
+        756.5
+      ],
+      "gross": [
+        1713.3,
+        1889.6,
+        2322,
+        2100.9
+      ],
+      "net_printed": [
+        783.7,
+        885.4,
+        902,
+        654.8
+      ]
+    },
+    "computed": {
+      "net_from_gross_cost": [
+        784.6,
+        748.2,
+        902,
+        621.5
+      ],
+      "printed_minus_calculated": [
+        -0.9,
+        137.2,
+        0,
+        33.3
+      ],
+      "yield_difference": [
+        67.2,
+        -77.7
+      ],
+      "net_printed_difference": [
+        101.7,
+        -247.2
+      ],
+      "net_calculated_difference": [
+        -36.4,
+        -280.5
+      ],
+      "cost_difference": [
+        212.7,
+        59.4
+      ]
+    },
+    "negative": "Had Asa sign reversal of margin change, cannot choose one without row-level definitions, no paid prices or present recommendation; respondent data not accessible",
+    "next": "Visual verify Table5, seek participant-weighting and original accounts; retain printed and derived separately.",
+    "task": "PG-CORE-R186",
+    "qualified_actual": null
+  }
+}

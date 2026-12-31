@@ -1,0 +1,125 @@
+{
+  "round": 186,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "1110d5b1463541362d4cbf171ff691dcf7b112a7",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://www.tandfonline.com/doi/pdf/10.1080/00380768.1983.10432424?needAccess=true#page=3",
+      "additional": "https://www.jircas.go.jp/sites/default/files/publication/jarq/20-2-108-114_0.pdf#page=3",
+      "doi": "10.20710/dojo.54.2_105",
+      "scope": "original Yoshida Yoneyama Nakajima 1983 author abstract p105–108, Marumoto1986 Table2 reproduction; same R185 source lineage",
+      "rights": "publicly indexed author abstract and archival review; full original inaccessible, reuse license unverified",
+      "observed": {
+        "reported_flowering_average_mg_per_pot": 1.086,
+        "table_pots5_6_total_ug": [
+          923,
+          1350
+        ],
+        "table_pots5_6_plant_ug": [
+          241,
+          210
+        ]
+      },
+      "computed": {
+        "late_table_mean_mg": 1.1365,
+        "abstract_minus_table_mean_mg": -0.05049999999999999,
+        "table_mean_over_abstract": 1.046500920810313,
+        "late_mean_plant_mg": 0.2255
+      },
+      "negative": "abstract flowering stage may not equal Table2 103-day subset; never replace abstract or infer missing pot. Not independent replication or farm/device performance.",
+      "next": "Locate article original table and same-stage identifiers; R176 discrepancy held.",
+      "task": "PG-AIR-N-R186",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.jstage.jst.go.jp/article/eaef/8/3/8_161/_pdf#page=6",
+      "additional": "https://www.jstage.jst.go.jp/article/eaef/8/3/8_161/_pdf#page=7",
+      "doi": "10.1016/j.eaef.2015.01.007",
+      "scope": "Orikasa et al 2015 same R167 lineage, original §2.1 1L ethanol, Fig6/7 Table5, study includes land-use change; three modeled scenario totals",
+      "rights": "public journal PDF; reuse permission unverified; facts only",
+      "observed": {
+        "forest_LUC_component_kgCO2_L": [
+          0.575,
+          0.782
+        ],
+        "forest_component_percent": [
+          23,
+          49
+        ],
+        "total_cost_JPY_L": [
+          102,
+          134,
+          151
+        ],
+        "fixed_components_JPY_L": [
+          [
+            17.7,
+            6.4,
+            3.2,
+            5.1
+          ],
+          [
+            23.3,
+            6.4,
+            4.1,
+            6.7
+          ],
+          [
+            23.3,
+            6.4,
+            4.1,
+            6.7
+          ]
+        ]
+      },
+      "computed": {
+        "fixed_sums": [
+          32.4,
+          40.5,
+          40.5
+        ],
+        "fixed_shares": [
+          0.3176470588235294,
+          0.30223880597014924,
+          0.2682119205298013
+        ],
+        "conditional_total_emission_envelope": [
+          1.173469387755102,
+          3.4
+        ]
+      },
+      "negative": "land-use component and share endpoints unpaired; envelope not actual scenario; original Roy2012 kg/L anomaly and Boro R185 share discrepancy unaffected; CO2 vs CO2e not interchangeable.",
+      "next": "Recover paired Fig6 numerical data and original Roy table; no production operations.",
+      "task": "PG-BIOMASS-FUEL-R186",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/abs/biodegradability-of-mature-grass-cell-walls-in-relation-to-chemical-composition-and-rumen-microbial-activity/FDC55B57E03718A19CFF782C3A5B2483",
+      "doi": "10.1017/S0021859600064273",
+      "scope": "Ford & Elliott 1987 J Agric Sci108:201–209 author summary, mature Pangola D.decumbens stem cell walls vs Setaria; hemicellulose glucose concentration not starch",
+      "rights": "Cambridge copyright 1987, abstract publicly readable; no reuse license; limited facts only",
+      "observed": {
+        "pangola_hemicellulose_glucose_percent": 17,
+        "setaria_hemicellulose_glucose_percent": 9
+      },
+      "computed": {
+        "relative_concentration": 1.8888888888888888,
+        "percentage_point_difference": 8,
+        "synthetic_whole_mass_if_hemicellulose_fraction_0_2_labelled_glucose_equivalent_pct": 3.4000000000000004
+      },
+      "negative": "synthetic 20% fraction not source measurement; 17% is within fraction, not whole stem or starch; plant tissue/lot and identity, safety unknown; no eating, recipe or conversion process.",
+      "next": "Find direct native starch assay and matched mature/fresh stem/leaf dry mass, polymer identity and independently qualified hazards; Kenya trace kept.",
+      "task": "PG-FOOD-R186",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183": "Roy kg/L",
+    "R184": "NARO repetition same lineage",
+    "R185": "Boro percent component",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}
