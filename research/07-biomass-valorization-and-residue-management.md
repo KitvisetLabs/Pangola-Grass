@@ -150,3 +150,8 @@ Syngas ไม่สามารถส่งเข้าผลิตยูเร�
 - [Air-derived nitrogen: dry-mass and origin audit](operations/PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md)
 - [Rice-straw product-class audit](operations/PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md)
 No actual usable fertilizer or finished fuel established.
+
+
+## R122
+- [R122 PG-AIR-N](operations/PG_R122_AIR_N_TRACER_PARTITION_SCOPE_2026-12-31.md)
+- [R122 PG-BIOMASS-FUEL](operations/PG_R122_FUEL_DME_LCA_BASELINE_SCOPE_2026-12-31.md)

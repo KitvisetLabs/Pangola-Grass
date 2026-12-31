@@ -1,0 +1,79 @@
+{
+  "round": "R122",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "c79028b4bd20427a7458f4c73ff2af0486e9b42e",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R122_AIR_N_TRACER_PARTITION_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.soilbio.2013.01.008",
+      "rights": "publisher abstract; reuse unverified",
+      "fixed_tracer_plants_pct": 49,
+      "fixed_tracer_soil_pct": 51,
+      "conditional_rice_only_range_pct": [
+        0,
+        49
+      ],
+      "soil_plant_ratio": 1.0408163265306123,
+      "conditional_heterotrophic_shares": [
+        0.3333333333333333,
+        0.49748743718592964
+      ],
+      "accepted_local_crop_retained_N": null,
+      "accepted_qualified_cost": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R122_FUEL_DME_LCA_BASELINE_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.apenergy.2013.06.028",
+      "secondary": "https://doi.org/10.1016/j.biortech.2013.09.015",
+      "rights": "publisher abstract; reuse unverified",
+      "model_reduction_diesel_pct": [
+        14,
+        70
+      ],
+      "model_reduction_lpg_pct": [
+        2,
+        66
+      ],
+      "conditional_residual_diesel_relative_units": [
+        30,
+        86
+      ],
+      "conditional_residual_lpg_relative_units": [
+        34,
+        98
+      ],
+      "cross_baseline_absolute_comparison": null,
+      "accepted_gasoline_diesel_mass": null,
+      "accepted_cost": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R122_FOOD_LEAF_STEM_PROXY_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1017/S0021859600027301",
+      "rights": "Cambridge copyright 1977; abstract; reuse unverified",
+      "pooled_ruminant_DMS_pct": [
+        53.6,
+        63.8
+      ],
+      "conditional_change_pp": 10.2,
+      "conditional_relative_change": 0.19029850746268656,
+      "synthetic_equal_weight_alternatives": [
+        [
+          45,
+          62.2
+        ],
+        [
+          60,
+          47.2
+        ]
+      ],
+      "pangola_specific_DMS": null,
+      "starch": null,
+      "accepted_food_mass": null,
+      "human_clearance": null
+    }
+  ]
+}

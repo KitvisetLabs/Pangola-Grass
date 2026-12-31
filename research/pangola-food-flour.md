@@ -27,3 +27,7 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 ## รอบ R121: ตรวจสอบหลักฐานและตัวส่วน
 - [แป้งหญ้า: ชนิดพืช ส่วนพืช และผลกลับอันดับฐานน้ำหนัก](operations/PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md)
 หลักฐานสัตว์ไม่ใช่ความปลอดภัยอาหารคนและไม่มีการทดลองบริโภค.
+
+
+## R122
+- [R122 PG-FOOD-01](operations/PG_R122_FOOD_LEAF_STEM_PROXY_SCOPE_2026-12-31.md)

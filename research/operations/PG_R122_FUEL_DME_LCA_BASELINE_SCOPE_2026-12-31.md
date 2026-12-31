@@ -1,0 +1,10 @@
+# PG-BIOMASS-FUEL R122 — ขอบเขตผลิตภัณฑ์และฐานอ้างอิง LCA
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/c79028b4bd20427a7458f4c73ff2af0486e9b42e). Desk evidence only; no operational or field action.
+
+Silalertruksa, Gheewala, Sagisaka and Yamaguchi (2013), [Applied Energy 112:560–567](https://doi.org/10.1016/j.apenergy.2013.06.028), [publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/S0306261913005357), modelled Thai rice-straw bio-DME two use scenarios. Reported GHG reductions span 14–70% relative to diesel and 2–66% relative to LPG. DME is a distinct product, not measured gasoline or finished diesel. These are scenario-model reductions, not a physical production result.
+
+Conditional normalized comparator baseline of 100 GHG units separately for each: residual scenario 30–86 diesel-reference units and 34–98 LPG-reference units. Widths 56 and 64 percentage points; these intervals overlap numerically but absolute GHG values or cross-scenario ordering cannot be inferred since denominators differ. If rice straw is assigned a by-product cultivation burden, source reports about half of total emissions from cultivation; do not treat straw as automatically zero-burden or zero paid cost. No comparative Pangola scenario.
+
+Separate contextual primary LCA Silalertruksa and Gheewala (2013), [DOI](https://doi.org/10.1016/j.biortech.2013.09.015), reported best global warming/resource depletion reductions for bioethanol per tonne dry rice straw, bio-DME preferable for acidification. Product functional unit differs from qualified fuel unit; neither study establishes gasoline/diesel performance.
+
+Rights: publisher indexed/accessed abstract, full article and data redistribution rights not verified, factual summary and original arithmetic only. Accessed 2026-12-31. Next: obtain primary finished-fuel and matched dry-feedstock LCA with residual/soil allocation and product qualification. Keep actual qualified fuel mass, emissions intensity, cost and approval null. No equipment design, operating conditions or production/handling steps.

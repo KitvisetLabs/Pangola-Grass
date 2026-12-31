@@ -17,3 +17,10 @@ In every cycle log a distinct result or a precisely scoped negative finding for 
 - [PG-FOOD-01 — species and dry-basis control](PG_R121_FOOD_FLOUR_DRY_BASIS_SCOPE_2026-12-31.md)
 - [Structured records](../../datasets/pg-r121-mandatory-lane-evidence.json)
 Each result is a source-scope or arithmetic finding; accepted physical/clinical/commercial results remain null.
+
+
+## R122 substantive follow-up
+- [R122 PG-AIR-N](PG_R122_AIR_N_TRACER_PARTITION_SCOPE_2026-12-31.md)
+- [R122 PG-BIOMASS-FUEL](PG_R122_FUEL_DME_LCA_BASELINE_SCOPE_2026-12-31.md)
+- [R122 PG-FOOD-01](PG_R122_FOOD_LEAF_STEM_PROXY_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r122-mandatory-lane-evidence.json)

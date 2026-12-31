@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R122 mandatory research outcomes
+- [R122 PG-AIR-N](research/operations/PG_R122_AIR_N_TRACER_PARTITION_SCOPE_2026-12-31.md)
+- [R122 PG-BIOMASS-FUEL](research/operations/PG_R122_FUEL_DME_LCA_BASELINE_SCOPE_2026-12-31.md)
+- [R122 PG-FOOD-01](research/operations/PG_R122_FOOD_LEAF_STEM_PROXY_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r122-mandatory-lane-evidence.json)
+Desk source audits only; no real production or food clearance.
+
 ## R121 • mandatory research lane evidence
 - [R121 PG-AIR-N: Azolla nitrogen origin and denominator audit](research/operations/PG_R121_AIR_N_AZOLLA_ORIGIN_SCOPE_2026-12-31.md)
 - [R121 PG-BIOMASS-FUEL: rice-straw intermediate and product boundary](research/operations/PG_R121_BIOMASS_FUEL_PRODUCT_SCOPE_2026-12-31.md)
