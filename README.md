@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R184 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R184](research/operations/PG_CORE_R184_DLD_GROWER_AGGREGATION_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R184](research/operations/PG_R184_AIR_N_RHIZOSPHERE_TRACER_PARTITION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R184](research/operations/PG_R184_FUEL_NARO_UNIT_CORROBORATION_2027-01-01.md)
+- [PG-FOOD-R184](research/operations/PG_R184_FOOD_FONIO_MASS_CLOSURE_SCOPE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r184-dld-grower-aggregation.json); [three special lanes](datasets/pg-r184-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R183 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R183](research/operations/PG_CORE_R183_WALLUM_PERIOD_MARGIN_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R183](research/operations/PG_R183_AIR_N_TRACER_MATCHED_SCOPE_2027-01-01.md)

@@ -1,0 +1,44 @@
+{
+  "round": 184,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "c0d8a7d1291b8fd80f5d7e287af51a6867e346ef",
+  "stream": "A",
+  "record": {
+    "task": "PG-CORE-R184",
+    "source": "https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=6",
+    "additional": "https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=8",
+    "scope": "Kunna, Sukasame, Kamphayae DLD annual 2549, 2004 historical Pangola survey, Tables2/4 printed266/268, 12 fresh and33 hay farmers",
+    "rights": "government PDF publicly readable; specific reuse license not verified, factual arithmetic only",
+    "observed": {
+      "fresh": {
+        "area": 10.5,
+        "annual_yield": 14241.67,
+        "cost_per_rai": 3928.84,
+        "reported_farm_cost": 43486.33,
+        "revenue_per_rai": 8068.75,
+        "reported_farm_revenue": 87100
+      },
+      "hay": {
+        "area": 16.39,
+        "annual_yield": 4094.7,
+        "cost_per_rai": 4917.19,
+        "reported_farm_cost": 83925.55,
+        "revenue_per_rai": 9065.36,
+        "reported_farm_revenue": 152640.45
+      }
+    },
+    "computed": {
+      "fresh_cost_ratio": 0.27586933273977,
+      "hay_cost_ratio": 1.2008669743815175,
+      "fresh_product_of_means_cost": 41252.82,
+      "hay_product_of_means_cost": 80592.7441,
+      "fresh_cost_residual": 2233.510000000002,
+      "hay_cost_residual": 3332.8059000000067,
+      "fresh_per_farm_margin": 43613.67,
+      "hay_per_farm_margin": 68714.90000000001
+    },
+    "negative": "product of means not mean of products; fresh vs hay moisture and distinct cohort; no paid lot/current price",
+    "qualified_actual": null,
+    "next": "Recover farm row pairs and historical sampling weighting."
+  }
+}

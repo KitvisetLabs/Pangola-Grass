@@ -1,0 +1,96 @@
+{
+  "round": 184,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "c0d8a7d1291b8fd80f5d7e287af51a6867e346ef",
+  "stream": "B",
+  "records": [
+    {
+      "task": "PG-AIR-N-R184",
+      "source": "https://www.jircas.go.jp/sites/default/files/publication/jarq/20-2-108-114_0.pdf#page=2",
+      "additional": "https://verify.eurekamag.com/research/000/825/000825934.php",
+      "doi": "10.1080/00380768.1980.10431242",
+      "scope": "Yoshida and Yoneyama 1980 direct atmospheric isotope study, original author abstract index; JARQ1986 reproduces Table1 first experiment. Publisher paper not directly accessible.",
+      "rights": "archive and abstract accessible; reuse licenses unverified, facts/calculation only",
+      "observed": {
+        "ears_ug": 57,
+        "leaves_stems_ug": 91,
+        "roots_ug": 113,
+        "soil_ug": 1105,
+        "totals_four_experiments_ug": [
+          1366,
+          592,
+          878,
+          698
+        ]
+      },
+      "computed": {
+        "plant_ug": 261,
+        "total_ug": 1366,
+        "plant_share": 0.1910688140556369,
+        "ears_share": 0.04172767203513909,
+        "soil_share": 0.8089311859443631
+      },
+      "negative": "JARQ prose 19–25% even in ears risks confusing whole plant with ear; first experiment ear only4.17%; whole plant19.1%. No Azolla device or field extrapolation.",
+      "qualified_actual": null,
+      "next": "Obtain original paper table and other experiment part partition; R176 hold."
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R184",
+      "source": "https://www.naro.go.jp/publicity_report/publication/archive/files/77_syouroku_p94-p175.pdf#page=54",
+      "additional": "https://pubmed.ncbi.nlm.nih.gov/22342582/",
+      "doi": "10.1016/j.biombioe.2011.12.013",
+      "scope": "Roy et al 2012 author-affiliated NARO research abstract bulletin 77 printed147, same R183 study; distinct Roy2012 Bioresour Technol110:239–244 author abstract DOI10.1016/j.biortech.2012.01.094",
+      "rights": "NARO public document; paper redistribution permission unverified; facts only",
+      "observed": {
+        "NARO_printed_kg_L": [
+          1106.34,
+          1144.94
+        ],
+        "distinct_Roy_2012_CO2_kg_L": [
+          -0.5,
+          1.6
+        ]
+      },
+      "computed": {
+        "NARO_literal_low_over_other_study_upper": 691.4624999999999,
+        "NARO_literal_high_over_other_study_upper": 715.5875,
+        "conditional_if_kg_m3": [
+          1.10634,
+          1.14494
+        ]
+      },
+      "negative": "NARO independently corroborates printed label, but author lineage same; not independent measurement. Different scenario model not interchangeable. R183 no corrected emissions value.",
+      "qualified_actual": null,
+      "next": "Find original full text table with exact functional unit and boundaries; no fuel manufacture or finished gasoline/diesel qualification."
+    },
+    {
+      "task": "PG-FOOD-R184",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447689/#Tab1",
+      "doi": "10.1007/s13197-020-04393-7",
+      "scope": "Babarinde et al 2020 J Food Sci Technol57:3611–3620 Table1 pure black fonio D.iburua grain comparator; no formulation/recipe",
+      "rights": "PMC full text available; exact article reuse license unverified; facts only",
+      "observed": {
+        "moisture": 6.74,
+        "ash": 0.58,
+        "fat": 0.98,
+        "protein": 12.19,
+        "fiber": 1.03,
+        "CHO": 74.1
+      },
+      "computed": {
+        "sum": 95.62,
+        "residual": 4.38,
+        "conditional_CHO_by_difference": 78.48
+      },
+      "negative": "assuming all distinct same basis and closure to100 only; dry/wet basis and carbohydrate definition need reconciliation. Not starch or food safety.",
+      "qualified_actual": null,
+      "next": "Find exact table source/basis and independent starch assay then Kenya voucher/part, patent and safety certificate. No contact."
+    }
+  ],
+  "holds": {
+    "R183": "printed kg/L anomaly",
+    "R176": "AIR Table21 discrepancy",
+    "R168": "FOOD setback definition",
+    "kenya_species_part_certificate": null
+  }
+}
