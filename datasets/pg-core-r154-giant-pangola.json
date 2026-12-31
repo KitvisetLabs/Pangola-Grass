@@ -1,0 +1,27 @@
+{
+  "parent_stream": "PG-CORE",
+  "task_id": "PG-CORE-R154",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "b2a4f82cf7f77b9dc6a3b0a0524278799ba8b2d6",
+  "source": {
+    "authors": "Sayan Tudsri, Pensri Sornprasit",
+    "year": 1988,
+    "url": "https://li01.tci-thaijo.org/index.php/anres/article/view/242330",
+    "scope": "Author abstract, Pak Chong 1979–80 6 harvests, four grass species; Giant pangola Digitaria spp.",
+    "license": "CC BY-NC-ND4.0, facts only"
+  },
+  "reported": {
+    "rhodes_DM_kg_ha": 22049,
+    "giant_pangola_DM_kg_ha": 15269,
+    "rhodes_DM_kg_per_N_kg": 8,
+    "giant_pangola_DM_kg_per_N_kg": 17
+  },
+  "computed": {
+    "DM_ratio": 0.6925030613633272,
+    "efficiency_ratio": 2.125,
+    "DM_difference": 6780
+  },
+  "accepted_PG_current_yield": null,
+  "accepted_current_profit": null,
+  "next": "Retrieve cultivar voucher and matched lot prices, cost denominators; no cultivar transfer."
+}

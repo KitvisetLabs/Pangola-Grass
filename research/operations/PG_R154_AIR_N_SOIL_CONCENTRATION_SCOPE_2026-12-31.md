@@ -1,0 +1,4 @@
+# PG-AIR-N-R154 | ความเข้มข้น N ในดินไม่ใช่มวล N จากอากาศ
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline b2a4f82cf7f77b9dc6a3b0a0524278799ba8b2d6
+
+[Shin, Han, Kwon, Won (2021), Korean J Crop Sci 66(4),271–278](https://doi.org/10.7740/kjcs.2021.66.4.271), [Table2 primary HTML](https://www.cropbio.or.kr/articles/xml/dqXW/), งานเกาหลี 2014–15; license ใช้ซ้ำยังไม่ยืนยัน อ้างข้อเท็จจริงเท่านั้น. Total-N ก่อนปลูก 0.13 g/kg; หลังเก็บเกี่ยว no-weeding .21 vs Azolla .24 → +.03 g/kg; NPK no-weeding .19 vs NPK/Azolla .25 → +.06 g/kg. จาก baseline .13 ถึง .24/.25 ต่าง .11/.12 แต่ baseline ร่วมไม่ใช่ paired soil mass balance. ข้อความต้นฉบับรายงาน yield ในกลุ่มมีปุ๋ยแตกต่าง ในกลุ่มไม่มีปุ๋ยแนวโน้มต่างกัน. Negative control: concentration g/kg ไม่ใช่ kg/ha จนมีมวลดิน/ความลึก; ไม่ระบุแหล่ง N atmospheric. ต่อไปค้น mass balance และ isotope source; no current application advice. Qualified N/fertilizer null.

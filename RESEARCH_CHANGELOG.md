@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R154 (four distinct primary streams)
+- PG-CORE yield vs N-efficiency species boundary; AIR-N soil concentration; FUEL competing residue uses; FOOD protein fraction identity and Kenya monitoring. [Core](datasets/pg-core-r154-giant-pangola.json), [special](datasets/pg-r154-mandatory-lane-evidence.json). No accepted physical product.
+
 ## 2026-12-31 R153 (four distinct primary streams)
 - PG-CORE dry matter vs protein rank; AIR-N seasonal yield contrast; FUEL carbon share denominator; FOOD perennial grain network and Kenya monitoring. [Core](datasets/pg-core-r153-cp-yield-rank.json), [special](datasets/pg-r153-mandatory-lane-evidence.json). No accepted physical product.
 

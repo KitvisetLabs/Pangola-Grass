@@ -1,0 +1,115 @@
+{
+  "round": "R154",
+  "date": "2026-12-31",
+  "baseline": "b2a4f82cf7f77b9dc6a3b0a0524278799ba8b2d6",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "parent_stream": "PG-AIR-N",
+      "task_id": "PG-AIR-N-R154",
+      "source": {
+        "authors": "Jong-Hee Shin, Chae-Min Han, Jung-Bae Kwon, Jong-Gun Won",
+        "year": 2021,
+        "doi": "10.7740/kjcs.2021.66.4.271",
+        "url": "https://www.cropbio.or.kr/articles/xml/dqXW/",
+        "scope": "Primary Korean field study 2014–15 Table2 soil chemical concentrations",
+        "rights": "Public HTML, reuse license not verified; factual analysis only"
+      },
+      "reported": {
+        "before_total_N_g_kg": 0.13,
+        "after_no_weeding": 0.21,
+        "after_Azolla": 0.24,
+        "after_NPK_no_weeding": 0.19,
+        "after_NPK_Azolla": 0.25
+      },
+      "computed": {
+        "azolla_minus_no_weeding": 0.03,
+        "NPK_Azolla_minus_NPK_no_weeding": 0.06,
+        "baseline_to_Azolla": 0.11,
+        "baseline_to_NPK_Azolla": 0.12
+      },
+      "accepted_air_N": null,
+      "accepted_fertilizer": null,
+      "next": "Obtain soil mass/depth and N source tracer; distinguish residue concentration vs actual capture."
+    },
+    {
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "task_id": "PG-BIOMASS-FUEL-R154",
+      "source": {
+        "authors": "Suraj Negi, Yu-Chi Cheng, Shan-Li Wang, Shuay-Tsyr Ho, Shu-Yuan Pan",
+        "year": 2025,
+        "doi": "10.1016/j.scitotenv.2025.178931",
+        "url": "https://scholars.lib.ntu.edu.tw/entities/publication/a7687c35-c059-4fd2-8983-ac449cdff70c",
+        "scope": "Institutional author abstract cradle-to-cradle rice straw alternative use LCA",
+        "rights": "Publisher reuse license not verified; facts only"
+      },
+      "reported": {
+        "cost_range_USD_t_RS": [
+          91.7,
+          186.9
+        ],
+        "lowest_GWP_kgCO2e_t_RS": -435.2,
+        "lowest_GWP_path": "soil amendment + AWD, not fuel"
+      },
+      "computed": {
+        "cost_spread_USD_t": 95.2,
+        "cost_range_ratio": 2.0381679389312977,
+        "cost_range_USD_kg": [
+          0.0917,
+          0.1869
+        ]
+      },
+      "accepted_fuel_gasoline": null,
+      "accepted_fuel_diesel": null,
+      "accepted_Pangola": null,
+      "next": "Compare competing residue application and qualified end-product fuel, common system and opportunity cost."
+    },
+    {
+      "parent_stream": "PG-FOOD",
+      "task_id": "PG-FOOD-R154",
+      "source": {
+        "authors": "Mackenzie J Ferguson, Indhurathna Swaminathan, Sachini Senarathna, Douglas Cattani, Maneka Malalgoda",
+        "published_online": "2026-11-15",
+        "issue_date": "2027-01-30",
+        "doi": "10.1002/jsfa.71145",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869222/",
+        "scope": "Table1, SE-HPLC area percentages, intermediate wheatgrass grain vs wheat; author conclusion SDS-PAGE/SE-HPLC discordance",
+        "rights": "CC BY-NC-ND4.0 per article, facts only"
+      },
+      "reported": {
+        "unextractable_F1_area_pct": {
+          "Carman2022": 1.6,
+          "Brandon2021": 0.87,
+          "Saskatchewan2021": 0.44,
+          "CWRS_WM": 16.12
+        },
+        "SD": [
+          0.17,
+          0.03,
+          0.05,
+          0.73
+        ],
+        "SDS_PAGE_high_band_samples": [
+          "Brandon2021",
+          "Saskatchewan2021"
+        ],
+        "table_note_p_printed": "P < 0.5"
+      },
+      "computed": {
+        "Carman2022_vs_CWRS_WM_ratio": 0.09925558312655086,
+        "Carman2022_minus_Brandon2021": 0.73,
+        "Carman2022_minus_Saskatchewan2021": 1.16
+      },
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "native_IR": "Edgar Ruto access failed",
+        "native_OPAC": "grass access failed",
+        "KIPI_KEBS": "indexed Kabarak/grass and Faith Wandia results no authoritative match"
+      },
+      "accepted_Pangola_flour": null,
+      "accepted_human_safety": null,
+      "next": "Require orthogonal plant-part chemical identity and source-specific food safety; no consumption."
+    }
+  ],
+  "qualification": "All qualified product endpoints null; four independent streams."
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R154 core agronomy evidence](pg-core-r154-giant-pangola.json)
+- [R154 separate three special lanes](pg-r154-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R153 core agronomy evidence](pg-core-r153-cp-yield-rank.json)
 - [R153 separate three special streams](pg-r153-mandatory-lane-evidence.json) — qualified endpoints null.
 
