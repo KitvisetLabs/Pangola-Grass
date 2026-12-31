@@ -1,0 +1,114 @@
+{
+  "round": "R155",
+  "date": "2026-12-31",
+  "baseline": "4360b43df750722a32b4cc0577e4e93c221c8f79",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "parent_stream": "PG-AIR-N",
+      "task_id": "PG-AIR-N-R155",
+      "source": {
+        "authors": "Seleiman et al.",
+        "year": 2022,
+        "doi": "10.3390/agronomy12020416",
+        "url": "https://www.mdpi.com/2073-4395/12/2/416",
+        "scope": "Tables1/2 Egypt rice field 2019–20 compost composition and mineral input",
+        "rights": "CC BY4.0 per MDPI article"
+      },
+      "reported": {
+        "compost_N_pct": [
+          3.1,
+          3.17
+        ],
+        "compost_DM_kg_ha": 3000,
+        "mineral_N_kg_ha": 66,
+        "full_mineral_N_kg_ha": 165
+      },
+      "computed": {
+        "compost_total_N_kg_ha": [
+          93,
+          95.1
+        ],
+        "conditional_total_N_kg_ha": [
+          159,
+          161.1
+        ],
+        "conditional_difference_full": [
+          6,
+          3.9
+        ]
+      },
+      "accepted_air_N": null,
+      "accepted_fertilizer": null,
+      "next": "Trace source N and plant available fraction; do not infer fixation from total compost N."
+    },
+    {
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "task_id": "PG-BIOMASS-FUEL-R155",
+      "source": {
+        "authors": "Rihana Firdaus, Siti Norliyana Harun, Marlia Mohd Hanafiah, Nurul Farhana Nasri",
+        "year": 2026,
+        "doi": "10.1016/j.resconrec.2026.108831",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921344926000558",
+        "scope": "Author abstract, cradle-to-gate 1 metric tonne dry rice straw, Malaysia; comparison of five paths",
+        "rights": "Reuse license not verified; facts only"
+      },
+      "reported": {
+        "open_burning_GWP_kgCO2e_dry_t": 1580,
+        "enzyme_impact_share_range_pct": [
+          35,
+          97
+        ],
+        "avoided_GWP_rank": [
+          "pyrolysis",
+          "anaerobic digestion",
+          "combustion",
+          "gasification",
+          "fermentation"
+        ]
+      },
+      "computed": {
+        "open_burning_GWP_kgCO2e_dry_kg": 1.58,
+        "share_span_pp": 62
+      },
+      "accepted_gasoline": null,
+      "accepted_diesel": null,
+      "accepted_Pangola": null,
+      "next": "Compare final product functional unit not feedstock unit; include downstream qualification."
+    },
+    {
+      "parent_stream": "PG-FOOD",
+      "task_id": "PG-FOOD-R155",
+      "source": {
+        "authors": "Catrin Tyl, Radhika Bharathi, Tonya Schoenfuss, George Annor",
+        "year": 2019,
+        "doi": "10.3390/foods8080337",
+        "url": "https://www.mdpi.com/2304-8158/8/8/337",
+        "scope": "Primary article abstract and section3.3, intermediate wheatgrass refined grain flour correlations",
+        "rights": "CC BY4.0 per MDPI article"
+      },
+      "reported": {
+        "lactic_acid_SRC_r_starch": 0.841,
+        "lactic_acid_SRC_r_damaged_starch": 0.842,
+        "lactic_acid_SRC_r_protein": 0.357,
+        "p_starch": "<.01",
+        "p_protein": ">.05"
+      },
+      "computed": {
+        "r_squared_starch": 0.7072809999999999,
+        "r_squared_damage": 0.7089639999999999,
+        "r_squared_protein": 0.12744899999999998
+      },
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "IR": "Innocent Bahati query inaccessible",
+        "OPAC": "Edgar Ruto query inaccessible",
+        "KIPI_KEBS": "indexed named/team query no authoritative new match; no proof of absence"
+      },
+      "accepted_Pangola_flour": null,
+      "accepted_food_safety": null,
+      "next": "Direct validated plant-part composition, damage and matrix measurements; Kenya source/cert verification."
+    }
+  ],
+  "qualification": "Four independent streams; all actual qualified product endpoints null."
+}

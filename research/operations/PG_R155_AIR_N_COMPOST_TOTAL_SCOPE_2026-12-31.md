@@ -1,0 +1,4 @@
+# PG-AIR-N-R155 | งบ N ในวัสดุหมักเทียบเฉพาะปุ๋ยแร่
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline 4360b43df750722a32b4cc0577e4e93c221c8f79
+
+[Seleiman et al. (2022), Agronomy 12(2),416](https://doi.org/10.3390/agronomy12020416), [primary Tables1/2](https://www.mdpi.com/2073-4395/12/2/416), CC BY4.0. ข้าวอียิปต์ 2019–20. กลุ่ม T8 มีวัสดุ Azolla compost dry mass 3,000 kg/ha และ N แร่ 66 kg/ha; วิเคราะห์ N วัสดุ 3.10/3.17% → conditional total-N จากวัสดุ 93/95.1 kg/ha; รวมกับแร่ 159/161.1 เทียบกลุ่มแร่เต็ม 165, ขาด 6/3.9 kg/ha หากฐานมวลตรงกัน. การลด N แร่ 60% จึงไม่เท่ากับลด total N 60% หรือปริมาณ N ตรึงจากอากาศ; ไม่รู้ plant-available fraction/แหล่ง N ก่อนหมัก. Negative control: ตัวเลข total-N ไม่ใช่ nitrogen recovery หรือ qualified fertilizer. ต่อไปหา tracer และสมดุลต้นทาง N. ไม่มีวิธีทำหรือแนะนำการใช้งาน; accepted null.

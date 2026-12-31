@@ -1,0 +1,48 @@
+{
+  "parent_stream": "PG-CORE",
+  "task_id": "PG-CORE-R155",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "4360b43df750722a32b4cc0577e4e93c221c8f79",
+  "source": {
+    "authors": "Tudsri, Pachanawan, Bumrung, Jengnay",
+    "year": 1999,
+    "url": "https://li01.tci-thaijo.org/index.php/anres/article/view/240426",
+    "pdf": "https://li01.tci-thaijo.org/index.php/anres/article/download/240426/163971/824600#page=4",
+    "scope": "Table1 printed24, experiment CP-1 Kamphaeng Phet, follow-up Part II distinct from R153 Part I.",
+    "license": "CC BY-NC-ND4.0, facts only"
+  },
+  "reported": {
+    "control_leaf_dead_stem": [
+      760,
+      79,
+      829
+    ],
+    "high_group_leaf_dead_stem": [
+      1453,
+      289,
+      1760
+    ],
+    "total_DM_kg_rai": [
+      1668,
+      3496
+    ],
+    "time_group_leaf_kg_rai": [
+      1409,
+      1015
+    ],
+    "time_group_total_kg_rai": [
+      2738,
+      2801
+    ]
+  },
+  "computed": {
+    "control_sum": 1668,
+    "high_component_sum": 3502,
+    "high_residual": 6,
+    "leaf_delta": -394,
+    "total_delta": 63
+  },
+  "accepted_current_yield": null,
+  "accepted_current_profit": null,
+  "next": "Resolve source totals/cutting interval scope and seek current local cost/lot evidence."
+}
