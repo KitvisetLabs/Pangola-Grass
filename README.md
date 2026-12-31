@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R202 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R202](research/operations/PG_CORE_R202_HISTORIC_TRANSPORT_DENOMINATOR_2027-01-01.md)
+- [PG-AIR-N-R202](research/operations/PG_R202_AIR_N_DNA_CDNA_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R202](research/operations/PG_R202_FUEL_ENERGY_CREDIT_SCOPE_2027-01-01.md)
+- [PG-FOOD-R202](research/operations/PG_R202_FOOD_ENZYME_IDENTITY_NOT_MASS_2027-01-01.md)
+- [Original core data](datasets/pg-core-r202-transport-denominator.json); [three special lanes](datasets/pg-r202-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R201 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R201](research/operations/PG_CORE_R201_HISTORIC_BALE_WEIGHT_BOUNDS_2027-01-01.md)
 - [PG-AIR-N-R201](research/operations/PG_R201_AIR_N_SOIL_LAYER_MASS_DENOMINATOR_2027-01-01.md)

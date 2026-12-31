@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R202 (four distinct primary streams)
+- CORE transport denominator; AIR DNA/cDNA distinction; FUEL product vs aggregate credit; FOOD enzyme-form vs activity distinction and Hunter/Kenya holds. [Core](datasets/pg-core-r202-transport-denominator.json), [special](datasets/pg-r202-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R201 (four distinct primary streams)
 - CORE historical bale weight range/price scope; AIR-N soil layer denominators and rank reversal; FUEL downstream credit reconciliation; FOOD starch rate/mass distinction and Hunter/Kenya holds. [Core](datasets/pg-core-r201-bale-weight-bounds.json), [special](datasets/pg-r201-mandatory-lane-evidence.json). Actual endpoints held.
 

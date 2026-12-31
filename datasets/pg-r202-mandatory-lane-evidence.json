@@ -1,0 +1,53 @@
+{
+  "round": 202,
+  "date_ict": "2027-01-01",
+  "parent": "b46ca19c6b18edc1d53564a7d8e80bdc3f5b1226",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R202",
+      "doi": "10.13758/j.cnki.tr.2021.04.010",
+      "dna": [
+        1250000,
+        730000
+      ],
+      "cdna": [
+        35300,
+        11400
+      ],
+      "dna_significant": false,
+      "cdna_significant": true,
+      "ratios": [
+        1.7123287671232876,
+        3.0964912280701755
+      ],
+      "conditional_ratio_of_ratios": 1.8083508771929824,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R202",
+      "doi": "10.21203/rs.3.rs-1095932/v1",
+      "license": "CC BY 4.0 preprint only",
+      "fuel_MJ_FU": 21200,
+      "total_output_MJ_FU": 46742.8,
+      "total_input_MJ_FU": 38938.9,
+      "aggregate_credit_MJ_FU": 25542.8,
+      "product_share": 0.4535457867307906,
+      "product_only_conditional_quotient": 0.5444427038257372,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R202",
+      "doi": "10.1016/0031-9422(73)80002-0",
+      "bands": 7,
+      "synthetic": {
+        "band_count_ratio": 1,
+        "signal_ratio": 2
+      },
+      "hunter_verified_value": null,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

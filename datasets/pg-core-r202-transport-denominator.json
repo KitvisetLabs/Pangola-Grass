@@ -1,0 +1,18 @@
+{
+  "round": 202,
+  "date_ict": "2027-01-01",
+  "parent": "b46ca19c6b18edc1d53564a7d8e80bdc3f5b1226",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A",
+  "id": "PG-CORE-R202",
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=50",
+  "historical_transport_share_approx": 0.2,
+  "approx_distance_km": 200,
+  "denominator": null,
+  "synthetic": {
+    "base": 100,
+    "base_share_total": 120,
+    "total_share_total": 125
+  },
+  "qualified_actual": null
+}
