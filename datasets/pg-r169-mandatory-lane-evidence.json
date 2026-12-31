@@ -1,0 +1,104 @@
+{
+  "round": "R169",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "c1a7a8cb6db85f90bc877a35f9d6644311984f2f",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R169",
+      "file": "PG_R169_AIR_N_FIELD_NEGATIVE_RESULT_SCOPE_2026-12-31.md",
+      "title": "ผลลบจากแปลงจริง: ต้องบันทึกการตรึง N และผลผลิตแยกกัน",
+      "source": "Kimani SM, Bimantara PO, Kautsar V, Torita R, Hattori S, Tawaraya K, Sudo S, Cheng W (2022) Soil Science and Plant Nutrition 68:246–255",
+      "doi": "10.1080/00380768.2022.2047580",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/00380768.2022.2047580#page=3",
+      "rights": "Primary PDF copyright Japanese Society of Soil Science and Plant Nutrition 2022; license not confirmed, no methods or copied tables.",
+      "scope": "Actual paddy field Japan 2019. Source reports one Azolla treatment rice yield 37.5% below fertilizer reference and35.3% below other reference, while cumulative methane not significantly different over season. Mid-stage N2O increases645.9% and816.2% compared with same control; cannot equate stage and season. No protocol or recommendation.",
+      "inputs": {
+        "yield_reduction_ref1": 37.5,
+        "yield_reduction_ref2": 35.3,
+        "mid_N2O_gain_A": 645.9,
+        "mid_N2O_gain_B": 816.2
+      },
+      "derived": {
+        "yield_index_ref1": 62.5,
+        "yield_index_ref2": 64.7,
+        "implied_ref2_over_ref1": 0.9659969088098918,
+        "mid_N2O_multiplier_A": 7.459,
+        "mid_N2O_multiplier_B": 9.162
+      },
+      "control": "Relative yields imply second reference ≈96.6% first only if same numerator and matched means. No statistical claim; mid-stage emissions multipliers cannot be annual, and N immobilization attribution not measured air-source N delivery.",
+      "next": "Keep field adverse evidence explicit; seek direct isotope origin and crop uptake with environmental accounting.",
+      "accepted": {
+        "air_N_delivered": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R169",
+      "file": "PG_R169_FUEL_WASTE_PRODUCT_LCA_SCOPE_2026-12-31.md",
+      "title": "เปรียบเทียบผลกระทบต่อ L เอทานอลและพลังงานสะสมแยกกัน",
+      "source": "Patel K, Singh SK (2024) Environmental Science and Pollution Research 31:51431–51446",
+      "doi": "10.1007/s11356-024-34612-z",
+      "url": "https://link.springer.com/article/10.1007/s11356-024-34612-z",
+      "rights": "Subscription preview original abstract, reuse license not confirmed; factual paraphrase and arithmetic only.",
+      "scope": "Rice straw vs municipal waste cradle-to-gate bioethanol study, functional unit1L. GWP2.1 vs4.4kg CO2e and cumulative energy18.6 vs71.5MJ. Same authors as R148 different DOI; no independence claim. No operational details.",
+      "inputs": {
+        "rice_GWP": 2.1,
+        "municipal_GWP": 4.4,
+        "rice_CED": 18.6,
+        "municipal_CED": 71.5
+      },
+      "derived": {
+        "GWP_ratio": 0.47727272727272724,
+        "CED_ratio": 0.2601398601398602,
+        "GWP_gap": 2.3000000000000003,
+        "CED_gap": 52.9
+      },
+      "control": "GWP/CED are distinct dimensions. Their quotient 2.1/18.6 ≈.1129 does not measure grid carbon intensity, because GWP includes other sources and energy categories. No finished gasoline/diesel or Pangola evidence.",
+      "next": "Check allocation boundaries and local product-specific evidence, no process or fuel manufacturing.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_LCA": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R169",
+      "file": "PG_R169_FOOD_FONIO_GRAIN_FLOUR_WRC_KENYA_SCOPE_2026-12-31.md",
+      "title": "ชนิดเดียวกันแต่สถานะเมล็ดกับแป้งให้ผลต่างกัน",
+      "source": "Babadoudou P, Petit J, Honfo FG, Fanou Fogny N, Amoussa Hounkpatin WB, Mestres C, Mitchikpè CES, Bohuon P (2026) LWT 258:120042, section3.2",
+      "doi": "10.1016/j.lwt.2026.120042",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0023643826010546/pdf#page=1",
+      "rights": "Primary PDF CC BY-NC-ND4.0; factual synopsis and new arithmetic only; no figure/modified article or recipe.",
+      "scope": "Digitaria exilis Benin Boukombé grain samples, Iporawan cultivar flour vs intact dehulled grains water retention capacity1.87±.22 and .67±.02kg water/kg dry matter (source section3.2). Related authors Babadoudou2025 R164, no independent replication. Not vegetative Pangola or Kenya grass.",
+      "inputs": {
+        "flour_WRC": 1.87,
+        "flour_spread": 0.22,
+        "grain_WRC": 0.67,
+        "grain_spread": 0.02
+      },
+      "derived": {
+        "WRC_difference": 1.2000000000000002,
+        "WRC_ratio": 2.791044776119403,
+        "conditional_endpoint_min": 2.391304347826087,
+        "conditional_endpoint_max": 3.215384615384616
+      },
+      "control": "Endpoint quotient envelope2.391–3.215 is arithmetic, not CI (spread type/dependence not established here). Water retention is not starch mass conversion, even same cultivar; native grain thermal-change estimate refers to prior DSC work, not new starch creation. No eating or preparation guidance.",
+      "next": "Require direct chemical identity and safety for Pangola fresh/dry plant part; preserve Ghana cereal comparator and Kenya source checks.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "IR and OPAC inaccessible. Indexed KIPI/KEBS no verified matching source surfaced; not evidence of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati and Edgar Ruto. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}

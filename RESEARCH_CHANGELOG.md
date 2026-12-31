@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R169 (four distinct primary streams)
+- CORE Ghana digestibility vs yield rank; AIR-N field adverse outcome; FUEL waste product lifecycle; FOOD Benin fonio grain/flour retention and Kenya monitoring. [Core](datasets/pg-core-r169-ghana-digestibility-rank.json), [special](datasets/pg-r169-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R168 (four distinct primary streams)
 - CORE Puerto Rico pasture group denominator; AIR-N loss/recovery rank; FUEL economic allocation; FOOD Nigeria fonio chemical/FTIR mass closure and Kenya monitoring. [Core](datasets/pg-core-r168-puerto-rico-group.json), [special](datasets/pg-r168-mandatory-lane-evidence.json). Actual endpoints held.
 
