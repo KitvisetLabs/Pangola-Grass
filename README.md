@@ -1,5 +1,7 @@
 # Kitviset Pangola — multilingual static site
 
+[PG-FOOD-01 • Fresh and dried Pangola flour for bread, savory foods and desserts](research/pangola-food-flour.md) — feasibility and safety research plan. Human consumption has not been validated.
+
 The source repository is public. The GitHub Pages site is at https://kitvisetlabs.github.io/Pangola-Grass/. At the latest public check, the root page, Thai page, stylesheet and all 16 archive images on the Thai page were reachable. Search indexing has not been checked.
 
 The repository contains 109 HTML pages across nine languages. Locale hubs use `/{locale}/home.html`; the hay-quote checklist remains at the legacy `/{locale}/` route. The eight non-Thai language versions are draft translations awaiting native-speaker review; consult the Thai source.
