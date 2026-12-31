@@ -1,0 +1,22 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 197,
+  "date": "2027-01-01",
+  "parent": "b85aa925c0f09ddc188f739bc1f86b8f4a94599c",
+  "qualified_actual": null,
+  "id": "PG-CORE-R197",
+  "source": "research/operations/PG_CORE_R197_ESTABLISHMENT_CASH_COST_DENOMINATOR_2027-01-01.md",
+  "cash_cost": [
+    6055,
+    9475
+  ],
+  "annual_hay_kg": [
+    1900,
+    4500
+  ],
+  "computed_cash_cost_kg": [
+    3.1868421052631577,
+    2.1055555555555556
+  ],
+  "actual_sale_join": null
+}

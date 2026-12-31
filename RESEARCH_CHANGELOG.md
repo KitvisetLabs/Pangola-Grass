@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R197 (four distinct primary streams)
+- CORE establishment vs mature cash denominator; AIR-N cultivar tracer source bounds; FUEL ethanol comparative scenario LCA; FOOD chloroplast assay scope and Hunter/Kenya holds. [Core](datasets/pg-core-r197-establishment-cash-cost.json), [special](datasets/pg-r197-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R196 (four distinct primary streams)
 - CORE Thai/English abstract and body price difference; AIR-N plant/soil tracer and source partition; FUEL comparator grid avoided system burden; FOOD combined extractable analyte and Kenya/Hunter holds. [Core](datasets/pg-core-r196-fresh-hay-price-scope.json), [special](datasets/pg-r196-mandatory-lane-evidence.json). Actual endpoints held.
 

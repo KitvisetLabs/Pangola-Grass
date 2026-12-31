@@ -1,0 +1,56 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 197,
+  "date": "2027-01-01",
+  "parent": "b85aa925c0f09ddc188f739bc1f86b8f4a94599c",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R197",
+      "source": "research/operations/PG_R197_AIR_N_CULTIVAR_SOURCE_BOUNDS_2027-01-01.md",
+      "total_fixed_kg_ha": [
+        22.3,
+        38.9
+      ],
+      "conditional_rice_weeds_bounds": [
+        [
+          0.223,
+          0.5575
+        ],
+        [
+          0.389,
+          0.9725
+        ]
+      ],
+      "rice_only": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R197",
+      "source": "research/operations/PG_R197_FUEL_ETHANOL_SCENARIO_COMPARISON_2027-01-01.md",
+      "modeled_rice_gCO2e_per_L": [
+        1501.9,
+        3660.7,
+        1488.7
+      ],
+      "actual_allocation": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R197",
+      "source": "research/operations/PG_R197_FOOD_CHLOROPLAST_ASSAY_SCOPE_2027-01-01.md",
+      "OCR_correlation": [
+        -0.66,
+        -0.04
+      ],
+      "conditional_r_squared": [
+        0.4356,
+        0.0016
+      ],
+      "isolated_starch": null,
+      "hunter_original_table": false,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

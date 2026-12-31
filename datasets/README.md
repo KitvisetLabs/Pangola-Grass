@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R197 core agronomy evidence](pg-core-r197-establishment-cash-cost.json)
+- [R197 separate three special lanes](pg-r197-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R196 core agronomy evidence](pg-core-r196-fresh-hay-price-scope.json)
 - [R196 separate three special lanes](pg-r196-mandatory-lane-evidence.json) — qualified endpoints null.
 
