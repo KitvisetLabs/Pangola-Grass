@@ -1,0 +1,7 @@
+# PG-AIR-N-R163: tracer capture และการส่งต่อ N: แยกตัวส่วน
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: cd50e2df9f98c0c465be3e08ce0f5fd4f950d3fa
+
+**B1** Cissé, Vlek (2003), Plant and Soil250:95–104 [DOI](https://doi.org/10.1023/A:1022878306316), [publisher abstract](https://link.springer.com/article/10.1023/A:1022878306316). Subscription preview, rights unknown; facts only. Germany greenhouse experiments, same coauthor Vlek as R162 but distinct study/setting; no independent replication claim. Source reports early tracer immobilized in Azolla64.6 mg, of this 28.7% taken up by rice, accounting for 43.1% of re-mineralized pool. Conditional rice mass64.6×.287=18.5402mg, implied total remobilized18.5402/.431=43.01670533642691mg; ratio to captured mass .66589 close to reported two-thirds (approx.), not independent mass measurement. Later captured pool17.9mg and retained6.9, conditional rice uptake42.1%×17.9=7.535899999999999mg, residual3.4641mg if same compartment denominator; cannot assign residual to gaseous loss, soil or rounding without full data. Captured tracer derives from pre-existing applied fertilizer N, no proof of newly fixed atmospheric N. No synthesis, application protocol or product claim. Qualified air-N origin, output and cost null.
+
+ส่งต่อ: match tracer system compartments and uncertainty; no manufacturing. [ข้อมูล](../../datasets/pg-r163-mandatory-lane-evidence.json).

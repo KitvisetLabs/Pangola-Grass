@@ -1,0 +1,7 @@
+# PG-CORE-R163: เศรษฐศาสตร์คุณภาพหญ้า: ปริมาณน้ำนมและองค์ประกอบไม่ใช่รายได้เดียวกัน
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: cd50e2df9f98c0c465be3e08ce0f5fd4f950d3fa
+
+**A original PG agronomy/grower economy.** Lowe, Moss, Cowan, Minson, Hacker (1991), Australian Journal of Experimental Agriculture31(5):603–608 [DOI](https://doi.org/10.1071/EA9910603), [primary publisher abstract](https://connectsci.au/an/article-abstract/31/5/603/157324/Selecting-for-nutritive-value-in-Digitaria?redirectedFrom=fulltext), CSIRO copyright, full text inaccessible; factual citation only. Queensland Mutdapilly comparison D. milanjiana selected genotype vs Pangola D. eriantha ssp. pentzii; historical switch-back and matched leaf dry matter offered, not same species, no feeding advice. Reported per-cow/day differential milk +0.9kg (5.8%), butterfat+.07kg (13.0%), protein+.05kg (10.9%). Conditional inversion baseline .9/.058=15.517241379310345, .07/.13=0.5384615384615385, .05/.109=0.45871559633027525 kg/cow/day, approximate due rounded responses, not measured baseline. Synthetic price scenario bulk milk p units/kg gives extra gross .9p, component pricing q/r gives .07q+.05r if truly separate pricing; cannot simply add these if milk price embeds components. No actual Thai milk price, hay sale, farmer costs, realized profit or feeding recommendations. 
+
+ส่งต่อ: matched component payment terms, sale records and genotype/quality identity; no price claims. [ข้อมูล](../../datasets/pg-core-r163-milk-component.json).

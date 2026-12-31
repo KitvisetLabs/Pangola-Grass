@@ -1,0 +1,7 @@
+# PG-BIOMASS-FUEL-R163: GHG avoided เปลี่ยนตามแหล่งพลังงานอ้างอิง
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: cd50e2df9f98c0c465be3e08ce0f5fd4f950d3fa
+
+**B2** Shafie, Masjuki, Mahlia (2014), Energy70:401–410 [DOI](https://doi.org/10.1016/j.energy.2014.04.014), [publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/S0360544214004277), [UM institutional record](https://knova.um.edu.my/research_publications_2011_2015/4029/). Copyright/full license unverified facts only. Same authors as R162 logistics study (distinct article, not independent replication). Malaysia rice-straw electricity LCA; reported avoided GHG vs coal1.79 and natural gas1.05 kgCO2e/kWh. Conditional difference .74 kgCO2e/kWh if same straw pathway and comparable functional unit; no absolute rice electricity intensity identifiable from the two differences without baseline intensities. Preparation 224.48g/kg straw =.22448kg/kg, not same denominator. Synthetic scenario (absolute straw intensity s=.2 vs s=.4) gives coal comparator1.99 or2.19 and gas1.25 or1.45 respectively; both fit savings, neither is observed. No plant construction/operational details, no dry Pangola fuel output. Accepted finished gasoline/diesel, actual Pangola LCA and costs null.
+
+ส่งต่อ: matched comparator/functional unit and finished product class independent. [ข้อมูล](../../datasets/pg-r163-mandatory-lane-evidence.json).

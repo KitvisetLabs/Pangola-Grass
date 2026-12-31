@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R163 (four distinct primary streams)
+- CORE milk component economics; AIR-N remobilization denominators; FUEL LCA counterfactual scope; FOOD black fonio matrix bioaccessibility and Kenya monitoring. [Core](datasets/pg-core-r163-milk-component.json), [special](datasets/pg-r163-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R162 (four distinct primary streams)
 - CORE historical DM v animal output; AIR-N tracer compartments; FUEL bale logistics denominators; FOOD white fonio viscosity/identity and Kenya follow-up. [Core](datasets/pg-core-r162-evans-dm-animal.json), [special](datasets/pg-r162-mandatory-lane-evidence.json). Actual endpoints held.
 

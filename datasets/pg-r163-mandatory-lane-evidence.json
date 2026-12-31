@@ -1,0 +1,95 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "cd50e2df9f98c0c465be3e08ce0f5fd4f950d3fa",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R163",
+      "source": "https://doi.org/10.1023/A:1022878306316",
+      "rights": "subscription; facts only",
+      "early_capture_mg": 64.6,
+      "early_rice_fraction": 0.287,
+      "early_conditional_rice_mg": 18.5402,
+      "early_remobilized_fraction_of_which_rice": 0.431,
+      "early_conditional_remobilized_mg": 43.01670533642691,
+      "later_capture_mg": 17.9,
+      "later_retained_mg": 6.9,
+      "later_conditional_rice_mg": 7.535899999999999,
+      "later_unassigned_mg": 3.4640999999999993,
+      "accepted": {
+        "air_N_provenance": null,
+        "qualified_nutrient_output": null,
+        "actual_cost": null
+      },
+      "document": "research/operations/PG_R163_AIR_N_REMOBILIZATION_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R163",
+      "source": "https://doi.org/10.1016/j.energy.2014.04.014",
+      "rights": "unknown; facts only",
+      "avoided_kgCO2e_kWh": [
+        1.79,
+        1.05
+      ],
+      "conditional_difference": 0.74,
+      "preparation_kgCO2e_kg_straw": 0.22448,
+      "synthetic_straw_intensities": [
+        0.2,
+        0.4
+      ],
+      "synthetic_counterfactuals": [
+        [
+          1.99,
+          1.25
+        ],
+        [
+          2.19,
+          1.45
+        ]
+      ],
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "actual_product_LCA": null,
+        "economics": null
+      },
+      "document": "research/operations/PG_R163_FUEL_COUNTERFACTUAL_LCA_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R163",
+      "source": "https://doi.org/10.1016/j.jcs.2025.104250",
+      "rights": "unknown; indexed author abstract facts only",
+      "material": "Digitaria iburua grain flour; not Pangola",
+      "native_bioaccessibility_pct": [
+        30.99,
+        21.39
+      ],
+      "comparison_pct": [
+        54.5,
+        26.23
+      ],
+      "delta_pp": [
+        23.51,
+        4.84
+      ],
+      "difference_delta_pp": 18.67,
+      "RDS_pct": [
+        78.08,
+        69.94
+      ],
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no authoritative result; not absence"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R163_FOOD_FONIO_BIOACCESSIBILITY_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}
