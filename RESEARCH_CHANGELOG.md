@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R124
+- Soil tracer heterogeneity, historical straw logistics denominators, Pangola leaf/stem concentration and age ambiguity. [Evidence](datasets/pg-r124-mandatory-lane-evidence.json). Literature and calculations only.
+
 ## 2026-12-31 R123
 - Cultivar-specific fixation vs retained tracer; feedstock economic potential vs finished fuel; cellulose/amylose identity and denominator. [Evidence](datasets/pg-r123-mandatory-lane-evidence.json). No real field action.
 

@@ -1,0 +1,83 @@
+{
+  "round": "R124",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "354d8599492d020bd28b4d3c9f16c3b095169acb",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "path": "research/operations/PG_R124_AIR_N_SOIL_HETEROGENEITY_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.soilbio.2018.12.028",
+      "rights": "indexed publisher abstract only; reuse unverified",
+      "reported_fixed_n_kg_ha_endpoints": [
+        2.2,
+        20.1
+      ],
+      "observation_days": 42,
+      "reported_plus_minus": [
+        0.5,
+        3.7
+      ],
+      "arithmetic_only_intervals": [
+        [
+          1.7,
+          2.7
+        ],
+        [
+          16.4,
+          23.8
+        ]
+      ],
+      "conditional_window_daily_means": [
+        0.05238095238095238,
+        0.4785714285714286
+      ],
+      "accepted_crop_retention": null,
+      "accepted_cost": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "path": "research/operations/PG_R124_FUEL_STRAW_LOGISTICS_COST_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1016/j.energy.2011.01.026",
+      "rights": "publisher preview; reuse unverified",
+      "historical_model_logistics_usd_t": [
+        18.75,
+        19.89
+      ],
+      "conditional_contrast_usd_t": 1.14,
+      "synthetic_transport_budget_reduction": 6.3,
+      "accepted_finished_fuel_mass": null,
+      "accepted_finished_fuel_cost": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "path": "research/operations/PG_R124_FOOD_PANGOLA_CELL_WALL_PROXY_SCOPE_2026-12-31.md",
+      "source": "https://doi.org/10.1071/AR9781157",
+      "rights": "CSIRO copyright and restricted full text; reuse unverified",
+      "source_regrowth_days_older_ambiguous": [
+        87,
+        89
+      ],
+      "relative_concentration_reduction_pct_young_leaf_stem": [
+        52,
+        72
+      ],
+      "relative_concentration_reduction_pct_older_leaf_stem": [
+        69,
+        87
+      ],
+      "conditional_residual_indices": [
+        [
+          48,
+          28
+        ],
+        [
+          31,
+          13
+        ]
+      ],
+      "accepted_starch_mass": null,
+      "human_clearance": null
+    }
+  ]
+}

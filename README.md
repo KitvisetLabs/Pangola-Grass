@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R124 mandatory research outcomes
+- [R124 PG-AIR-N](research/operations/PG_R124_AIR_N_SOIL_HETEROGENEITY_SCOPE_2026-12-31.md)
+- [R124 PG-BIOMASS-FUEL](research/operations/PG_R124_FUEL_STRAW_LOGISTICS_COST_SCOPE_2026-12-31.md)
+- [R124 PG-FOOD-01](research/operations/PG_R124_FOOD_PANGOLA_CELL_WALL_PROXY_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r124-mandatory-lane-evidence.json)
+Desk source audits only.
+
 ## R123 mandatory research outcomes
 - [R123 PG-AIR-N](research/operations/PG_R123_AIR_N_CULTIVAR_TRACER_SCOPE_2026-12-31.md)
 - [R123 PG-BIOMASS-FUEL](research/operations/PG_R123_FUEL_STRAW_PROFITABLE_POTENTIAL_SCOPE_2026-12-31.md)

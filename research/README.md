@@ -1,5 +1,11 @@
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
+### R124 ผลตรวจหลักฐานสามสาย
+- [R124 PG-AIR-N](operations/PG_R124_AIR_N_SOIL_HETEROGENEITY_SCOPE_2026-12-31.md)
+- [R124 PG-BIOMASS-FUEL](operations/PG_R124_FUEL_STRAW_LOGISTICS_COST_SCOPE_2026-12-31.md)
+- [R124 PG-FOOD-01](operations/PG_R124_FOOD_PANGOLA_CELL_WALL_PROXY_SCOPE_2026-12-31.md)
+- [ข้อมูลหลักฐาน](../datasets/pg-r124-mandatory-lane-evidence.json)
+
 ### R123 ผลตรวจหลักฐานสามสาย
 - [R123 PG-AIR-N](operations/PG_R123_AIR_N_CULTIVAR_TRACER_SCOPE_2026-12-31.md)
 - [R123 PG-BIOMASS-FUEL](operations/PG_R123_FUEL_STRAW_PROFITABLE_POTENTIAL_SCOPE_2026-12-31.md)

@@ -31,3 +31,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R123 PG-BIOMASS-FUEL](PG_R123_FUEL_STRAW_PROFITABLE_POTENTIAL_SCOPE_2026-12-31.md)
 - [R123 PG-FOOD-01](PG_R123_FOOD_CELLULOSE_AMYLOSE_IDENTITY_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r123-mandatory-lane-evidence.json)
+
+
+## R124 substantive follow-up
+- [R124 PG-AIR-N](PG_R124_AIR_N_SOIL_HETEROGENEITY_SCOPE_2026-12-31.md)
+- [R124 PG-BIOMASS-FUEL](PG_R124_FUEL_STRAW_LOGISTICS_COST_SCOPE_2026-12-31.md)
+- [R124 PG-FOOD-01](PG_R124_FOOD_PANGOLA_CELL_WALL_PROXY_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r124-mandatory-lane-evidence.json)
