@@ -1,0 +1,53 @@
+{
+  "round": 192,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "07f1ba56a106eed1a3bcb523daf8248a52e44862",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2551.pdf#page=155",
+    "additional": "https://nutrition.dld.go.th/images/research/research2551.pdf#page=135",
+    "scope": "Khuamangkorn, Martosot, Khuamangkorn DLD2551 project47(1)(47:10)-0514-053, Saraburi Sep2006–Aug2007; original Appendix4 printed149 visually checked, five historical questionnaire respondents",
+    "rights": "public archive; reuse license unverified, no participant identifiers or full scan, facts only",
+    "observed": {
+      "n": 5,
+      "price_bins": [
+        [
+          2,
+          1.25,
+          1.5
+        ],
+        [
+          3,
+          1.51,
+          1.75
+        ]
+      ],
+      "printed_mean_price": 1.65,
+      "bag_bins": [
+        [
+          2,
+          100,
+          120
+        ],
+        [
+          3,
+          121,
+          140
+        ]
+      ],
+      "actual_mean_bags": 121,
+      "planned_mean_bags": 198
+    },
+    "computed": {
+      "equal_weight_price_min": 1.4060000000000001,
+      "equal_weight_price_max": 1.65,
+      "equal_weight_bags_min": 112.6,
+      "equal_weight_bags_max": 132,
+      "planned_vs_actual_ratio": 1.6363636363636365
+    },
+    "negative": "printed price mean equals upper bin bound if exact equal-weight and unrounded, requires all at bin maxima; rounding/quantity weighting or transcription could differ. No individual price, payments or lot pairing. Planned production not realized.",
+    "next": "Seek anonymized joined quantities and actual payment dates, not current price.",
+    "task": "PG-CORE-R192",
+    "qualified_actual": null
+  }
+}

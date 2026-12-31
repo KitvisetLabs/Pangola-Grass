@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R192 (four distinct primary streams)
+- CORE historic grouped silage price bounds; AIR-N same-sample tracer rank reversal; FUEL source-rights and normalization audit; FOOD field leaf/sheath/remainder direct starch bound and Kenya inquiry. [Core](datasets/pg-core-r192-silage-price-bounds.json), [special](datasets/pg-r192-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R191 (four distinct primary streams)
 - CORE gross unit revenue scope; AIR-N original visual immediate tiller identities; FUEL Thai residue LCA discrepancy; FOOD native leaf retention accounting and Kenya monitoring. [Core](datasets/pg-core-r191-gross-unit-price.json), [special](datasets/pg-r191-mandatory-lane-evidence.json). Actual endpoints held.
 

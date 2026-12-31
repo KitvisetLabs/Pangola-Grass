@@ -1,0 +1,108 @@
+{
+  "round": 192,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "07f1ba56a106eed1a3bcb523daf8248a52e44862",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6002/291377/2ea340389c4a/aem00233-0093.png",
+      "additional": "https://pmc.ncbi.nlm.nih.gov/articles/PMC291377/?page=4",
+      "doi": "10.1128/aem.39.3.554-558.1980",
+      "scope": "Ito Cabrera Watanabe1980 original p557 Table2 visually checked, IR26 sample1/2 same near-heading comparison, original apparent tracer mass and part dry mass",
+      "rights": "ASM1980 public scan; no copied figure or table, facts/arithmetic only. R188 Okamoto CC BY-NC-ND4 retained.",
+      "observed": {
+        "sample1_root_tracer_ug": 503,
+        "sample1_root_dry_g": 14.2,
+        "sample1_sheath_tracer_ug": 461,
+        "sample1_sheath_dry_g": 5.14,
+        "sample2_root_tracer_ug": 493,
+        "sample2_root_dry_g": 10.89,
+        "sample2_sheath_tracer_ug": 420,
+        "sample2_sheath_dry_g": 3.2
+      },
+      "computed": {
+        "sample1_root_specific": 35.42253521126761,
+        "sample1_sheath_specific": 89.6887159533074,
+        "sample1_sheath_to_root_specific": 2.531967726713648,
+        "sample2_root_specific": 45.270890725436175,
+        "sample2_sheath_specific": 131.25,
+        "sample2_sheath_to_root_specific": 2.8992139959432053,
+        "sample1_sheath_to_root_mass": 0.9165009940357853,
+        "sample2_sheath_to_root_mass": 0.8519269776876268
+      },
+      "negative": "root whole-part tracer greater in both, sheath specific per dry mass greater; apparent tracer includes transported N and does not establish exact site activity. No field/device output or procedures.",
+      "next": "Check full partition and study identifiers; preserve R176.",
+      "task": "PG-AIR-N-R192",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.sciencedirect.com/science/article/pii/S2772826925000690",
+      "additional": "https://www.researchgate.net/publication/396093496_Carbon_Footprint_Reduction_through_Mobile_Pelletizing_of_Rice_Straw_in_Thailand",
+      "doi": "10.1016/j.scca.2025.100124",
+      "scope": "Kirasamutranon et al2025 R191 source lineage; original publisher license link explicitly CC BY-NC-ND4, original author publication copy Table5, 204000kg stated reference straw.",
+      "rights": "verified exact CC BY-NC-ND4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; no adapted image or full data copy, independent facts and calculations only.",
+      "observed": {
+        "reference_straw_kg": 204000,
+        "baseline": 228174,
+        "case2": 22382.3,
+        "case3_table": 11950.43,
+        "case3_scope_sum": 12128.17,
+        "case3_prose": 12837.68
+      },
+      "computed": {
+        "normalized_kgCO2e_per_kg_straw": [
+          1.1185,
+          0.1097171568627451,
+          0.058580539215686275,
+          0.059451813725490195,
+          0.06292980392156863
+        ],
+        "scope_minus_table_normalized": 0.0008712745098039216,
+        "prose_minus_table_normalized": 0.004349264705882353
+      },
+      "negative": "normalization cannot repair conflicting totals, and reference per kg straw is not kg finished fuel. R191 17.4% relative assertion held, no energy output or process recommendation.",
+      "next": "Seek publisher full version/corrigendum; no raw-data request to authors.",
+      "task": "PG-BIOMASS-FUEL-R192",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=3",
+      "additional": "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=8",
+      "doi": "10.1080/00288233.1976.10420980",
+      "scope": "Forde, Slack, Roughan, Haslemore, McLeod1976 primary NZJAR19:489–498 field named D.decumbens, Table1 Pangola sampled 3 dates,6 samples, lamina/sheath/remainder; Results starch section <1% each fraction except another Digitaria line D.smutsii",
+      "rights": "published original PDF, reuse license unverified; facts only, no procedure or full table reproduced",
+      "observed": {
+        "pangola_dry_mass_fraction_percent": [
+          31.3,
+          24.6,
+          44.1
+        ],
+        "starch_each_fraction_upper_percent_exclusive": 1,
+        "other_species_exception_lamina_percent": 1.23,
+        "dates": 3,
+        "samples": 6
+      },
+      "computed": {
+        "weights_sum": 100,
+        "conditional_upper_per100g_whole_dry_contribution_exclusive": [
+          0.313,
+          0.246,
+          0.441
+        ],
+        "conditional_whole_dry_upper_exclusive": 1
+      },
+      "negative": "remainder contains stems/stolons/flowerheads not isolated stem; no authenticated voucher or actual numerical Pangola starch row; upper bounds not point estimates; fresh and dried similar on dry basis no fresh water content. Distinct field vs R188 8.6–18% controlled leaf.",
+      "next": "Retrieve exact individual field assay values, authenticated voucher and separate stem/leaf fresh/dry mass; Kenya primary source.",
+      "task": "PG-FOOD-R192",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183_R191": "unit,boundary and scope holds",
+    "R188_Okamoto": "CC BY-NC-ND4.0",
+    "R191_Kirasamutranon": "CC BY-NC-ND4.0 confirmed R192",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}

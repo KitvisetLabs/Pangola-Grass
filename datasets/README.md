@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R192 core agronomy evidence](pg-core-r192-silage-price-bounds.json)
+- [R192 separate three special lanes](pg-r192-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R191 core agronomy evidence](pg-core-r191-gross-unit-price.json)
 - [R191 separate three special lanes](pg-r191-mandatory-lane-evidence.json) — qualified endpoints null.
 
