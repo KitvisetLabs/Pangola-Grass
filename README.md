@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R143 owner-priority Kenya grass-to-flour lead and mandatory research outcomes
+- [R143 PG-AIR-N](research/operations/PG_R143_AIR_N_CARRYOVER_SCOPE_2026-12-31.md)
+- [R143 PG-BIOMASS-FUEL](research/operations/PG_R143_FUEL_E5_REDUCTION_SCOPE_2026-12-31.md)
+- [R143 PG-FOOD](research/operations/PG_R143_FOOD_KABARAK_GRASS_UGALI_LEAD_2026-12-31.md)
+- [Structured evidence](datasets/pg-r143-mandatory-lane-evidence.json)
+Desk research only; Kabarak project is documented, Pangola food qualification remains unresolved.
+
 ## R142 mandatory research outcomes / ผลวิจัยสามสาย
 - [R142 PG-AIR-N](research/operations/PG_R142_AIR_N_ROOT_RATE_SCOPE_2026-12-31.md)
 - [R142 PG-BIOMASS-FUEL](research/operations/PG_R142_FUEL_BOUNDARY_PRICE_SCOPE_2026-12-31.md)

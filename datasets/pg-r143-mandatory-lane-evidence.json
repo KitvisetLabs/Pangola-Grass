@@ -1,0 +1,98 @@
+{
+  "round": "R143",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "17ece224d5250ed3048d5dc4e1afb2ee53a35cc6",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1080/00380768.1991.10415015",
+      "scope": "Watanabe et al 1991 primary PDF Tables 5–6, Azolla source fraction, 4 plots",
+      "rights": "publisher PDF; reuse unverified, factual citation only",
+      "reported": {
+        "observed_pct": [
+          73,
+          78,
+          79,
+          78
+        ],
+        "corrected_pct": [
+          81,
+          81,
+          82,
+          80
+        ],
+        "difference_method_pct": [
+          60,
+          59,
+          55,
+          53
+        ]
+      },
+      "computed": {
+        "corrected_minus_observed_pp": [
+          8,
+          3,
+          3,
+          2
+        ],
+        "corrected_minus_difference_pp": [
+          21,
+          22,
+          27,
+          27
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.13031/trans.57.10507",
+      "scope": "Kim et al 2014 ASABE abstract only, South Korea modeled E5 scenario",
+      "rights": "ASABE copyright; citation only",
+      "reported": {
+        "baseline_gCO2e_L": 2885,
+        "domestic_reduction_g": 2614,
+        "imported_reduction_g": 1907,
+        "E5_price_USD_L": 1.864,
+        "gasoline_price_USD_L": 1.87
+      },
+      "computed": {
+        "domestic_reduction_pct": 90.60658578856152,
+        "imported_reduction_pct": 66.1005199306759,
+        "conditional_residual_g": [
+          271,
+          978
+        ],
+        "price_gap_USD_L": 0.006000000000000005
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+      "owner_video": "https://youtu.be/UuyXtcOgIGA?si=XLk5_hquXbhu1DYZ",
+      "video_access": "unavailable; link retained only",
+      "official_government": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+      "secondary_interview": "https://www.standardmedia.co.ke/amp/counties/article/2001462687/faith-wandia-student-who-birthed-idea-of-converting-grass-into-flour",
+      "reported_common_names": [
+        "Bermuda grass",
+        "ryegrass"
+      ],
+      "latin_species": null,
+      "plant_part": null,
+      "reported_team": [
+        "Faith Wandia",
+        "Salome Njeri",
+        "Innocent Bahati",
+        "Edgar Ruto"
+      ],
+      "self_reported_patent_application": "KE/P/2022/4356",
+      "patent_verified": null,
+      "peer_reviewed_method": null,
+      "KEBS_certification": null,
+      "rights": "official reports and media factual citation only; open reuse not established",
+      "accepted": null
+    }
+  ]
+}

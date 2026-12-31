@@ -1,5 +1,7 @@
 # Pangola-Grass Dataset Catalogue
 
+- [R143 source and arithmetic packet](pg-r143-mandatory-lane-evidence.json) — include owner video/Kabarak provenance; no qualified outputs.
+
 - [R142 source and arithmetic packet](pg-r142-mandatory-lane-evidence.json) — no qualified outputs.
 
 - [R141 source and arithmetic packet](pg-r141-mandatory-lane-evidence.json) — no qualified outputs.

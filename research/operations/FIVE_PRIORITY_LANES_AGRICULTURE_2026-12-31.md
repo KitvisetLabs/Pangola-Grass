@@ -164,3 +164,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R142 PG-BIOMASS-FUEL](PG_R142_FUEL_BOUNDARY_PRICE_SCOPE_2026-12-31.md)
 - [R142 PG-FOOD](PG_R142_FOOD_ACCLIMATION_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r142-mandatory-lane-evidence.json)
+
+
+## R143 substantive follow-up / monitor Kenya source register each round
+- [R143 PG-AIR-N](PG_R143_AIR_N_CARRYOVER_SCOPE_2026-12-31.md)
+- [R143 PG-BIOMASS-FUEL](PG_R143_FUEL_E5_REDUCTION_SCOPE_2026-12-31.md)
+- [R143 PG-FOOD](PG_R143_FOOD_KABARAK_GRASS_UGALI_LEAD_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r143-mandatory-lane-evidence.json)

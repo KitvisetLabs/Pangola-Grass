@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R143
+- Owner video lead traced to Kabarak University and NACOSTI, agricultural N carryover correction and Korea E5 reduction semantics. [Evidence](datasets/pg-r143-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R142
 - Root-local rice N isotope rate; historical Japanese straw ethanol system boundary and price; Pangola leaf starch acclimation vs mass. [Evidence](datasets/pg-r142-mandatory-lane-evidence.json). No physical trial.
 
