@@ -1,5 +1,11 @@
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
+### R142 ผลตรวจหลักฐานสามสาย
+- [R142 PG-AIR-N](operations/PG_R142_AIR_N_ROOT_RATE_SCOPE_2026-12-31.md)
+- [R142 PG-BIOMASS-FUEL](operations/PG_R142_FUEL_BOUNDARY_PRICE_SCOPE_2026-12-31.md)
+- [R142 PG-FOOD](operations/PG_R142_FOOD_ACCLIMATION_SCOPE_2026-12-31.md)
+- [ข้อมูลหลักฐาน](../datasets/pg-r142-mandatory-lane-evidence.json)
+
 ### R141 ผลตรวจหลักฐานสามสาย
 - [R141 PG-AIR-N](operations/PG_R141_AIR_N_REFERENCE_SENSITIVITY_SCOPE_2026-12-31.md)
 - [R141 PG-BIOMASS-FUEL](operations/PG_R141_FUEL_MULTI_IMPACT_SCOPE_2026-12-31.md)

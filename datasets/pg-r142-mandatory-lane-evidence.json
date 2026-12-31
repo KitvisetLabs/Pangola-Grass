@@ -1,0 +1,67 @@
+{
+  "round": "R142",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "e160e1740bea427f53979bd6367e68f2d10c7ca9",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1186/s12284-025-00766-8",
+      "scope": "Liu et al 2025 abstract, Results, root-local isotope-linked biological activity, saline-alkali rice cultivars",
+      "rights": "CC BY-NC-ND 4.0; factual citation only, no adapted source material",
+      "reported": {
+        "J3_umol_per_h_g": 9.22,
+        "Kongyu131_umol_per_h_g": 4.15
+      },
+      "computed": {
+        "ratio": 2.221686746987952,
+        "delta": 5.07
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.jstage.jst.go.jp/article/lca/5/4/5_501/_pdf#page=1",
+      "scope": "Yang and Sagisaka 2009, J-LCA 5(4) p501 synopsis, historical Japanese rice straw ethanol case excluding cultivation",
+      "rights": "Publisher PDF read; reuse license not verified, factual citation only",
+      "reported": {
+        "energy_MJ_per_GJ_ethanol": 728,
+        "CO2_kg_per_GJ_ethanol": 39,
+        "energy_reduction_pct": 39,
+        "CO2_reduction_pct": 51,
+        "JPY_per_L": 181,
+        "straw_cost_share_pct": 68,
+        "other_reported_cost_share_pct": 30
+      },
+      "computed": {
+        "implied_gasoline_MJ_per_GJ": 1193.4426229508197,
+        "implied_gasoline_CO2_kg_per_GJ": 79.59183673469389,
+        "straw_JPY_L": 123.08000000000001,
+        "other_reported_JPY_L": 54.3,
+        "unallocated_JPY_L": 3.62
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1093/oxfordjournals.aob.a085971",
+      "scope": "Chatterton and Silvius 1980, publisher abstract only, direct Pangola leaf starch acclimation",
+      "rights": "Full paper/reuse license unverified, factual paraphrase and citation only",
+      "reported": {
+        "Pangola_acclimation": "apparently complete following day",
+        "other_species": "few days",
+        "absolute_starch_mass": null
+      },
+      "synthetic": {
+        "fresh_mass_kg": 10,
+        "dry_fraction_A": 0.2,
+        "dry_fraction_B": 0.9,
+        "starch_per_dry_mass": 0.04,
+        "starch_A_kg": 0.08,
+        "starch_B_kg": 0.36,
+        "ratio": 4.5
+      },
+      "accepted": null
+    }
+  ]
+}

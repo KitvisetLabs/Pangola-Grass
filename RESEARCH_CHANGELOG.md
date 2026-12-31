@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R142
+- Root-local rice N isotope rate; historical Japanese straw ethanol system boundary and price; Pangola leaf starch acclimation vs mass. [Evidence](datasets/pg-r142-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R141
 - Reference-sensitive N recovery estimate; endpoint-dependent Thai straw LCA; Pangola tiller-dependent chloroplast starch. [Evidence](datasets/pg-r141-mandatory-lane-evidence.json). No physical trial.
 
