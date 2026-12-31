@@ -1,0 +1,107 @@
+{
+  "round": "R170",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cde3401f5f4c79f57dd8973fcd36542356a6d40b",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R170",
+      "file": "PG_R170_AIR_N_MULTIYEAR_YIELD_SCOPE_2026-12-31.md",
+      "title": "ผลผลิตหลายปีและผลสะสม ไม่ใช่ปริมาณ N จากอากาศ",
+      "source": "Kimani SM, Sekishita N, Hosogoe Y, Kaustar V, Tawaraya K, Tokida T, Cheng WG (2025) Soil Science and Plant Nutrition 71:293–300; author spelling per Yamagata University bibliography",
+      "doi": "10.1080/00380768.2025.2477127",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00380768.2025.2477127?needAccess=true&scroll=top",
+      "other": "https://www.tr.yamagata-u.ac.jp/ronbun/2025/ronbun202505.html",
+      "rights": "Indexed publisher primary abstract; direct open unavailable, license not verified. University bibliography confirms citation. Facts only.",
+      "scope": "Three-year rice field trial, source reports upward yield trend p<.05 for Azolla treatment, values392.9–745.9g/m² across years. Same author/site research lineage as R169 2022 adverse result; not independent replication or proof of same plots. No application rate or recommendation.",
+      "inputs": {
+        "low_g_m2": 392.9,
+        "high_g_m2": 745.9
+      },
+      "derived": {
+        "low_kg_ha": 3929,
+        "high_kg_ha": 7459,
+        "delta_g_m2": 353,
+        "relative_high_low": 1.8984474420972257
+      },
+      "control": "Range endpoints and trend do not identify intermediate year/control values; synthetic reference yield 800 gives both below reference, while reference 600 gives opposite sides. Actual atmospheric N source/recipient isotope balance not established.",
+      "next": "Match annual control and treatment, assess residual soil nutrient pool, independent crop isotope source.",
+      "accepted": {
+        "air_fixed_N_delivered": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R170",
+      "file": "PG_R170_FUEL_THAI_RESIDUE_ALLOCATION_SCOPE_2026-12-31.md",
+      "title": "ตัวจัดสรรผลกระทบเศษวัสดุตามมูลค่าทางเศรษฐกิจ",
+      "source": "Strobel P, Bezama A, Gheewala SH, Thrän D (2025) Energy Conversion and Management:X 27:101095, Table3",
+      "doi": "10.1016/j.ecmx.2025.101095",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590174525002272",
+      "rights": "Primary publisher article marked open access under Creative Commons, exact variant not verified here; factual arithmetic only.",
+      "scope": "Thailand mixed agricultural residues ethanol LCA. Specific new accounting comparison Table3 rice straw allocation .051 vs sugarcane tops/leaves .036 and palm fronds .243. If shared source with earlier PG R127, this is new table-specific denominator evidence, not replication. No operational detail.",
+      "inputs": {
+        "rice_allocation": 0.051,
+        "sugarcane_allocation": 0.036,
+        "palm_allocation": 0.243,
+        "synthetic_each_crop_impact": 1000
+      },
+      "derived": {
+        "rice_allocated": 51,
+        "sugarcane_allocated": 36,
+        "palm_allocated": 243,
+        "rice_to_sugarcane_factor": 1.4166666666666667,
+        "palm_to_rice_factor": 4.764705882352941
+      },
+      "control": "Equal crop burden is synthetic; rankings can reverse if base totals differ, e.g. rice 500 vs sugarcane1000 gives25.5vs36. Factors are product-value shares, not universal physical emissions, not actual gasoline/diesel/Pangola LCA.",
+      "next": "Retrieve matched crop burden and price-year provenance; compare direct finished-fuel LCA without assuming co-product allocations.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_lca": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R170",
+      "file": "PG_R170_FOOD_FONIO_SETBACK_DEFINITION_KENYA_SCOPE_2026-12-31.md",
+      "title": "คำว่า setback ต้องผูกกับนิยามเฉพาะงานวิจัย",
+      "source": "Ballogou VY, Sagbo FS, Soumanou MM, Manful JT, Toukourou F, Hounhouigan JD (2015) J Food Sci Technol 52:1570–77, Table3",
+      "doi": "10.1007/s13197-013-1150-4",
+      "url": "https://link.springer.com/content/pdf/10.1007/s13197-013-1150-4.pdf#page=1",
+      "rights": "Copyright Association of Food Scientists & Technologists 2013; license not confirmed, facts only.",
+      "scope": "Benin two Digitaria exilis grain landraces Iporhouwan/Namba milled grain comparison. Table3 same peak 2668.5cP, trough1369.5/1591.5, final3186.5/3711, printed setback518/1042.5. No recipes or procedures.",
+      "inputs": {
+        "peak_both": 2668.5,
+        "trough_I": 1369.5,
+        "trough_N": 1591.5,
+        "final_I": 3186.5,
+        "final_N": 3711,
+        "printed_setback_I": 518,
+        "printed_setback_N": 1042.5
+      },
+      "derived": {
+        "final_minus_peak_I": 518,
+        "final_minus_peak_N": 1042.5,
+        "final_minus_trough_I": 1817,
+        "final_minus_trough_N": 2119.5,
+        "printed_setback_ratio": 2.0125482625482625
+      },
+      "control": "Printed setback matches final−peak not final−trough. This is a concrete negative control for R168 conditional trough inference from another source: no universal definition may be assumed. Equal peaks do not prove equivalent end properties, no starch creation or safety.",
+      "next": "Verify R168 source full assay definition before accepting derived trough; require Pangola species/plant part and qualified analytical evidence.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "IR and OPAC inaccessible; indexed official KEBS certificate search https://mc.kebs.org/search requires certificate number, not available for this project. KIPI general forms/pages surfaced, no verified project patent or certificate; not proof of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati and Edgar Ruto. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}

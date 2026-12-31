@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R170 core agronomy evidence](pg-core-r170-eroded-soil-economy.json)
+- [R170 separate three special lanes](pg-r170-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R169 core agronomy evidence](pg-core-r169-ghana-digestibility-rank.json)
 - [R169 separate three special lanes](pg-r169-mandatory-lane-evidence.json) — qualified endpoints null.
 

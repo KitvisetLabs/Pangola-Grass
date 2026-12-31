@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R170 (four distinct primary streams)
+- CORE eroded soil yield and margin scope; AIR-N multi-year trend; FUEL Thai residue value allocation; FOOD Benin grain setback definition and Kenya monitoring. [Core](datasets/pg-core-r170-eroded-soil-economy.json), [special](datasets/pg-r170-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R169 (four distinct primary streams)
 - CORE Ghana digestibility vs yield rank; AIR-N field adverse outcome; FUEL waste product lifecycle; FOOD Benin fonio grain/flour retention and Kenya monitoring. [Core](datasets/pg-core-r169-ghana-digestibility-rank.json), [special](datasets/pg-r169-mandatory-lane-evidence.json). Actual endpoints held.
 

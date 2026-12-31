@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R170 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R170](PG_CORE_R170_ERODED_SOIL_ECONOMY_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R170](PG_R170_AIR_N_MULTIYEAR_YIELD_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R170](PG_R170_FUEL_THAI_RESIDUE_ALLOCATION_SCOPE_2026-12-31.md)
+- [PG-FOOD-R170](PG_R170_FOOD_FONIO_SETBACK_DEFINITION_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](../../datasets/pg-core-r170-eroded-soil-economy.json); [three special lanes](../../datasets/pg-r170-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R169 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R169](PG_CORE_R169_GHANA_DIGESTIBILITY_RANK_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R169](PG_R169_AIR_N_FIELD_NEGATIVE_RESULT_SCOPE_2026-12-31.md)
