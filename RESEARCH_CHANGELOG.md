@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R141
+- Reference-sensitive N recovery estimate; endpoint-dependent Thai straw LCA; Pangola tiller-dependent chloroplast starch. [Evidence](datasets/pg-r141-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R140
 - Rice soil residual versus next crop recovery denominator, rice-straw modeled socioeconomic ratio scope, Pangola localized starch evidence. [Evidence](datasets/pg-r140-mandatory-lane-evidence.json). No physical trial.
 

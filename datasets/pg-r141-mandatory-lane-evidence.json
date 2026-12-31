@@ -1,0 +1,85 @@
+{
+  "round": "R141",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "ab4e1a74ef5fbb3ae95b6a12fcc61d5fdaeb1464",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1080/00380768.1983.10432414",
+      "scope": "Ventura and Watanabe 1983, Table 3 and 5, pot-system; factual values only",
+      "rights": "Publisher PDF accessible; reuse license unverified, citation only",
+      "reported": {
+        "labeled_N_mg_per_pot": 223,
+        "soil_or_air_N_mg_per_pot": 1467,
+        "estimated_dryland_reference_mg": 637,
+        "estimated_wetland_reference_mg": 163
+      },
+      "computed": {
+        "total_mg": 1690,
+        "dryland_pct": 37.69230769230769,
+        "wetland_pct": 9.644970414201183,
+        "ratio": 3.9079754601226995
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.biortech.2013.09.015",
+      "scope": "Silalertruksa and Gheewala 2013, primary abstract only, 1 tonne dry rice straw; three impact endpoints rank differently",
+      "rights": "Publisher abstract, full paper and reuse license unverified; citation only",
+      "reported": {
+        "global_warming_best": "ethanol pathway",
+        "resource_depletion_best": "ethanol pathway",
+        "acidification_best": "DME pathway"
+      },
+      "synthetic": {
+        "score_E": [
+          1,
+          2
+        ],
+        "score_D": [
+          2,
+          1
+        ],
+        "weights_A": [
+          0.75,
+          0.25
+        ],
+        "weighted_A": [
+          1.25,
+          1.75
+        ],
+        "weights_B": [
+          0.25,
+          0.75
+        ],
+        "weighted_B": [
+          1.75,
+          1.25
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.2135/cropsci1972.0011183X001200020017x",
+      "scope": "Chatterton et al 1972 primary publisher abstract, clone leaf chloroplast starch association with tillering and carbon exchange",
+      "rights": "Wiley all rights reserved shown; citation and independent factual paraphrase only",
+      "reported": {
+        "negative_correlation_significance_level": 0.01,
+        "correlation_coefficient": null,
+        "starch_mass": null
+      },
+      "synthetic": {
+        "region_A": 4,
+        "region_B": 12,
+        "weight_A": 0.25,
+        "weight_B": 0.75,
+        "weighted": 10,
+        "unweighted": 8
+      },
+      "accepted": null
+    }
+  ]
+}

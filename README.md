@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R141 mandatory research outcomes / ผลวิจัยสามสาย
+- [R141 PG-AIR-N](research/operations/PG_R141_AIR_N_REFERENCE_SENSITIVITY_SCOPE_2026-12-31.md)
+- [R141 PG-BIOMASS-FUEL](research/operations/PG_R141_FUEL_MULTI_IMPACT_SCOPE_2026-12-31.md)
+- [R141 PG-FOOD](research/operations/PG_R141_FOOD_TILLER_STARCH_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r141-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R140 mandatory research outcomes / ผลวิจัยสามสาย
 - [R140 PG-AIR-N](research/operations/PG_R140_AIR_N_RESIDUAL_RECOVERY_BASIS_SCOPE_2026-12-31.md)
 - [R140 PG-BIOMASS-FUEL](research/operations/PG_R140_FUEL_SOCIOECONOMIC_RATIO_SCOPE_2026-12-31.md)

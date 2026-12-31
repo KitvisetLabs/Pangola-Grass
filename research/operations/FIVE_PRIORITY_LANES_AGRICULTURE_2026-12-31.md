@@ -150,3 +150,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R140 PG-BIOMASS-FUEL](PG_R140_FUEL_SOCIOECONOMIC_RATIO_SCOPE_2026-12-31.md)
 - [R140 PG-FOOD-01](PG_R140_FOOD_LOCAL_STARCH_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r140-mandatory-lane-evidence.json)
+
+
+## R141 substantive follow-up
+- [R141 PG-AIR-N](PG_R141_AIR_N_REFERENCE_SENSITIVITY_SCOPE_2026-12-31.md)
+- [R141 PG-BIOMASS-FUEL](PG_R141_FUEL_MULTI_IMPACT_SCOPE_2026-12-31.md)
+- [R141 PG-FOOD](PG_R141_FOOD_TILLER_STARCH_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r141-mandatory-lane-evidence.json)
