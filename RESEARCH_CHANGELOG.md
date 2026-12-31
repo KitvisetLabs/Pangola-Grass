@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R159 (four distinct primary streams)
+- CORE Pangola seasonal price parity; AIR-N distinct nutrient-cycle indices; FUEL temporal LCA scope; FOOD Ghana black fonio grain and Kenya monitoring. [Core](datasets/pg-core-r159-silkwood-seasonal.json), [special](datasets/pg-r159-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R158 (four distinct primary streams)
 - CORE historical output/quality economics; AIR-N normalized efficiency rank; FUEL negative modeled NR; FOOD grain mineral ratio plus Kenya monitoring. [Core](datasets/pg-core-r158-cp-quality-economics.json), [special](datasets/pg-r158-mandatory-lane-evidence.json). Actual endpoints held.
 

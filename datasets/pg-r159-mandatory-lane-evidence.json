@@ -1,0 +1,87 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "78215921c065e58da5c2de3d1059bfea95a2b509",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R159",
+      "source": "https://doi.org/10.1186/s40793-026-00903-w",
+      "rights": "CC BY-NC-ND 4.0; facts only",
+      "normalized_indices": {
+        "CN_enzyme": [
+          1.03,
+          1.44
+        ],
+        "P_enzyme": [
+          0.58,
+          0.88
+        ],
+        "microbial_relative_abundance": [
+          1.03,
+          1.33
+        ]
+      },
+      "accepted": {
+        "air_N_provenance": null,
+        "qualified_nutrient_output": null
+      },
+      "document": "research/operations/PG_R159_AIR_N_NUTRIENT_CYCLE_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R159",
+      "source": "https://doi.org/10.1016/j.biombioe.2024.107072",
+      "rights": "CC BY 4.0",
+      "emissions_reduction_up_to_percent": {
+        "highlight": 69,
+        "abstract": 68
+      },
+      "synthetic_baseline100_remaining": [
+        31,
+        32
+      ],
+      "difference": 1,
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "actual_lifecycle": null,
+        "economics": null
+      },
+      "document": "research/operations/PG_R159_FUEL_TEMPORAL_LCA_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R159",
+      "source": "https://doi.org/10.56899/152.01.17",
+      "rights": "unknown; facts only",
+      "material": "Digitaria iburua whole-grain flour, Ghana; not Pangola",
+      "WAC_mL_g": [
+        1.63,
+        1.7,
+        1.97
+      ],
+      "WAC_p": 0.003,
+      "swelling_g_g": [
+        6.12,
+        6.33,
+        5.88
+      ],
+      "swelling_p": 0.143,
+      "ratios": {
+        "late_early_WAC": 1.2085889570552149,
+        "intermediate_late_swelling": 1.076530612244898
+      },
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no authoritative indexed result; not absence"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R159_FOOD_GHANA_FONIO_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}

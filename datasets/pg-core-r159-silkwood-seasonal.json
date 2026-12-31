@@ -1,0 +1,49 @@
+{
+  "task_id": "PG-CORE-R159",
+  "stream": "A",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "78215921c065e58da5c2de3d1059bfea95a2b509",
+  "source": {
+    "authors": "Standley, Wilson, Teitzel",
+    "year": 1981,
+    "url": "https://era.dpi.qld.gov.au/id/eprint/11713/1/QJAAS_38%5B2%5D_1981_pp163-177_standley.pdf#page=9",
+    "rights": "not verified; facts only",
+    "scope": "Table 3 printed171, 1974-75 May-Nov means all N rates"
+  },
+  "pangola_kgDM_ha": {
+    "year1974": [
+      879,
+      173,
+      1000,
+      894
+    ],
+    "year1975": [
+      1617,
+      155,
+      2286,
+      1376
+    ],
+    "totals": [
+      2946,
+      5434
+    ],
+    "difference": 2488,
+    "july_difference": -18,
+    "ratio": 1.8445349626612355
+  },
+  "signal_totals": [
+    4472,
+    7497
+  ],
+  "conditional_equal_cost_price_ratio": [
+    1.517990495587237,
+    1.3796466691203533
+  ],
+  "accepted": {
+    "actual_current_price": null,
+    "paid_lot": null,
+    "product_grade": null,
+    "profit": null
+  },
+  "document": "research/operations/PG_CORE_R159_SILKWOOD_SEASONAL_ECONOMICS_SCOPE_2026-12-31.md"
+}
