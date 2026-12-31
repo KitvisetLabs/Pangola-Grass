@@ -213,3 +213,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R149 PG-BIOMASS-FUEL](PG_R149_FUEL_PARTIAL_CARBON_BOUNDARY_SCOPE_2026-12-31.md)
 - [R149 PG-FOOD](PG_R149_FOOD_GLUCOSE_MOLAR_KENYA_BOOKLET_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r149-mandatory-lane-evidence.json)
+
+
+## R150 substantive follow-up
+- [R150 PG-AIR-N](PG_R150_AIR_N_AREA_BASIS_SCOPE_2026-12-31.md)
+- [R150 PG-BIOMASS-FUEL](PG_R150_FUEL_ALLOCATION_SCOPE_2026-12-31.md)
+- [R150 PG-FOOD](PG_R150_FOOD_KENYA_MAIZE_TEXTURE_COMPARATOR_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r150-mandatory-lane-evidence.json)

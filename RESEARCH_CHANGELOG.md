@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R150
+- Japanese Azolla area denominator; straw carbon allocation; Kenyan maize texture comparator and continued Kabarak research. [Evidence](datasets/pg-r150-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R149
 - Sesbania agronomic cost scope; partial methanol footprint; glucose molar denominator and Kabarak booklet. [Evidence](datasets/pg-r149-mandatory-lane-evidence.json). No physical trial.
 

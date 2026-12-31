@@ -1,0 +1,91 @@
+{
+  "round": "R150",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "6cab7d06959d6dc39e5b6cd6b95e3e772b9a0dc1",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.20710/dojo.59.4_397",
+      "scope": "Asakawa et al 1988 publisher abstract, Azolla japonica wetland rice area basis",
+      "rights": "Japanese Society of Soil Science and Plant Nutrition copyright, reuse license unverified",
+      "reported": {
+        "fresh_biomass_t_per_10a": [
+          6,
+          6.3
+        ],
+        "estimated_N_kg_per_10a": [
+          6,
+          11
+        ]
+      },
+      "computed": {
+        "fresh_t_ha": [
+          60,
+          63
+        ],
+        "N_kg_ha": [
+          60,
+          110
+        ],
+        "unpaired_N_kg_per_fresh_t_bounds": [
+          0.9523809523809524,
+          1.8333333333333333
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.enconman.2024.119202",
+      "scope": "Wang et al 2024 primary indexed abstract; Chinese rice straw production stage allocations, alternative maritime methanol",
+      "rights": "license/full text unverified",
+      "reported": {
+        "value_allocation_kgCO2e_per_dry_kg": 0.202,
+        "energy_allocation_kgCO2e_per_dry_kg": 0.5563
+      },
+      "computed": {
+        "difference": 0.3543,
+        "ratio": 2.753960396039604,
+        "relative_difference_pct": 175.3960396039604
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.5897/AJFS2014.1185",
+      "scope": "Calvin Onyango 2014 Table4 printed440, maize stiff peak force vs thin firmness, different endpoints/solids",
+      "rights": "CC BY 4.0 publisher verified",
+      "reported": {
+        "PC_MM_stiff_peak_N": {
+          "mean": 80.93,
+          "sd": 10.45
+        },
+        "DM_SP_stiff_peak_N": {
+          "mean": 58.86,
+          "sd": 4.53
+        },
+        "PC_MM_thin_firm_N": {
+          "mean": 0.24,
+          "sd": 0.04
+        },
+        "DM_SP_thin_firm_N": {
+          "mean": 1.28,
+          "sd": 0.18
+        },
+        "replicates": 3
+      },
+      "computed": {
+        "stiff_PC_to_DM_ratio": 1.3749575263336733,
+        "thin_PC_to_DM_ratio": 0.1875,
+        "stiff_delta_N": 22.070000000000007,
+        "thin_delta_N": -1.04
+      },
+      "kenya": {
+        "IR_OPAC": "cellulose starch native query unavailable",
+        "KIPI_KEBS": "indexed query no authoritative match"
+      },
+      "accepted": null
+    }
+  ]
+}

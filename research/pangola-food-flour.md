@@ -139,3 +139,7 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 
 ## R149 Kenya graduation booklet and molar yield comparator
 - [R149 PG-FOOD](operations/PG_R149_FOOD_GLUCOSE_MOLAR_KENYA_BOOKLET_SCOPE_2026-12-31.md)
+
+
+## R150 independent Kenya maize comparator
+- [R150 PG-FOOD](operations/PG_R150_FOOD_KENYA_MAIZE_TEXTURE_COMPARATOR_2026-12-31.md)
