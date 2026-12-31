@@ -143,3 +143,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R139 PG-BIOMASS-FUEL](PG_R139_FUEL_HISTORICAL_PRICE_BOUNDARY_SCOPE_2026-12-31.md)
 - [R139 PG-FOOD-01](PG_R139_FOOD_STARCH_PARTITION_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r139-mandatory-lane-evidence.json)
+
+
+## R140 substantive follow-up
+- [R140 PG-AIR-N](PG_R140_AIR_N_RESIDUAL_RECOVERY_BASIS_SCOPE_2026-12-31.md)
+- [R140 PG-BIOMASS-FUEL](PG_R140_FUEL_SOCIOECONOMIC_RATIO_SCOPE_2026-12-31.md)
+- [R140 PG-FOOD-01](PG_R140_FOOD_LOCAL_STARCH_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r140-mandatory-lane-evidence.json)

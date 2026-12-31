@@ -1,0 +1,8 @@
+# PG-AIR-N R140 — ไนโตรเจนค้างในดินและสัดส่วนที่ข้าวรุ่นถัดไปรับ
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/b4086edc78ce5e10bc6373cd18c185975e725cc2). Desk evidence only.
+
+Ventura, Watanabe and Mascariña (1992), Mineralization of Azolla N and Its Availability to Wetland Rice II, Soil Science and Plant Nutrition 38:505–516, [DOI](https://doi.org/10.1080/00380768.1992.10415082) [publisher PDF Table 3 printed p.513](https://www.tandfonline.com/doi/pdf/10.1080/00380768.1992.10415082?needAccess=true&role=button#page=10). Primary field study, full text read; reuse license unverified. Historical two-crop rice source-tracer record (not Pangola).
+
+Compare source row Urea vs Api low. Soil residual label relative to original applied label32.9% vs67.8%; second crop recovery relative to original supplied label4.6% vs4.3%. Conditional recovery relative to the residual soil pool =100×4.6/32.9=13.981763% (printed14), and 100×4.3/67.8=6.342183% (printed7). The latter is not exact, could reflect independently averaged or rounded entries; retain difference, do not replace printed result. Residual fraction ratio67.8/32.9=2.060790, yet higher soil residue does not establish more crop uptake; study reports no significant difference in total second-crop original-label uptake among groups. Sampling scope upper soil layer only; organic-source tracer does not quantify atmospheric origin of all N.
+
+Next: matched source pools and crop uptake by season, confirmed denominator/uncertainty; no fertilizer formulation, producer instructions or organism intervention. Accepted Pangola atmospheric-source N, retained N and costs null.

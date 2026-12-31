@@ -1,0 +1,51 @@
+{
+  "round": "R140",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "b4086edc78ce5e10bc6373cd18c185975e725cc2",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1080/00380768.1992.10415082",
+      "scope": "rice second crop recovered label vs soil residual",
+      "calculations": {
+        "conditional_recovery_residual_pct": [
+          13.98176291793313,
+          6.342182890855457
+        ],
+        "residual_fraction_ratio": 2.060790273556231,
+        "reported_recovery_residual_pct": [
+          14,
+          7
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.jclepro.2012.06.005",
+      "scope": "historical rice straw ethanol vs electricity model; not actual gasoline/diesel",
+      "calculations": {
+        "conditional_value_added_ratio": 14.285714285714285,
+        "conditional_currency_savings_ratio": 1.0416666666666667
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.2135/cropsci1972.0011183X001200050020x",
+      "scope": "direct Pangola leaf starch/sugar localization abstract",
+      "calculations": {
+        "synthetic_region_stocks": [
+          2,
+          8
+        ],
+        "synthetic_pooled_stock": 10,
+        "synthetic_equal_mass_mean": 5
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "exact article reuse licenses unverified; source links limited facts and own calculations",
+  "next": "verified source-specific qualification; preserve other lanes"
+}

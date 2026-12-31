@@ -1,0 +1,8 @@
+# PG-BIOMASS-FUEL R140 — ตัวชี้วัดเศรษฐกิจสังคมของฟางข้าวไม่ใช่ราคาดีเซล
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/b4086edc78ce5e10bc6373cd18c185975e725cc2). Desk evidence only.
+
+Kami Delivand, Barz, Gheewala and Sajjakulnukit (2012), Environmental and socio-economic feasibility assessment of rice straw conversion to power and ethanol in Thailand, Journal of Cleaner Production 37:29–41, [DOI](https://doi.org/10.1016/j.jclepro.2012.06.005) [publisher-indexed abstract](https://www.sciencedirect.com/science/article/abs/pii/S0959652612002995). Full publisher reopen failed; rights unknown; facts only. Historical modeled Thai rice straw comparison using same dry straw energy input as functional basis, ethanol vs electricity (not finished gasoline/diesel, not Pangola).
+
+Source abstract reports value-added ratio ethanol:power1:.07 and life-cycle GHG reductions1:.89, net currency savings1:.96, direct value-added GDP1:.11, employment1:.35. Arithmetic inversion of first and third ratio 14.2857 and 1.04167 respectively; not a claim of fourteen-times sales profit, or a comprehensive performance ranking. Normalized ratio baselines are indicator-specific; adding relative values across units cannot recover actual THB, tonnes CO₂ or jobs. A single input allocation cannot claim both full product benefits simultaneously. No current actual product price, specification or margin.
+
+Next: source-specific product identity, independently certified finished product and comparable actual economic/service basis. No manufacturing or operating methods. Qualified gasoline/diesel and Pangola/actual cost remain null.
