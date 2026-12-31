@@ -1,0 +1,38 @@
+{
+  "parent_stream": "PG-CORE",
+  "task_id": "PG-CORE-R156",
+  "baseline": "c489c04db192e2fb5fcd86f50fe50b09d3c92080",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "authors": "Vassana Virunrat, Ampan Bhromsiri",
+    "year": 2009,
+    "url": "https://li01.tci-thaijo.org/index.php/joacmu/article/view/245832",
+    "pdf": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409",
+    "scope": "Original issue 25(1) 2009, web display 2020, Tables3/4 printed53/54 visually verified, Sankamphaeng historical fields",
+    "rights": "Public primary PDF, reuse license not verified; factual arithmetic only"
+  },
+  "reported": {
+    "cut_yields_R": [
+      643.7,
+      605.5,
+      513.4,
+      650.7
+    ],
+    "table3_total": 2413.3,
+    "table4_total": 2431.4,
+    "table3_ST": 1889.6,
+    "table4_ST": 1889.2,
+    "table4_applied_total_R": 81.8,
+    "table4_R_ratio": 29.7
+  },
+  "computed": {
+    "R_sum": 2413.3,
+    "R_table4_minus_table3": 18.1,
+    "ST_table4_minus_table3": -0.4,
+    "ratio_using_T3": 29.502444987775064,
+    "ratio_using_T4": 29.723716381418097
+  },
+  "accepted_current_yield": null,
+  "accepted_price": null,
+  "next": "Verify author source/erratum and denominator alignment, actual local paid lot/cost."
+}

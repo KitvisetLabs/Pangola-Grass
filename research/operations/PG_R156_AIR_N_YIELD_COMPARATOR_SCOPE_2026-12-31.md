@@ -1,0 +1,4 @@
+# PG-AIR-N-R156 | ผลผลิตข้าวเทียบ control ไม่เท่ากับ N จากอากาศ
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 · baseline c489c04db192e2fb5fcd86f50fe50b09d3c92080
+
+[Chaudhary, Sah, Paudel, Timsina (2025), Turkish J Agriculture Food Science Technology 13(s1),2420–2428](https://doi.org/10.24925/turjaf.v13is1.2420-2428.7990), [primary PDF abstract](https://agrifoodscience.com/index.php/TURJAF/article/download/7990/3777/73477), CC BY4.0. Nepal spring rice 2023 7 treatments/3 replicates. RDF yield4.25, best Azolla group4.02, control1.87 t/ha. Best Azolla vs RDF −0.23t/ha = 5.41% lower; vs control +2.15. ผู้วิจัยรายงาน RDF สูงกว่ากลุ่มอื่นอย่างมีนัยสำคัญ (p<.001, LSD .050). ห้ามเปลี่ยนเป็น noninferiority หรือกล่าวว่าแทนได้ครบ 100%; Azolla group มีปัจจัยอื่นร่วม. Negative control: จากผลผลิตถอยกลับเป็น kg N atmospheric ไม่ได้. ไม่ให้คำแนะนำใช้จริง. ต่อไปหา isotope source partition และ replication หลายพื้นที่. Qualified atmospheric N/fertilizer null.

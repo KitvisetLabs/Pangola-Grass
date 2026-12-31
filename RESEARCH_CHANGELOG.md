@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R156 (four distinct primary streams)
+- PG-CORE cross-table reconciliation; AIR-N yield comparator; FUEL electricity boundary; FOOD storage markers and Kenya monitoring. [Core](datasets/pg-core-r156-chiang-mai-tables.json), [special](datasets/pg-r156-mandatory-lane-evidence.json). No accepted physical product.
+
 ## 2026-12-31 R155 (four distinct primary streams)
 - PG-CORE component-yield denominator residual; AIR-N compost N mass; FUEL feedstock functional unit; FOOD correlation scope and Kenya monitoring. [Core](datasets/pg-core-r155-cp-components.json), [special](datasets/pg-r155-mandatory-lane-evidence.json). No accepted physical product.
 

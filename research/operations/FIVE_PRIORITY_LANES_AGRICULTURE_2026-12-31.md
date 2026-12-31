@@ -1,6 +1,14 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R156 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R156](PG_CORE_R156_CHIANG_MAI_TABLE_RECONCILIATION_2026-12-31.md)
+- [PG-AIR-N-R156](PG_R156_AIR_N_YIELD_COMPARATOR_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R156](PG_R156_FUEL_EGYPT_BOUNDARY_SCOPE_2026-12-31.md)
+- [PG-FOOD-R156](PG_R156_FOOD_STORAGE_MARKERS_KENYA_SCOPE_2026-12-31.md)
+- [Core evidence](../../datasets/pg-core-r156-chiang-mai-tables.json) · [Special evidence](../../datasets/pg-r156-mandatory-lane-evidence.json)
+No duplicate credit; actual qualified endpoints null.
+
 ## R155 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R155](PG_CORE_R155_CP_PANGOLA_COMPONENT_RECONCILIATION_2026-12-31.md)
 - [PG-AIR-N-R155](PG_R155_AIR_N_COMPOST_TOTAL_SCOPE_2026-12-31.md)

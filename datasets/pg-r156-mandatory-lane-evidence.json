@@ -1,0 +1,119 @@
+{
+  "round": "R156",
+  "date": "2026-12-31",
+  "baseline": "c489c04db192e2fb5fcd86f50fe50b09d3c92080",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "parent_stream": "PG-AIR-N",
+      "task_id": "PG-AIR-N-R156",
+      "source": {
+        "authors": "Chaudhary, Sah, Paudel, Timsina",
+        "year": 2025,
+        "doi": "10.24925/turjaf.v13is1.2420-2428.7990",
+        "url": "https://agrifoodscience.com/index.php/TURJAF/article/view/7990",
+        "pdf": "https://agrifoodscience.com/index.php/TURJAF/article/download/7990/3777/73477",
+        "scope": "Nepal spring rice 2023 field 7 treatments/3 replicates, author abstract",
+        "license": "CC BY4.0"
+      },
+      "reported": {
+        "RDF_grain_t_ha": 4.25,
+        "Azolla_best_group_grain_t_ha": 4.02,
+        "control_grain_t_ha": 1.87,
+        "p": "<.001",
+        "LSD": 0.05
+      },
+      "computed": {
+        "Azolla_vs_RDF_difference": -0.23,
+        "relative_shortfall_pct": 5.411764705882363,
+        "Azolla_vs_control_difference": 2.15
+      },
+      "accepted_air_N": null,
+      "accepted_fertilizer": null,
+      "next": "Quantify source-specific N rather than equate crop yield to N origin; compare distinct field settings."
+    },
+    {
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "task_id": "PG-BIOMASS-FUEL-R156",
+      "source": {
+        "authors": "Said, Abdel-Daiem, Almoshawah, Metwally, Mostafa",
+        "year": 2026,
+        "doi": "10.3390/su18094426",
+        "url": "https://buescholar.bue.edu.eg/mech_eng/253/",
+        "scope": "Egypt straw-to-electricity supply chain modeled, author institutional abstract",
+        "license": "CC BY per primary MDPI article"
+      },
+      "reported": {
+        "energy_total_TJ": 11287,
+        "energy_components_TJ": [
+          5673,
+          5490
+        ],
+        "GHG_total_million_kg": 12007.5,
+        "GHG_components_million_kg": [
+          5158,
+          3630,
+          3039
+        ],
+        "gross_GWh": 5525,
+        "net_GWh": 4973
+      },
+      "computed": {
+        "energy_unallocated_TJ": 124,
+        "GHG_unallocated_million_kg": 180.5,
+        "gross_net_gap_GWh": 552,
+        "gross_net_fraction": 0.09990950226244344
+      },
+      "accepted_gasoline": null,
+      "accepted_diesel": null,
+      "accepted_Pangola": null,
+      "next": "Seek finished-fuel common functional boundary, retain omitted component/energy gaps; no manufacturing."
+    },
+    {
+      "parent_stream": "PG-FOOD",
+      "task_id": "PG-FOOD-R156",
+      "source": {
+        "authors": "Loehr, Bajgain, Selfridge, Annor, Ismail",
+        "year": 2024,
+        "doi": "10.1002/cche.10763",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cche.10763",
+        "scope": "Author abstract and results, storage marker study intermediate wheatgrass whole grain flour",
+        "rights": "Public browser access; reuse license not verified, Wiley rights reserved footer; facts only"
+      },
+      "reported": {
+        "carotenoid_reduction_pct": [
+          70,
+          80
+        ],
+        "elapsed_months": 6,
+        "peroxide_fold": [
+          2,
+          4
+        ],
+        "FFA_unit": "oleic acid/100g fat",
+        "FFA_up_to": 40
+      },
+      "computed": {
+        "remaining_carotenoid_pct": [
+          20,
+          30
+        ],
+        "PV_relative_increase_pct": [
+          100,
+          300
+        ]
+      },
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "native_IR": "grass ugali query failed",
+        "native_OPAC": "Salome Njeri failed",
+        "KIPI_KEBS": "indexed no authoritative hit; not proof of absence"
+      },
+      "accepted_Pangola_flour": null,
+      "accepted_food_safety": null,
+      "accepted_shelf_life": null,
+      "next": "Find plant-part-specific stored material chemical/microbial safety; Kenya original evidence monitoring."
+    }
+  ],
+  "qualification": "Four independent streams; all actual qualified product endpoints null."
+}

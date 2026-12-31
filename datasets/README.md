@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R156 core agronomy evidence](pg-core-r156-chiang-mai-tables.json)
+- [R156 separate three special lanes](pg-r156-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R155 core agronomy evidence](pg-core-r155-cp-components.json)
 - [R155 separate three special lanes](pg-r155-mandatory-lane-evidence.json) — qualified endpoints null.
 
