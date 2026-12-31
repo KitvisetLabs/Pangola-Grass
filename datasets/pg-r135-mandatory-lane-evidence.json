@@ -1,0 +1,44 @@
+{
+  "round": "R135",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "ac0fdbc00d804108ddf36f9ca9e969e5f4301b07",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1016/j.fcr.2017.11.020",
+      "scope": "three-year rice Azolla comparison, relative common baseline",
+      "calculations": {
+        "fixed_N_difference_kg_ha_crop": 8,
+        "relative_total_uptake_ratio": 0.8796992481203006,
+        "relative_labeled_recovery_ratio": 1.1006711409395973
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1007/s10333-012-0332-4",
+      "scope": "historical Vietnamese ethanol model, not neat finished gasoline/diesel",
+      "calculations": {
+        "synthetic_cost": 1000,
+        "synthetic_induced_production": [
+          939,
+          1119
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.1080/00288233.1976.10420979",
+      "scope": "historical dry-tissue pooled sugar/starch, not human food",
+      "calculations": {
+        "conditional_same_harvest_pool_pct": 8.38,
+        "rejected_cross_time_pool_pct": 8.94
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "Kunimitsu/Ueda CC BY2.0; others exact reuse rights unconfirmed, factual summaries only",
+  "next": "verify segregated analyte and product-qualified endpoints; preserve all other lanes"
+}

@@ -1,0 +1,8 @@
+# PG-BIOMASS-FUEL R135 — ผลตอบแทนเศรษฐกิจต่างจากผลลดก๊าซเรือนกระจก
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/ac0fdbc00d804108ddf36f9ca9e969e5f4301b07). Desk evidence only.
+
+Kunimitsu and Ueda (2013 issue, online 2012), Economic and environmental effects of rice-straw bioethanol production in Vietnam, Paddy Water Environ 11:411–421, [DOI](https://doi.org/10.1007/s10333-012-0332-4). Full publisher HTML, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) verified. Vietnam historical input-output model, rice-straw ethanol gasoline-substitution target (not finished gasoline/diesel). Tables cited by source but individual table reopen failed.
+
+Authors report construction-phase induced production multiplier 1.29, and annual production multiplier 0.9–1.1 relative to phase inputs. Synthetic counterexample: assume 100 units of construction cost and 900 of aggregate annual cost; modeled induced production 129+810=939 at lower rate, or 129+990=1119 at upper rate, against cost 1000. Construction multiplier >1 alone cannot determine whole-life sign, and induced economy-wide production is not owner cash profit. Actual source scenarios also separate signs: middle case environmental benefit positive but economic benefit negative; base case both negative; third modeled scenario both positive. No current quote, measured finished product, or dry Pangola transfer.
+
+แนวทางต่อ: แยกต้นทุนจริง ราคาขาย ผลได้ทางสังคม การลด GHG และมาตรฐานผลิตภัณฑ์เชื้อเพลิงเบนซิน/ดีเซลโดยตรง. No operational instructions, fuel-production equipment, or performance prescription. All accepted product/economic endpoints null.

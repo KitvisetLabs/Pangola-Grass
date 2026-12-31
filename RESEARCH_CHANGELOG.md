@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R135
+- Azolla N endpoint rank reversal, Vietnam modeled fuel life-cycle economic/environmental distinction, Pangola starch/sugar pool and matching time. [Evidence](datasets/pg-r135-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R134
 - Long-term rice yield versus atmospheric N recovery; Thai modeled residue total inconsistency and carbon valuation; dried Pangola analytical fraction closure. [Evidence](datasets/pg-r134-mandatory-lane-evidence.json). No physical trial.
 

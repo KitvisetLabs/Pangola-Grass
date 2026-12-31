@@ -1,0 +1,8 @@
+# PG-FOOD-01 R135 — แป้งธรรมชาติในหญ้าแพงโกล่ากับคาร์โบไฮเดรตรวม
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/ac0fdbc00d804108ddf36f9ca9e969e5f4301b07). Desk evidence only.
+
+Taylor, Haslemore and McLeod (1976), Potential of new summer grasses in Northland III: Laboratory assessments of forage quality, N.Z. J. Agric. Res. 19:483–488, [DOI](https://doi.org/10.1080/00288233.1976.10420979) and [publisher PDF Table 1](https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420979?needAccess=true#page=3). Full text read; exact reuse license unknown; original summaries and arithmetic only. New Zealand fresh-harvest analytical dry tissue, not actual sun-dried hay equivalence.
+
+ผลสำคัญ: ผู้วิจัยวัด starch และ alcohol-soluble sugar แยกกัน แต่รวบยอดเป็น readily fermentable carbohydrate ใน Table 1. ที่การเก็บ 26 มีนาคม 1974 Pangola ใบ (รวมกาบ) 8.1% และลำต้น (รวมช่อ) 13.7%; ไม่ใช่เปอร์เซ็นต์แป้ง. ข้อความในผลการวิจัยระบุ starch โดยทั่วไปต่ำราว 1% w/w หรือน้อยกว่าในหญ้าทั้งชุด; ไม่มีค่า starch เฉพาะ Pangola แยกใบ/ต้นจากตารางนี้. Under matched single-harvest dry morphology (95% leaf, 5% stem), conditional pooled carbohydrate=0.95×8.1+0.05×13.7=8.38%. If one wrongly uses 85% leaf (bracketed 1972–73 mean per caption), result 8.94%; reject cross-time substitution and neither result is isolated starch yield. Oxalate table is for Setaria, not Pangola, so no Pangola safety inference. Fresh/dry form and plant part must be preserved.
+
+แนวทางต่อ: ยืนยัน starch เฉพาะ Pangola และชนิดสารจากการวิเคราะห์อิสระ รวมทั้งหลักฐานความปลอดภัยของวัตถุดิบสำหรับมนุษย์. No consumption, recipe, tasting or regulatory clearance. All accepted food endpoints null.

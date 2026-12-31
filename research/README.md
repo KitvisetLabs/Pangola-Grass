@@ -1,5 +1,11 @@
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง
 
+### R135 ผลตรวจหลักฐานสามสาย
+- [R135 PG-AIR-N](operations/PG_R135_AIR_N_AZOLLA_ENDPOINT_RANK_SCOPE_2026-12-31.md)
+- [R135 PG-BIOMASS-FUEL](operations/PG_R135_FUEL_LIFECYCLE_ECONOMIC_SCOPE_2026-12-31.md)
+- [R135 PG-FOOD-01](operations/PG_R135_FOOD_STARCH_POOL_SCOPE_2026-12-31.md)
+- [ข้อมูลหลักฐาน](../datasets/pg-r135-mandatory-lane-evidence.json)
+
 ### R134 ผลตรวจหลักฐานสามสาย
 - [R134 PG-AIR-N](operations/PG_R134_AIR_N_LONG_TERM_YIELD_SCOPE_2026-12-31.md)
 - [R134 PG-BIOMASS-FUEL](operations/PG_R134_FUEL_NATIONAL_MODEL_RECONCILIATION_SCOPE_2026-12-31.md)
