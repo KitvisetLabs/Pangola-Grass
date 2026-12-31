@@ -1,0 +1,9 @@
+# PG-CORE-R160: รายได้เกษตร: อันดับผลผลิตไม่เท่ากับผลตอบแทนลงทุน
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: 88299c37147ce64daa400978399533584cd9b8f1
+
+**A งานวิจัยเดิม** Michell, Bryan, Evans (1972), Tropical Grasslands 6(3), primary [PDF printed177 abstract](https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%206%20No%203/Vol%206%5B3%5D%20Paper%203%20Michell.pdf#page=1), [printed181 Table3](https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%206%20No%203/Vol%206%5B3%5D%20Paper%203%20Michell.pdf#page=5), visually checked both. Source rights not verified; facts only. Model of beef producer budgets, Southern Wallum Australia; historical controlled grazing results used as model inputs, not hay sale or Thailand data.
+
+Low-N, high-N, legume comparison groups reported annual liveweight gain699/1106/507 kg/ha and conditional internal rate of return 4.5/2.6/2.8% at source's historical beef price. High vs low gain ratio 1106/699=1.5822603719599428, but IRR −1.9 percentage points. Table3 year8 operating costs high107806 vs low69402 source dollars, difference38404; legume46158. Year8 budget cost not total lifetime cash flow; no reconstruction IRR without all flows. A sensitivity scenario in abstract raises modeled IRR to6.3/4.2/5.4% in same order, retaining low>legume>high. Economic rank does not equal biological output rank; no livestock/fertilizer advice. Actual Pangola hay price, grower costs, paid lots, realized income and current Thai returns=null.
+
+ส่งต่อ: historical budget cash-flow structure vs matched current producer input and sale grade evidence. [ข้อมูล](../../datasets/pg-core-r160-wallum-budget.json).

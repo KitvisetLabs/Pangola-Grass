@@ -1,0 +1,88 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "88299c37147ce64daa400978399533584cd9b8f1",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R160",
+      "source": "https://doi.org/10.5455/pt.2026.13",
+      "rights": "open access label; exact license unknown",
+      "yield_g_pot": [
+        185.67,
+        299.65,
+        380.63,
+        414.07
+      ],
+      "relative_increase_reported": [
+        61.38,
+        104.99,
+        122.96
+      ],
+      "relative_increase_recomputed": [
+        61.388484946410294,
+        105.00350083481447,
+        123.01394948026068
+      ],
+      "N_concentration_ratio": [
+        2.08,
+        2.1
+      ],
+      "negative_control": "mixed compost origin, not air provenance",
+      "second_comparator": "https://doi.org/10.65411/rst.2026.267716",
+      "accepted": {
+        "air_N_provenance": null,
+        "qualified_nutrient_output": null,
+        "actual_cost": null
+      },
+      "document": "research/operations/PG_R160_AIR_N_POT_YIELD_DENOMINATOR_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R160",
+      "source": "https://doi.org/10.1016/j.resconrec.2024.107952",
+      "rights": "unknown; facts only",
+      "reported_net_kgCO2e_per_t_straw": -15,
+      "converted_kgCO2e_per_kg_straw": -0.015,
+      "synthetic_nonidentification": [
+        [
+          -30,
+          15
+        ],
+        [
+          -100,
+          85
+        ]
+      ],
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "actual_product_LCA": null,
+        "economics": null
+      },
+      "document": "research/operations/PG_R160_FUEL_COPRODUCT_LCA_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R160",
+      "source": "https://ghanascience.gov.gh/wp-content/uploads/2023/08/33rd-Biennial-Conference-Book-of-Abstract.pdf#page=104",
+      "rights": "unknown; facts only",
+      "material": "Digitaria exilis grain, Ghana; not Pangola",
+      "historical_formulation_count": 9,
+      "historical_similar_count": 6,
+      "descriptive_formulation_fraction": 0.6666666666666666,
+      "historical_panel_size": 90,
+      "negative_control": "formulation fraction is not participant fraction or food safety",
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no indexed result; not absence"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R160_FOOD_GHANA_CONFERENCE_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R160 (four distinct primary streams)
+- CORE historic beef budget rank reversal; AIR-N pot yield denominator and mixed source; FUEL coproduct LCA net; FOOD Ghana white fonio conference and Kenya monitoring. [Core](datasets/pg-core-r160-wallum-budget.json), [special](datasets/pg-r160-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R159 (four distinct primary streams)
 - CORE Pangola seasonal price parity; AIR-N distinct nutrient-cycle indices; FUEL temporal LCA scope; FOOD Ghana black fonio grain and Kenya monitoring. [Core](datasets/pg-core-r159-silkwood-seasonal.json), [special](datasets/pg-r159-mandatory-lane-evidence.json). Actual endpoints held.
 

@@ -1,0 +1,48 @@
+{
+  "task_id": "PG-CORE-R160",
+  "stream": "A",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "88299c37147ce64daa400978399533584cd9b8f1",
+  "source": {
+    "authors": "Michell, Bryan, Evans",
+    "year": 1972,
+    "url": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%206%20No%203/Vol%206%5B3%5D%20Paper%203%20Michell.pdf",
+    "rights": "unknown; facts only",
+    "scope": "visually read printed177,181 historical beef budget"
+  },
+  "groups": [
+    "low N",
+    "high N",
+    "legume"
+  ],
+  "annual_gain_kg_ha": [
+    699,
+    1106,
+    507
+  ],
+  "modeled_irr_percent": [
+    4.5,
+    2.6,
+    2.8
+  ],
+  "sensitivity_irr_percent": [
+    6.3,
+    4.2,
+    5.4
+  ],
+  "year8_operating_cost": [
+    69402,
+    107806,
+    46158
+  ],
+  "high_low_gain_ratio": 1.5822603719599428,
+  "high_low_irr_pp": -1.9,
+  "high_low_cost_delta": 38404,
+  "accepted": {
+    "actual_current_price": null,
+    "actual_grower_cost": null,
+    "paid_lot": null,
+    "profit": null
+  },
+  "document": "research/operations/PG_CORE_R160_WALLUM_BUDGET_RANK_SCOPE_2026-12-31.md"
+}
