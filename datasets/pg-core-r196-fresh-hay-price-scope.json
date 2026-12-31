@@ -1,0 +1,19 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 196,
+  "date": "2027-01-01",
+  "parent": "c6c6868cd000972054e14664e70986366b2ab861",
+  "qualified_actual": null,
+  "id": "PG-CORE-R196",
+  "source": "research/operations/PG_CORE_R196_FRESH_HAY_ABSTRACT_BODY_PRICE_2027-01-01.md",
+  "hay_abstract_price": 2.23,
+  "hay_body_price": 2.24,
+  "hay_proxy_gross": [
+    9131.180999999999,
+    9172.128
+  ],
+  "hay_report_gross": 9065.36,
+  "fresh_proxy_gross": 8260.168599999999,
+  "fresh_report_gross": 8068.75,
+  "actual_sale_join": null
+}

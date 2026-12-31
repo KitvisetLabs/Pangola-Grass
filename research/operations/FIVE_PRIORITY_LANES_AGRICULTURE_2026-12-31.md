@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R196 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R196](PG_CORE_R196_FRESH_HAY_ABSTRACT_BODY_PRICE_2027-01-01.md)
+- [PG-AIR-N-R196](PG_R196_AIR_N_PLANT_SOIL_SOURCE_PARTITION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R196](PG_R196_FUEL_NATIONAL_PROJECTION_DENOMINATOR_2027-01-01.md)
+- [PG-FOOD-R196](PG_R196_FOOD_EXTRACTABLE_CARBOHYDRATE_IDENTITY_2027-01-01.md)
+- [Original core data](../../datasets/pg-core-r196-fresh-hay-price-scope.json); [three special lanes](../../datasets/pg-r196-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R195 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R195](PG_CORE_R195_HAY_SALE_SCOPE_RECONCILIATION_2027-01-01.md)
 - [PG-AIR-N-R195](PG_R195_AIR_N_CULTIVAR_TRACER_CONTRAST_2027-01-01.md)
