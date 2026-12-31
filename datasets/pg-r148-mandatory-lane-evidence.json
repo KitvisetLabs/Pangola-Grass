@@ -1,0 +1,88 @@
+{
+  "round": "R148",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "810d2cedb721c20fad55f0b86ab3619770cb5d48",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1017/S0014479700001514",
+      "scope": "Cassman et al 1996 primary publisher summary, rice long-term residual and crop yield",
+      "rights": "specific reuse terms not confirmed",
+      "reported": {
+        "crop_count_range": [
+          19,
+          22
+        ],
+        "subsequent_seasons": 2,
+        "soil_N_increase_straw_relative_to_green_pct": [
+          50,
+          150
+        ]
+      },
+      "computed": {
+        "relative_ratio_range": [
+          1.5,
+          2.5
+        ],
+        "synthetic_green_N_increase": 10,
+        "synthetic_straw_increase_range": [
+          15,
+          25
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.biombioe.2024.107439",
+      "scope": "Patel Singh 2024 primary publisher abstract, cradle-to-gate ethanol comparator excludes cultivation",
+      "rights": "reuse license not established",
+      "reported": {
+        "NER_rice": 1.2,
+        "NER_corn": 3.1,
+        "NER_cassava": 3.28,
+        "GHG_corn_kgCO2e_L": 0.37,
+        "GHG_cassava_kgCO2e_L": 1.1,
+        "GHG_rice": null
+      },
+      "computed": {
+        "corn_to_rice_NER": 2.5833333333333335,
+        "cassava_to_rice_NER": 2.7333333333333334,
+        "comparator_GHG_gap": 0.73
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.carbpol.2026.125517",
+      "scope": "Wang et al Sep 2026 wheat starch gel 14 varieties, primary publisher abstract not Pangola",
+      "rights": "purchase/access offered; reuse license not established",
+      "reported": {
+        "varieties": 14,
+        "final_digestibility_pct": [
+          77.71,
+          79.72
+        ],
+        "comparators": [
+          "short-chain amylopectin",
+          "long-chain amylose"
+        ]
+      },
+      "computed": {
+        "delta_pp": 2.010000000000005,
+        "relative_pct": 2.58653969888046,
+        "conditional_undigested_complements_pct": [
+          22.290000000000006,
+          20.28
+        ]
+      },
+      "kenya": {
+        "IR": "Salome Njeri native query failed",
+        "OPAC": "Salome Njeri native query failed",
+        "KIPI_KEBS": "indexed search no matching official result"
+      },
+      "accepted": null
+    }
+  ]
+}

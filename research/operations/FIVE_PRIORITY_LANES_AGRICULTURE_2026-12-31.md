@@ -199,3 +199,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R147 PG-BIOMASS-FUEL](PG_R147_FUEL_FEEDSTOCK_COMPARATOR_SCOPE_2026-12-31.md)
 - [R147 PG-FOOD](PG_R147_FOOD_COPRODUCT_COMPARISON_KENYA_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r147-mandatory-lane-evidence.json)
+
+
+## R148 substantive follow-up
+- [R148 PG-AIR-N](PG_R148_AIR_N_RESIDUAL_YIELD_SCOPE_2026-12-31.md)
+- [R148 PG-BIOMASS-FUEL](PG_R148_FUEL_NER_FEEDSTOCK_SCOPE_2026-12-31.md)
+- [R148 PG-FOOD](PG_R148_FOOD_WHEAT_NETWORK_KENYA_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r148-mandatory-lane-evidence.json)

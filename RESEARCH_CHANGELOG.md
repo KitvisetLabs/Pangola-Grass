@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R148
+- Rice residual N versus yield; feedstock-specific energy ratios; 2026 wheat structure comparator and Kenya monitoring. [Evidence](datasets/pg-r148-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R147
 - Azolla fresh mass/N interval, comparator-specific fuel LCA, Li2026 coproduct concentration and Kenya follow-up. [Evidence](datasets/pg-r147-mandatory-lane-evidence.json). No physical trial.
 
