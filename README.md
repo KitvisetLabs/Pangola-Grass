@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R166 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R166](research/operations/PG_CORE_R166_GHANA_DIGESTIBLE_DM_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R166](research/operations/PG_R166_AIR_N_EMISSION_RECOVERY_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R166](research/operations/PG_R166_FUEL_THAI_PADDY_BOUNDARY_SCOPE_2026-12-31.md)
+- [PG-FOOD-R166](research/operations/PG_R166_FOOD_FONIO_VARIETY_BLEND_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](datasets/pg-core-r166-ghana-digestible-dm.json); [three special lanes](datasets/pg-r166-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R165 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R165](research/operations/PG_CORE_R165_CONTINUOUS_GRAZING_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R165](research/operations/PG_R165_AIR_N_ANNUAL_POTENTIAL_SCOPE_2026-12-31.md)

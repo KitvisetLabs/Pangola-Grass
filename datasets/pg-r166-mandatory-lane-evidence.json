@@ -1,0 +1,102 @@
+{
+  "round": "R166",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "af7077326746e8b3537012322616c19beba554b6",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R166",
+      "file": "PG_R166_AIR_N_EMISSION_RECOVERY_SCOPE_2026-12-31.md",
+      "title": "การสูญเสีย N กับการดูดใช้ N คนละตัวชี้วัด",
+      "source": "Yang G, Ji H, Sheng J, Zhang Y, Feng Y, Guo Z, Chen L (2020) Science of the Total Environment 743:140799",
+      "doi": "10.1016/j.scitotenv.2020.140799",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32673926/",
+      "rights": "Original author abstract on PubMed; reuse license not verified, factual paraphrase only.",
+      "scope": "Two-year rice field study. Source reported relative ammonia volatilization reductions with Azolla alone 25.2%, comparator 43.3%, combined 54.6%; combined yield +9.0–9.7%, apparent N recovery +66.0–71.3%. No chemical protocol/dose or local recommendation.",
+      "inputs": {
+        "azolla_reduction": 25.2,
+        "other_reduction": 43.3,
+        "combined_reduction": 54.6
+      },
+      "derived": {
+        "azolla_remaining_index": 74.8,
+        "other_remaining_index": 56.7,
+        "combined_remaining_index": 45.4,
+        "combined_vs_azolla_reduction_pp": 29.400000000000002,
+        "independence_model_remaining": 42.41159999999999
+      },
+      "control": "Independent multiplicative model 42.4116 is synthetic, not observed; differences do not establish interaction significance. Apparent N recovery is not atmospheric isotope provenance; yield cannot identify air-fixed N.",
+      "next": "Obtain actual recipient crop isotope balance and environmental retention, distinguish applied N from fixed N.",
+      "accepted": {
+        "qualified_fertilizer": null,
+        "air_N_delivered": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R166",
+      "file": "PG_R166_FUEL_THAI_PADDY_BOUNDARY_SCOPE_2026-12-31.md",
+      "title": "ต้นทางนาข้าวกับปลายทางเชื้อเพลิงไม่ใช้ตัวหารเดียวกัน",
+      "source": "Yodkhum S, Sampattagul S, Gheewala SH (2018) Environmental Science and Pollution Research 25:17654–17664",
+      "doi": "10.1007/s11356-018-1961-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29667059/",
+      "rights": "Original author abstract, source reuse license not verified; factual derivation only.",
+      "scope": "Chiang Mai cooperative 2016 cradle-to-farm-gate LCA: 0.64kg CO2-eq/kg paddy, 1.80MJ/kg paddy and 0.42g PM10-eq/kg paddy. Study compares straw management incl burning, incorporation and electricity; no finished fuel measurements.",
+      "inputs": {
+        "ghg_per_kg_paddy": 0.64,
+        "mj_per_kg_paddy": 1.8,
+        "pm_g_per_kg_paddy": 0.42,
+        "synthetic_paddy_kg": 1000
+      },
+      "derived": {
+        "ghg_per_1000kg": 640,
+        "energy_MJ_per_1000kg": 1800,
+        "PM10_kg_per_1000kg": 0.42
+      },
+      "control": "Synthetic allocation example: 640kg ×0.1 /500kg hypothetical straw=.128kg/kg straw vs ×0.2=.256, not study data. Paddy crop inventory cannot be assigned to Pangola or finished fuel without allocation and fuel product-specific boundaries.",
+      "next": "Retrieve management scenario results and full functional units; seek finished-fuel independently verified product LCA.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "actual_pangola_LCA": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R166",
+      "file": "PG_R166_FOOD_FONIO_VARIETY_BLEND_KENYA_SCOPE_2026-12-31.md",
+      "title": "แยกแป้งรวม แป้งย่อยได้ และแป้งทนการย่อย",
+      "source": "Aryee ANA, Ovai B, Aryal A (2026) Cereal Chemistry 103:365–382, published 6 April",
+      "doi": "10.1002/cche.70057",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/cche.70057",
+      "rights": "Indexed publisher primary abstract; direct open failed. License not verified; facts and original arithmetic only.",
+      "scope": "Whole-milled fonio grain Niata single (NFF) vs tout venant mixture (TFF), not vegetative Pangola fresh/dry or Kenya grass ugali, Ghana comparator research not same source as Ocloo. TFF total starch44.69%, digestible38.62%; NFF resistant9.66%. In vitro protein digestibility NFF67.98%, TFF67.52%.",
+      "inputs": {
+        "TFF_total": 44.69,
+        "TFF_digestible": 38.62,
+        "NFF_resistant": 9.66,
+        "NFF_protein_digestibility": 67.98,
+        "TFF_protein_digestibility": 67.52
+      },
+      "derived": {
+        "conditional_TFF_difference": 6.07,
+        "TFF_digestible_over_total": 0.8641754307451331,
+        "protein_digestibility_delta_pp": -0.46000000000000796
+      },
+      "control": "6.07 percentage point residue is conditional on matched analytical bases; cannot establish resistant starch exact value without method and fraction definitions. NFF 9.66 must never be subtracted from TFF total. No starch production, safety or consumption claim.",
+      "next": "Obtain full source tables and isolate plant-part and analytical identity, contaminants, species voucher and legally qualified food endpoints before food claims.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "IR/OPAC unavailable; indexed KIPI query no verified patent record, KEBS returned unrelated results. No proof of absence or verified species. Credit Faith Wandia, Salome Njeri, Innocent Bahati and Edgar Ruto per NACOSTI. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R166 (four distinct primary streams)
+- CORE Ghana digestible DM historical scope; AIR-N emission and recovery metrics; FUEL Thai paddy inventory boundary; FOOD fonio grain variety/mixture starch and Kenya monitoring. [Core](datasets/pg-core-r166-ghana-digestible-dm.json), [special](datasets/pg-r166-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R165 (four distinct primary streams)
 - CORE continuous grazing area/per-steer comparison; AIR-N annualized biomass N potential; FUEL Taiwan ethanol LCA denominator; FOOD fonio mineral concentration and Kenya monitoring. [Core](datasets/pg-core-r165-continuous-grazing.json), [special](datasets/pg-r165-mandatory-lane-evidence.json). Actual endpoints held.
 
