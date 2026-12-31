@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R189 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R189](PG_CORE_R189_TABLE4_TABLE5_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R189](PG_R189_AIR_N_MATURITY_PARTITION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R189](PG_R189_FUEL_ENERGY_REFERENCE_SCOPE_2027-01-01.md)
+- [PG-FOOD-R189](PG_R189_FOOD_NATIVE_LEAF_MASS_RATE_RECONCILIATION_2027-01-01.md)
+- [Original core data](../../datasets/pg-core-r189-table4-table5-scope.json); [three special lanes](../../datasets/pg-r189-mandatory-lane-evidence.json); actual qualified endpoints null. R188 rights correction retained.
+
 ## R188 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R188](PG_CORE_R188_GROUP_CATEGORY_DELTA_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R188](PG_R188_AIR_N_TRACER_CONCENTRATION_RANK_2027-01-01.md)

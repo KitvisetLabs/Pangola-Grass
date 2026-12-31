@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R189 core agronomy evidence](pg-core-r189-table4-table5-scope.json)
+- [R189 separate three special lanes](pg-r189-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R188 core agronomy evidence](pg-core-r188-group-category-delta.json)
 - [R188 separate three special lanes](pg-r188-mandatory-lane-evidence.json) — qualified endpoints null.
 

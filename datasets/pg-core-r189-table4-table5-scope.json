@@ -1,0 +1,58 @@
+{
+  "round": 189,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "1c46566fda6811133ff56c566cdf159e429e4d22",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=162",
+    "additional": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=164",
+    "scope": "DLD2553 Chomchai et al Table4 dry yield and protein, separate Table5 three-harvest group cost/output definition, same cohort labels but differing harvest scope",
+    "rights": "public government archive; reuse license unverified; facts only",
+    "observed": {
+      "table4_dry_yield": [
+        629.4,
+        717.8,
+        838.3,
+        778.5
+      ],
+      "table4_CP_percent": [
+        7.52,
+        8.73,
+        8.35,
+        8.14
+      ],
+      "table5_dry_yield": [
+        662.5,
+        729.7,
+        834.2,
+        756.5
+      ]
+    },
+    "computed": {
+      "table4_vs_table5_yield_diff": [
+        -33.1,
+        -11.9,
+        4.1,
+        22
+      ],
+      "table4_within_groups_yield_diff": [
+        88.4,
+        -59.8
+      ],
+      "table5_within_groups_yield_diff": [
+        67.2,
+        -77.7
+      ],
+      "conditional_table4_protein_kg": [
+        47.33088,
+        62.66394,
+        69.99805,
+        63.3699
+      ]
+    },
+    "negative": "products of marginal means not observed protein mass, no paired cost for Table4 (Table5 cannot be attached); R186–188 cost discrepancy holds",
+    "next": "Find individual harvest IDs and weights; no feeding advice or current price.",
+    "task": "PG-CORE-R189",
+    "qualified_actual": null
+  }
+}

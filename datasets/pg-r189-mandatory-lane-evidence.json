@@ -1,0 +1,120 @@
+{
+  "round": 189,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "1c46566fda6811133ff56c566cdf159e429e4d22",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://academic.oup.com/plphys/article/68/1/48/6079769",
+      "additional": "https://pubmed.ncbi.nlm.nih.gov/16661887/",
+      "doi": "10.1104/pp.68.1.48",
+      "scope": "Eskew Eaglesham App1981 primary author abstract, rice-flooded soil direct atmospheric-origin tracer retained at maturity",
+      "rights": "author abstract accessible, exact article reuse license unverified; facts only. R188 Okamoto license correction CC BY-NC-ND4.0 retained.",
+      "observed": {
+        "panicle_percent": 11.3,
+        "roots_percent": 2.3,
+        "subsurface_soil_percent": 80.7
+      },
+      "computed": {
+        "partial_sum": 94.3,
+        "residual": 5.7,
+        "plant_known_part": 13.6,
+        "conditional_upper_plant_if_all_unreported_is_plant": 19.3,
+        "panicle_root_ratio": 4.91304347826087
+      },
+      "negative": "unreported residual not zero, no identified compartment; conditional plant upper assumes closed disjoint partition and all remainder plant, not measured; label distribution not absolute nitrogen mass or device performance",
+      "next": "Recover full primary partition row and same growth-stage sample IDs; preserve R176.",
+      "task": "PG-AIR-N-R189",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.jstage.jst.go.jp/article/lca/5/4/5_501/_pdf#page=1",
+      "doi": "10.3370/lca.5.501",
+      "scope": "Yang and Sagisaka2009 primary synopsis, R142 lineage. High-level modeled energy/output 1GJ ethanol; excludes rice cultivation as unused residue; reference gasoline relative reduction",
+      "rights": "published PDF accessible; reuse permission unverified; facts/arithmetic only",
+      "observed": {
+        "energy_MJ_per_GJ_ethanol": 728,
+        "emission_kgCO2_per_GJ": 39,
+        "energy_reduction_vs_gasoline_pct": 39,
+        "CO2_reduction_vs_gasoline_pct": 51,
+        "cost_JPY_L": 181,
+        "printed_cost_share": [
+          68,
+          30
+        ]
+      },
+      "computed": {
+        "energy_input_output_ratio": 0.728,
+        "CO2_g_per_MJ": 39,
+        "conditional_reference_energy_MJ_GJ": 1193.4426229508197,
+        "conditional_reference_emission_kg_GJ": 79.59183673469389,
+        "conditional_cost_component_JPY_L": [
+          123.08000000000001,
+          54.3,
+          3.62
+        ]
+      },
+      "negative": "reference inferred from rounded reductions, not observed gasoline table; cultivation excluded; shares not exact exhaustive, remainder conditional. R183 Roy units and R185 Boro share unresolved; no product qualification.",
+      "next": "Find exact original reference table and cultivation-included boundary; no operational fuel production.",
+      "task": "PG-BIOMASS-FUEL-R189",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "additional": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1399-3054.1980.tb02642.x",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x",
+      "scope": "Chatterton & Silvius1980 original author-hosted OCR Table2 p143 named D.decumbens leaf, R188 native mass; source interval 1 to6h, separate plants per time; attempted publisher PDF and original visual unavailable",
+      "rights": "article reuse permission unverified; facts only; no full table or copied original",
+      "observed": {
+        "starch_content_at6_mass_mg100mgDW": [
+          8.6,
+          18
+        ],
+        "rate_mass_mg100mgDW_h": [
+          0.65,
+          1.87
+        ],
+        "starch_content_at6_area_mg_dm2": [
+          23.3,
+          45.8
+        ],
+        "rate_area_mg_dm2_h": [
+          2,
+          5.3
+        ],
+        "interval_h": 5
+      },
+      "computed": {
+        "conditional_difference_mass": [
+          3.25,
+          9.35
+        ],
+        "conditional_difference_area": [
+          10,
+          26.5
+        ],
+        "conditional_initial_mass": [
+          5.35,
+          8.65
+        ],
+        "conditional_initial_area": [
+          13.3,
+          19.3
+        ],
+        "conditional_initial_mass_ratio": 1.6168224299065421,
+        "conditional_initial_area_ratio": 1.4511278195488722
+      },
+      "negative": "end minus mean-rate×interval is a conditional group reconstruction not a measured initial value; no same-leaf tracking, no stem or fresh-basis mass, no voucher, safety or product yield. R188 exact leaf mass retained.",
+      "next": "Find visual original Table2 and underlying 1h means; native authenticated fresh/dry leaf and stem starch assay; Kenya primary inquiry.",
+      "task": "PG-FOOD-R189",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183_R188": "unit/boundary and source scope discrepancies retained",
+    "R188_Okamoto": "CC BY-NC-ND4.0",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}
