@@ -1,0 +1,5 @@
+# ช่องทางจำหน่ายและหลักฐานการชำระเงินจริง
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-CORE-R203 · A original · parent 50816ed13de2e8ff3c2bad287073438b0bf7e9bc
+
+Chomchai, DLD June2553 document53(2)-0214-089 [printed p52](https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=52), lines1047–1063: three distinct historical channel roles direct, cooperative with possible dividend, intermediary with field pickup. Source official historical discussion, not actual linked receipts; rights unknown, facts only. Distinguish grower net settlement from buyer gross amount and cooperative contingent dividend. Synthetic 100 gross each: direct seller cost10 gives90; cooperative withheld8 plus possible later dividend0 or5 gives92 or97; intermediary gross purchase85 and seller cost0 gives85. No channel effect inferred; current actual costs/prices/paid weight unknown. Negative: one lot appears in intermediary purchase and onward resale; not two producer deliveries. Next matched anonymized lot ID, paid date, weight and nonduplicated receipts. Preserve R202 freight denominator hold. Actual paid lot null.

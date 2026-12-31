@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R203 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R203](PG_CORE_R203_CHANNEL_SETTLEMENT_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R203](PG_R203_AIR_N_ROOT_TRACER_PARTITION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R203](PG_R203_FUEL_TRANSPORT_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R203](PG_R203_FOOD_STARCH_REMAINING_FRACTION_2027-01-01.md)
+- [Original core data](../../datasets/pg-core-r203-channel-settlement.json); [three special lanes](../../datasets/pg-r203-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R202 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R202](PG_CORE_R202_HISTORIC_TRANSPORT_DENOMINATOR_2027-01-01.md)
 - [PG-AIR-N-R202](PG_R202_AIR_N_DNA_CDNA_SCOPE_2027-01-01.md)

@@ -1,0 +1,21 @@
+{
+  "round": 203,
+  "date_ict": "2027-01-01",
+  "parent": "50816ed13de2e8ff3c2bad287073438b0bf7e9bc",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A",
+  "id": "PG-CORE-R203",
+  "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=52",
+  "channels": [
+    "direct",
+    "cooperative",
+    "intermediary"
+  ],
+  "synthetic": {
+    "direct_net": 90,
+    "cooperative_net_without_dividend": 92,
+    "cooperative_net_with_dividend": 97,
+    "intermediary_net": 85
+  },
+  "qualified_actual": null
+}

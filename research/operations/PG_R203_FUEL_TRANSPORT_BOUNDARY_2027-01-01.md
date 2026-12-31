@@ -1,0 +1,5 @@
+# เชื้อเพลิงชีวมวล: ขอบเขตการขนส่งใน LCA
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R203 · B special · parent 50816ed13de2e8ff3c2bad287073438b0bf7e9bc
+
+Jayasundara, Jayasinghe & Rathnayake preprint [DOI10.21203/rs.3.rs-1095932/v1](https://doi.org/10.21203/rs.3.rs-1095932/v1) [Table6 p35 PDF36](https://assets-eu.researchsquare.com/files/rs-1095932/v1_covered.pdf?c=1640716327#page=36), CC BY4.0 preprint only. Three transportation categories 43.48,43.87,34.57 kgCO2e/FU sum121.92 exactly. Shares 35.6627%, 35.9826%, 28.3547%; feedstock-only vs all transport differs 78.44 kgCO2e/FU. FU modeled 1000 L ethanol; transport share of credited net total 121.92/584.76=0.208496. This quotient not gross emissions allocation; no independent comparative logistics, route or actual Pangola gasoline/diesel. Previous 5.94/5.49, R183 kg/L and R185 discrepant percentage holds retained. No production details. Qualified actual null; next original product-specific LCA and matched boundaries.

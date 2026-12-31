@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R203 (four distinct primary streams)
+- CORE distinct settlement roles; AIR root tracer conditional partition; FUEL transport inventory boundary; FOOD relative leaf starch retention and Hunter/Kenya holds. [Core](datasets/pg-core-r203-channel-settlement.json), [special](datasets/pg-r203-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R202 (four distinct primary streams)
 - CORE transport denominator; AIR DNA/cDNA distinction; FUEL product vs aggregate credit; FOOD enzyme-form vs activity distinction and Hunter/Kenya holds. [Core](datasets/pg-core-r202-transport-denominator.json), [special](datasets/pg-r202-mandatory-lane-evidence.json). Actual endpoints held.
 

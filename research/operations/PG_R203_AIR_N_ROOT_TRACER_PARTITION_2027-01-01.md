@@ -1,0 +1,5 @@
+# ไนโตรเจนจากอากาศ: สัดส่วนตรึงในรากข้าว
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-AIR-N-R203 · B special · parent 50816ed13de2e8ff3c2bad287073438b0bf7e9bc
+
+Hara et al. (2022), mBio 13(3), [DOI10.1128/mbio.01255-22](https://doi.org/10.1128/mbio.01255-22), [indexed publisher result and Table S2 discussion](https://journals.asm.org/doi/abs/10.1128/mbio.01255-22), CC BY4.0 article, supplement not independently opened. Reported methane-associated root fixation component .49 µmol N2 /g root weight/day, 65% of total in the comparison; conditional total .49/.65=.753846 and complementary .263846, not exact original table entries because both figures rounded. Separate single-cell and bulk tissue observations, don't infer fraction of season-long rice plant nitrogen or atmospheric-derived fertilizer delivery. No assay procedure or chemical synthesis. Preserve R201 soil-only mass denominator and R202 DNA/cDNA distinctions. Next exact supplement value and sample denominator; qualified crop uptake/fertilizer null.
