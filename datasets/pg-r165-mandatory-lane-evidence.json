@@ -1,0 +1,101 @@
+{
+  "round": "R165",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "2a94fa535e84b38a906820a3f84413b6facc2b53",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R165",
+      "file": "PG_R165_AIR_N_ANNUAL_POTENTIAL_SCOPE_2026-12-31.md",
+      "title": "ผลผลิตชีวมวลและ N ต่อปีเป็นศักยภาพ ไม่ใช่ปุ๋ยที่พืชรับ",
+      "source": "Brouwer et al. (2017) Frontiers in Plant Science 8:442, Figures 1–2 and Discussion",
+      "doi": "10.3389/fpls.2017.00442",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.00442/full",
+      "rights": "CC BY per publisher; attributed factual derivation, no source figures copied.",
+      "scope": "Azolla filiculoides nitrogen-fertilizer-independent experimental biomass and annual potential, not a field-year crop fertilizer balance. Author reports dry biomass potential 35 t/ha/year and measured N concentration 3.5% DW.",
+      "inputs": {
+        "annual_potential_kg_DW_ha": 35000,
+        "n_fraction_DW": 0.035,
+        "rounded_author_N_potential_kg_ha": 1200
+      },
+      "derived": {
+        "conditional_biomass_N_kg_ha_year": 1225.0000000000002,
+        "delta_to_rounded_reference": 25.000000000000227
+      },
+      "control": "Annualized potential is neither actual annual field harvest nor nitrogen delivered to Pangola. Synthetic 40% retained in a recipient crop would give 490 kg from the arithmetic 1225, but 40% is arbitrary/unmeasured and not an agronomic recommendation.",
+      "next": "Seek measured field recipient crop isotope balance and complete environmental/retention accounting.",
+      "accepted": {
+        "field_annual_air_N_delivered": null,
+        "pangola_N_uptake": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R165",
+      "file": "PG_R165_FUEL_TAIWAN_LCA_DENOMINATOR_SCOPE_2026-12-31.md",
+      "title": "การเปรียบเทียบ LCA ต้องล็อกตัวหารและชนิดเชื้อเพลิง",
+      "source": "Chang FC, Lin LD, Ko CH, Hsieh HC, Yang BY, Chen WH, Hwang WS (2017) Journal of Cleaner Production 143:973–979",
+      "doi": "10.1016/j.jclepro.2016.12.024",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/40d91469-2a5b-44c1-83d1-d52d2c95700a",
+      "rights": "© 2016 Elsevier; university bibliographic abstract and publisher abstract; reuse license not confirmed, no copied tables.",
+      "scope": "Taiwan LCA rice straw/Napier/Eucalyptus ethanol feedstocks. Abstract weight-based environmental burden reported 47% and 28% lower than rice respectively; ranking differs for acreage and ethanol-yield units.",
+      "inputs": {
+        "rice_normalized": 100,
+        "napier_reduction_pct": 47,
+        "eucalyptus_reduction_pct": 28
+      },
+      "derived": {
+        "napier_weight_index": 53,
+        "eucalyptus_weight_index": 72,
+        "conditional_ratio": 0.7361111111111112,
+        "delta_index": 19
+      },
+      "control": "Synthetic per-weight index 53 with area yield multiplier 2 gives 106 versus reference 100, demonstrating possible ranking reversal; no actual study area yield inferred. Ethanol and pellet/pulp products are not gasoline/diesel and Napier is not Pangola.",
+      "next": "Find source table functional units and direct finished-product gasoline/diesel lifecycle data including signed coproduct boundaries; no production or equipment instructions.",
+      "accepted": {
+        "pangola_finished_gasoline": null,
+        "pangola_finished_diesel": null,
+        "qualified_lca": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R165",
+      "file": "PG_R165_FOOD_FONIO_MINERAL_MATRIX_KENYA_SCOPE_2026-12-31.md",
+      "title": "แยกความเข้มข้นแร่ธาตุจากการคงมวลและความปลอดภัย",
+      "source": "Koreissi Y, Fanou-Fogny NML, Hulshof PJM, Brouwer ID (2013) Journal of Food Composition and Analysis 29:134–143",
+      "doi": "10.1016/j.jfca.2012.07.010",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0889157512001330",
+      "rights": "Publisher abstract and limited section snippets; full license unknown; facts and calculation only.",
+      "scope": "Mali twelve Digitaria exilis grain landraces, not Ghana black fonio, not Kenya grass ugali, not fresh/dry Pangola vegetative biomass. Abstract dry-basis Fe/Zn/phytate before vs reported processed values mg/100g: 34.6/3.2/513.7 to 1.3/2.2/129.2. Source notes phytate/Fe molar ratio in processed products above 1; no human safety or absorption trial established by that ratio.",
+      "inputs": {
+        "Fe_initial": 34.6,
+        "Fe_final": 1.3,
+        "Zn_initial": 3.2,
+        "Zn_final": 2.2,
+        "phytate_initial": 513.7,
+        "phytate_final": 129.2
+      },
+      "derived": {
+        "Fe_concentration_ratio": 0.03757225433526012,
+        "Zn_concentration_ratio": 0.6875,
+        "phytate_concentration_ratio": 0.25150866264356625
+      },
+      "control": "Synthetic dry mass recovery 0.5 would imply Fe mass retention 0.5*1.3/34.6, not 1.3/34.6; mass yield is not provided in abstract. Neither available carbohydrate nor mineral data establishes starch conversion or edible Pangola.",
+      "next": "Obtain species voucher, plant part, analytical starch and complete harm/contaminant review before any food endpoint; retain Ghana grain comparator and Kenya originals separately.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "Native IR and OPAC inaccessible this round. Indexed KIPI/KEBS search returned unrelated patent-agent directory, no verified matching record. No claim of absence. Faith Wandia, Salome Njeri, Innocent Bahati, Edgar Ruto credited to NACOSTI; no exact species/part or product clearance. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_verified_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}

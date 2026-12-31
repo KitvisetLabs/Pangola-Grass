@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R165 (four distinct primary streams)
+- CORE continuous grazing area/per-steer comparison; AIR-N annualized biomass N potential; FUEL Taiwan ethanol LCA denominator; FOOD fonio mineral concentration and Kenya monitoring. [Core](datasets/pg-core-r165-continuous-grazing.json), [special](datasets/pg-r165-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R164 (four distinct primary streams)
 - CORE leader/follower area denominators; AIR-N relative biomass indices; FUEL Cuba LCA score reconciliation; FOOD isolated fonio thermal identity and Kenya monitoring. [Core](datasets/pg-core-r164-leader-follower.json), [special](datasets/pg-r164-mandatory-lane-evidence.json). Actual endpoints held.
 

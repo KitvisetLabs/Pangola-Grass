@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R165 core agronomy evidence](pg-core-r165-continuous-grazing.json)
+- [R165 separate three special lanes](pg-r165-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R164 core agronomy evidence](pg-core-r164-leader-follower.json)
 - [R164 separate three special lanes](pg-r164-mandatory-lane-evidence.json) — qualified endpoints null.
 
