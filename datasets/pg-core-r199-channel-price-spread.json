@@ -1,0 +1,27 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 199,
+  "date": "2027-01-01",
+  "parent": "6114da3b4bba9778ddc22a862a9bb48dd7c9f219",
+  "qualified_actual": null,
+  "id": "PG-CORE-R199",
+  "source": "research/operations/PG_CORE_R199_HISTORIC_CHANNEL_PRICE_SPREAD_2027-01-01.md",
+  "historical_purchase_price_kg": [
+    4,
+    4.5
+  ],
+  "historical_sale_price_kg": 5,
+  "conditional_gross_spread_kg": [
+    0.5,
+    1
+  ],
+  "synthetic_bale_weight": [
+    18,
+    22
+  ],
+  "synthetic_price_kg": [
+    5.555555555555555,
+    4.545454545454546
+  ],
+  "actual_sale_join": null
+}

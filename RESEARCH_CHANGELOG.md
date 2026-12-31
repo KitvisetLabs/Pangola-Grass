@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R199 (four distinct primary streams)
+- CORE historic channel spread/credit risk; AIR-N acidic paddy isotope partition; FUEL preprint exact energy denominator and rights; FOOD leaf starch acclimation and Hunter/Kenya holds. [Core](datasets/pg-core-r199-channel-price-spread.json), [special](datasets/pg-r199-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R198 (four distinct primary streams)
 - CORE historic program valuation weighting; AIR-N surface soil tracer bound; FUEL net energy waste-credit basis; FOOD starch retention and Hunter/Kenya holds. [Core](datasets/pg-core-r198-program-sales-value.json), [special](datasets/pg-r198-mandatory-lane-evidence.json). Actual endpoints held.
 

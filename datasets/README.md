@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R199 core agronomy evidence](pg-core-r199-channel-price-spread.json)
+- [R199 separate three special lanes](pg-r199-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R198 core agronomy evidence](pg-core-r198-program-sales-value.json)
 - [R198 separate three special lanes](pg-r198-mandatory-lane-evidence.json) — qualified endpoints null.
 

@@ -1,0 +1,55 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 199,
+  "date": "2027-01-01",
+  "parent": "6114da3b4bba9778ddc22a862a9bb48dd7c9f219",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R199",
+      "source": "research/operations/PG_R199_AIR_N_ACIDIC_PADDY_RICE_PARTITION_2027-01-01.md",
+      "total_fixed_kg_ha": [
+        11.65,
+        2.11
+      ],
+      "conditional_plant_soil": [
+        2.92415,
+        8.72585
+      ],
+      "rice_only_actual": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R199",
+      "source": "research/operations/PG_R199_FUEL_PREPRINT_ENERGY_SCOPE_AUDIT_2027-01-01.md",
+      "preprint_rights": "CC BY4.0",
+      "modeled_energy_MJ_m3": [
+        38938.9,
+        46742.8,
+        8512
+      ],
+      "derived_gain": 7803.9000000000015,
+      "ratio": 1.2004139819049846,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R199",
+      "source": "research/operations/PG_R199_FOOD_DAYLENGTH_STARCH_ACCLIMATION_2027-01-01.md",
+      "acclimation_scope": "reported next day Pangola, several days comparison",
+      "synthetic_strata": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "isolated_starch": null,
+      "hunter_original_table": false,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}
