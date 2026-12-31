@@ -1,5 +1,7 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R150 separate original agronomy evidence](pg-core-r150-loei-two-harvest.json)
+
 - [R150 source and arithmetic packet](pg-r150-mandatory-lane-evidence.json) — no qualified outputs.
 
 - [R149 source and arithmetic packet](pg-r149-mandatory-lane-evidence.json) — no qualified outputs.

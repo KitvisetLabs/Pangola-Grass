@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 PG-CORE-R150 (separate original stream)
+- Loei2026 table3/4 two-cut conditional aggregation and current-price hold; [evidence](datasets/pg-core-r150-loei-two-harvest.json). Special AIR-N/FUEL/FOOD kept distinct.
+
 ## 2026-12-31 R150
 - Japanese Azolla area denominator; straw carbon allocation; Kenyan maize texture comparator and continued Kabarak research. [Evidence](datasets/pg-r150-mandatory-lane-evidence.json). No physical trial.
 

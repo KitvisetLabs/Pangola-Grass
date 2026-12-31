@@ -220,3 +220,9 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R150 PG-BIOMASS-FUEL](PG_R150_FUEL_ALLOCATION_SCOPE_2026-12-31.md)
 - [R150 PG-FOOD](PG_R150_FOOD_KENYA_MAIZE_TEXTURE_COMPARATOR_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r150-mandatory-lane-evidence.json)
+
+
+## Dual-stream research / สองสายงานแยกกัน
+Original PG core: agronomy, forage yield/quality, producer economics/market and business evidence. Separately mandatory special PG AIR-N, BIOMASS-FUEL, FOOD lanes; each retains its own source, task, evidence, qualification and handoff. Never count a special output as core or vice versa. Each round report core and each special lane independently (actual outcome or hold; no duplicated progress).
+- [PG-CORE-R150](PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
+- [Core evidence packet](../../datasets/pg-core-r150-loei-two-harvest.json)

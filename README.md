@@ -1,5 +1,10 @@
 # Kitviset Pangola — multilingual static site
 
+## Dual-stream research / สองสายงานแยกกัน
+Original PG core: agronomy, forage yield/quality, producer economics/market and business evidence. Separately mandatory special PG AIR-N, BIOMASS-FUEL, FOOD lanes; each retains its own source, task, evidence, qualification and handoff. Never count a special output as core or vice versa. Each round report core and each special lane independently (actual outcome or hold; no duplicated progress).
+- [PG-CORE-R150](research/operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
+- [Core evidence packet](datasets/pg-core-r150-loei-two-harvest.json)
+
 ## R150 mandatory research outcomes / ผลวิจัยสามสาย
 - [R150 PG-AIR-N](research/operations/PG_R150_AIR_N_AREA_BASIS_SCOPE_2026-12-31.md)
 - [R150 PG-BIOMASS-FUEL](research/operations/PG_R150_FUEL_ALLOCATION_SCOPE_2026-12-31.md)

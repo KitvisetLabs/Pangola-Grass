@@ -1,0 +1,34 @@
+{
+  "round": "R150",
+  "task_id": "PG-CORE-R150",
+  "stream": "original_Pangola_Grass_core_agronomy_producer_economics",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": "https://ph02.tci-thaijo.org/index.php/JSET/article/view/260381",
+  "full_text": "https://ph02.tci-thaijo.org/index.php/JSET/article/download/260381/174672/1056122#page=7",
+  "scope": "Bunpok and Kangkan 2026, Table3/4 2 distinct cuts, 300 and 400 treatment labels only",
+  "rights": "CC BY-NC-ND 4.0; independent factual citation only",
+  "reported": {
+    "treatment_300": {
+      "first_dry_kg_rai": 900,
+      "second_dry_kg_rai": 1040
+    },
+    "treatment_400": {
+      "first_dry_kg_rai": 760,
+      "second_dry_kg_rai": 1100
+    },
+    "first_significance": "p<0.01",
+    "second_significance": "ns"
+  },
+  "computed": {
+    "conditional_sum_300": 1940,
+    "conditional_sum_400": 1860,
+    "difference": 80,
+    "ratio": 1.043010752688172
+  },
+  "limits": [
+    "abstract calls second cut cumulative while Tables 3/4 and results explicitly second cut; arithmetic conditional not reported total",
+    "no variance/covariance of paired total or total significance",
+    "no actual profit or current price"
+  ],
+  "accepted": null
+}
