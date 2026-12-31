@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R180 (four distinct primary streams)
+- CORE Darwin seasonal output; AIR-N Tanzania pool reconciliation; FUEL straw lifecycle range; FOOD fonio genome tissue and Kenya monitoring. [Core](datasets/pg-core-r180-darwin-seasonal-yield.json), [special](datasets/pg-r180-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R179 (four distinct primary streams)
 - CORE dry/protein cross-species margin; AIR-N Japonica denominator; FUEL fallow land economics; FOOD grain geometry and Kenya monitoring. [Core](datasets/pg-core-r179-forage-cross-species-margin.json), [special](datasets/pg-r179-mandatory-lane-evidence.json). Actual endpoints held.
 

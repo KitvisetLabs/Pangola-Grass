@@ -3,6 +3,13 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## R180 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R180](operations/PG_CORE_R180_DARWIN_SEASONAL_YIELD_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R180](operations/PG_R180_AIR_N_TANZANIA_POOL_RECONCILIATION_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R180](operations/PG_R180_FUEL_STRAW_LIFECYCLE_COST_RANGE_SCOPE_2027-01-01.md)
+- [PG-FOOD-R180](operations/PG_R180_FOOD_FONIO_TISSUE_GENOME_SCOPE_2027-01-01.md)
+- [Original core data](../datasets/pg-core-r180-darwin-seasonal-yield.json); [three special lanes](../datasets/pg-r180-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R179 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R179](operations/PG_CORE_R179_FORAGE_CROSS_SPECIES_MARGIN_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R179](operations/PG_R179_AIR_N_JAPONICA_DENOMINATOR_SCOPE_2026-12-31.md)
