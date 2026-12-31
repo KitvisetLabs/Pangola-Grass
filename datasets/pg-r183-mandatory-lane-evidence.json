@@ -1,0 +1,114 @@
+{
+  "round": 183,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "9355429baebe8a3f9df57125e291ca010cd13661",
+  "stream": "B",
+  "records": [
+    {
+      "task": "PG-AIR-N-R183",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378429017316052",
+      "doi": "10.1016/j.fcr.2018.01.015",
+      "source_scope": "Yao et al. 2018 Field Crops Research218:141–149 author abstract, 3-year Taihu common comparator B; compare R135 Yao lineage, no independent-replication claim; labelled fertilizer tracer, not atmospheric N",
+      "rights": "publisher abstract only, reuse permission unverified; facts only",
+      "observed": {
+        "loss_reduction_PA_P_BA": [
+          47,
+          33,
+          18
+        ],
+        "recovery_increase_PA_P_BA": [
+          58,
+          40,
+          22
+        ],
+        "yield_gross_return_increase_PA_P_BA": [
+          13,
+          10,
+          9
+        ]
+      },
+      "computed": {
+        "loss_index": [
+          0.53,
+          0.67,
+          0.82
+        ],
+        "recovery_index": [
+          1.58,
+          1.4,
+          1.22
+        ],
+        "PA_over_P_recovery_index": 1.1285714285714288,
+        "PA_over_P_loss_index": 0.7910447761194029
+      },
+      "negative": "relative loss and recovery have different absolute comparator denominators; cannot sum percentages into closure; fertilizer-labelled tracer is not atmospheric origin",
+      "qualified_actual": null,
+      "next": "Find direct atmospheric-source tracer and full mass balance with same denominator; preserve R176 unresolved Table21."
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R183",
+      "source": "https://agris.fao.org/search/en/records/65dfcb6e63b8185d9caf0708",
+      "doi": "10.1016/j.biombioe.2011.12.013",
+      "source_scope": "Roy et al 2012 Biomass and Bioenergy37:188–195, authors' abstract via NAL/FAO; Koshihikari ethanol, model three scenarios",
+      "rights": "publisher indexed abstract and NAL bibliographic record; no verified redistribution license; facts only",
+      "observed": {
+        "net_energy_GJ_per_m3": [
+          10.43,
+          11.56
+        ],
+        "cost_kJPY_per_m3": [
+          88.54,
+          137.55
+        ],
+        "CO2_as_printed_kg_per_L": [
+          1106.34,
+          1144.94
+        ]
+      },
+      "computed": {
+        "energy_MJ_per_L": [
+          10.43,
+          11.56
+        ],
+        "cost_JPY_per_L": [
+          88.54,
+          137.55
+        ],
+        "cost_span": 49.01,
+        "cost_high_low": 1.5535351253670657,
+        "conditional_if_kg_per_m3_CO2_kg_per_L": [
+          1.10634,
+          1.14494
+        ]
+      },
+      "negative": "source states kg/L unusually large; do not silently correct, only hypothetical conversion if full paper confirms kg/m3; ranges not paired scenarios",
+      "qualified_actual": null,
+      "next": "Locate table original emissions unit and definition; no price or gasoline/diesel qualification."
+    },
+    {
+      "task": "PG-FOOD-R183",
+      "source": "https://journalafsj.com/index.php/AFSJ/article/view/846",
+      "doi": "10.9734/afsj/2026/v25i1846",
+      "source_scope": "Kayalto et al 2026 Asian Food Science Journal25(1):30–39; Chad D. exilis grain flour, author abstract per100g",
+      "rights": "abstract accessible copyright footer all rights reserved; PDF blocked, specific license unverified; facts only",
+      "observed": {
+        "dietary_fiber_g_per100g": 3.82,
+        "total_sugar_g_per100g": 85.46,
+        "ash_g_per100g": 1.53
+      },
+      "computed": {
+        "partial_sum_if_disjoint": 90.81,
+        "unassigned_if_disjoint": 9.19,
+        "sugar_fiber_ratio": 22.3717277486911
+      },
+      "negative": "sugar assay definition not verified; cannot assert free sugar, starch mass, or disjoint categories. Different species/part than Pangola leaves/stems.",
+      "qualified_actual": null,
+      "next": "Seek full Table methods, moisture and starch assay classification; Kenya native IR/OPAC inaccessible, indexed KIPI/KEBS no matched official record, no contact."
+    }
+  ],
+  "holds": {
+    "R176": "AIR Table21 discrepancy",
+    "R168": "FOOD setback definition",
+    "kenya_species_part_certificate": null
+  }
+}

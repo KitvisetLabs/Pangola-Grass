@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R183 (four distinct primary streams)
+- CORE Wallum signed period margins; AIR-N matched fertilizer tracer; FUEL source emissions-unit hold; FOOD Chad grain composition and Kenya monitoring. [Core](datasets/pg-core-r183-wallum-period-margin.json), [special](datasets/pg-r183-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R182 (four distinct primary streams)
 - CORE Wallum standing forage; AIR-N co-cultivation ranges; FUEL coproduct damage units; FOOD screening lineage and Kenya monitoring. [Core](datasets/pg-core-r182-wallum-presentation.json), [special](datasets/pg-r182-mandatory-lane-evidence.json). Actual endpoints held.
 

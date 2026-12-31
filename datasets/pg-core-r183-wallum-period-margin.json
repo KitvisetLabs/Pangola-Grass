@@ -1,0 +1,44 @@
+{
+  "round": 183,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "9355429baebe8a3f9df57125e291ca010cd13661",
+  "stream": "A",
+  "record": {
+    "task": "PG-CORE-R183",
+    "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/PDFs/Vol_17_1983/Vol_17_03_83_pp132_138.pdf#page=4",
+    "source_scope": "Tierney and Goward 1983 same R182 trial, printed p135 Table2 visual, kg liveweight change/ha; four reported noncontiguous grazing intervals",
+    "rights": "historical archive accessible; reuse license unverified, facts and independent arithmetic only",
+    "observed": {
+      "low": [
+        293,
+        14,
+        386,
+        535
+      ],
+      "medium": [
+        339,
+        -229,
+        734,
+        735
+      ],
+      "high": [
+        442,
+        -493,
+        713,
+        1018
+      ]
+    },
+    "computed": {
+      "low_sum": 1228,
+      "medium_sum": 1579,
+      "high_sum": 1680,
+      "high_minus_low_second_period": -507,
+      "high_minus_low_all_four": 452,
+      "high_minus_medium_all_four": 101,
+      "high_minus_medium_counterfactual_nonnegative_second_period": 365
+    },
+    "negative": "dropping seasonal losses reverses cost-margin denominator; conditional sum not annualization, no same animal/complete year or current margin",
+    "qualified_actual": null,
+    "next": "Recover cohort continuity and actual paid cost per period; retain weather interruption and negative changes."
+  }
+}
