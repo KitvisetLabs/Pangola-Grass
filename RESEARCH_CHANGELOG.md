@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R187 (four distinct primary streams)
+- CORE Table5 visual cost closure; AIR-N same-stage pooled partition; FUEL paired modeled relative emissions; FOOD native leaf starch response and Kenya inquiry. [Core](datasets/pg-core-r187-table5-visual-closure.json), [special](datasets/pg-r187-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R186 (four distinct primary streams)
 - CORE paired group margin reconciliation; AIR-N abstract/table stage hold; FUEL original land-use boundary; FOOD Pangola mature stem polymer and Kenya monitoring. [Core](datasets/pg-core-r186-paired-group-margins.json), [special](datasets/pg-r186-mandatory-lane-evidence.json). Actual endpoints held.
 

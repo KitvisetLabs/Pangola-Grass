@@ -1,0 +1,85 @@
+{
+  "round": 187,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "959d64c90c293b568de20e854ff88d097af2b443",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=164",
+    "scope": "Chomchai et al DLD2553 Table5 visually verified original PDF page164 (zero-based163), two paired group columns; no participant microdata",
+    "rights": "public archive; reuse license unverified; facts/derived numbers only",
+    "observed": {
+      "components": [
+        [
+          69.4,
+          344.8,
+          357,
+          85.8,
+          27
+        ],
+        [
+          74.4,
+          530.9,
+          366.6,
+          85.4,
+          47.5
+        ],
+        [
+          148.9,
+          384,
+          577.3,
+          190.5,
+          119.4
+        ],
+        [
+          153.2,
+          508.9,
+          516.8,
+          178,
+          118.5
+        ]
+      ],
+      "printed_cost": [
+        928.7,
+        1141.4,
+        1420,
+        1479.4
+      ],
+      "gross": [
+        1713.3,
+        1889.6,
+        2322,
+        2100.9
+      ],
+      "net": [
+        783.7,
+        885.4,
+        902,
+        654.8
+      ]
+    },
+    "computed": {
+      "component_sum": [
+        884,
+        1104.8,
+        1420.1,
+        1475.4
+      ],
+      "printed_cost_minus_components": [
+        44.7,
+        36.6,
+        -0.1,
+        4
+      ],
+      "printed_cost_needed_for_printed_net": [
+        929.6,
+        1004.2,
+        1420,
+        1446.1
+      ]
+    },
+    "negative": "visual confirmation rules out OCR-only explanation, not omitted costs/weighting; gross−net implied cost does not necessarily match component sum. R186 sign reversal stays held",
+    "next": "Seek original field sheets, cost category definition, cohort weighting; no current price.",
+    "task": "PG-CORE-R187",
+    "qualified_actual": null
+  }
+}

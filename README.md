@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R187 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R187](research/operations/PG_CORE_R187_TABLE5_VISUAL_COST_CLOSURE_2027-01-01.md)
+- [PG-AIR-N-R187](research/operations/PG_R187_AIR_N_STAGE_POOLING_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R187](research/operations/PG_R187_FUEL_PAIRED_RELATIVE_EMISSIONS_SCOPE_2027-01-01.md)
+- [PG-FOOD-R187](research/operations/PG_R187_FOOD_NATIVE_LEAF_STARCH_RATE_SCOPE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r187-table5-visual-closure.json); [three special lanes](datasets/pg-r187-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R186 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R186](research/operations/PG_CORE_R186_PAIRED_GROUP_MARGIN_RECONCILIATION_2027-01-01.md)
 - [PG-AIR-N-R186](research/operations/PG_R186_AIR_N_ABSTRACT_TABLE_SCOPE_2027-01-01.md)

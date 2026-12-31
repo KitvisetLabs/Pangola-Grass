@@ -1,0 +1,115 @@
+{
+  "round": 187,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "959d64c90c293b568de20e854ff88d097af2b443",
+  "stream": "B",
+  "records": [
+    {
+      "source": "https://www.jircas.go.jp/sites/default/files/publication/jarq/20-2-108-114_0.pdf#page=3",
+      "additional": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11757848/pdf/#page=6",
+      "doi": "10.20710/dojo.54.2_105; independent comparator 10.1186/s12284-025-00757-9",
+      "scope": "Yoshida et al1983 Table2 reproduced in Marumoto1986, original 1983 J-STAGE DOI pages unavailable; Okamoto2025 direct isotope compartment rank from original article",
+      "rights": "historical archive reuse unverified; Okamoto open access article CC BY4 (license verify before redistribution); facts only",
+      "observed": {
+        "stage75_plant_ug": [
+          208,
+          134
+        ],
+        "stage75_total_ug": [
+          705,
+          809
+        ],
+        "stage103_plant_ug": [
+          241,
+          210
+        ],
+        "stage103_total_ug": [
+          923,
+          1350
+        ]
+      },
+      "computed": {
+        "pool75_plant": 342,
+        "pool75_total": 1514,
+        "pool75_share": 0.22589167767503301,
+        "pool103_plant": 451,
+        "pool103_total": 2273,
+        "pool103_share": 0.19841619005719313,
+        "plant_total_ratio": 1.3187134502923976,
+        "share_change_pp": -2.7475487617839884
+      },
+      "negative": "different pots, no longitudinal causal change; same-stage pairs pooled; absolute plant mass rises, share falls. Historical original same-stage table unavailable, screenshot attempt failed. Okamoto rank per dry mass not whole-plant amount.",
+      "next": "Seek original Japanese table and sample identifiers, source R176 still held.",
+      "task": "PG-AIR-N-R187",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://www.jstage.jst.go.jp/article/eaef/8/3/8_161/_pdf#page=7",
+      "doi": "10.1016/j.eaef.2015.01.007",
+      "scope": "Orikasa et al2015 original conclusion, model 1L ethanol, paired three scenario estimates; R167/R186 lineage distinct normalized remaining ratio and economic control",
+      "rights": "article copyright 2015 all rights reserved, facts/arithmetic only",
+      "observed": {
+        "CO2_reduction_percent": [
+          59,
+          42,
+          -3.5
+        ],
+        "NER": [
+          2.7,
+          2.1,
+          1
+        ],
+        "cost_JPY_L": [
+          102,
+          134,
+          151
+        ]
+      },
+      "computed": {
+        "remaining_emission_index": [
+          0.41,
+          0.58,
+          1.035
+        ],
+        "cost_ratio_2_over_1": 1.3137254901960784,
+        "cost_ratio_3_over_1": 1.4803921568627452,
+        "relative_remaining_3_over_1": 2.524390243902439
+      },
+      "negative": "indices conditional same gasoline reference defined in source, not measured kgCO2/L; no subtraction between cost and percentage, no process optimization or product equivalence. R183/R184 Roy unit anomaly and R185 Boro share discrepancy unaffected.",
+      "next": "Obtain exact original numeric Fig6 pair table; no finished fuel qualification.",
+      "task": "PG-BIOMASS-FUEL-R187",
+      "qualified_actual": null
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1064809/",
+      "additional": "https://www.sciencedirect.com/science/article/abs/pii/0031942273800020",
+      "doi": "10.1104/pp.78.4.710; 10.1016/0031-9422(73)80002-0",
+      "scope": "Britz et al1985 direct native Pangola leaf physiology R136 lineage; Carter et al1973 native leaf enzymes R138 lineage; distinct normalized change vs invariant band count, not whole-leaf starch assay",
+      "rights": "PMC author abstract & publisher preview; article reuse rights unverified; facts only",
+      "observed": {
+        "relative_long_short_rate_approx": 0.5,
+        "partial_response_fraction_of_full_effect_approx": 0.5,
+        "enzyme_band_count_all_comparisons": 7
+      },
+      "computed": {
+        "synthetic_short_rate_index": 1,
+        "synthetic_full_reduction": 0.5,
+        "conditional_partial_reduction": 0.25,
+        "conditional_partial_rate": 0.75
+      },
+      "negative": "half of full response is not half of remaining rate; conditional 0.75 assumes common linear baseline/effect sign not independently observed. Seven bands not concentration or polymer mass. R186 mature stem hemicellulose distinct; no edible/starch yield claim.",
+      "next": "Acquire actual native starch mass assay across authenticated fresh/dry stem and leaf, distinguish cellulose and starch; Kenya original source monitoring.",
+      "task": "PG-FOOD-R187",
+      "qualified_actual": null
+    }
+  ],
+  "holds": {
+    "R183": "Roy printed kg/L",
+    "R184": "same source repeat",
+    "R185": "Boro share",
+    "R186": "source scope",
+    "R176": "AIR Table21",
+    "R168": "FOOD setback",
+    "kenya_species_part_certificate": null
+  }
+}
