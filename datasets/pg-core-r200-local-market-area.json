@@ -1,0 +1,21 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 200,
+  "date": "2027-01-01",
+  "parent": "b888fddc455dabdc8d7f5a90d8cb603f56011af2",
+  "qualified_actual": null,
+  "id": "PG-CORE-R200",
+  "source": "research/operations/PG_CORE_R200_HISTORIC_LOCAL_MARKET_AREA_SCOPE_2027-01-01.md",
+  "historical_rai_Pangola": [
+    77,
+    47,
+    0
+  ],
+  "reported_total_rai": [
+    82,
+    47,
+    265
+  ],
+  "conditional_pangola_fraction": 0.3147208121827411,
+  "actual_sale_join": null
+}

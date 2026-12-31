@@ -1,0 +1,45 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 200,
+  "date": "2027-01-01",
+  "parent": "b888fddc455dabdc8d7f5a90d8cb603f56011af2",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R200",
+      "source": "research/operations/PG_R200_AIR_N_RICE_ONLY_TRACER_MASS_2027-01-01.md",
+      "pot_fixed_N_mg": [
+        1.091,
+        0.851,
+        1.942,
+        4.229,
+        0.599
+      ],
+      "conditional_crop_system_share": 0.31469777993842163,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R200",
+      "source": "research/operations/PG_R200_FUEL_GHG_CREDIT_RECONCILIATION_2027-01-01.md",
+      "preprint_rights": "CC BY4.0",
+      "positive_GWP": 1020.31,
+      "credit": 435.56,
+      "net_recomputed": 584.75,
+      "net_reported": 584.76,
+      "renewability_printed_variants": [
+        5.49,
+        5.94
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R200",
+      "source": "research/operations/PG_R200_FOOD_TISSUE_LOCALIZATION_STARCH_2027-01-01.md",
+      "synthetic_example_total_starch_g": 0.38,
+      "isolated_starch": null,
+      "hunter_original_table": false,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R200 (four distinct primary streams)
+- CORE historic local acreage denominator; AIR-N rice-only tracer mass; FUEL exact preprint GHG credit reconciliation and renewability discrepancy; FOOD tissue-local starch identity and Hunter/Kenya holds. [Core](datasets/pg-core-r200-local-market-area.json), [special](datasets/pg-r200-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R199 (four distinct primary streams)
 - CORE historic channel spread/credit risk; AIR-N acidic paddy isotope partition; FUEL preprint exact energy denominator and rights; FOOD leaf starch acclimation and Hunter/Kenya holds. [Core](datasets/pg-core-r199-channel-price-spread.json), [special](datasets/pg-r199-mandatory-lane-evidence.json). Actual endpoints held.
 

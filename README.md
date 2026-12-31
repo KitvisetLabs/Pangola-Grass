@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R200 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R200](research/operations/PG_CORE_R200_HISTORIC_LOCAL_MARKET_AREA_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R200](research/operations/PG_R200_AIR_N_RICE_ONLY_TRACER_MASS_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R200](research/operations/PG_R200_FUEL_GHG_CREDIT_RECONCILIATION_2027-01-01.md)
+- [PG-FOOD-R200](research/operations/PG_R200_FOOD_TISSUE_LOCALIZATION_STARCH_2027-01-01.md)
+- [Original core data](datasets/pg-core-r200-local-market-area.json); [three special lanes](datasets/pg-r200-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R199 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R199](research/operations/PG_CORE_R199_HISTORIC_CHANNEL_PRICE_SPREAD_2027-01-01.md)
 - [PG-AIR-N-R199](research/operations/PG_R199_AIR_N_ACIDIC_PADDY_RICE_PARTITION_2027-01-01.md)
