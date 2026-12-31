@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R137 mandatory research outcomes / ผลวิจัยสามสาย
+- [R137 PG-AIR-N](research/operations/PG_R137_AIR_N_REFERENCE_INTERVAL_SCOPE_2026-12-31.md)
+- [R137 PG-BIOMASS-FUEL](research/operations/PG_R137_FUEL_PURITY_COST_SCOPE_2026-12-31.md)
+- [R137 PG-FOOD-01](research/operations/PG_R137_FOOD_STARCH_STOCK_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r137-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R136 mandatory research outcomes / ผลวิจัยสามสาย
 - [R136 PG-AIR-N](research/operations/PG_R136_AIR_N_GENOTYPE_ESTIMATE_SCOPE_2026-12-31.md)
 - [R136 PG-BIOMASS-FUEL](research/operations/PG_R136_FUEL_QUALITY_COST_DENOMINATOR_SCOPE_2026-12-31.md)

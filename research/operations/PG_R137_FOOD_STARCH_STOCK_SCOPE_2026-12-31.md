@@ -1,0 +1,8 @@
+# PG-FOOD-01 R137 — การสะสมแป้งคลอโรพลาสต์และมวลวัตถุดิบทั้งหมด
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/fe1faca429ac30f4b9495eee09785adcd9be0f93). Desk evidence only.
+
+Hilliard and West (1970), Starch Accumulation Associated with Growth Reduction at Low Temperatures in a Tropical Plant, Science 168:494–496, [DOI](https://doi.org/10.1126/science.168.3930.494) and [primary article abstract in PubMed](https://pubmed.ncbi.nlm.nih.gov/17838130/). Direct publisher full text inaccessible; no verified reusable rights. Limited factual reference. Direct Pangola (D. decumbens) leaf chloroplast starch evidence: microscopic structure and chemistry reported starch retention in stressed leaves, concurrently impaired growth; not whole fresh plant or dried hay concentration. Exact quantitative concentration was not available in this abstract. ไม่เสนอให้ใช้สภาพดังกล่าวเพื่อผลิตแป้ง.
+
+A higher relative starch stock in part of the plant is not necessarily higher total starch available. Synthetic, non-biological arithmetic: hypothetical dry lot A 10 mass units at 1 unit starch (10%) and lot B 4 dry mass units at 0.8 starch (20%). B has twice the fraction yet 20% less absolute stock; neither is measured Pangola and no food implication. Distinguish concentration from flux R136 and pooled carbohydrate R135. No verified contamination, starch isolation, process feasibility or regulatory approval.
+
+Next: source-specific matched whole-plant/morphology and harvest-time starch mass on dry basis, paired fresh and dried plant lots and validated safety characterization. No recipes, tasting or consumption. Accepted human flour yield, safety and use null.

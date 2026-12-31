@@ -1,0 +1,8 @@
+# PG-AIR-N R137 — ช่วงค่าประมาณ N จากอากาศขึ้นกับแหล่งอ้างอิง
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/fe1faca429ac30f4b9495eee09785adcd9be0f93). Desk evidence only.
+
+Malarvizhi and Ladha (1999), Influence of available nitrogen and rice genotype on associative dinitrogen fixation, Soil Science Society of America Journal 63:93–99, [DOI](https://doi.org/10.2136/sssaj1999.03615995006300010015x), [original article abstract in ILRI-provided FAO AGRIS record](https://agris.fao.org/search/en/providers/123818/records/6798e64cd6a63682f04622f6). Direct publisher reopen failed. AGRIS explicitly lists all rights reserved; limited facts and independent arithmetic, not open-source redistribution. Rice genotypes across three soils in a 1994 greenhouse study (not Pangola).
+
+Plant-reference Ndfa range 4.2–32.2%; soil-available-N reference 10.8–35.9%. Widths 28.0 and 25.1 percentage points; overlapping interval 10.8–32.2 (width 21.4). Endpoints are not matched genotypes, so no per-genotype bias inferred from their differences; natural-abundance versus enriched isotope association was reported for only two of three soils. A high reference-method correlation from R136 cannot establish invariant source-attributed fraction across soils. ไม่มีผล N ที่แพงโกล่ารับจริง โดยเฉพาะเมื่อขาด N uptake mass.
+
+Next: independently obtain matched genotype/soil absolute uptake and reference-method records, with time-matched uncertainty. No fertilizer formulation, application protocol, microbial release or chemistry. Accepted Pangola atmospheric N null.

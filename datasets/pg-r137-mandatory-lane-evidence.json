@@ -1,0 +1,52 @@
+{
+  "round": "R137",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "fe1faca429ac30f4b9495eee09785adcd9be0f93",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.2136/sssaj1999.03615995006300010015x",
+      "scope": "rice source-reference ranges, all rights reserved",
+      "calculations": {
+        "reference_range_width_pp": [
+          28,
+          25.1
+        ],
+        "interval_overlap": [
+          10.8,
+          32.2
+        ],
+        "overlap_width": 21.4
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1007/s12649-022-01763-4",
+      "additional_source": "https://doi.org/10.35940/ijrte.D5111.118419",
+      "scope": "modeled rice ethanol not gasoline/diesel, abstract + historical economics",
+      "calculations": {
+        "net_energy_MJ_L": 7.804,
+        "net_GWP_kgCO2e_L": 0.5848,
+        "conditional_LCC_nominal_volume_USD_L": 0.19994770369999998,
+        "conditional_gasoline_equivalent_USD_L": 0.1797752808988764,
+        "conditional_payback_share": 0.788
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.1126/science.168.3930.494",
+      "scope": "direct chloroplast starch retention abstract plus synthetic stock-concentration counterexample",
+      "calculations": {
+        "synthetic_A_fraction": 0.1,
+        "synthetic_B_fraction": 0.2,
+        "synthetic_stock_ratio": 0.8
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "Malarvizhi all rights reserved; Hanif CC BY-NC-ND4.0 factual only; remaining full rights unverified",
+  "next": "independent assay/qualification; preserve all other lanes"
+}
