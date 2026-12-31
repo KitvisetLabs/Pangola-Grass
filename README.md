@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R158 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R158](research/operations/PG_CORE_R158_CP_PANGOLA_QUALITY_ECONOMICS_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R158](research/operations/PG_R158_AIR_N_EFFICIENCY_RANK_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R158](research/operations/PG_R158_FUEL_NEGATIVE_NET_REVENUE_SCOPE_2026-12-31.md)
+- [PG-FOOD-R158](research/operations/PG_R158_FOOD_MINERAL_RANK_KENYA_SCOPE_2026-12-31.md)
+- [Original core data](datasets/pg-core-r158-cp-quality-economics.json); [three special lanes](datasets/pg-r158-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R157 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R157](research/operations/PG_CORE_R157_CP_PANGOLA_DATE_RANK_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R157](research/operations/PG_R157_AIR_N_NONLIMITING_SCOPE_2026-12-31.md)

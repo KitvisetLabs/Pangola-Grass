@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R158 (four distinct primary streams)
+- CORE historical output/quality economics; AIR-N normalized efficiency rank; FUEL negative modeled NR; FOOD grain mineral ratio plus Kenya monitoring. [Core](datasets/pg-core-r158-cp-quality-economics.json), [special](datasets/pg-r158-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R157 (four distinct primary streams)
 - PG-CORE age-specific rank and cost gate; AIR-N non-limiting source scope; FUEL lifecycle water footprint; FOOD starch fractions and Kenya monitoring. [Core](datasets/pg-core-r157-cp-date-rank.json), [special](datasets/pg-r157-mandatory-lane-evidence.json). No accepted physical product.
 

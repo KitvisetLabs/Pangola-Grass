@@ -1,0 +1,70 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "fe126dae67a9272f60d7cd2faf6b1974eea656ac",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R158",
+      "source": "https://doi.org/10.1016/j.fcr.2025.109944",
+      "rights": "unknown; author abstract factual only",
+      "normalized_ratios": {
+        "recovery": 1.094751192910702,
+        "agronomic": 0.9986149584487535,
+        "yield": 1.0044923629829292
+      },
+      "accepted": {
+        "air_origin": null,
+        "qualified_nutrient": null
+      },
+      "document": "research/operations/PG_R158_AIR_N_EFFICIENCY_RANK_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R158",
+      "source": "https://doi.org/10.1016/j.biombioe.2025.107804",
+      "rights": "CC BY per DTU",
+      "nr_kUSD_per_year": [
+        -539.4,
+        -640.5,
+        -508.2
+      ],
+      "delta_3_minus_2": 132.3,
+      "delta_3_minus_1": 31.2,
+      "deficit_reduction_fraction": 0.20655737704918034,
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "qualified_output": null,
+        "current_economics": null
+      },
+      "document": "research/operations/PG_R158_FUEL_NEGATIVE_NET_REVENUE_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R158",
+      "source": "https://doi.org/10.15586/qas.v18i2.1624",
+      "rights": "CC BY-NC 4.0; facts only",
+      "grain": "Thinopyrum intermedium; not Pangola",
+      "ratios": {
+        "sova_Zn_Cu": 5.653061224489796,
+        "filin_Zn_Cu": 5.610169491525424,
+        "sova_Ca_Mg": 0.7993650793650794,
+        "filin_Ca_Mg": 0.9884615384615385
+      },
+      "protein_difference_pp": 1.1,
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no authoritative indexed match not absence",
+        "primary_source": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "edibility": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R158_FOOD_MINERAL_RANK_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "PG-CORE-R158",
+  "stream": "A",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "fe126dae67a9272f60d7cd2faf6b1974eea656ac",
+  "source": {
+    "authors": "Tusdri (AGRIS Tudsri), Pachanawan, Bumrung, Jengnay",
+    "year": 1999,
+    "url": "https://li01.tci-thaijo.org/index.php/anres/article/view/240404",
+    "rights": "CC BY-NC-ND 4.0, factual abstraction only",
+    "scope": "author abstract, PDF inaccessible, historical experiment"
+  },
+  "nominal_design": {
+    "sources": 2,
+    "levels": 4,
+    "methods": 2,
+    "replications": 3,
+    "nominal_cells": 16,
+    "nominal_replicate_cells": 48,
+    "actual_independent_plots": null
+  },
+  "synthetic_economics": {
+    "A_dm_kg": 1000,
+    "price_thb_per_kg": 3,
+    "incremental_cost_thb": 100,
+    "B_equal_dm_premium": 0.1,
+    "B_dm_kg": 900,
+    "B_break_even_price": 3.4444444444444446
+  },
+  "accepted": {
+    "actual_DM_difference": null,
+    "CP_yield": null,
+    "paid_lot": null,
+    "price": null,
+    "cost": null
+  },
+  "document": "research/operations/PG_CORE_R158_CP_PANGOLA_QUALITY_ECONOMICS_SCOPE_2026-12-31.md",
+  "next": "read exact table, plot hierarchy, paired grower data"
+}
