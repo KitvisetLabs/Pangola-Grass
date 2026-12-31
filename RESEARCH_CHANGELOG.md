@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R161 (four distinct primary streams)
+- CORE Ord grazing area v animal denominators; AIR-N contaminant mass/concentration identity; FUEL GHG sign scope; FOOD Ghana accession grain denominators and Kenya monitoring. [Core](datasets/pg-core-r161-ord-grazing.json), [special](datasets/pg-r161-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R160 (four distinct primary streams)
 - CORE historic beef budget rank reversal; AIR-N pot yield denominator and mixed source; FUEL coproduct LCA net; FOOD Ghana white fonio conference and Kenya monitoring. [Core](datasets/pg-core-r160-wallum-budget.json), [special](datasets/pg-r160-mandatory-lane-evidence.json). Actual endpoints held.
 

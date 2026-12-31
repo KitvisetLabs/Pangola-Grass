@@ -1,0 +1,7 @@
+# PG-CORE-R161: ผลผลิตต่อสัตว์กับต่อพื้นที่: แยกผลตอบแทนเกษตร
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
+Parent baseline: b7345a672c2709b69bc5b601e8740d4172c195f5
+
+**A original PG economic/agronomy.** C.G. Blunt (1978), Tropical Grasslands 12(2), [primary PDF printed90](https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%202/Vol%2012%20%5B2%5D%20Paper%203%20Blunt.pdf#page=1), visually read; rights unknown, cite facts only. Historical two-year Ord Valley irrigated Digitaria decumbens grazing study, no actual Thai farm recommendation. Abstract regression Y=229−9.84X kg liveweight gain/steer/year in observed X range5.2–12.6 steers/ha; printed r=.85 despite negative slope (not interpreted as signed coefficient). Source reports observed maximum area gain 1330 kg/ha/year with low per-steer gain. Recompute arithmetic at endpoints and central reported X: Y(5.2)=177.832, Y(8.9)=141.424, Y(12.6)=105.016. Conditional multiplication by X gives 924.7264,1258.6736,1323.2016 kg/ha/year, fitted quantities not actual matched outcomes or recommendations. At same X=11.5 in abstract, fitted Y×X=1332.16 (actual observed1330, difference2.16); no optimization. Grain/hay commercial yield, sale grade and paid cost not inferred from grazing. Current price/profit/paid lot null.
+
+ส่งต่อ: historical land/animal denominators and current matched commercial evidence independently. [ข้อมูล](../../datasets/pg-core-r161-ord-grazing.json).

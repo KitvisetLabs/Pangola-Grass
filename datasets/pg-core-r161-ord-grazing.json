@@ -1,0 +1,48 @@
+{
+  "task_id": "PG-CORE-R161",
+  "stream": "A",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "b7345a672c2709b69bc5b601e8740d4172c195f5",
+  "source": {
+    "authors": "C.G. Blunt",
+    "year": 1978,
+    "url": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%202/Vol%2012%20%5B2%5D%20Paper%203%20Blunt.pdf#page=1",
+    "rights": "unknown; facts only",
+    "scope": "printed90 historical grazing, visually read"
+  },
+  "reported_fit": {
+    "intercept": 229,
+    "slope": -9.84,
+    "printed_r": 0.85
+  },
+  "conditional_fit": [
+    {
+      "x": 5.2,
+      "y_per_steer": 177.832,
+      "y_per_hectare": 924.7264
+    },
+    {
+      "x": 8.9,
+      "y_per_steer": 141.42399999999998,
+      "y_per_hectare": 1258.6735999999999
+    },
+    {
+      "x": 12.6,
+      "y_per_steer": 105.016,
+      "y_per_hectare": 1323.2016
+    },
+    {
+      "x": 11.5,
+      "y_per_steer": 115.84,
+      "y_per_hectare": 1332.16
+    }
+  ],
+  "observed_area_gain": 1330,
+  "accepted": {
+    "actual_current_price": null,
+    "actual_grower_cost": null,
+    "paid_lot": null,
+    "profit": null
+  },
+  "document": "research/operations/PG_CORE_R161_ORD_GRAZING_DENOMINATOR_SCOPE_2026-12-31.md"
+}

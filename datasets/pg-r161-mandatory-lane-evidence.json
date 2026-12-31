@@ -1,0 +1,85 @@
+{
+  "stream": "B",
+  "owner": "Kanutsanan Pongpanna",
+  "baseline": "b7345a672c2709b69bc5b601e8740d4172c195f5",
+  "lanes": [
+    {
+      "task_id": "PG-AIR-N-R161",
+      "source": "https://doi.org/10.1371/journal.pone.0344652",
+      "rights": "CC BY",
+      "reported_relative_Pb_uptake": 1.3264,
+      "reported_relative_Pb_concentration": 0.9026,
+      "conditional_yield_ratio": 1.4695324617770884,
+      "negative_control": "mass and concentration distinction, matched groups not confirmed",
+      "accepted": {
+        "air_N_provenance": null,
+        "qualified_nutrient_output": null,
+        "food_safety": null
+      },
+      "document": "research/operations/PG_R161_AIR_N_CONTAMINANT_DILUTION_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R161",
+      "source": "https://doi.org/10.3390/su12135327",
+      "rights": "exact rights unknown; facts only",
+      "net_GHG_cases_kgCO2e_per_Mg": [
+        -61,
+        856
+      ],
+      "converted_kg_per_kg": [
+        -0.061,
+        0.856
+      ],
+      "span": 917,
+      "unweighted_midpoint_not_expectation": 397.5,
+      "reported_heat_cost_USD_kWh": 0.096,
+      "accepted": {
+        "finished_gasoline": null,
+        "finished_diesel": null,
+        "actual_product_LCA": null,
+        "economics": null
+      },
+      "document": "research/operations/PG_R161_FUEL_GHG_SIGN_SCOPE_2026-12-31.md"
+    },
+    {
+      "task_id": "PG-FOOD-R161",
+      "source": "https://doi.org/10.1155/2022/4194746",
+      "rights": "open access label; exact terms unverified",
+      "material": "Digitaria exilis grain, Ghana; not Pangola",
+      "GSAE": [
+        823.33,
+        998.96,
+        951.25,
+        852.92,
+        939.79
+      ],
+      "SSAE": [
+        618.12,
+        842.29,
+        817.71,
+        573.54,
+        1090.42
+      ],
+      "means": [
+        913.25,
+        788.416
+      ],
+      "point_delta_OUAS1": 150.63,
+      "point_delta_KPAS3": -156.67,
+      "interaction_grain_yield": "nonsignificant per body",
+      "kenya_monitor": {
+        "ir": "access failed",
+        "opac": "access failed",
+        "kipi_kebs": "no authoritative result; not absence"
+      },
+      "accepted": {
+        "fresh_pangola_identity": null,
+        "dry_pangola_identity": null,
+        "starch_yield": null,
+        "food_safety": null,
+        "kenya_species": null
+      },
+      "document": "research/operations/PG_R161_FOOD_GHANA_ACCESSION_KENYA_SCOPE_2026-12-31.md"
+    }
+  ]
+}
