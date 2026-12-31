@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R145 mandatory research outcomes / ผลวิจัยสามสาย
+- [R145 PG-AIR-N](research/operations/PG_R145_AIR_N_LONG_TERM_BALANCE_SCOPE_2026-12-31.md)
+- [R145 PG-BIOMASS-FUEL](research/operations/PG_R145_FUEL_ECONOMIC_ENVIRONMENT_RANK_SCOPE_2026-12-31.md)
+- [R145 PG-FOOD](research/operations/PG_R145_FOOD_AMYLOSE_PROVENANCE_KENYA_FOLLOWUP_2026-12-31.md)
+- [Structured evidence](datasets/pg-r145-mandatory-lane-evidence.json)
+Desk research only; Kenya follow-up active.
+
 ## R144 mandatory research outcomes / ผลวิจัยสามสาย
 - [R144 PG-AIR-N](research/operations/PG_R144_AIR_N_HARVEST_DENOMINATOR_SCOPE_2026-12-31.md)
 - [R144 PG-BIOMASS-FUEL](research/operations/PG_R144_FUEL_HISTORICAL_COST_SCOPE_2026-12-31.md)

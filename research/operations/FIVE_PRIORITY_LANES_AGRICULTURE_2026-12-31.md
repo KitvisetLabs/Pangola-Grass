@@ -178,3 +178,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R144 PG-BIOMASS-FUEL](PG_R144_FUEL_HISTORICAL_COST_SCOPE_2026-12-31.md)
 - [R144 PG-FOOD](PG_R144_FOOD_CELLULOSE_AMYLOSE_2026_KENYA_FOLLOWUP_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r144-mandatory-lane-evidence.json)
+
+
+## R145 substantive follow-up
+- [R145 PG-AIR-N](PG_R145_AIR_N_LONG_TERM_BALANCE_SCOPE_2026-12-31.md)
+- [R145 PG-BIOMASS-FUEL](PG_R145_FUEL_ECONOMIC_ENVIRONMENT_RANK_SCOPE_2026-12-31.md)
+- [R145 PG-FOOD](PG_R145_FOOD_AMYLOSE_PROVENANCE_KENYA_FOLLOWUP_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r145-mandatory-lane-evidence.json)

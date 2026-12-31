@@ -1,0 +1,105 @@
+{
+  "round": "R145",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "fdb288448b920c4020b73fa8668db75d63504f63",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.2136/sssaj2000.6461993x",
+      "scope": "Ladha et al 2000 primary abstract 14-year study, 27 rice crops, cumulative positive balance",
+      "rights": "open access label but specific reuse terms unverified, citation only",
+      "reported": {
+        "crop_count": 27,
+        "control_kgN_ha": 1244,
+        "urea_kgN_ha": 348,
+        "sesbania_kgN_ha": 646,
+        "azolla_kgN_ha": 1039,
+        "wet_dry_yield_decline_kg_ha_year": [
+          150,
+          185
+        ]
+      },
+      "computed": {
+        "conditional_mean_kgN_ha_crop": [
+          46.074074074074076,
+          12.88888888888889,
+          23.925925925925927,
+          38.48148148148148
+        ],
+        "azolla_minus_control_kgN_ha": -205,
+        "azolla_minus_urea_kgN_ha": 691
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.jclepro.2018.12.033",
+      "scope": "Singh Basak 2019, published primary abstract conceptual integrated systems economic vs environmental rank, surplus rice straw Punjab",
+      "rights": "publisher accessible abstract, license unverified, factual citation only",
+      "reported": {
+        "maximum_economic_benefit_INR_t": 1525.57,
+        "approx_USD_t": 23,
+        "economic_rank_first": "integrated",
+        "environmental_rank_first": "gasification"
+      },
+      "computed": {
+        "implied_historical_INR_per_USD": 66.32913043478261,
+        "INR_per_kg": 1.5255699999999999
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.carbpol.2025.124076",
+      "source_abstract": "https://pubmed.ncbi.nlm.nih.gov/40912792/",
+      "scope": "Zhang et al 2025 defined artificial amylose in vitro; authors' abstract; actual yield formula not verified",
+      "rights": "Elsevier all rights reserved, factual citation only",
+      "reported": {
+        "amylose_yield_pct": 41.2,
+        "fold_vs_prior": 1.4
+      },
+      "computed": {
+        "implied_comparator_pct": 29.428571428571434
+      },
+      "related": {
+        "prior": "https://doi.org/10.1073/pnas.1302420110",
+        "next": "https://doi.org/10.1016/j.biortech.2026.134274",
+        "shared_2013_2025_2026": [
+          "Hongge Chen"
+        ],
+        "shared_2025_2026": [
+          "Yuanyuan Zhang",
+          "Hui Lin",
+          "Hongge Chen"
+        ]
+      },
+      "synthetic": {
+        "total_recovered_mg": 5,
+        "case_A_native_primer_converted": [
+          4,
+          1,
+          0
+        ],
+        "case_B_native_primer_converted": [
+          2,
+          1,
+          2
+        ],
+        "conditional_transferrable_upper_limits_native_primer": [
+          2,
+          1
+        ],
+        "conditional_min_converted_mg": 2
+      },
+      "kenya_followup": {
+        "official_upgrade": "https://www.kabarak.ac.ke/updates/library/university-library-launches-upgraded-digital-platforms-for-faster-access-to-information-and-research",
+        "IR": "https://ir.kabarak.ac.ke/search?query=Faith%20Wandia",
+        "OPAC": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith+Wandia",
+        "native_search_status": "tool access failed, result not observed",
+        "KIPI_KEBS_index": "no matching authoritative result returned"
+      },
+      "accepted": null
+    }
+  ]
+}

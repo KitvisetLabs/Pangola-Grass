@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R145
+- Long-term N balance versus yield; Punjab economic/impact rank scope; 2025 amylose provenance and Kabarak native query limitations. [Evidence](datasets/pg-r145-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R144
 - Historic field N harvest denominator, Egypt cost/retail boundary, Zhang 2026 defined amylose comparator and Kenya monitoring. [Evidence](datasets/pg-r144-mandatory-lane-evidence.json). No physical trial.
 
