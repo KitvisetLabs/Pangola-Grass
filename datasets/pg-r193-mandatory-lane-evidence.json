@@ -1,0 +1,50 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 193,
+  "date": "2027-01-01",
+  "parent": "d29fcf9d568b38d091ee6f94fad462b1534d7771",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R193",
+      "source": "research/operations/PG_R193_AIR_N_TRANSLOCATION_MASS_PARTITION_2027-01-01.md",
+      "tracer_sums_ug": [
+        1063.93,
+        1095.169,
+        327.47,
+        527.4
+      ],
+      "leaf_panicle_pct": [
+        0.745349788,
+        0.289361733,
+        9.671114911289584,
+        8.75995449374289
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R193",
+      "source": "research/operations/PG_R193_FUEL_PUBLISHER_SCOPE_RECONCILIATION_2027-01-01.md",
+      "rights": "CC BY-NC-ND 4.0; facts only",
+      "scope_sums_kgCO2e": [
+        22382.29,
+        12128.17
+      ],
+      "printed_totals": [
+        22382.3,
+        11950.43
+      ],
+      "unexplained_change": 177.75,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R193",
+      "source": "research/operations/PG_R193_FOOD_FIELD_LEAF_STEM_CARBOHYDRATE_2027-01-01.md",
+      "field_combined_carbohydrate_pct": 8.38,
+      "starch_actual": null,
+      "qualified_actual": null,
+      "kenya_species": null,
+      "kenya_certificate": null
+    }
+  ]
+}

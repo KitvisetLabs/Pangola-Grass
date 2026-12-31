@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R193 (four distinct primary streams)
+- CORE anonymized cost/bag proxy and revenue pairing bound; AIR-N matched tracer mass partition; FUEL publisher scope discrepancy; FOOD field leaf/stem combined carbohydrate versus starch and Kenya inquiry. [Core](datasets/pg-core-r193-anonymous-cost-bag.json), [special](datasets/pg-r193-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R192 (four distinct primary streams)
 - CORE historic grouped silage price bounds; AIR-N same-sample tracer rank reversal; FUEL source-rights and normalization audit; FOOD field leaf/sheath/remainder direct starch bound and Kenya inquiry. [Core](datasets/pg-core-r192-silage-price-bounds.json), [special](datasets/pg-r192-mandatory-lane-evidence.json). Actual endpoints held.
 

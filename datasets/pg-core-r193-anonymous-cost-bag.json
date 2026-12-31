@@ -1,0 +1,23 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 193,
+  "date": "2027-01-01",
+  "parent": "d29fcf9d568b38d091ee6f94fad462b1534d7771",
+  "qualified_actual": null,
+  "id": "PG-CORE-R193",
+  "source": "research/operations/PG_CORE_R193_ANONYMOUS_COST_BAG_JOIN_2027-01-01.md",
+  "bag_proxy": [
+    126,
+    118,
+    122,
+    124,
+    116
+  ],
+  "sum_proxy": 606,
+  "conditional_mean_revenue_bounds": [
+    3992,
+    4008
+  ],
+  "printed_approx_mean": 4122,
+  "actual_weight_payment_join": null
+}

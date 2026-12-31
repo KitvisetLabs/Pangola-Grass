@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R193 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R193](research/operations/PG_CORE_R193_ANONYMOUS_COST_BAG_JOIN_2027-01-01.md)
+- [PG-AIR-N-R193](research/operations/PG_R193_AIR_N_TRANSLOCATION_MASS_PARTITION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R193](research/operations/PG_R193_FUEL_PUBLISHER_SCOPE_RECONCILIATION_2027-01-01.md)
+- [PG-FOOD-R193](research/operations/PG_R193_FOOD_FIELD_LEAF_STEM_CARBOHYDRATE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r193-anonymous-cost-bag.json); [three special lanes](datasets/pg-r193-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R192 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R192](research/operations/PG_CORE_R192_SILAGE_PRICE_BOUNDS_2027-01-01.md)
 - [PG-AIR-N-R192](research/operations/PG_R192_AIR_N_SAME_SAMPLE_TRACER_DENOMINATOR_2027-01-01.md)
