@@ -123,3 +123,7 @@ Pangola grass flour for human food • 31 ธันวาคม 2569 • Kanutsa
 
 ## R145 Kenya and amylose source attribution
 - [R145 PG-FOOD](operations/PG_R145_FOOD_AMYLOSE_PROVENANCE_KENYA_FOLLOWUP_2026-12-31.md)
+
+
+## R146 Kenya follow-up and starch/protein co-products
+- [R146 PG-FOOD](operations/PG_R146_FOOD_STARCH_PROTEIN_KENYA_SCOPE_2026-12-31.md)

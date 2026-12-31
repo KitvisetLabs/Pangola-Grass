@@ -1,0 +1,94 @@
+{
+  "round": "R146",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "f3d81887698982019225dbd05265820f39e70670",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1017/S002185960008357X",
+      "scope": "Goswami et al 1988 Cambridge summary, rice-wheat field rotation label recovery",
+      "rights": "publisher summary; reuse rights not established",
+      "reported": {
+        "fallow_rice_pct": 35.4,
+        "fallow_wheat_web_text_pct": 41,
+        "fallow_soil_pct": 16.7,
+        "fallow_total_pct": 56.2,
+        "green_rice_pct": 32.8,
+        "green_wheat_pct": 3,
+        "green_soil_pct": 22.6,
+        "green_total_pct": 58.4
+      },
+      "computed": {
+        "fallow_literal_sum": 93.10000000000001,
+        "fallow_unresolved_gap": 36.900000000000006,
+        "fallow_implied_wheat_pct": 4.100000000000005,
+        "green_sum": 58.4
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.seta.2021.101546",
+      "scope": "Hassan et al 2021 modeled Indian 2030–31 benchmark, aggregate avoided emissions with electricity co-product",
+      "rights": "CC BY 4.0 confirmed publisher link",
+      "reported": {
+        "ethanol_million_L": [
+          10547,
+          11165
+        ],
+        "electricity_GWh": [
+          5295,
+          6928
+        ],
+        "oil_grid_avoided_ktCO2e": [
+          11954,
+          14375
+        ],
+        "coal_grid_avoided_ktCO2e": [
+          11498,
+          14498
+        ]
+      },
+      "computed": {
+        "coal_minus_oil_ktCO2e": [
+          -456,
+          123
+        ],
+        "conditional_combined_avoided_kgCO2e_per_L_oil": [
+          1.1334028633734712,
+          1.2875055978504255
+        ],
+        "conditional_combined_avoided_kgCO2e_per_L_coal": [
+          1.0901678202332417,
+          1.2985221674876848
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.scib.2023.01.006",
+      "source_pdf": "https://dds.sciengine.com/cfs/files/pdfs/2095-9273/1287BD5EA05040EF8ED232447F2233A7.pdf#page=1",
+      "scope": "Xu et al 2023 primary PDF section3.6/4, corn stover co-products; animal results not human food clearance",
+      "rights": "CC BY 4.0 explicit in PDF",
+      "reported": {
+        "starch_kg_per_t_stover": 93.75,
+        "protein_kg_per_t_stover": 80.75,
+        "hydrolyzed_glucan_to_amylose_pct": 18.4,
+        "glucan_digestibility_pct": 89
+      },
+      "computed": {
+        "combined_reported_kg_per_t": 174.5,
+        "starch_share_of_reported_combined": 0.5372492836676218,
+        "conditional_initial_glucan_to_amylose_pct": 16.375999999999998
+      },
+      "kenya": {
+        "IR": "native grass ugali query inaccessible",
+        "OPAC": "native grass ugali query inaccessible",
+        "KIPI_KEBS": "indexed query no matching official result"
+      },
+      "accepted": null
+    }
+  ]
+}

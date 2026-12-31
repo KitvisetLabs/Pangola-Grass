@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R146
+- Rice-wheat recovery discrepancy; India co-product counterfactual LCA; Xu2023 starch/protein and animal/human distinction, Kenya monitoring. [Evidence](datasets/pg-r146-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R145
 - Long-term N balance versus yield; Punjab economic/impact rank scope; 2025 amylose provenance and Kabarak native query limitations. [Evidence](datasets/pg-r145-mandatory-lane-evidence.json). No physical trial.
 
