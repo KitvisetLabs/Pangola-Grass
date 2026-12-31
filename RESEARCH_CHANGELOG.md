@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R174 (four distinct primary streams)
+- CORE paired Star/Pangola pasture scope; AIR-N Mwea pot yield significance; FUEL Chiba land-use boundary; FOOD native caryopsis and Kenya monitoring. [Core](datasets/pg-core-r174-star-pangola-paired.json), [special](datasets/pg-r174-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R173 (four distinct primary streams)
 - CORE Orocovis digestibility denominator; AIR-N pot/field boundary; FUEL price LCA sensitivity; FOOD mixed starch matrix definition and Kenya monitoring. [Core](datasets/pg-core-r173-orocovis-digestibility.json), [special](datasets/pg-r173-mandatory-lane-evidence.json). Actual endpoints held.
 

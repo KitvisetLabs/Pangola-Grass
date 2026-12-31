@@ -1,0 +1,29 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A original",
+  "task": "PG-CORE-R174",
+  "parent": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+  "source": {
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/10854/9160#page=3",
+    "doi": "10.46429/jaupr.v56i2.10854",
+    "credit": "Caro-Costas, Abruña, Vicente-Chandler (1972), J Agric Univ P R 56:104–109",
+    "rights": "publisher PDF indexed, direct visual retrieval failed; license not confirmed; factual-only"
+  },
+  "metrics": {
+    "star_gain_lb_acre_year": 1350,
+    "pangola_gain_lb_acre_year": 947,
+    "star_tdn_lb_acre_year": 9200,
+    "pangola_tdn_lb_acre_year": 8030,
+    "star_gain_per_head_day": 1.33,
+    "pangola_gain_per_head_day": 1.09,
+    "tdn_equivalent_daily_lb": 8.5,
+    "star_head_equiv": 2.965350523771152,
+    "pangola_head_equiv": 2.588235294117647,
+    "gain_ratio": 1.4255543822597676,
+    "tdn_ratio": 1.145703611457036,
+    "synthetic_gross_margin_break_even_delta_lb": 403,
+    "actual_cost": null
+  },
+  "actual_qualified_endpoint": null,
+  "scope": "Table 1, printed p106, original publisher indexed PDF: Star and Pangola historical paired pasture data, not Thailand. Annual gain 1,350/947 lb/acre, TDN 9,200/8,030 lb/acre, daily tester gain 1.33/1.09 lb/head. Ratios 1.4256 vs 1.1457 demonstrate distinct denominators. Footnote OCR states 8.5 lb TDN/day per 600-lb steer; direct PDF visual failed, so conditional 365-day equivalent 2.9654/2.5882 vs rounded source 3.00/2.50, not observed head count. Conditional gross revenue difference 403×same hypothetical price/lb; any incremental cost > that reverses the margin. No paired paid cost or current local quote. R173 is a distinct study; no pooled estimates. Next recover original visual, paid input/labor and cost period."
+}

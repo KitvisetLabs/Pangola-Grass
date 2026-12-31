@@ -1,0 +1,93 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R174",
+      "parent": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+      "source": {
+        "url": "https://aiap.or.ke/wp-content/uploads/2025/02/Azolla-on-Flood-water-and-paddy-rice-1.pdf#page=9",
+        "doi": "10.56369/tsaes.2910",
+        "credit": "Oyange, Chemining'wa, Kanya, Njiruh (2019), Trop Subtrop Agroecosyst 22:785–794",
+        "rights": "journal CC Attribution, version not shown; factual values only",
+        "publisher": "https://revistatsa.uady.mx/en/article/view/2910"
+      },
+      "metrics": {
+        "season1_yield_t_ha": [
+          4.3,
+          5.65
+        ],
+        "season2_yield_t_ha": [
+          2.3,
+          2.8
+        ],
+        "yield_p": [
+          0.144,
+          0.072
+        ],
+        "relative_yield_difference_pct": [
+          31.395348837209312,
+          21.739130434782616
+        ],
+        "season1_prose_lower": 4.4,
+        "season1_table_lower": 4.3,
+        "atmospheric_N_uptake": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Kenya Mwea 2015/16 Basmati 370 historical pot trial. Table 8 yield figures control/Azolla 4.3/5.65 and 2.3/2.8 t/ha, descriptive +31.395% and +21.739%; reported p=.144 and .072, so neither significant at .05. Prose lower first season 4.4 vs table 4.3, discrepancy retained, not averaged. Negative control: numerical increase ≠ statistically supported yield or air-derived N uptake. No direct source tracer, and no agronomic prescription. Next source-specific crop N recovery with independent isotope provenance. Other Kimani trial remains separate."
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R174",
+      "parent": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+      "source": {
+        "url": "https://www.jstage.jst.go.jp/article/lca/7/3/7_281/_pdf#page=1",
+        "doi": "10.3370/lca.7.281",
+        "credit": "Yang, Genchi, Sagisaka (2011), J Life Cycle Assess Japan 7:281",
+        "rights": "free access, reuse license not established; factual-only"
+      },
+      "metrics": {
+        "scenario_cost_jpy_l": [
+          133,
+          140
+        ],
+        "scenario_ghg_kgco2e_l": [
+          1.31,
+          1.41
+        ],
+        "relative_cost_increment_pct": 5.263157894736836,
+        "relative_ghg_increment_pct": 7.6335877862595325,
+        "qualified_fuel": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Chiba model current vs abandoned land scenario: 133/140 JPY per L, 1.31/1.41 kg CO2e per L. Relative increment 5.263% cost and 7.634% GHG. Both modeled unprofitable; author reports comparative reduction only for first scenario when cultivation-stage GHG differs. No current currency conversion or profit claim. Negative control: a cost/GHG result cannot establish actual production, current cost, finished gasoline/diesel, or Pangola transfer. Distinct from R142 Yang/Sagisaka2009. Next matched primary cradle boundary and independently verified product classification."
+    },
+    {
+      "task": "PG-FOOD-R174",
+      "parent": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+      "source": {
+        "url": "https://www.cerealsgrains.org/publications/cc/1997/May/Pages/74_3_224.aspx",
+        "doi": "10.1094/CCHEM.1997.74.3.224",
+        "credit": "D.W. Irving and I.A. Jideani (1997), Cereal Chemistry 74:224–228",
+        "rights": "publisher explicitly public domain with customary source credit",
+        "pdf": "https://www.feedipedia.org/sites/default/files/public/irving_1997.pdf#page=5"
+      },
+      "metrics": {
+        "grain_dwb_pct": {
+          "protein": 8.2,
+          "fat": 2.1,
+          "fiber": 0.48,
+          "ash": 1.4
+        },
+        "sum": 12.18,
+        "conditional_by_difference": 87.82,
+        "source_assumed_total_carbohydrate": 88,
+        "actual_starch_pct": null,
+        "r168_inferred_trough_held": true,
+        "kenya_species": null,
+        "kenya_cert": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Native mature D. exilis grain caryopsis, NOT Pangola leaves/stems. Publisher reports starch-rich endosperm distinct from embryo, with phytate-containing structures associated with embryo tissue. Table I dry-weight basis: protein8.2%, fat2.1%, fiber0.48%, ash1.4%; sum12.18%, complementary 87.82%, authors assumed total carbohydrate 88% by difference. This is not a starch assay or conversion yield. Negative control: swapping dry basis for fresh basis or carbohydrate for starch invalidates result. No food qualification. R168 inferred trough170 RVU and breakdown110 remain conditional on unverified source definition; neither accepted. Kenya official Kabarak 2023 news https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and graduation PDF https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 still identify team and ongoing safety work. Native https://ir.kabarak.ac.ke/search?query=Faith%20Wandia and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=grass+ugali inaccessible this pass; KIPI/KEBS indexed search no official match, not proof of absence. Self-reported filing KE/P/2022/4356 not verified. Next original species voucher, plant part, validated method/source and qualified safety records; no contact, recipe or eating."
+    }
+  ]
+}
