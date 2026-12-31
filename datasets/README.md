@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R172 core agronomy evidence](pg-core-r172-puerto-rico-tester-gain.json)
+- [R172 separate three special lanes](pg-r172-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R171 core agronomy evidence](pg-core-r171-puerto-rico-tdn.json)
 - [R171 separate three special lanes](pg-r171-mandatory-lane-evidence.json) — qualified endpoints null.
 

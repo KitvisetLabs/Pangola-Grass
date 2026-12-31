@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R172 (four distinct primary streams)
+- CORE tester gain vs TDN; AIR-N emission rank reversal; FUEL Punjab avoided impact; FOOD raw grain viscosity table reconciliation and Kenya monitoring. [Core](datasets/pg-core-r172-puerto-rico-tester-gain.json), [special](datasets/pg-r172-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R171 (four distinct primary streams)
 - CORE Puerto Rico TDN reconciliation; AIR-N GHG intensity denominator; FUEL Vietnam scenario costs; FOOD native fonio two explicitly different setbacks and Kenya monitoring. [Core](datasets/pg-core-r171-puerto-rico-tdn.json), [special](datasets/pg-r171-mandatory-lane-evidence.json). Actual endpoints held.
 

@@ -1,0 +1,118 @@
+{
+  "round": "R172",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "f0581678807f29372e8773a6d483c6378da91024",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R172",
+      "file": "PG_R172_AIR_N_METRIC_RANK_REVERSAL_SCOPE_2026-12-31.md",
+      "title": "การลดมีเทนและการลด GWP ต่อผลผลิตให้ลำดับต่างกัน",
+      "source": "Malyan SK, Bhatia A, Tomer R, Harit RC, Jain N, Bhowmik A, Kaushik R (2021) Environmental Science and Pollution Research 28:51425–51439",
+      "doi": "10.1007/s11356-021-14210-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33987722/",
+      "rights": "Author abstract primary source on PubMed, reuse license unknown; facts only.",
+      "scope": "Two-year rice study, source reports relative methane reductions T4 Azolla+blue-green algae13.2% and other treatment T7 19.9%; yield-scaled GWP reductions T4 27.4% and T7 15.2% described as at par; T4 N2O reduction40.7% among fertilized comparisons. Overlapping authors with R171 Bhatia2019, no independent replication claim. No operational or application details.",
+      "inputs": {
+        "T4_CH4_reduction": 13.2,
+        "T7_CH4_reduction": 19.9,
+        "T4_GWP_intensity_reduction": 27.4,
+        "T7_GWP_intensity_reduction": 15.2
+      },
+      "derived": {
+        "CH4_remaining_T4": 86.8,
+        "CH4_remaining_T7": 80.1,
+        "intensity_remaining_T4": 72.6,
+        "intensity_remaining_T7": 84.8,
+        "CH4_reduction_difference_T4_minus_T7": -6.7,
+        "GWP_intensity_reduction_difference": 12.2
+      },
+      "control": "Rank reversal in point estimates across endpoints, source calls yield-scaled GWP at par; not demonstrated statistical superiority. N2O and methane masses not summable without units/characterization. No air-fixed N provenance.",
+      "next": "Obtain paired recipient N isotopic source data and complete environmental uncertainty, separate effects from input regimes.",
+      "accepted": {
+        "air_fixed_recipient_N": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R172",
+      "file": "PG_R172_FUEL_PUNJAB_AVOIDED_IMPACT_SCOPE_2026-12-31.md",
+      "title": "ผลผลิตพลังงานและเครดิตหลีกเลี่ยงการเผาแยกตามชนิดผลิตภัณฑ์",
+      "source": "Trivedi A, Verma AR, Kaur S, Jha B, Vijay V, Chandra R, Vijay VK, Subbarao PMV, Tiwari R, Hariprasad P, Prasad R (2017) Energy127:310–317",
+      "doi": "10.1016/j.energy.2017.03.138",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0360544217305315",
+      "other": "https://hero.epa.gov/reference/3867235/",
+      "rights": "Indexed publisher original abstract and EPA author-abstract record; 2017 Elsevier all rights reserved, facts only.",
+      "scope": "Punjab paddy straw bioenergy case study. Biomethane vs ethanol energy8.0/5.6GJ/t, avoided net GWP2750/2549kgCO2e/t; pellet2459kgCO2e/t. Publisher notes ethanol evidence derived from literature vs measured data for other scenarios; no fuel manufacturing, operating detail or equipment.",
+      "inputs": {
+        "methane_energy": 8,
+        "ethanol_energy": 5.6,
+        "methane_avoided": 2750,
+        "ethanol_avoided": 2549,
+        "pellet_avoided": 2459
+      },
+      "derived": {
+        "ethanol_energy_ratio": 0.7,
+        "ethanol_avoided_ratio": 0.9269090909090909,
+        "methane_minus_ethanol_avoided": 201,
+        "ethanol_minus_pellet_avoided": 90,
+        "conditional_ethanol_avoided_per_energy": 455.17857142857144
+      },
+      "control": "Avoided GWP per energy is conditional ratio of study endpoints, not actual fuel carbon intensity. Separate avoided-burning scenario, product classes, literature-based vs measured evidence; no actual Pangola gasoline/diesel.",
+      "next": "Find direct finished fuel lifecycle evidence with independently validated counterfactual and coproduct boundaries.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_lca": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R172",
+      "file": "PG_R172_FOOD_NATIVE_FONIO_TABLE_RECONCILIATION_KENYA_SCOPE_2026-12-31.md",
+      "title": "ตรวจนิยาม setback จากตารางจริงและเก็บความคลาดเคลื่อน",
+      "source": "Bassey SO et al. (2023) Heliyon9:e17452, Table3 raw brown D. iburua and raw white D. exilis grain flour",
+      "doi": "10.1016/j.heliyon.2023.e17452",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333611/",
+      "rights": "Publisher open access Creative Commons, exact subtype not independently verified here; original facts and derived arithmetic only.",
+      "scope": "Two cultivated grain species, use only raw flour outcomes. Brown peak2165 trough1745 final2389 printed BV440 and SB664 cP; white peak2260 trough1802 final2433 printed BV458 and SB631. No plant part equivalence to Pangola or Ghana/Kenya research.",
+      "inputs": {
+        "brown_peak": 2165,
+        "brown_trough": 1745,
+        "brown_final": 2389,
+        "brown_printed_BV": 440,
+        "brown_printed_SB": 664,
+        "white_peak": 2260,
+        "white_trough": 1802,
+        "white_final": 2433,
+        "white_printed_BV": 458,
+        "white_printed_SB": 631
+      },
+      "derived": {
+        "brown_BV": 420,
+        "brown_SB_from_trough": 644,
+        "brown_SB_from_peak": 224,
+        "brown_BV_residual": 20,
+        "brown_SB_residual": 20,
+        "white_BV": 458,
+        "white_SB_from_trough": 631,
+        "white_SB_from_peak": 173
+      },
+      "control": "Brown printed BV and SB exceed recomputation20cP each; white exact from trough. Do not replace source or assert typo. R168 Folasade abstract remains missing definition/actual trough; conditional 170RVU not accepted. Actual starch conversion and food safety unknown; no consumption.",
+      "next": "Verify full Folasade assay/definitions and source author table discrepancy; require direct Pangola plant-part material identity and safety.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "IR and OPAC unavailable; indexed KIPI/KEBS query no verified matching record; named project certificate ID unknown. Not proof of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati, Edgar Ruto. No contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}
