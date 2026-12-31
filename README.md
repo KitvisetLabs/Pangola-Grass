@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R134 mandatory research outcomes / ผลวิจัยสามสาย
+- [R134 PG-AIR-N](research/operations/PG_R134_AIR_N_LONG_TERM_YIELD_SCOPE_2026-12-31.md)
+- [R134 PG-BIOMASS-FUEL](research/operations/PG_R134_FUEL_NATIONAL_MODEL_RECONCILIATION_SCOPE_2026-12-31.md)
+- [R134 PG-FOOD-01](research/operations/PG_R134_FOOD_FRACTION_CLOSURE_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r134-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R133 mandatory research outcomes / ผลวิจัยสามสาย
 - [R133 PG-AIR-N](research/operations/PG_R133_AIR_N_ROOT_ATTRIBUTION_SCOPE_2026-12-31.md)
 - [R133 PG-BIOMASS-FUEL](research/operations/PG_R133_FUEL_AVOIDED_EMISSIONS_SCOPE_2026-12-31.md)

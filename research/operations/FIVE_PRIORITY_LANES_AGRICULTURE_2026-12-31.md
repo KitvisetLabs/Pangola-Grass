@@ -101,3 +101,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R133 PG-BIOMASS-FUEL](PG_R133_FUEL_AVOIDED_EMISSIONS_SCOPE_2026-12-31.md)
 - [R133 PG-FOOD-01](PG_R133_FOOD_MORPHOLOGY_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r133-mandatory-lane-evidence.json)
+
+
+## R134 substantive follow-up
+- [R134 PG-AIR-N](PG_R134_AIR_N_LONG_TERM_YIELD_SCOPE_2026-12-31.md)
+- [R134 PG-BIOMASS-FUEL](PG_R134_FUEL_NATIONAL_MODEL_RECONCILIATION_SCOPE_2026-12-31.md)
+- [R134 PG-FOOD-01](PG_R134_FOOD_FRACTION_CLOSURE_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r134-mandatory-lane-evidence.json)

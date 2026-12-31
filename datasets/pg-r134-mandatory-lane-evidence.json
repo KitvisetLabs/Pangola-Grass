@@ -1,0 +1,53 @@
+{
+  "round": "R134",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "943febfe22730e378b73fd676221a4fcc58dd4ee",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1007/s00203-023-03631-8",
+      "scope": "long-term Japan grain yield not source N",
+      "calculations": {
+        "mean_yield_ratio": 0.6900311526479751,
+        "grain_difference_g_m2": 199,
+        "grain_difference_kg_ha": 1990
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.mdpi.com/2071-1050/11/5/1502/pdf?version=1552397524#page=8",
+      "scope": "2019 modeled mixed residues and allowance valuation, not actual product",
+      "calculations": {
+        "extracted_scenario2_component_sum_million_dry_t": 19.9362,
+        "reported_extracted_total": 12,
+        "difference": 7.9362,
+        "allowance_USD_t": 21.147,
+        "conditional_rounded_endpoints_USD_t": [
+          21.42857142857143,
+          21.315789473684212
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.1079/BJN19780005",
+      "scope": "dried animal forage analytical fraction closure",
+      "calculations": {
+        "NDF_NDS_ash_sum_g_kg": [
+          1000,
+          1001
+        ],
+        "ADF_minus_cellulose_lignin": [
+          -1,
+          0
+        ]
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "Masuda and Heo CC BY4.0; Rees license unconfirmed; original factual summaries and arithmetic only",
+  "next": "independent source- and product-specific validation; preserve all other lanes"
+}
