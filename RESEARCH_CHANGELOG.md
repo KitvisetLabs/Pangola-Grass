@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R198 (four distinct primary streams)
+- CORE historic program valuation weighting; AIR-N surface soil tracer bound; FUEL net energy waste-credit basis; FOOD starch retention and Hunter/Kenya holds. [Core](datasets/pg-core-r198-program-sales-value.json), [special](datasets/pg-r198-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R197 (four distinct primary streams)
 - CORE establishment vs mature cash denominator; AIR-N cultivar tracer source bounds; FUEL ethanol comparative scenario LCA; FOOD chloroplast assay scope and Hunter/Kenya holds. [Core](datasets/pg-core-r197-establishment-cash-cost.json), [special](datasets/pg-r197-mandatory-lane-evidence.json). Actual endpoints held.
 

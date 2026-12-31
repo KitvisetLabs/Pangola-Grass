@@ -1,0 +1,41 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 198,
+  "date": "2027-01-01",
+  "parent": "e25a7f15bf482a4d12f0e48d5da4f5a2ff9e2745",
+  "qualified_actual": null,
+  "id": "PG-CORE-R198",
+  "source": "research/operations/PG_CORE_R198_PROGRAM_SALES_VALUE_WEIGHT_2027-01-01.md",
+  "years": [
+    2545,
+    2546,
+    2547,
+    2548,
+    2549,
+    2550,
+    2551,
+    2552
+  ],
+  "program_output_kg": [
+    5959046,
+    48464628,
+    65496374,
+    74343653,
+    96615832,
+    89498987,
+    94106985,
+    71825594
+  ],
+  "reported_sales_valuation_THB": [
+    13016577,
+    109693879,
+    66058193,
+    105064484,
+    139800527,
+    137295240,
+    141167198,
+    115040775
+  ],
+  "pooled_valuation_per_produced_kg": 1.5140400305138226,
+  "actual_sale_join": null
+}

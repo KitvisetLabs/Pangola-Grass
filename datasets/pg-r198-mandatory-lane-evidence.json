@@ -1,0 +1,55 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 198,
+  "date": "2027-01-01",
+  "parent": "e25a7f15bf482a4d12f0e48d5da4f5a2ff9e2745",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R198",
+      "source": "research/operations/PG_R198_AIR_N_SURFACE_SOIL_TRACER_BOUND_2027-01-01.md",
+      "planted_unplanted_kgN_ha": [
+        11.33,
+        3.55
+      ],
+      "conditional_surface_lower": 10.763499999999999,
+      "conditional_outside_upper": 0.5665,
+      "rice_only": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R198",
+      "source": "research/operations/PG_R198_FUEL_WASTE_CREDIT_SCOPE_2027-01-01.md",
+      "net_gain_MJ_L": 7.804,
+      "net_renewable_gain_MJ_L": 38.2309,
+      "net_GWP_kgCO2e_L": 0.5848,
+      "conditional_credited_input_output": [
+        39.02,
+        46.824
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R198",
+      "source": "research/operations/PG_R198_FOOD_CHLOROPLAST_RETENTION_IDENTITY_2027-01-01.md",
+      "synthetic_starch_balance": [
+        [
+          10,
+          0,
+          2,
+          8
+        ],
+        [
+          10,
+          5,
+          7,
+          8
+        ]
+      ],
+      "isolated_starch": null,
+      "hunter_original_table": false,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}
