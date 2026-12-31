@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R167 (four distinct primary streams)
+- CORE Ghana N/digestible DM rank reversal; AIR-N tracer pool retention; FUEL Japan land-use LCA; FOOD grain amylose/swelling identity and Kenya monitoring. [Core](datasets/pg-core-r167-ghana-n-rank.json), [special](datasets/pg-r167-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R166 (four distinct primary streams)
 - CORE Ghana digestible DM historical scope; AIR-N emission and recovery metrics; FUEL Thai paddy inventory boundary; FOOD fonio grain variety/mixture starch and Kenya monitoring. [Core](datasets/pg-core-r166-ghana-digestible-dm.json), [special](datasets/pg-r166-mandatory-lane-evidence.json). Actual endpoints held.
 

@@ -1,0 +1,107 @@
+{
+  "round": "R167",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a3fa50091c5df32093ed27a53ac3aafa420513e3",
+  "stream": "B-SPECIAL",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R167",
+      "file": "PG_R167_AIR_N_TRACER_POOL_SCOPE_2026-12-31.md",
+      "title": "N ที่อยู่ในจุลินทรีย์ไม่เท่ากับ N ที่พืชได้รับ",
+      "source": "Deng S, Yang Y, Zheng H et al. (2026) Plant and Soil 526:145–161, published 27 Aug 2026",
+      "doi": "10.1007/s11104-026-08859-z",
+      "url": "https://link.springer.com/article/10.1007/s11104-026-08859-z",
+      "rights": "Publisher subscription preview author abstract; dataset on request, not obtained. Rights not verified, facts only.",
+      "scope": "Dried Azolla in rice study, source reports 15N tracer indicates longer persistence and greater allocation to microbial pool than urea-derived N. Numeric pool values absent in abstract; not direct air-source fixation quantification.",
+      "inputs": {
+        "synthetic_tracer_total": 100,
+        "synthetic_A_plant": 25,
+        "synthetic_A_microbes": 40,
+        "synthetic_B_plant": 35,
+        "synthetic_B_microbes": 10
+      },
+      "derived": {
+        "synthetic_A_other": 35,
+        "synthetic_B_other": 55,
+        "synthetic_microbe_delta": 30,
+        "synthetic_plant_delta": -10
+      },
+      "control": "Constructed integer allocation demonstrates greater microbial retention can coexist with lower recipient plant uptake. No source numerical reconstruction, no evidence this occurred in study; actual uptake and microbial fractions unknown.",
+      "next": "Locate licensed numeric dataset and distinguish original atmospheric provenance from labelled material transfer and microbial versus crop pools.",
+      "accepted": {
+        "air_N_delivered": null,
+        "crop_uptake": null,
+        "qualified_fertilizer": null
+      }
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R167",
+      "file": "PG_R167_FUEL_LAND_USE_CHANGE_SCOPE_2026-12-31.md",
+      "title": "ต้นทุนและเครดิต LCA ของเอทานอลขึ้นกับการใช้ที่ดิน",
+      "source": "Orikiasa T, Roy P, Tokuyasu K, Park JY, Ike M, Kondo M, Arai-Sanoh Y, Nakamura N, Koide S, Shiina T (2015) Engineering in Agriculture, Environment and Food 8:161–168 (publisher author spelling retained)",
+      "doi": "10.1016/j.eaef.2015.01.007",
+      "url": "https://www.jstage.jst.go.jp/article/eaef/8/3/8_161/_article/-char/en",
+      "rights": "J-STAGE free access, copyright 2015 Asian Agricultural and Biological Engineering Association; reuse license not confirmed; no diagrams or procedures.",
+      "scope": "Japan Leafstar/common rice straw ethanol lifecycle study. Three scenarios A/B/C published percentage CO2 reduction 59/42/−3.5, NER 2.7/2.1/1.0, modeled costs 102/134/151 Yen/L. Authors report reduction decreases with land-use-change consideration; overlapping authors Roy2012 prior study, not independent replication.",
+      "inputs": {
+        "reduction_A": 59,
+        "reduction_B": 42,
+        "reduction_C": -3.5,
+        "cost_A": 102,
+        "cost_B": 134,
+        "cost_C": 151
+      },
+      "derived": {
+        "remaining_A": 41,
+        "remaining_B": 58,
+        "remaining_C": 103.5,
+        "cost_C_minus_A": 49,
+        "cost_C_over_A": 1.4803921568627452
+      },
+      "control": "Synthetic land-use penalty of 60 index points makes A 101 (not source measured), demonstrating reduction not robust to unmodeled boundary. Historical model Yen/L ethanol not modern gasoline/diesel price or Pangola.",
+      "next": "Acquire matched functional units and land-use scenarios in source table; compare independently finished fuel class LCA.",
+      "accepted": {
+        "qualified_gasoline": null,
+        "qualified_diesel": null,
+        "pangola_LCA": null
+      }
+    },
+    {
+      "id": "PG-FOOD-R167",
+      "file": "PG_R167_FOOD_FONIO_AMYLOSE_SWELLING_KENYA_SCOPE_2026-12-31.md",
+      "title": "สัดส่วนอะไมโลสเท่ากันไม่รับรองสมบัติแป้งเหมือนกัน",
+      "source": "Jideani and Akingbala (1993) Journal of the Science of Food and Agriculture 63(3):369–374",
+      "doi": "10.1002/jsfa.2740630317",
+      "url": "https://scijournals.onlinelibrary.wiley.com/doi/abs/10.1002/jsfa.2740630317",
+      "rights": "Publisher indexed primary abstract, direct access unavailable; source reuse license not verified. Facts and calculations only.",
+      "scope": "Cultivated D. exilis (acha) and D. iburua (iburu) grain starch, both reported amylose280g/kg, swelling7.3 and7.8 respectively. Abstract does not resolve full swelling assay unit/conditions; no method reproduced. Independent West African cereal comparator, not Ghana Ocloo lot, Kenya grass Ugali or Pangola vegetative material.",
+      "inputs": {
+        "acha_amylose_g_kg": 280,
+        "iburu_amylose_g_kg": 280,
+        "acha_swelling": 7.3,
+        "iburu_swelling": 7.8
+      },
+      "derived": {
+        "amylose_mass_pct": 28,
+        "swelling_difference": 0.5,
+        "swelling_relative_ratio": 1.0684931506849316
+      },
+      "control": "Equal measured amylose does not identify functional equivalence; numerical swelling comparison remains conditional on like assay. No total starch fraction, biomass yield, or human food clearance follows.",
+      "next": "Seek authorized full analytical fraction tables, species voucher and plant part; keep native Kenya report separate, no recipe or consumption.",
+      "kenya": {
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "nacosti": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+        "ir": "https://ir.kabarak.ac.ke/search?query=grass%20ugali",
+        "opac": "https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=Faith%20Wandia",
+        "result": "Native IR/OPAC inaccessible, indexed KIPI KE/P/2022/4356 and KEBS Kabarak grass ugali search no verified match; no claim of absence. Credit Faith Wandia, Salome Njeri, Innocent Bahati and Edgar Ruto per NACOSTI; no contact."
+      },
+      "accepted": {
+        "pangola_starch_identity": null,
+        "pangola_food_safety": null,
+        "kenya_species": null,
+        "kenya_patent": null
+      }
+    }
+  ],
+  "qualified_actual_endpoints": null
+}
