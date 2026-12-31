@@ -11,9 +11,10 @@
       "source": [
         {
           "doi": "10.3389/fsoil.2024.1378065",
-          "rights": "CC BY; factual derived scope only",
+          "rights": "CC BY 4.0; factual derived scope only",
           "access": "primary full HTML",
-          "locator": "Table 2 §3.3"
+          "locator": "Table 2 §3.3",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
         },
         {
           "doi": "10.1021/acssuschemeng.3c00208",
