@@ -1,0 +1,35 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A original",
+  "task": "PG-CORE-R176",
+  "parent": "f0237e423064ac0ea59b7c10f9e4f155e5568652",
+  "source": {
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/12112/9952/11748#page=2",
+    "doi": "10.46429/jaupr.v45i1.12112",
+    "credit": "Caro-Costas and Vicente-Chandler (1961), J Agric Univ PR 45:46–49",
+    "rights": "publisher indexed PDF, visual unavailable, exact license unknown; facts only"
+  },
+  "metrics": {
+    "green_lb": [
+      79750,
+      124134
+    ],
+    "dry_lb": [
+      19937,
+      29296
+    ],
+    "dry_fraction_pct": [
+      25,
+      23.6
+    ],
+    "green_gain_pct": 55.653918495297816,
+    "dry_gain_pct": 46.94287004062798,
+    "conditional_protein_lb": [
+      2292.755,
+      3544.816
+    ],
+    "historical_cost": null
+  },
+  "actual_qualified_endpoint": null,
+  "scope": "Table1 indexed printed p47, 1958–59 Puerto Rico, Pangola historical high/low categories. Green forage79,750/124,134 lb/acre/year gives +55.654%; dry19,937/29,296 gives +46.943%; dry fraction25.0/23.6%. Thus wet mass comparative yield overstates dry gain by about 8.71 pp. Conditional annual protein mass 19,937×.115=2292.755 and 29,296×.121=3544.816 lb; source reports no apparent protein concentration effect, no statistical inference for derived protein quantities. OCR visual inaccessible; no cutting recommendation or local paid cost. Next visual and paired paid cost."
+}

@@ -1,0 +1,97 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R176",
+      "parent": "f0237e423064ac0ea59b7c10f9e4f155e5568652",
+      "source": {
+        "url": "https://ccsenet.org/journal/index.php/jas/article/download/0/0/41199/42595#page=12",
+        "doi": "10.5539/jas.v11n18p30",
+        "credit": "Oyange, Chemining'wa, Kanya and Njiruh (2019), J Agric Sci 11:30–44",
+        "rights": "CC BY4 explicit in PDF p44; new table21 audit, not second study"
+      },
+      "metrics": {
+        "season1_rows_biomass": [
+          7251,
+          14725,
+          5344,
+          9125,
+          2576,
+          19303,
+          3666
+        ],
+        "season1_rows_N": [
+          8.7,
+          19.1,
+          5.3,
+          11.4,
+          3,
+          32.8,
+          3.7
+        ],
+        "table_mean_biomass": 8855.7,
+        "computed_mean_biomass": 8855.714285714286,
+        "table_mean_N": 11.1,
+        "computed_mean_N": 12,
+        "abstract_max_biomass": 14920,
+        "abstract_max_N": 37.6,
+        "table_max_biomass": 19303,
+        "table_max_N": 32.8,
+        "r175_abstract_ratio_held": true,
+        "actual_air_source_N": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Table21 printed p41 source re-opened exact. Season1 unweighted 7 rows biomass mean8855.714 vs printed8855.7; N mean12.0 vs printed11.1, discrepancy0.9 kg/ha. Maximum table Ndekia biomass19303 and potential32.8; abstract maximum14920 and37.6 do not match table row extrema. Prose OCR mean biomass8555.7 vs table8855.7 additionally held. R175 abstract conditional ratio2.5201 not matched, not accepted. Source has ecological invasion and seasonal variation, no isotope source attribution. Negative control: don't swap maximums or treat N potential as crop recovery. Next visual and authors' weighting/denominator, no contact."
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R176",
+      "parent": "f0237e423064ac0ea59b7c10f9e4f155e5568652",
+      "source": {
+        "url": "https://www.jstage.jst.go.jp/article/jpi/56/3/56_150/_article/-char/en",
+        "doi": "10.1627/jpi.56.150",
+        "credit": "Takimura, Yanagida, Fujimoto and Minowa (2013), J Japan Petroleum Institute 56:150–155",
+        "rights": "free access, copyright journal, reuse license unknown; factual economics only"
+      },
+      "metrics": {
+        "historical_cost_jpy_l": [
+          177,
+          171,
+          147
+        ],
+        "relative_low_vs_base_pct": 16.94915254237288,
+        "relative_middle_vs_base_pct": 3.3898305084745783,
+        "actual_finish_fuel": null
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Historical model outputs alone: base177 JPY/L, two separate sensitivity costs171 and147 JPY/L. Relative model differences 6/177=3.3898%, 30/177=16.9492%. No combined scenario, cannot add reductions; cost ranges are not actual invoices, present costs, or qualified finished gasoline/diesel. All operational details deliberately excluded. Next matched cost basis and lifecycle scope; no manufacturing."
+    },
+    {
+      "task": "PG-FOOD-R176",
+      "parent": "f0237e423064ac0ea59b7c10f9e4f155e5568652",
+      "source": {
+        "url": "https://www.cerealsgrains.org/publications/cc/backissues/1996/Documents/CC1996a139.html",
+        "credit": "Jideani, Takeda and Hizukuri (1996), Cereal Chemistry 73:677–685",
+        "rights": "publisher copyright1996; abstract factual-only, DOI not confirmed"
+      },
+      "metrics": {
+        "amylose_pct": [
+          18.7,
+          19.6,
+          19.8
+        ],
+        "number_average_DP": [
+          1040,
+          1120,
+          1420
+        ],
+        "conditional_DP_ratio": 1.3653846153846154,
+        "amylose_range_pp": 1.1000000000000014,
+        "actual_starch_pangola": null,
+        "r168_held": true
+      },
+      "actual_qualified_endpoint": null,
+      "scope": "Three native cereal grain starches (acha D.exilis, iburu D.iburua, tamba Eleusine coracana) from Jideani et al. publisher abstract. Iodine-affinity amylose percentages18.7/19.6/19.8, DPn1040/1120/1420. 1.1 percentage point amylose range vs 1420/1040=1.36538 structural size ratio; linked metrics but not interchangeable. Compare R167 equal28% in different paper, not pooled/identity because samples and analytical method differ. Not Pangola, no human qualification. R168 trough170 RVU/BV110 remain conditional. Kenya Kabarak https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 continue to indicate research and health/safety refinement. Native https://ir.kabarak.ac.ke/search?query=Faith%20Wandia and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=grass+ugali inaccessible; indexed KIPI/KEBS search no authoritative match, not proof of absence. Next plant voucher, tissue and assay evidence; no contact, recipes or eating."
+    }
+  ]
+}

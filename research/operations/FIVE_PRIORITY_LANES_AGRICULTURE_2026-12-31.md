@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R176 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R176](PG_CORE_R176_CUTTING_DRY_MASS_SCOPE_2026-12-31.md)
+- [PG-AIR-N-R176](PG_R176_AIR_N_MWEA_TABLE21_RECONCILIATION_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R176](PG_R176_FUEL_HISTORIC_COST_SENSITIVITY_SCOPE_2026-12-31.md)
+- [PG-FOOD-R176](PG_R176_FOOD_NATIVE_AMYLOSE_CHAIN_SCOPE_2026-12-31.md)
+- [Original core data](../../datasets/pg-core-r176-cutting-dry-mass.json); [three special lanes](../../datasets/pg-r176-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R175 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R175](PG_CORE_R175_SMALL_LARGE_GRAZING_SCOPE_2026-12-31.md)
 - [PG-AIR-N-R175](PG_R175_AIR_N_MWEA_SURVEY_POOL_SCOPE_2026-12-31.md)

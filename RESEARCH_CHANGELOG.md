@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R176 (four distinct primary streams)
+- CORE cutting dry/wet yield; AIR-N Table21 reconciliation supersedes R175 abstract matching; FUEL historic model sensitivity; FOOD native grain molecular identity and Kenya monitoring. [Core](datasets/pg-core-r176-cutting-dry-mass.json), [special](datasets/pg-r176-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R175 (four distinct primary streams)
 - CORE small vs large grazing; AIR-N Mwea survey pool; FUEL cultivation intensity; FOOD native seed varieties and Kenya monitoring. [Core](datasets/pg-core-r175-small-large-grazing.json), [special](datasets/pg-r175-mandatory-lane-evidence.json). Actual endpoints held.
 
