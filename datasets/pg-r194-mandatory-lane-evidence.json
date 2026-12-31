@@ -1,0 +1,59 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 194,
+  "date": "2027-01-01",
+  "parent": "d85eb81355dfb78a89ce57cd5eab88b370309d10",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R194",
+      "source": "research/operations/PG_R194_AIR_N_PRINTED_PARTITION_DISCREPANCY_2027-01-01.md",
+      "printed_leaf_panicle_pct": [
+        0.7,
+        0.07,
+        10.6,
+        9.2
+      ],
+      "mass_recomputed_pct": [
+        0.7453497880499657,
+        0.28936173321195174,
+        9.671114911289584,
+        8.75995449374289
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R194",
+      "source": "research/operations/PG_R194_FUEL_DME_REFERENCE_DENOMINATOR_2027-01-01.md",
+      "modeled_gCO2e_per_MJ": [
+        72,
+        25
+      ],
+      "conditional_reference": [
+        85.71428571428571,
+        85.71428571428572
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R194",
+      "source": "research/operations/PG_R194_FOOD_HUNTER_LEAF_STEM_STAGE_GATE_2027-01-01.md",
+      "original_table_access": false,
+      "secondary_leaf_pct": [
+        4,
+        5
+      ],
+      "synthetic_wet_pct": [
+        [
+          0.8,
+          1
+        ],
+        [
+          3.6,
+          4.5
+        ]
+      ],
+      "qualified_actual": null
+    }
+  ]
+}

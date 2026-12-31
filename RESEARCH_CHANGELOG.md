@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R194 (four distinct primary streams)
+- CORE historic hay aggregate and invalid bins; AIR-N printed tracer partition disagreement; FUEL Thai DME energy denominator; FOOD Hunter leaf/stem stage source and Kenya inquiry. [Core](datasets/pg-core-r194-hay-cohort-join.json), [special](datasets/pg-r194-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R193 (four distinct primary streams)
 - CORE anonymized cost/bag proxy and revenue pairing bound; AIR-N matched tracer mass partition; FUEL publisher scope discrepancy; FOOD field leaf/stem combined carbohydrate versus starch and Kenya inquiry. [Core](datasets/pg-core-r193-anonymous-cost-bag.json), [special](datasets/pg-r193-mandatory-lane-evidence.json). Actual endpoints held.
 

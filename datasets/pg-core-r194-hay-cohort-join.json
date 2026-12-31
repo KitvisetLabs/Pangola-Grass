@@ -1,0 +1,25 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": 194,
+  "date": "2027-01-01",
+  "parent": "d85eb81355dfb78a89ce57cd5eab88b370309d10",
+  "qualified_actual": null,
+  "id": "PG-CORE-R194",
+  "source": "research/operations/PG_CORE_R194_HAY_COHORT_AGGREGATE_JOIN_2027-01-01.md",
+  "group_size": 5,
+  "annual_output_mean_kg": 137400,
+  "annual_income_mean_THB": 264200,
+  "ratio_income_to_produced_kg": 1.9228529839883552,
+  "cultivated_mean_rai": 45,
+  "malformed_printed_bins": [
+    [
+      900001,
+      140000
+    ],
+    [
+      1400001,
+      190000
+    ]
+  ],
+  "actual_settlement": null
+}
