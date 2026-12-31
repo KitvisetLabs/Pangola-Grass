@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R129
+- Rice N factorial contrast, co-product diesel ranking, pure versus mixed Pangola soluble-carbohydrate nonidentification. [Evidence](datasets/pg-r129-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R128
 - Biomass versus crop N, rice straw diesel-model economic endpoint, Pangola OM/DM soluble metrics. [Evidence](datasets/pg-r128-mandatory-lane-evidence.json). No physical trial.
 
