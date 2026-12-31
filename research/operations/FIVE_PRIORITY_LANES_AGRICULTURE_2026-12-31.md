@@ -115,3 +115,10 @@ Each result is a source-scope or arithmetic finding; accepted physical/clinical/
 - [R135 PG-BIOMASS-FUEL](PG_R135_FUEL_LIFECYCLE_ECONOMIC_SCOPE_2026-12-31.md)
 - [R135 PG-FOOD-01](PG_R135_FOOD_STARCH_POOL_SCOPE_2026-12-31.md)
 - [Machine-readable evidence](../../datasets/pg-r135-mandatory-lane-evidence.json)
+
+
+## R136 substantive follow-up
+- [R136 PG-AIR-N](PG_R136_AIR_N_GENOTYPE_ESTIMATE_SCOPE_2026-12-31.md)
+- [R136 PG-BIOMASS-FUEL](PG_R136_FUEL_QUALITY_COST_DENOMINATOR_SCOPE_2026-12-31.md)
+- [R136 PG-FOOD-01](PG_R136_FOOD_STARCH_FLUX_SCOPE_2026-12-31.md)
+- [Machine-readable evidence](../../datasets/pg-r136-mandatory-lane-evidence.json)

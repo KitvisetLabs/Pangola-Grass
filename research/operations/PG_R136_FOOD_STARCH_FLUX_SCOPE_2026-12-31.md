@@ -1,0 +1,8 @@
+# PG-FOOD-01 R136 — แยกอัตราสะสมแป้งใบแพงโกล่าจากปริมาณแป้งในมวลพืช
+Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT. [Parent](https://github.com/KitvisetLabs/Pangola-Grass/tree/ba57c1e47587142d5f4a0373920c41c3067cc130). Desk evidence only.
+
+Britz, Hungerford and Lee (1985), Photoperiodic Regulation of Photosynthate Partitioning in Leaves of Digitaria decumbens Stent., Plant Physiology 78:710–714, [DOI](https://doi.org/10.1104/pp.78.4.710) and [publisher PDF Table I](https://academic.oup.com/plphys/article-pdf/78/4/710/35610717/plphys_v78_4_710.pdf#page=2). Full paper read, exact reusable rights not verified despite USDA affiliation; facts only. Direct leaf starch analytical evidence, not hay or food.
+
+ผลสำคัญ: Table I compares two historical research groups with starch accumulation rates 4.98 vs 2.47 mg/dm²/h; photosynthesis in carbohydrate equivalents 29.24 vs 29.92 mg/dm²/h. Conditional recalculation 100×4.98/29.24=17.03146%, 100×2.47/29.92=8.25535% consistent with printed 17.0/8.3%. Rate ratio 2.47/4.98=.495984, not a measured starch weight fraction or achieved isolated starch yield. Cannot equate with R135 pooled sugar-plus-starch weight %, or use these rates to predict final stored starch without integrated fluxes, starting mass and matched tissue/harvest. Study does not demonstrate full-plant or fresh-to-dry consistency, process feasibility, or human safety. No illumination schedule or production recommendation included.
+
+Next: independent source-specific starch mg/g dry matter, paired fresh/dry lot and plant part; validated contaminant assessment before qualification. Accepted flour yield and bread/savory/sweet suitability null; no recipe, tasting or consumption.

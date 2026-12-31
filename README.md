@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R136 mandatory research outcomes / ผลวิจัยสามสาย
+- [R136 PG-AIR-N](research/operations/PG_R136_AIR_N_GENOTYPE_ESTIMATE_SCOPE_2026-12-31.md)
+- [R136 PG-BIOMASS-FUEL](research/operations/PG_R136_FUEL_QUALITY_COST_DENOMINATOR_SCOPE_2026-12-31.md)
+- [R136 PG-FOOD-01](research/operations/PG_R136_FOOD_STARCH_FLUX_SCOPE_2026-12-31.md)
+- [Structured evidence](datasets/pg-r136-mandatory-lane-evidence.json)
+Desk research only.
+
 ## R135 mandatory research outcomes / ผลวิจัยสามสาย
 - [R135 PG-AIR-N](research/operations/PG_R135_AIR_N_AZOLLA_ENDPOINT_RANK_SCOPE_2026-12-31.md)
 - [R135 PG-BIOMASS-FUEL](research/operations/PG_R135_FUEL_LIFECYCLE_ECONOMIC_SCOPE_2026-12-31.md)

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R136
+- Rice Ndfa maturity/reference scope, generic diesel energy units and independent TCO comparator, direct Pangola leaf starch accumulation flux. [Evidence](datasets/pg-r136-mandatory-lane-evidence.json). No physical trial.
+
 ## 2026-12-31 R135
 - Azolla N endpoint rank reversal, Vietnam modeled fuel life-cycle economic/environmental distinction, Pangola starch/sugar pool and matching time. [Evidence](datasets/pg-r135-mandatory-lane-evidence.json). No physical trial.
 

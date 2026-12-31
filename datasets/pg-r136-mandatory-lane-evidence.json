@@ -1,0 +1,50 @@
+{
+  "round": "R136",
+  "date": "2026-12-31",
+  "research_owner": "Kanutsanan Pongpanna",
+  "baseline": "ba57c1e47587142d5f4a0373920c41c3067cc130",
+  "entries": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.2136/sssaj1996.03615995006000060029x",
+      "scope": "rice cultivar Ndfa estimated fractions, no Pangola",
+      "calculations": {
+        "extreme_ratio": 14,
+        "range_pp": 19.5,
+        "conditional_r_squared": 0.996004
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://cmuj.cmu.ac.th/uploads/journal_list_index/41410589.pdf#page=11",
+      "additional_source": "https://doi.org/10.3390/environments12050157",
+      "scope": "historic generic product property and Texas modeled TCO comparator",
+      "calculations": {
+        "conditional_FT_MJ_L": 34.32,
+        "conditional_conventional_MJ_L": 35.868,
+        "conventional_reported_difference": 0.16799999999999926,
+        "conditional_TCO_USD_million": [
+          1.64347,
+          1.7105199999999998
+        ]
+      },
+      "accepted": null
+    },
+    {
+      "id": "PG-FOOD-01",
+      "source": "https://doi.org/10.1104/pp.78.4.710",
+      "scope": "direct measured leaf starch flux, not weight yield or food",
+      "calculations": {
+        "conditional_retained_photosynthate_pct": [
+          17.031463748290015,
+          8.255347593582888
+        ],
+        "rate_ratio": 0.4959839357429719
+      },
+      "accepted": null
+    }
+  ],
+  "rights": "Du and Kommalapati CC BY4.0; other exact reuse rights unconfirmed; original facts/calculations only",
+  "next": "independent source-specific qualification; preserve all other lanes"
+}
