@@ -1,0 +1,26 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "A original",
+  "task": "PG-CORE-R175",
+  "parent": "5d1c18cd38e4c65feadd09e8c3d96a2894b01c5c",
+  "source": {
+    "url": "https://revistas.upr.edu/index.php/jaupr/article/download/10238/8570/9829#page=4",
+    "credit": "Rodriguez, Rivera and Vicente-Chandler, Productivity of Four Intensively Managed Grasses under Grazing Management in the Humid Hill Region of Puerto Rico, printed 236–239+",
+    "rights": "publisher indexed PDF, visual not inspected, exact license/DOI not confirmed; factual-only"
+  },
+  "metrics": {
+    "pangola_small_years": [
+      10070,
+      10580
+    ],
+    "pangola_small_printed_avg": 10330,
+    "pangola_small_arithmetic_avg": 10325,
+    "pangola_large": 12170,
+    "small_mean_three": 10420,
+    "large_mean_three": 12173.333333333334,
+    "small_relative_gap_pct": 15.119145439605585,
+    "actual_paid_cost": null
+  },
+  "actual_qualified_endpoint": null,
+  "scope": "Table1 printed p239, Corozal 1974–76. Pangola small-plot DM10070/10580 kg/ha/year mean10325 vs published rounded10330; nearby large plot12170, conditional 15.119% difference. The three-species small means (10330+9900+11030)/3=10420; large (12170+12980+11370)/3=12173.333, printed prose12178 residual4.667; source estimates adjacent large values through TDN and assumed digestibility, not identical direct yield measures. All small plot comparisons labeled nonsignificant. Negative control: different methods and rounded means cannot be called observed paid output or profit. Next visual table verify and retrieve actual producer accounting records."
+}

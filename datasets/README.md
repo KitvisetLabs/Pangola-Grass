@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R175 core agronomy evidence](pg-core-r175-small-large-grazing.json)
+- [R175 separate three special lanes](pg-r175-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R174 core agronomy evidence](pg-core-r174-star-pangola-paired.json)
 - [R174 separate three special lanes](pg-r174-mandatory-lane-evidence.json) — qualified endpoints null.
 

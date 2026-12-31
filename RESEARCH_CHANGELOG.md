@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R175 (four distinct primary streams)
+- CORE small vs large grazing; AIR-N Mwea survey pool; FUEL cultivation intensity; FOOD native seed varieties and Kenya monitoring. [Core](datasets/pg-core-r175-small-large-grazing.json), [special](datasets/pg-r175-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2026-12-31 R174 (four distinct primary streams)
 - CORE paired Star/Pangola pasture scope; AIR-N Mwea pot yield significance; FUEL Chiba land-use boundary; FOOD native caryopsis and Kenya monitoring. [Core](datasets/pg-core-r174-star-pangola-paired.json), [special](datasets/pg-r174-mandatory-lane-evidence.json). Actual endpoints held.
 
