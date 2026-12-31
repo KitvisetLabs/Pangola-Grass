@@ -1,6 +1,14 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R151 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R151](PG_CORE_R151_KALASIN_ACCOUNT_RECONCILIATION_2026-12-31.md)
+- [PG-AIR-N-R151](PG_R151_AIR_N_UPTAKE_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R151](PG_R151_FUEL_LCA_RANK_SCOPE_2026-12-31.md)
+- [PG-FOOD-R151](PG_R151_FOOD_AMYLOSE_RANGE_KENYA_SCOPE_2026-12-31.md)
+- [Core evidence](../../datasets/pg-core-r151-kalasin-account.json) · [Special evidence](../../datasets/pg-r151-mandatory-lane-evidence.json)
+No duplicate credit; actual qualified endpoints null.
+
 **[หลักการ 16 สายหลักและการขยาย sublane agents](PRIMARY_16_PARALLEL_RESEARCH_POLICY_2026-12-31.md)** — ทั้ง 16 มีสถานะหลักเท่าเทียม; แยก parent/task/source/evidence/CI/next และบูรณาการโดยไม่นับงานซ้ำ.
 
 [Owner directive](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md) · [machine map](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.json). Preserve all 18 existing lanes and [owner scope](OWNER_INTENT_SCOPE_HANDOFF_2026-12-29.md). Source-based starting evidence, not a completed experimental round.

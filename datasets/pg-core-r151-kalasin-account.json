@@ -1,0 +1,33 @@
+{
+  "task_id": "PG-CORE-R151",
+  "parent_stream": "PG-CORE",
+  "baseline": "44625ab5532281a7a326c841d75293b044048f77",
+  "owner": "Kanutsanan Pongpanna",
+  "source": {
+    "authors": "Vorachinda, Bunsanpan, Khanchan, Budsapun, Mahasan, Lerdratanapong",
+    "title": "Return from Commercial Grass Production of Small Holder Farmers in Kalasin Province",
+    "url": "https://journal.rmutp.ac.th/wp-content/uploads/2014/06/Special-Food_Agriculture-Inter-35.pdf#page=5",
+    "scope": "2007 data, 8 farmers/24 paddocks; Table1/2 pp297–298",
+    "rights": "Public PDF; reuse license not verified; factual computations, no copy of article/table."
+  },
+  "reported": {
+    "rain_cost_total": 36271.31,
+    "irrigated_cost_total": 57132.81,
+    "rain_revenue": 93880,
+    "irrigated_revenue": 646020,
+    "rain_profit_rounded": 57610,
+    "irrigated_profit_rounded": 588890
+  },
+  "calculated": {
+    "rain_component_sum": 36564.31,
+    "irrigated_component_sum": 57132.81,
+    "rain_unreconciled": 293,
+    "rain_profit_total_based": 57608.69,
+    "irrigated_profit_total_based": 588887.19,
+    "rain_profit_components_based": 57315.69
+  },
+  "accepted_current_price": null,
+  "accepted_realized_profit": null,
+  "status": "new source-account reconciliation; historic only",
+  "next": "Check original worksheet/erratum and price/paid-lot primary evidence; do not infer missing line."
+}

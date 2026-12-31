@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2026-12-31 R151 (four separately credited primary streams)
+- PG-CORE historic account residual; AIR-N mineral input vs uptake; FUEL LCA rank conflict; FOOD amylose molecular-weight range and Kenya monitoring. [Core evidence](datasets/pg-core-r151-kalasin-account.json), [special evidence](datasets/pg-r151-mandatory-lane-evidence.json). No product accepted.
+
 ## 2026-12-31 PG-CORE-R150 (separate original stream)
 - Loei2026 table3/4 two-cut conditional aggregation and current-price hold; [evidence](datasets/pg-core-r150-loei-two-harvest.json). Special AIR-N/FUEL/FOOD kept distinct.
 

@@ -3,6 +3,14 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## R151 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R151](operations/PG_CORE_R151_KALASIN_ACCOUNT_RECONCILIATION_2026-12-31.md)
+- [PG-AIR-N-R151](operations/PG_R151_AIR_N_UPTAKE_SCOPE_2026-12-31.md)
+- [PG-BIOMASS-FUEL-R151](operations/PG_R151_FUEL_LCA_RANK_SCOPE_2026-12-31.md)
+- [PG-FOOD-R151](operations/PG_R151_FOOD_AMYLOSE_RANGE_KENYA_SCOPE_2026-12-31.md)
+- [Core evidence](../datasets/pg-core-r151-kalasin-account.json) · [Special evidence](../datasets/pg-r151-mandatory-lane-evidence.json)
+No duplicate credit; actual qualified endpoints null.
+
 **[หลักการ 16 สายหลักและการขยาย sublane agents](operations/PRIMARY_16_PARALLEL_RESEARCH_POLICY_2026-12-31.md)** — ทั้ง 16 มีสถานะหลักเท่าเทียม; แยก parent/task/source/evidence/CI/next และบูรณาการโดยไม่นับงานซ้ำ.
 
 ## ข้อกำหนดหลักทุกวงรอบ: น้ำ ปุ๋ย เชื้อเพลิง และแป้ง

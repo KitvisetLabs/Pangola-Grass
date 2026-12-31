@@ -1,0 +1,127 @@
+{
+  "round": "R151",
+  "date": "2026-12-31",
+  "baseline": "44625ab5532281a7a326c841d75293b044048f77",
+  "research_owner": "Kanutsanan Pongpanna",
+  "entries": [
+    {
+      "task_id": "PG-AIR-N-R151",
+      "parent_stream": "PG-AIR-N",
+      "source": {
+        "authors": "D. P. Singh, P. K. Singh",
+        "year": 1986,
+        "doi": "10.1017/S0021859600061803",
+        "url": "https://doi.org/10.1017/S0021859600061803",
+        "scope": "Cambridge author summary, two cultivars and seasons",
+        "rights": "Cambridge copyright 1986; full text not accessible; paraphrase only"
+      },
+      "reported": {
+        "mineral_N_comparison_kg_ha": [
+          30,
+          60
+        ],
+        "crop_N_uptake": "similar for selected Azolla treatment groups, timing/season dependent"
+      },
+      "computed": {
+        "mineral_N_difference": 30,
+        "mineral_N_ratio": 0.5
+      },
+      "accepted_atmospheric_N": null,
+      "accepted_fertilizer": null,
+      "next": "Retrieve full crop N balances and source-specific isotope attribution."
+    },
+    {
+      "task_id": "PG-BIOMASS-FUEL-R151",
+      "parent_stream": "PG-BIOMASS-FUEL",
+      "source": {
+        "authors": "Jianjun Peng, Yang Xu, Baoping Zhu, Hailong Yu, Bin Li, Huanfei Xu",
+        "year": 2023,
+        "doi": "10.1016/j.indcrop.2022.115810",
+        "url": "https://doi.org/10.1016/j.indcrop.2022.115810",
+        "scope": "Publisher abstract, modeled rice straw bioethanol LCA; scenario identifiers A/B/C",
+        "rights": "Publisher abstract accessible; no verified open reuse license; facts only"
+      },
+      "reported": {
+        "ghg_kg_co2e": [
+          10278.8,
+          12801.8,
+          8528.3
+        ],
+        "net_energy_ratio": [
+          1.01,
+          0.00644,
+          0.00644
+        ]
+      },
+      "computed": {
+        "B_minus_C_kg_co2e": 4273.5,
+        "B_to_C_relative_difference": 0.33382024402818355,
+        "lowest_GHG_scenario": "C",
+        "highest_NER_scenario": "A"
+      },
+      "accepted_gasoline": null,
+      "accepted_diesel": null,
+      "accepted_pangola_lca": null,
+      "next": "Seek equivalent product-unit lifecycle data for finished gasoline/diesel, feedstock and uncertainty."
+    },
+    {
+      "task_id": "PG-FOOD-R151",
+      "parent_stream": "PG-FOOD",
+      "source": [
+        {
+          "authors": "Wei Gao, Ru Yang, Mengli Li, Ming Miao, Tao Zhang",
+          "year": 2025,
+          "doi": "10.1016/j.ijbiomac.2025.145791",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40618824/",
+          "scope": "Author abstract indexed; direct PubMed browser challenge",
+          "rights": "Publisher article license not verified; facts only"
+        },
+        {
+          "authors": "Wei Gao, Mengli Li, Ming Miao, Tao Zhang",
+          "year": 2026,
+          "doi": "10.1016/j.carbpol.2026.125111",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41832017/",
+          "scope": "Author abstract direct; issue May15, article Feb17",
+          "rights": "Publisher article license not verified; facts only"
+        }
+      ],
+      "reported": {
+        "Mw_2025_g_mol": [
+          6602,
+          67154
+        ],
+        "Mw_uncertainty_2025": [
+          47.13,
+          47.28
+        ],
+        "Mw_2026_g_mol": [
+          1821,
+          69252
+        ],
+        "Mw_uncertainty_2026": [
+          20.06,
+          30.02
+        ],
+        "conversion_2025_pct": 28.4,
+        "yield_2026_pct": 35.84
+      },
+      "computed": {
+        "range_2025": 60552,
+        "range_2026": 67431,
+        "range_ratio": 1.113604835513278,
+        "shared_authors": 4
+      },
+      "kenya": {
+        "video": "https://youtu.be/UuyXtcOgIGA?si=XLk5_hquXbhu1DYZ",
+        "official": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "native_IR": "access failed",
+        "native_OPAC": "access failed",
+        "KIPI_KEBS": "indexed queries no authoritative match; not proof of absence"
+      },
+      "accepted_pangola_starch": null,
+      "accepted_human_food_safety": null,
+      "next": "Identify exact plant part/species and validated analytical characterization; continue Kenya native and official patent registry searches."
+    }
+  ],
+  "qualification": "All actual product or physical acceptance null; distinct primary streams; no duplicated core credit."
+}
