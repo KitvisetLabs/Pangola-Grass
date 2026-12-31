@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R185 (four distinct primary streams)
+- CORE harvest mean scope; AIR-N atmospheric tracer stage partition; FUEL modeled unit and component share discrepancy; FOOD starch mass-basis hold and Kenya inquiry. [Core](datasets/pg-core-r185-dld-harvest-mean.json), [special](datasets/pg-r185-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R184 (four distinct primary streams)
 - CORE DLD grower aggregation; AIR-N source tracer partition; FUEL NARO author-affiliated unit corroboration; FOOD black fonio compositional hold and Kenya monitoring. [Core](datasets/pg-core-r184-dld-grower-aggregation.json), [special](datasets/pg-r184-mandatory-lane-evidence.json). Actual endpoints held.
 

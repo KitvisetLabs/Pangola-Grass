@@ -1,0 +1,37 @@
+{
+  "round": 185,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "0cb8c4244458851b989253acce99df740c113a6f",
+  "stream": "A",
+  "record": {
+    "source": "https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=7",
+    "scope": "Kunna et al DLD 2549 historical 2004 Table1/3 fresh n12 hay n33; annual yield vs per-cut mean and mean count",
+    "rights": "public archive, reuse license unverified; factual data only",
+    "observed": {
+      "fresh": [
+        2500,
+        5.67,
+        14241.67
+      ],
+      "hay": [
+        890.45,
+        4.64,
+        4094.7
+      ]
+    },
+    "computed": {
+      "fresh_product": 14175,
+      "fresh_residual": 66.67000000000007,
+      "hay_product": 4131.688,
+      "hay_residual": -36.988000000000284,
+      "reported_annual_yield_per_mean_cut": [
+        2511.7583774250443,
+        882.4784482758621
+      ]
+    },
+    "negative": "mean product and product means different; rounded counts and cohort weighting; no kg fresh-to-dry conversion, prices, annualization or recommendations",
+    "next": "Seek respondent-level yield and cutting counts joined to costs R184.",
+    "task": "PG-CORE-R185",
+    "qualified_actual": null
+  }
+}

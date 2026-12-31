@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R185 core agronomy evidence](pg-core-r185-dld-harvest-mean.json)
+- [R185 separate three special lanes](pg-r185-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R184 core agronomy evidence](pg-core-r184-dld-grower-aggregation.json)
 - [R184 separate three special lanes](pg-r184-mandatory-lane-evidence.json) — qualified endpoints null.
 
