@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R182 core agronomy evidence](pg-core-r182-wallum-presentation.json)
+- [R182 separate three special lanes](pg-r182-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R181 core agronomy evidence](pg-core-r181-darwin-mineral-season.json)
 - [R181 separate three special lanes](pg-r181-mandatory-lane-evidence.json) — qualified endpoints null.
 

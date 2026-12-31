@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R182 (four distinct primary streams)
+- CORE Wallum standing forage; AIR-N co-cultivation ranges; FUEL coproduct damage units; FOOD screening lineage and Kenya monitoring. [Core](datasets/pg-core-r182-wallum-presentation.json), [special](datasets/pg-r182-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R181 (four distinct primary streams)
 - CORE Darwin mineral season; AIR-N black rice index; FUEL Taiwan straw denominator; FOOD grain contamination and Kenya monitoring. [Core](datasets/pg-core-r181-darwin-mineral-season.json), [special](datasets/pg-r181-mandatory-lane-evidence.json). Actual endpoints held.
 

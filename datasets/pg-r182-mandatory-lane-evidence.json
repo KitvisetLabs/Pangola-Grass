@@ -1,0 +1,88 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B special",
+  "lanes": [
+    {
+      "task": "PG-AIR-N-R182",
+      "parent": "dc403b8e5efaa51927a3ee43d26cc383d516952d",
+      "source": {
+        "url": "https://pure.au.dk/portal/en/publications/rice-and-azolla-co-cultivation-an-ancient-nature-based-solution-f/",
+        "doi": "10.1016/j.agwat.2025.109915",
+        "credit": "Yang, Miao, Liu et al. (2025), Agricultural Water Management 321:109915",
+        "rights": "CC BY-NC-ND identified institutional record, facts only"
+      },
+      "metrics": {
+        "CH4_remaining": [
+          0.868,
+          0.971
+        ],
+        "N2O_remaining": [
+          0.914,
+          0.983
+        ],
+        "yield_factor": [
+          1.062,
+          1.083
+        ],
+        "conditional_N2O_per_yield_bounds": [
+          0.8439519852262235,
+          0.9256120527306967
+        ],
+        "actual_air_source_N": null
+      },
+      "scope": "China pot study three irrigation regimes; reported reductions methane2.9–13.2%, N2O1.7–8.6%, yield increases6.2–8.3%. Arithmetic remaining N2O .914–.983 and yield factor1.062–1.083 give conditional external bounds .914/1.083=.84395 to .983/1.062=.92561, not observed paired intensity or uncertainty. No water-management recommendations, no isotope-confirmed atmospheric nitrogen source. R176 table discrepancy retained. Next matched treatment row and tracer provenance.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-BIOMASS-FUEL-R182",
+      "parent": "dc403b8e5efaa51927a3ee43d26cc383d516952d",
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42437542/",
+        "doi": "10.1016/j.jenvman.2026.130457",
+        "credit": "Mojoodi, Al-Sadat Azarakhsh, Wall, Huang, Denayer, Galán-Martín and Karimi (2026), J Environ Manage 414:130457",
+        "rights": "copyright Elsevier all rights reserved; abstract facts only; alternate product not gasoline/diesel"
+      },
+      "metrics": {
+        "scenario_count": 4,
+        "scenario_with_lowest_damage": {
+          "DALY": 0.0016,
+          "species_year": 0.0000033,
+          "resource_usd2013": 22.7
+        },
+        "synthetic_two_functional_units": {
+          "DALY": 0.0032,
+          "species_year": 0.0000066,
+          "resource_usd2013": 45.4
+        },
+        "actual_finished_fuel": null
+      },
+      "scope": "2026 rice-straw consequential LCA of four scenarios hydrogen+silica, not liquid finished fuel. Authors' lowest-impact scenario3 net endpoint metrics .0016 DALY, .0000033 species-year,22.7 USD2013 resource-impact score per functional unit; latter is not selling price. Under hypothetical linear identical two-unit replication outputs .0032/.0000066/45.4, dimensions remain distinct, no summed score, functional unit mass unknown in abstract. Other reported high-output pathways had higher impacts, no operational details. Next exact functional unit and independent finished gasoline/diesel scope.",
+      "actual_qualified_endpoint": null
+    },
+    {
+      "task": "PG-FOOD-R182",
+      "parent": "dc403b8e5efaa51927a3ee43d26cc383d516952d",
+      "source": {
+        "url": "https://publications.babcock.edu.ng/publication/view/2510",
+        "doi": "10.1007/s00217-012-1755-2",
+        "credit": "Ezekiel, Sulyok, Warth and Krska (2012), Eur Food Res Technol 235:285–293",
+        "rights": "institutional author abstract, rights not verified; facts only",
+        "additional": "https://ucrisportal.univie.ac.at/en/publications/multi-microbial-metabolites-in-fonio-millet-acha-and-sesame-seeds/"
+      },
+      "metrics": {
+        "fonio_samples": 16,
+        "sesame_samples": 17,
+        "fonio_metabolite_count": 52,
+        "sesame_metabolite_count": 30,
+        "union_count": 55,
+        "conditional_shared": 27,
+        "conditional_fonio_only": 25,
+        "conditional_sesame_only": 3,
+        "actual_Pangola_safety": null,
+        "r168_held": true
+      },
+      "scope": "2012 Nigeria grain screening: 16 fonio,17 sesame samples; reported 48 fungal+4 bacterial metabolite identities on fonio,28+2 on sesame, union55. If categories disjoint and same union definition, 52+30−55=27 shared identities, 25 only fonio and3 only sesame; not number of positive samples or safety thresholds. 2014 R181 later paper cites 2012 screening, same sample counts and location; possible overlapping material, not independent prevalence evidence. Current Pangola/Kenya assay and safety qualification null. No hazardous methods. R168 RVA trough/BV hold. Kenya official Kabarak https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass and graduation https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9 ongoing safety refinement. Native https://ir.kabarak.ac.ke/search?query=Faith%20Wandia and https://opac.kabarak.ac.ke/cgi-bin/koha/opac-search.pl?q=grass+ugali inaccessible; official indexed KIPI/KEBS inquiry no result, not proof of absence. Next actual voucher, part and independent lot assay; no contact, recipe or consumption.",
+      "actual_qualified_endpoint": null
+    }
+  ]
+}
