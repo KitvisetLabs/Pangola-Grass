@@ -1,0 +1,51 @@
+{
+  "id": "PG-R225",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "fdba48113c283d1925903e073496fb98a20ad97a",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R225",
+      "sources": [
+        "https://www.ufz.de/index.php?de=20939&pub_data%5BPUB_ID%5D=27912&pub_data%5Bfunction%5D=showFileFinalDraftAcceptedManuscript",
+        "https://doi.org/10.1016/j.pedsph.2023.09.002"
+      ],
+      "rights": "citation only",
+      "mean_kg_ha": 3.64,
+      "median_kg_ha": 2.97,
+      "days": 77,
+      "mean_minus_median": 0.67,
+      "mean_over_median": 1.2255892255892256,
+      "scope": "combined plant soil",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R225",
+      "sources": [
+        "https://www.cari-project.org/downloads?cid=1051&file=files%2Fupload_cari%2FDocuments%2FScreening+Life+Cycle+Analysis+-+Final+report.pdf#page=44"
+      ],
+      "rights": "citation only",
+      "CARI_excluding_LUC": 1.375,
+      "CARI_including_LUC": 3.297,
+      "Vietnam_both": 2.601,
+      "unit": "kg CO2e per kg white rice",
+      "break_even_LUC": 1.226,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R225",
+      "sources": [
+        "https://webstore.kebs.org/index.php?product_id=19867&route=product%2Fproduct",
+        "https://qualityassurance.kebs.go.ke/faqs/"
+      ],
+      "rights": "all rights reserved factual citation only",
+      "standard": "KS EAS 768:2026",
+      "species": "Zea mays L.",
+      "part": "grain",
+      "catalogue_pages": 8,
+      "purchase": false,
+      "kenya_exact_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

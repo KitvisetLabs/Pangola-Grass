@@ -1,0 +1,25 @@
+{
+  "id": "PG-CORE-R225",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "fdba48113c283d1925903e073496fb98a20ad97a",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/รายงานผลการจัดซื้อจัด-11/",
+    "https://www.dpo.go.th/wp-content/uploads/2023/06/รายงานประจำเดือนพฤษภาคม-2566.pdf"
+  ],
+  "rights": "DPO factual citation only",
+  "page_headline_year": 2567,
+  "publication_date": "2023-05-06",
+  "scan_year": 2566,
+  "rows": 8,
+  "excluded_from_fy67": true,
+  "prior_fy67_rows": 33,
+  "negative": {
+    "area_m2_per_visit": 95600,
+    "visits": 5,
+    "contract_thb": 478000,
+    "area_visits": 478000,
+    "nominal_thb_per_area_visit": 1
+  },
+  "qualified_actual": null
+}

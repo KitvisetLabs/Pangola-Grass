@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R225
+- CORE May month-year conflict; AIR source distribution; FUEL LUC rank reversal; FOOD maize grain scope. [Core](datasets/pg-core-r225-dpo-month-year.json), [special](datasets/pg-r225-mandatory-lane-evidence.json); separate [owner ethics](research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md), actual endpoints null.
+
 ## 2027-01-01 ICT R224 (four distinct primary streams)
 - CORE full three-page September visual audit; AIR variance partition scope; FUEL category reversal; FOOD accession identity and Kenya/Hunter holds. [Core](datasets/pg-core-r224-dpo-september-visual.json), [special](datasets/pg-r224-mandatory-lane-evidence.json). Actual endpoints held.
 

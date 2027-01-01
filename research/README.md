@@ -3,6 +3,16 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## Owner ethics / จริยธรรมการวิจัย
+- [Non-harm, restraint, dignity and peace](operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Separate governance, not lane progress.
+
+## R225 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R225](operations/PG_CORE_R225_DPO_MONTH_YEAR_CONFLICT_2027-01-01.md)
+- [PG-AIR-N-R225](operations/PG_R225_AIR_N_DISTRIBUTION_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R225](operations/PG_R225_FUEL_LAND_USE_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R225](operations/PG_R225_FOOD_MAIZE_GRAIN_SCOPE_2027-01-01.md)
+- [Core data](../datasets/pg-core-r225-dpo-month-year.json); [special lanes](../datasets/pg-r225-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R224 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R224](operations/PG_CORE_R224_DPO_SEPTEMBER_VISUAL_AUDIT_2027-01-01.md)
 - [PG-AIR-N-R224](operations/PG_R224_AIR_N_EDAPHIC_VARIANCE_SCOPE_2027-01-01.md)

@@ -1,5 +1,15 @@
 # Kitviset Pangola — multilingual static site
 
+## Owner ethics / จริยธรรมการวิจัย
+- [Non-harm, restraint, dignity and peace](research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Separate governance, not lane progress.
+
+## R225 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R225](research/operations/PG_CORE_R225_DPO_MONTH_YEAR_CONFLICT_2027-01-01.md)
+- [PG-AIR-N-R225](research/operations/PG_R225_AIR_N_DISTRIBUTION_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R225](research/operations/PG_R225_FUEL_LAND_USE_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R225](research/operations/PG_R225_FOOD_MAIZE_GRAIN_SCOPE_2027-01-01.md)
+- [Core data](datasets/pg-core-r225-dpo-month-year.json); [special lanes](datasets/pg-r225-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R224 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R224](research/operations/PG_CORE_R224_DPO_SEPTEMBER_VISUAL_AUDIT_2027-01-01.md)
 - [PG-AIR-N-R224](research/operations/PG_R224_AIR_N_EDAPHIC_VARIANCE_SCOPE_2027-01-01.md)
