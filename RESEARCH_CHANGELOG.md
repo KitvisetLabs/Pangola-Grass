@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R270
+- CORE KPI discrepancy; AIR observed ratoon mass; FUEL credit boundary; FOOD assay validation. [Core](datasets/pg-core-r270-kpi-aggregate-conflict.json), [special](datasets/pg-r270-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R269
 - CORE return deadline; AIR model form; FUEL Table4 equivalent cost; FOOD three-analyte tolerance. [Core](datasets/pg-core-r269-return-deadline-scope.json), [special](datasets/pg-r269-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

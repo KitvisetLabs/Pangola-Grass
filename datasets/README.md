@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R270](pg-core-r270-kpi-aggregate-conflict.json)
+- [R270 three special lanes](pg-r270-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R269](pg-core-r269-return-deadline-scope.json)
 - [R269 three special lanes](pg-r269-mandatory-lane-evidence.json) — actual endpoints null.
 

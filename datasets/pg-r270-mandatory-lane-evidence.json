@@ -1,0 +1,59 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "55a2a38a4bd12500b971cee3078d75145b6c3add",
+  "round": 270,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "citation only",
+      "DM_t_ha": [
+        0.79,
+        0.87
+      ],
+      "N_kg_ha": [
+        9.5,
+        10.9
+      ],
+      "conditional_N_g_kg": [
+        12.025316455696203,
+        12.528735632183908
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.jstage.jst.go.jp/article/lca/5/4/5_501/_pdf#page=5",
+      "rights": "citation only",
+      "no_credit": [
+        1225.19,
+        67.85
+      ],
+      "credited": [
+        728.03,
+        38.66
+      ],
+      "reference": [
+        1197,
+        78.4
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://scijournals.onlinelibrary.wiley.com/doi/abs/10.1002/jsfa.2740390306",
+      "rights": "citation only",
+      "spike_recovery_pct": [
+        92,
+        105
+      ],
+      "RSD_pct": 1.3,
+      "analyte_pct": 1.95,
+      "conditional_spread_pp": 0.02535,
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}
