@@ -1,0 +1,51 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0a74326410c50de543dae8e190c962e7d2aed9ea",
+  "round": 272,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "citation only",
+      "C_kg_ha": [
+        245.13,
+        162.33
+      ],
+      "N_kg_ha": [
+        9.19,
+        6.3
+      ],
+      "ratios": [
+        26.67355821545158,
+        25.76666666666667
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.academia.edu/99301410/Economic_and_environmental_evaluation_of_rice_straw_processing_technologies_for_energy_generation_A_case_study_of_Punjab_India",
+      "rights": "citation only",
+      "vehicle_use_CO2_g_MJ": [
+        69.7,
+        73
+      ],
+      "reduction_pct": 4.520547945205477,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=4",
+      "rights": "citation only",
+      "nitrate_bias_ppm": -4.5,
+      "sd": 34.3,
+      "computed_limits": [
+        -73.1,
+        64.1
+      ],
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}

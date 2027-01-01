@@ -1,0 +1,5 @@
+# PG-FOOD-R272 — การตรวจสอบความสอดคล้องของไนเตรตไม่ใช่ออกซาเลต
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 0a74326410c50de543dae8e190c962e7d2aed9ea | B5 special, independent
+
+Miyazaki et al. 2003 DOI10.1177/104063870301500516 [original p4](https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=4), rights unresolved citation-only. Reported nitrate method agreement mean difference −4.5ppm N, SD34.3ppm N, limits −73/64. Arithmetic −4.5±2×34.3 = −73.1/64.1, consistent rounded limits; regression r² .9903 does not establish identical sample results. Agreement comparison is nitrate only, not soluble oxalate calibration or Pangola food safety. Prior R271 guinea grass spiked oxalate data separate. Pair native Pangola fresh/dry starch, soluble oxalate and [KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/)/[Kabarak](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) exact approval still null. No assay procedures, recipes, consumption, or outreach. Next matrix-specific paired assay validation.

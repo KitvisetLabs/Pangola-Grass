@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R272 — ตัวชี้วัดไอเสียไม่เท่ากับผลกระทบตลอดวัฏจักร
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 0a74326410c50de543dae8e190c962e7d2aed9ea | B5 special, independent
+
+Singh & Basak 2019 DOI10.1016/j.jclepro.2018.12.033 [accepted author manuscript Table3](https://www.academia.edu/99301410/Economic_and_environmental_evaluation_of_rice_straw_processing_technologies_for_energy_generation_A_case_study_of_Punjab_India), [publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/S0959652618337351), rights unresolved citation-only. Table reports vehicle-use CO2 factor 69.7g/MJ for blended transport comparator and 73g/MJ gasoline. Relative difference 4.520548% lower; distinct gasoline production row 6000mg/MJ=6g/MJ, not included in use factor. Cannot add only gasoline upstream to make full comparative lifecycle without matched counterpart. Not actual local emissions, qualified gasoline/diesel, blending or production recommendation. Next matched full lifecycle factors. No operational details.

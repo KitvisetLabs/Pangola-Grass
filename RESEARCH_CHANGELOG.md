@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R272
+- CORE institutional certification scope; AIR ratoon C/N; FUEL use-factor boundary; FOOD nitrate agreement. [Core](datasets/pg-core-r272-phatthalung-cert-scope.json), [special](datasets/pg-r272-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R271
 - CORE eligibility waiver inquiry; AIR Table7 observed mass; FUEL rank discordance; FOOD soluble oxalate validation. [Core](datasets/pg-core-r271-qualification-relaxation-scope.json), [special](datasets/pg-r271-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
