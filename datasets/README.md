@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R245](pg-core-r245-dld-certificate-register.json)
+- [R245 three special lanes](pg-r245-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R244](pg-core-r244-acfs-label-scope.json)
 - [R244 three special lanes](pg-r244-mandatory-lane-evidence.json) — actual endpoints null.
 

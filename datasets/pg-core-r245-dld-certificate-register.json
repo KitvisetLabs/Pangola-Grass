@@ -1,0 +1,31 @@
+{
+  "round": 245,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a78e8fae4b16577f913da56bfb14f6cec6e88f11",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": [
+    "https://certify.dld.go.th/index.php?Itemid=456&catid=186&id=238%3Afarm-psusatw-xinthriy-thi-dikar-rabrxng&lang=th&option=com_content&view=article",
+    "https://certify.dld.go.th/images/pdfs/organic/organic4/org2568.xls",
+    "https://certify.dld.go.th/images/pdfs/organic/organic4/org2567.xls",
+    "https://certify.dld.go.th/certify/images/project/organic/2561/1sample_document/2.pdf#page=45"
+  ],
+  "rights": "reserved official citation only",
+  "register_years": [
+    2561,
+    2562,
+    2563,
+    2564,
+    2565,
+    2566,
+    2567,
+    2568
+  ],
+  "xls_access": false,
+  "certifying_agency": "DLD",
+  "historical_certificate_digits": 17,
+  "historical_valid_years": 3,
+  "actual_paid_lot": null,
+  "actual_certificate": null
+}

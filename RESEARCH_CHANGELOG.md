@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R245
+- CORE DLD register/schema; AIR area denominator; FUEL product-class cost and version records; FOOD enzyme form vs mass. [Core](datasets/pg-core-r245-dld-certificate-register.json), [special](datasets/pg-r245-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R244
 - CORE certification label evidence; AIR plant-part rank; FUEL scope ledger; FOOD field dry starch bound. [Core](datasets/pg-core-r244-acfs-label-scope.json), [special](datasets/pg-r244-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

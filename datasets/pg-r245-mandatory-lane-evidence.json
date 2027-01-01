@@ -1,0 +1,82 @@
+{
+  "round": 245,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a78e8fae4b16577f913da56bfb14f6cec6e88f11",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": [
+        "https://www.researchgate.net/publication/343567233_Unveiling_of_active_diazotrophs_in_a_flooded_rice_soil_by_combination_of_NanoSIMS_and_15N2-DNA-stable_isotope_probing",
+        "https://www.sciencedirect.com/science/article/pii/S100201601960809X"
+      ],
+      "rights": "citation only",
+      "wang_system_quotients": [
+        0.6942401960784313,
+        0.693359375
+      ],
+      "wang_soil_quotient": 0.7211966900063653,
+      "ma_system_kg_ha": [
+        22.3,
+        38.9
+      ],
+      "ma_joint_plant_weeds_fraction": [
+        0.01,
+        0.025
+      ],
+      "conditional_bounds": [
+        [
+          0.223,
+          0.5575
+        ],
+        [
+          0.389,
+          0.9725
+        ]
+      ],
+      "raw_sample_join": null,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": [
+        "https://www.sciencedirect.com/science/article/pii/S0926669026015360",
+        "https://www.mdpi.com/2071-1050/18/9/4426/notes"
+      ],
+      "rights": "CC variant Kim unknown; Said CC BY4",
+      "product": "modeled aviation fuel",
+      "cost_usd_t": [
+        1176,
+        1944
+      ],
+      "difference": 768,
+      "ratio": 1.653061224489796,
+      "credited_gwp_range": [
+        -0.58,
+        -0.57
+      ],
+      "unit": "tCO2eq/t SAF",
+      "versions": [
+        "2026-04-30",
+        "2026-05-09",
+        "2026-09-03"
+      ],
+      "correction_verified": false,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://www.sciencedirect.com/science/article/abs/pii/0031942273800020",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "citation only",
+      "leaf_enzyme_bands": 7,
+      "band_count_mass_inference": false,
+      "paired_fresh_dry": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}
