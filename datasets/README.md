@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R249](pg-core-r249-form3-required-scope.json)
+- [R249 three special lanes](pg-r249-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R248](pg-core-r248-form3-renewal-window.json)
 - [R248 three special lanes](pg-r248-mandatory-lane-evidence.json) — actual endpoints null.
 

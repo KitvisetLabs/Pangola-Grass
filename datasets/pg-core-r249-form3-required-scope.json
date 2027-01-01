@@ -1,0 +1,29 @@
+{
+  "round": 249,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "eca238890dcbbf0993e0fc07170d8fc1a8ced66e",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": [
+    "https://certify.dld.go.th/certify/images/project/organic/2561/2EvaluationForm/2.3.pdf#page=1",
+    "https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569"
+  ],
+  "rights": "reserved citation only",
+  "historical_rai": 70,
+  "requested_rai": 40,
+  "conditional_increment": 0.5714285714285714,
+  "required_fields": [
+    "request_type",
+    "conversion_start",
+    "conversion_end_if_any",
+    "certificate_expiry",
+    "cultivar",
+    "plot_area",
+    "prior_certificate",
+    "organic_plot_record"
+  ],
+  "actual_conversion": null,
+  "actual_scope": null,
+  "actual_paid_lot": null
+}

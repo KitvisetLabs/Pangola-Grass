@@ -1,0 +1,70 @@
+{
+  "round": 249,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "eca238890dcbbf0993e0fc07170d8fc1a8ced66e",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0929139322001871",
+      "rights": "reserved citation only",
+      "rice_n_acquisition_percent": [
+        1.62,
+        7.8
+      ],
+      "ratio": 4.814814814814814,
+      "system_bnf_ranges": [
+        [
+          24.13,
+          36.81
+        ],
+        [
+          41.86,
+          50.47
+        ],
+        [
+          43.13,
+          74.78
+        ]
+      ],
+      "overlap": [
+        43.13,
+        50.47
+      ],
+      "unit": "kgN/ha",
+      "matched_sample_mass": null,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": [
+        "https://pubmed.ncbi.nlm.nih.gov/21126818/",
+        "https://theicct.org/wp-content/uploads/2021/06/ICCT_biofuels_wastes-residues_20140130.pdf#page=20"
+      ],
+      "rights": "citation only",
+      "incorporation_mg_co2e_ha": [
+        25.5,
+        28.2
+      ],
+      "difference": 2.7,
+      "relative_difference": 0.10588235294117648,
+      "removal_values": null,
+      "per_mj_conversion": null,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://academic.oup.com/aob/article-abstract/46/6/739/190270",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "citation only",
+      "species": "Digitaria decumbens",
+      "qualitative_rate_acclimation": "apparently next day",
+      "native_mass_pair": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}

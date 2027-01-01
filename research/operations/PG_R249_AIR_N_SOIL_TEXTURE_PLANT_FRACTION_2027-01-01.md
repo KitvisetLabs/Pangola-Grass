@@ -1,0 +1,5 @@
+# PG-AIR-N-R249 — จับตัวหารของไนโตรเจนที่ข้าวได้รับจาก BNF
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent eca238890dcbbf0993e0fc07170d8fc1a8ced66e | B5 special, independent
+
+2022 primary [DOI10.1016/j.apsoil.2022.104571](https://www.sciencedirect.com/science/article/pii/S0929139322001871), Elsevier publisher abstract and indexed discussion, rights reserved citation only. Reported rice N acquisition fraction attributable to biological fixation 1.62–7.80%, ratio4.8148; distinct from fraction of total fixed N in plant or whole-system BNF. Same source 88-day system ranges in waterloggogenic24.13–36.81, submergenic41.86–50.47 and gleyed43.13–74.78kgN/ha; latter two overlap43.13–50.47, first disjoint at reported precision. Conditional hypothetical total rice N of100 units maps 1.62–7.80 units plant atmospheric attribution; not actual absolute mass. Hu Table S1 units still not verified; no transfer across soils or actual fertilizer/device. Next original matched plant mass by sample and root/shoot allocation.

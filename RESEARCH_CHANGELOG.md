@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R249
+- CORE exact forage form scope; AIR crop N fraction; FUEL credit basis; FOOD acclimation source. [Core](datasets/pg-core-r249-form3-required-scope.json), [special](datasets/pg-r249-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R248
 - CORE forage renewal window; AIR indirect estimate scope; FUEL credit rank reversal; FOOD rate vs native mass. [Core](datasets/pg-core-r248-form3-renewal-window.json), [special](datasets/pg-r248-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

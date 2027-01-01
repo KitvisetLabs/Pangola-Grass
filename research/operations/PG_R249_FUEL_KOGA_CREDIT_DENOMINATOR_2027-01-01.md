@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R249 — รอยต่อเครดิตมีเทนจากแปลงกับ LCA ต่อ MJ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent eca238890dcbbf0993e0fc07170d8fc1a8ced66e | B5 special, independent
+
+Koga and Tajima 2011 [DOI10.1016/j.jenvman.2010.11.008](https://pubmed.ncbi.nlm.nih.gov/21126818/) original author abstract, rights reserved citation only. Northern Japan cultivation scenario with straw incorporation reported total GHG 25.5 vs28.2 MgCO2eq/ha for two cultivars, difference2.7Mg/ha or10.588% relative to25.5. Straw removal reported lower emissions but numerical paired removal figures absent in abstract. [ICCT 2014 Table4](https://theicct.org/wp-content/uploads/2021/06/ICCT_biofuels_wastes-residues_20140130.pdf#page=20) cites this lineage in methane-credit discussion; credits 78/80/46gCO2e/MJ from R248 differ by product pathway. Cannot derive those per-MJ credits from crop per-hectare emissions without matched straw yield, methane-only change, allocation and final energy output. No manufacturing/actual fuel. Next exact Koga removal pairs and source-boundary match.
