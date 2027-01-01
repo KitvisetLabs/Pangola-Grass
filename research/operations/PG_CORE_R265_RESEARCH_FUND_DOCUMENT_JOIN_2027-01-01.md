@@ -1,0 +1,5 @@
+# PG-CORE-R265 — เอกสารขอใช้เงินวิจัยฉบับถัดมา
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent b30b8f261974c4132d60465aa9f319e142a1566d | A11 original
+
+DLD Finance government public [July BE2556 letter p42](https://finance.dld.go.th/files/tecmiq/Re_funding.pdf#page=42) visually inspected. Six project enclosures, three Pangola-related positions 4–6 match R264 p44 subject and contract identifiers, so they are the same project lineage, not six additional PG research projects or repeat payments. 3/6=50% of project enclosures only (not monetary share). July letter says research completed and funds provided to institution, not payment to growers; retention request remains distinct from approval. p42 scanned monetary rows not resolved confidently and not added to prior subtotal; do not treat OCR or prior p44 figures as reconciled balance. No bank or names copied. Rights unknown citation-only. Actual grower paid lot null. Next exact approval and anonymized receipt without cross-date summing; no outreach.

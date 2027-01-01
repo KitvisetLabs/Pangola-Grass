@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R265
+- CORE funding lineage; AIR soil and uptake denominators; FUEL cost alternatives; FOOD nitrogen weights. [Core](datasets/pg-core-r265-research-fund-join.json), [special](datasets/pg-r265-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R264
 - CORE institutional memo; AIR scope of spreads; FUEL displaced product boundary; FOOD sugar weights. [Core](datasets/pg-core-r264-research-fund-memo.json), [special](datasets/pg-r264-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

@@ -1,0 +1,5 @@
+# PG-FOOD-R265 — ตัวควบคุมการถ่วงน้ำหนักไนโตรเจนในเนื้อเยื่อ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent b30b8f261974c4132d60465aa9f319e142a1566d | B5 special, independent
+
+Forde et al. (1976) DOI10.1080/00288233.1976.10420980 [primary Table2 p492](https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=5), indexed publisher text, citation-only rights unresolved. Pangola nitrogen % lamina3.23, sheath2.72, remainder1.78, herbage2.43. Combining independent Table1 mean weights .313/.246/.441 gives 2.46509%, gap 0.03509pp; apparent closeness does not validate common sample weighting or protein conversion, starch or soluble oxalate. R264 sugar weighted result differs substantially and R263 starch decimal conflicting indexed text held. Original paired mass/starch not recovered; Kabarak [booklet](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9)/[KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/) unchanged, exact permit not verified. Next authentic paired assay and product+brand+site gate; no recipe/consumption/outreach.

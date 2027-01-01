@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R265](pg-core-r265-research-fund-join.json)
+- [R265 three special lanes](pg-r265-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R264](pg-core-r264-research-fund-memo.json)
 - [R264 three special lanes](pg-r264-mandatory-lane-evidence.json) — actual endpoints null.
 
