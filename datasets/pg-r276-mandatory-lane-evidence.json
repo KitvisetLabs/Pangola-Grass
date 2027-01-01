@@ -1,0 +1,75 @@
+{
+  "round": 276,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cf898b60289a0875f7de47007c2cd87879cb9e28",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "CT_aboveground": [
+          88.1,
+          105.1
+        ],
+        "CT_straw": [
+          28.6,
+          31.7
+        ],
+        "CT_fraction": [
+          0.32463110102156645,
+          0.3016175071360609
+        ],
+        "zeroN_fraction": [
+          0.3413078149920255,
+          0.2852512155591572
+        ],
+        "differences_pp": [
+          1.6676713970459056,
+          -1.6366291576903669
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "historical_gasoline_million_L": 5400,
+        "modeled_displacement_fraction": 0.22,
+        "conditional_equivalent_million_L": 1188,
+        "private_investment_million_USD": 26321,
+        "share_bounds": [
+          0.08,
+          0.22
+        ],
+        "conditional_investment_million_USD": [
+          2105.68,
+          5790.62
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://nutritionmodels.com/documents/tutorials/LRNS_dual-purpose_cow.pdf#page=2",
+      "rights": "citation-only",
+      "values": {
+        "regrowth_days": 28,
+        "month": "August",
+        "source_table_access": "held",
+        "synthetic": {
+          "NSC_fraction_DM": 0.2,
+          "starch_fraction_NSC": 0.1,
+          "starch_fraction_DM": 0.02,
+          "mislabel_factor": 5
+        }
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "round": 276,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cf898b60289a0875f7de47007c2cd87879cb9e28",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://www.opsmoac.go.th/yala-dwl-files-481191791844#page=11",
+  "rights": "official public citation-only",
+  "values": {
+    "event": "2568-02-05",
+    "selected_plots": 2,
+    "rai_each": 5,
+    "total_rai": 10,
+    "species_candidates": 2,
+    "actual_pangola_rai": null,
+    "logical_area_bounds": [
+      0,
+      10
+    ]
+  },
+  "paid_lot": null
+}

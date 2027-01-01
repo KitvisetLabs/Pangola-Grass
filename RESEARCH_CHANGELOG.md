@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R276
+- CORE Yala pilot scope, AIR control straw partition, FUEL displacement denominator, FOOD native starch basis source lead. [Core](datasets/pg-core-r276-yala-pilot-scope.json), [special](datasets/pg-r276-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R275
 - CORE quote footnote bounds, AIR crop-part N, FUEL benefit signs, FOOD nitrate precision. [Core](datasets/pg-core-r275-price-footnote-scope.json), [special](datasets/pg-r275-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

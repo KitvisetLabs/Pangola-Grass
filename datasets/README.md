@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R276](pg-core-r276-yala-pilot-scope.json)
+- [R276 three special lanes](pg-r276-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R275](pg-core-r275-price-footnote-scope.json)
 - [R275 three special lanes](pg-r275-mandatory-lane-evidence.json) — actual endpoints null.
 
