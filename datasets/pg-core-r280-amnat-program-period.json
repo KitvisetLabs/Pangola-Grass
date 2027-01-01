@@ -1,0 +1,25 @@
+{
+  "round": 280,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "258da5da1634df599317e864103ac0a999895ed1",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "sources": [
+    "https://www.opsmoac.go.th/datacenter-news-preview-402791791313",
+    "https://www.opsmoac.go.th/datacenter-news-preview-402891791493"
+  ],
+  "rights": "official public citation-only",
+  "values": {
+    "radio_date": "2561-10-12",
+    "program_range": [
+      "2561-10",
+      "2562-09"
+    ],
+    "other_notice_end": "2561-12-20",
+    "conditional_days_from_other_end_to_fy_end": 284,
+    "target_rai": 1000,
+    "paid_lot": null
+  },
+  "paid_lot": null
+}

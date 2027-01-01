@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R280 — ผลประจำปีไม่ใช่ผลสุทธิตลอดวงจรชีวิต
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 258da5da1634df599317e864103ac0a999895ed1 | B5 special, independent
+
+Kunimitsu & Ueda 2012/2013 [original DOI](https://link.springer.com/article/10.1007/s10333-012-0332-4), CC BY2.0, conclusions. Historical Vietnamese annual induced-production multiplier estimated 0.9–1.1 of input cost, spanning unity with width0.2. Despite that, present/advanced modeled life-cycle induced production below full life-cycle costs; innovative positive. Annual interval cannot imply positive full life-cycle net benefit or actual profit, distinct boundaries/subsidies. No operational or manufacturing detail, no actual finished gasoline/diesel. Next source Table3 exact total figures by matched scenario and horizon.

@@ -3,6 +3,13 @@
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R280 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R280](research/operations/PG_CORE_R280_AMNAT_PROGRAM_PERIOD_2027-01-01.md)
+- [PG-AIR-N-R280](research/operations/PG_R280_AIR_N_SH6_POOL_COMPARISON_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R280](research/operations/PG_R280_FUEL_ANNUAL_LIFECYCLE_SCOPE_2027-01-01.md)
+- [PG-FOOD-R280](research/operations/PG_R280_FOOD_CNCPS_B1_ORIGINAL_PROVENANCE_2027-01-01.md)
+- [Core data](datasets/pg-core-r280-amnat-program-period.json); [special lanes](datasets/pg-r280-mandatory-lane-evidence.json); actual endpoints null. FOOD R280 supersedes narrower starch interpretation: CHO:B1 contains starch and pectic substances.
+
 ## R279 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R279](research/operations/PG_CORE_R279_AMNAT_SUBSIDY_GATE_2027-01-01.md)
 - [PG-AIR-N-R279](research/operations/PG_R279_AIR_N_SH5_POOL_COMPARISON_2027-01-01.md)

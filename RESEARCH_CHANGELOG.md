@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R280
+- CORE Amnat period distinction, AIR SH6 pools, FUEL annual/lifecycle distinction, FOOD original 2002 rows58/59 and B1 starch-plus-pectin scope supersedes prior model labels. [Core](datasets/pg-core-r280-amnat-program-period.json), [special](datasets/pg-r280-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R279
 - CORE Amnat subsidy gate, AIR SH5 pools, FUEL multiplier scopes, FOOD visually verified author-hosted library starch discrepancy. [Core](datasets/pg-core-r279-amnat-subsidy-gate.json), [special](datasets/pg-r279-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

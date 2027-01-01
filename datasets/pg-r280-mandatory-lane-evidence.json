@@ -1,0 +1,77 @@
+{
+  "round": 280,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "258da5da1634df599317e864103ac0a999895ed1",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "CT_main": 93.2,
+        "OM_main": 99.3,
+        "CT_ratoon": 18.93,
+        "OM_ratoon": 16.52,
+        "CT_sum": 112.13,
+        "OM_sum": 115.82,
+        "CT_share": 0.16882190314813164,
+        "OM_share": 0.1426351234674495
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "annual_multiplier_range": [
+          0.9,
+          1.1
+        ],
+        "unity_inside": true,
+        "relative_width": 0.2,
+        "life_cycle_present_advanced_negative": true
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "sources": [
+        "https://revistas.usp.br/sa/en/article/download/21685/23709/#page=9",
+        "https://revistas.usp.br/sa/en/article/download/21685/23709/#page=10",
+        "https://www.scielo.br/j/sa/a/ms89KkbJsqqRW9rnbpFLtQb/?lang=en"
+      ],
+      "rights": "publisher CC BY vs SciELO CC BY-NC4.0; citation-only",
+      "values": {
+        "row58": {
+          "IFN": "2-01-668",
+          "fertilization": "unspecified",
+          "n": null,
+          "DM": 0.268,
+          "NSC_DM": 0.135,
+          "B1_NSC": 0.282,
+          "B1_DM": 0.03807,
+          "conditional_g_kg_asfed": 10.20276
+        },
+        "row59": {
+          "IFN": "2-01-668",
+          "fertilization": "N",
+          "n": 3,
+          "DM": 0.268,
+          "NSC_DM": 0.15391,
+          "B1_NSC": 0.315,
+          "B1_NSC_SD_pp": 3.1,
+          "B1_DM": 0.04848165,
+          "conditional_g_kg_asfed": 12.9930822
+        },
+        "difference_pp": 3.3,
+        "conditional_sd_units": 1.064516129032258,
+        "isolated_starch": null
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

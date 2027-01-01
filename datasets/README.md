@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R280](pg-core-r280-amnat-program-period.json)
+- [R280 three special lanes](pg-r280-mandatory-lane-evidence.json) — actual endpoints null; B1 scope supersedes isolated starch interpretation.
+
 - [PG-CORE-R279](pg-core-r279-amnat-subsidy-gate.json)
 - [R279 three special lanes](pg-r279-mandatory-lane-evidence.json) — actual endpoints null.
 

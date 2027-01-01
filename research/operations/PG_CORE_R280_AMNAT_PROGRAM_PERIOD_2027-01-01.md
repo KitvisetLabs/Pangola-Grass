@@ -1,0 +1,5 @@
+# PG-CORE-R280 — อำนาจเจริญ แยกช่วงโครงการกับกำหนดประกาศ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 258da5da1634df599317e864103ac0a999895ed1 | A11 original
+
+Official [12 Oct2561 provincial radio notice](https://www.opsmoac.go.th/datacenter-news-preview-402791791313) announces FY62 mixed forage program October2561–September2562. [Other notice](https://www.opsmoac.go.th/datacenter-news-preview-402891791493) reports identical target1000rai and support 2000THB/rai, area1–15rai, but an end date20 Dec2561. Conditional calendar difference from 20 Dec2018 to FY end30 Sep2019 =284 days; likely administrative event scope differs, exact distinction unconfirmed. No claim of revised deadline or actual disbursement. R279 qualification/target and no paid lot preserved. Next official completion/acceptance/payment; no outreach.
