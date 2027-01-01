@@ -1,0 +1,5 @@
+# PG-AIR-N-R243 — ตรวจสัดส่วน tracer ชั้นผิวดินจากตารางเดิม
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 27180217121e42217f8bd78d883a299b1d78d168 | B5 special, independent
+
+Wang et al. 2020 DOI10.1007/s00374-020-01497-2 [original author provided Table1](https://www.researchgate.net/publication/343567233_Unveiling_of_active_diazotrophs_in_a_flooded_rice_soil_by_combination_of_NanoSIMS_and_15N2-DNA-stable_isotope_probing), Springer copyright; facts/citation-only. New planted soil rows .0–.5cm 14.78, .5–5cm .30, 5–15cm .63 mg/pot. Sum15.71, matches published soil total; surface share14.78/15.71=94.0802% vs abstract >95%, and surface/soil+plant16.32=90.5637%. Neither ratio reproduces abstract threshold; possible different mean-of-ratios denominator, not inferred source error or correction. Nonplanted surface1.69 mg/pot, ratio8.74556; abundance7.94 vs1.23 atom% excess ratio6.45528, distinct mass vs enrichment. R242 plant partition3.73775% held as ratio of means. Raw matched replicates and local qualification unknown. Next exact original sample-level fractions and definition of >95%; no operational procedure.

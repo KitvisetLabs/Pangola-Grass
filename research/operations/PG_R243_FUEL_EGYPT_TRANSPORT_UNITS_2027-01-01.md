@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R243 — ตรวจหน่วยมวลของขนส่งใน LCA ฟางข้าว
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 27180217121e42217f8bd78d883a299b1d78d168 | B5 special, independent
+
+Said et al. 2026 DOI10.3390/su18094426 [original Table3 PDF14](https://www.mdpi.com/2071-1050/18/9/4426/pdf?version=1778316313#page=14), CC BY [primary article](https://www.mdpi.com/2071-1050/18/9/4426), facts and own arithmetic. Table3 header million kg CO2eq; transport75.73 vs65.62, prose labels same numbers t CO2eq. Relative reduction (75.73−65.62)/75.73=13.3501% (both units same numerical ratio); absolute difference10.11 million kg =10110 t under table vs10.11t under prose, factor1000. Explicit unit conflict unresolved. Total primary major categories exact5157.94+3630.11+3038.91=11826.96 million kg; residual from12007.5 is180.54. Other published components collection10.40, transport75.73 and T&D85.86 sum171.99 leaving8.55, conditional shared units and same scope only, not assign to ash without exact row. Electricity modeled, no fuel production or manufacturing. Next Table5 exact residual and product LCA boundary.

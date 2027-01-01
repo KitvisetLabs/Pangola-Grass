@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R243](pg-core-r243-acfs-conversion-clock.json)
+- [R243 three special lanes](pg-r243-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R242](pg-core-r242-acfs-organic-scope.json)
 - [R242 three special lanes](pg-r242-mandatory-lane-evidence.json) — actual endpoints null.
 

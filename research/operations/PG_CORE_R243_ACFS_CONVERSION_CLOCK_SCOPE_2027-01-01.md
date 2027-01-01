@@ -1,0 +1,5 @@
+# PG-CORE-R243 — ระยะปรับเปลี่ยนและวันที่ขอรับรอง ไม่ใช่วันรับรอง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 27180217121e42217f8bd78d883a299b1d78d168 | A11 original
+
+ACFS TAS9000-2564 Annex B.5 [official PDF58](https://tas2go.acfs.go.th/upload_standard/442_th.pdf#page=58), primary facts/citation-only. The published clause distinguishes 12 months for pasture and 18 months for perennial forage, with potential documented authority-approved reductions or extensions. The [DLD Dec23 inspection](https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569) is renewal plus requested 40 rai, not proof of the date applicable practice and application began. If, purely conditionally, applicable version were TAS9000-2564, clock began 23 Dec2026 and unadjusted branch applied, 12/18 months would correspond to 23 Dec2027 / 23 Jun2028, six months difference. Not actual eligibility forecast, no selection of Pangola classification, approval or conversion date. Existing 70 rai and requested additional40 retained. Next official certificate exact scope, applicable version and conversion date, lot acceptance/payment. No current price/premium.

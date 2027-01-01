@@ -1,0 +1,56 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "27180217121e42217f8bd78d883a299b1d78d168",
+  "round": 243,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R243",
+      "source": "https://www.researchgate.net/publication/343567233_Unveiling_of_active_diazotrophs_in_a_flooded_rice_soil_by_combination_of_NanoSIMS_and_15N2-DNA-stable_isotope_probing",
+      "rights": "citation-only",
+      "soil_layer_mg_pot": [
+        14.78,
+        0.3,
+        0.63
+      ],
+      "surface_soil_fraction": 0.9408020369191596,
+      "surface_system_fraction": 0.9056372549019607,
+      "abstract_threshold_strict": 0.95,
+      "scope_conflict": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R243",
+      "source": "https://www.mdpi.com/2071-1050/18/9/4426/pdf?version=1778316313#page=14",
+      "rights": "CC BY",
+      "transport_table_million_kg": [
+        75.73,
+        65.62
+      ],
+      "text_unit": "t",
+      "conditional_reduction": 0.1335005942162947,
+      "residual_million_kg": 8.55,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R243",
+      "sources": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980#page=3",
+        "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=8"
+      ],
+      "rights": "citation-only",
+      "tissue_percent": [
+        31.3,
+        24.6,
+        44.1
+      ],
+      "n_samples": 6,
+      "dates": 3,
+      "paired_starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

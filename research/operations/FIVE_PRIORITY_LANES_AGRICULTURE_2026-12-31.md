@@ -4,6 +4,13 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R243 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R243](PG_CORE_R243_ACFS_CONVERSION_CLOCK_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R243](PG_R243_AIR_N_WANG_SURFACE_PARTITION_DISCREPANCY_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R243](PG_R243_FUEL_EGYPT_TRANSPORT_UNITS_2027-01-01.md)
+- [PG-FOOD-R243](PG_R243_FOOD_FIELD_TISSUE_DRY_BASIS_2027-01-01.md)
+- [Core data](../../datasets/pg-core-r243-acfs-conversion-clock.json); [special lanes](../../datasets/pg-r243-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R242 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R242](PG_CORE_R242_ACFS_ORGANIC_SCOPE_VERSION_2027-01-01.md)
 - [PG-AIR-N-R242](PG_R242_AIR_N_WANG_PLANT_SOIL_PARTITION_2027-01-01.md)
