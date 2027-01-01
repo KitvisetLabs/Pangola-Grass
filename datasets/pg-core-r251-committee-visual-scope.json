@@ -1,0 +1,26 @@
+{
+  "round": 251,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a46b6b9e1454173d5809db822efc69429c67fdce",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": [
+    "https://certify.dld.go.th/images/news/activity/2569/691127.png",
+    "https://certify.dld.go.th/images/news/activity/2569/690930.jpg",
+    "https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569"
+  ],
+  "rights": "reserved citation only",
+  "meeting6_date": "2026-09-30",
+  "meeting6_forage_renewals": 2,
+  "meeting7_date": "2026-11-26",
+  "meeting7_forage_new": 2,
+  "meeting7_displayed_forage_renewal": 0,
+  "meeting7_heading_body_conflict": [
+    "7/2569",
+    "3/2568"
+  ],
+  "days_to_inspection": 27,
+  "actual_target_decision": null,
+  "actual_paid_lot": null
+}

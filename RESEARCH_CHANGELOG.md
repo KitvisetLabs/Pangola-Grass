@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R251
+- CORE committee visual decision scope; AIR matched tissue means; FUEL grain/area denominators; FOOD water basis negative control. [Core](datasets/pg-core-r251-committee-visual-scope.json), [special](datasets/pg-r251-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R250
 - CORE organic plot record; AIR tissue rank; FUEL cultivation energy denominator; FOOD native fibre identity. [Core](datasets/pg-core-r250-plot-record-trace.json), [special](datasets/pg-r250-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R251 — ตัวหารต่อเมล็ดข้าวเทียบผลต่อพื้นที่ ไม่ใช่เชื้อเพลิง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent a46b6b9e1454173d5809db822efc69429c67fdce | B5 special, independent
+
+Nguyen et al. 2019 [DOI10.1038/s41598-019-53072-x original PDF10](https://www.nature.com/articles/s41598-019-53072-x.pdf#page=10) CC BY4.0 publisher. Annual modeled/measured mixed accounting scenarios grain-normalized GHGI straw retained1.02, burned.54, partial removal.65, complete removal.64 kgCO2eq/kg grain. Conditional relative differences from retained: 47.06%,36.27%,37.25% respectively; abstract annual-area reductions partial30%, complete40%, not same denominator. Yield reported not significantly different does not imply exact equal yields. Mushroom co-product use is distinct from fuel product; no instruction or operational emission factor. No rice/Pangola finished fuel. Next exact matched Table7 annual totals/grain yields, LCA final product boundary.

@@ -1,0 +1,81 @@
+{
+  "round": 251,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a46b6b9e1454173d5809db822efc69429c67fdce",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2504-3129/7/3/103",
+      "rights": "CC BY4",
+      "shoot_sites": [
+        "ZH2",
+        "ZH3"
+      ],
+      "fixed_n_mg_plant": [
+        0.139,
+        0.14
+      ],
+      "biomass_g_plant": [
+        4.06,
+        17.28
+      ],
+      "ratios_mg_g": [
+        0.03423645320197045,
+        0.008101851851851851
+      ],
+      "derived_reversal_ratio": 4.225756509500353,
+      "root_zh6_ratio": 0.006091954022988506,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=10",
+      "rights": "CC BY4",
+      "grain_ghgi": [
+        1.02,
+        0.54,
+        0.65,
+        0.64
+      ],
+      "unit": "kgCO2eq/kg grain",
+      "relative_reductions": [
+        0.47058823529411764,
+        0.36274509803921573,
+        0.37254901960784315
+      ],
+      "area_reductions_partial_complete": [
+        0.3,
+        0.4
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://doi.org/10.1017/S0021859600010224",
+        "https://doi.org/10.1017/S002185960004987X",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "reserved citation",
+      "season_herbage_water": [
+        94.9,
+        59.2
+      ],
+      "season_free_water": [
+        18.5,
+        81.5
+      ],
+      "fluid_totals": [
+        113.4,
+        140.7
+      ],
+      "fluid_change": 0.24074074074074048,
+      "not_plant_moisture": true,
+      "native_mass_pair": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}

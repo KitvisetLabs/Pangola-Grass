@@ -1,0 +1,5 @@
+# PG-AIR-N-R251 — จับคู่มวลไนโตรเจนกับมวลส่วนพืชในไซต์เดียว
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent a46b6b9e1454173d5809db822efc69429c67fdce | B5 special, independent
+
+2026 [primary Zhejiang study Figure1c/d](https://www.mdpi.com/2504-3129/7/3/103), CC BY4.0. Text explicit ZH2 shoot fixed N .139mg/plant, shoot biomass4.06g; ZH3 .140mg/plant and17.28g same site/part. Derived ratios-of-means .034236 vs .008102mg/g fixed N per shoot biomass, ZH2/ZH3=4.2257, despite absolute .139/.140=.99286. ZH6 root .053mg/plant /8.70g=.006092mg/g. Pooled shoot .087/root .023mg/plant ratio3.78261 vs author approx3.9; rounded means not correction. Figure caption SE n=3; site main effect p=.137 vs site×part p=.022, no independent site-specific concentration significance. Not sample-level paired measurement or local efficacy. Hu S1 units unresolved. Next raw individual pairs and covariance.
