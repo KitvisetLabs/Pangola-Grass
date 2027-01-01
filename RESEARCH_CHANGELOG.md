@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R247
+- CORE exact form gates; AIR sample denominator; FUEL Thai displacement scope; FOOD cultivar negative control. [Core](datasets/pg-core-r247-renewal-form-gates.json), [special](datasets/pg-r247-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R246
 - CORE exact institutional XLS match; AIR original 27 sample IDs; FUEL product cost and credit scope; FOOD native chloroplast scope. [Core](datasets/pg-core-r246-dld-matched-certificates.json), [special](datasets/pg-r246-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

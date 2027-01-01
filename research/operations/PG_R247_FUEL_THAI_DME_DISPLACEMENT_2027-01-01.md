@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R247 — ตัวเปรียบเทียบการแทนที่เชื้อเพลิงคนละชนิด
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 6cd6966e6f8a8f5a5094a08d284ddc58d33b4374 | B5 special, independent
+
+Silalertruksa, Gheewala, Sagisaka, Yamaguchi (2013) [DOI10.1016/j.apenergy.2013.06.028](https://www.sciencedirect.com/science/article/abs/pii/S0306261913005357) original publisher abstract, reserved citation only. Thailand rice-straw DME modeled GHG savings against diesel 14–70%, LPG2–66%; normalized remaining emissions 30–86% of diesel baseline and34–98% of LPG baseline; intervals overlap 34–86 numerically but not same functional baseline. Relative savings width56 vs64 percentage points. Related Silalertruksa/Gheewala [DOI10.1016/j.biortech.2013.09.015](https://pubmed.ncbi.nlm.nih.gov/24076147/) per dry ton straw ranks ethanol favorable for GWP/resource depletion and DME for acidification; shared authors not independent replication or equal functional unit. DME is alternative product, not finished diesel/gasoline. No production or direct comparison of absolute emissions without matched baseline. Next original matched functional unit and scope.

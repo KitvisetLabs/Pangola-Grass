@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R247](pg-core-r247-renewal-form-gates.json)
+- [R247 three special lanes](pg-r247-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R246](pg-core-r246-dld-matched-certificates.json)
 - [R246 three special lanes](pg-r246-mandatory-lane-evidence.json) — actual endpoints null.
 
