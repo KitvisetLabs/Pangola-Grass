@@ -1,0 +1,5 @@
+# PG-CORE-R255 — แผนตลาดสินค้าอินทรีย์ปี 2570
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 053d227952beb6f13f4b7fde65c93d65493838eb | A11 original
+
+DLD Livestock Products Division [FY2570 project manual printed44/PDF48](https://product.dld.go.th/images/Manual/2570/Manual%2070-1.pdf#page=48), visual table read. Official public citation-only, rights unverified. Different program than renewal: market/value-add training three groups of ten (30 people), three products, planned value uplift3%. Budget totals training94,000 + travel6,400 + subsidies90,000 =190,400 THB. Conditional budget/target 6,346.67 THB/person; subsidy/target3,000; subsidy share47.269%. Three target provinces Nakhon Pathom, Kalasin, Mae Hong Son, not the R251 target certification center. Mahasarakham product research center allocation30,000 is not a farmer payment. Targets not actual results, no current commercial quote/actual grower eligibility. Next public signed renewal and actual accepted weighed/paid lots; no outreach. Actual endpoints null.

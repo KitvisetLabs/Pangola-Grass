@@ -1,0 +1,67 @@
+{
+  "round": 255,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "053d227952beb6f13f4b7fde65c93d65493838eb",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2504-3129/7/3/103",
+      "rights": "CC BY4",
+      "chao1": [
+        1837.6,
+        2719.3
+      ],
+      "conditional_ratio": 0.675762144669584,
+      "asv": [
+        1448,
+        2145
+      ],
+      "shannon": [
+        7.41,
+        8.73
+      ],
+      "initial_seedling": 1,
+      "harvest_multiplicity": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://phlconnect.ched.gov.ph/admin/uploads/add217938e07bb1fd8796e0315b88c10/2020BookSustainableRiceStrawManagement.pdf#page=178",
+      "rights": "CC BY4 lineage",
+      "chapter_paddy": 10.2,
+      "chapter_ghge": 7.3,
+      "chapter_ratio": 0.7156862745098039,
+      "article_dry_grain": 8.77,
+      "article_ghge": 7.612,
+      "article_printed": 0.65,
+      "conditional_ratio": 0.8598039215686275,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1079/BJN19750021",
+      "primary_pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D06B1430695B081262962CE149DA440F/S0007114575001171a.pdf/div-class-title-the-effect-of-pelleting-on-the-voluntary-intake-and-digestibility-of-leaf-and-stem-fractions-of-three-grasses-div.pdf#page=5",
+      "rights": "citation only rights unconfirmed",
+      "visual": true,
+      "purity": [
+        0.74,
+        0.95
+      ],
+      "ndf": [
+        673,
+        699
+      ],
+      "adf": [
+        384,
+        407
+      ],
+      "toy_difference": 37.68115942028986,
+      "actual_correction": null,
+      "native_starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

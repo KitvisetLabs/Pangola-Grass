@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R255
+- CORE FY70 market program, AIR microbial richness and BNF ranks, FUEL linked book chapter boundary, FOOD actual leaf/stem fraction purity. [Core](datasets/pg-core-r255-market-program.json), [special](datasets/pg-r255-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R254
 - CORE visual regional renewal planning scope, AIR supplementary inventory, FUEL dry grain cross-table reconciliation, FOOD matched-age matrix basis. [Core](datasets/pg-core-r254-renewal-scope.json), [special](datasets/pg-r254-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

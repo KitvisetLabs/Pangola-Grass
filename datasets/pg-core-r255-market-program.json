@@ -1,0 +1,24 @@
+{
+  "round": 255,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "053d227952beb6f13f4b7fde65c93d65493838eb",
+  "qualified_actual": null,
+  "id": "PG-CORE",
+  "source": "https://product.dld.go.th/images/Manual/2570/Manual%2070-1.pdf#page=48",
+  "rights": "official public citation only",
+  "visual": true,
+  "budget": [
+    94000,
+    6400,
+    90000
+  ],
+  "total": 190400,
+  "target_people": 30,
+  "target_products": 3,
+  "planned_value_uplift": 0.03,
+  "conditional_per_person": 6346.666666666667,
+  "conditional_subsidy_per_person": 3000,
+  "renewal": null,
+  "paid_lot": null
+}
