@@ -1,0 +1,5 @@
+# PG-AIR-N-R250 — อันดับระบบตรึงไนโตรเจนต่างจากส่วนพืช
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ee2fbcb607abff4ba1cdb55cdd806d78be073592 | B5 special, independent
+
+2026 primary [Trace Element Bioavailability Shapes Bacterial Communities and Biological Nitrogen Fixation in Paddy Soils](https://www.mdpi.com/2504-3129/7/3/103), Figure1 sections3.2–3.3, publisher CC BY4.0. Seven paddy soils, 90-day system BNF range3.73→9.95kgN/ha ratio2.66756; ZH4 highest system but root fixed-N ZH4 .006±.002 mg/plant lowest versus ZH6 .053±.030 highest ratio8.8333. Shoot maximum ZH5 .149±.061, ZH3 .140±.062, ZH2 .139±.022 mg/plant. Different site ranks; dividing maximal shoot by maximal root mixes sites. Not crop uptake ranking from soil system. Subsurface/surface abstract 6.5-fold versus prior Wang surface dominance, distinct contexts. Hu Table S1 unit unresolved; no local fertilizer or device qualification. Next exact matched Fig1c plant part pairs and sample unit.

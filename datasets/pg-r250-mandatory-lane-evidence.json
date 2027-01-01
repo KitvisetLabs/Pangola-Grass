@@ -1,0 +1,66 @@
+{
+  "round": 250,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "ee2fbcb607abff4ba1cdb55cdd806d78be073592",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2504-3129/7/3/103",
+      "rights": "CC BY4",
+      "sites": 7,
+      "days": 90,
+      "system_range": [
+        3.73,
+        9.95
+      ],
+      "system_ratio": 2.6675603217158175,
+      "root_mg_plant": [
+        0.006,
+        0.053
+      ],
+      "root_ratio": 8.833333333333332,
+      "shoot_mg_plant": [
+        0.149,
+        0.14,
+        0.139
+      ],
+      "maxima_not_matched": true,
+      "hu_s1_verified": false,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": [
+        "https://hero.epa.gov/reference/1564711/",
+        "https://pubmed.ncbi.nlm.nih.gov/21126818/"
+      ],
+      "rights": "citation only",
+      "high_yield_kl_ha": 2.94,
+      "increase": 0.32,
+      "conditional_conventional_kl_ha": 2.227272727272727,
+      "conventional_gj_ha": 28.5,
+      "conditional_mj_l": 12.79591836734694,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://animres.edpsciences.org/articles/animres/pdf/1975/03/Ann.Zootech._0003-424X_1975_24_3_ART0001.pdf",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "citation only",
+      "species": "Digitaria decumbens",
+      "crude_fibre_percent": [
+        29.7,
+        40.3
+      ],
+      "spread_pp": 10.6,
+      "not_starch": true,
+      "native_mass_pair": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}

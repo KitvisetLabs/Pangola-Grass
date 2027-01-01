@@ -1,0 +1,5 @@
+# PG-CORE-R250 — แบบบันทึกแปลงและรอยต่อกับล็อตจริง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ee2fbcb607abff4ba1cdb55cdd806d78be073592 | A11 original
+
+DLD [official plot-record form ป.ศ.อ.3 PDF3–6](https://certify.dld.go.th/images/pdfs/organic/organic2/org08.pdf#page=3), rights reserved citation only, confirms fields for variety, total rai/ngan/sq wah, conversion start, plot-specific UTM map (values not collected or disclosed), prior-year land history, buffer and neighboring plot type, water source and use record. [Dec23 inspection](https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569) notes buffer/shared equipment contamination discussion; not evidence of approved new boundaries. R246 two historical matched certificates 70rai and requested40rai not approved. Conditional unit conversion 70rai112000m²,40rai64000m², sum176000m² only if disjoint; map and lot join absent. No new decision/paid lot. Next signed scope and anonymized lot weight/payment join.

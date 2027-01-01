@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R250](pg-core-r250-plot-record-trace.json)
+- [R250 three special lanes](pg-r250-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R249](pg-core-r249-form3-required-scope.json)
 - [R249 three special lanes](pg-r249-mandatory-lane-evidence.json) — actual endpoints null.
 

@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R250 — ตัวหารพลังงานจากแปลงและผลผลิตเอทานอล
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ee2fbcb607abff4ba1cdb55cdd806d78be073592 | B5 special, independent
+
+Koga and Tajima 2011 original author abstract indexed in [EPA HERO](https://hero.epa.gov/reference/1564711/) and [PubMed](https://pubmed.ncbi.nlm.nih.gov/21126818/), DOI10.1016/j.jenvman.2010.11.008, rights reserved citation only. Expanded abstract reports high-yield Kita-aoba estimated2.94kL/ha ethanol, +32% vs Kirara397; inferred conventional2.94/1.32=2.22727kL/ha (rounding conditional). Conventional cultivation energy inputs28.5 GJ/ha, conditional division by inferred conventional yield=12.7959MJ/L, within authors' 10.1–14.0MJ/L across scenarios; not final fuel LCA or independently measured output. Scenario range28.5–32.6GJ/ha, endpoint ratio1.14386; printed14% compatible rounded. Exact matched straw-removal GHG remains absent. No conversion of per-hectare emissions to final fuel without exact scenario and product credit; no manufacture. Next full primary matched tables.

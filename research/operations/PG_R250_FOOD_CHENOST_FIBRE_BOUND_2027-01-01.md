@@ -1,0 +1,5 @@
+# PG-FOOD-R250 — องค์ประกอบเส้นใยในแพงโกล่าจริงไม่ใช่แป้ง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ee2fbcb607abff4ba1cdb55cdd806d78be073592 | B5 special, independent
+
+Chenost, Despois, Grude, Saminadin, Paul-Urbain-Georges 1975 [DOI10.1051/animres:19750301](https://doi.org/10.1051/animres:19750301) [original publisher PDF](https://animres.edpsciences.org/articles/animres/pdf/1975/03/Ann.Zootech._0003-424X_1975_24_3_ART0001.pdf), rights unverified citation only. Digitaria decumbens field 2.5-year study, reported crude fibre range29.7–40.3% (Weende analytical cellulose brute) spread10.6pp; synopsis broadly reports never below30, rounding distinction retained, no literal hard threshold. This fraction is not isolated cellulose polymer, not starch, and remaining fraction59.7–70.3% not starch or food-grade yield. No paired native fresh/dry starch mass or validated food endpoint; [KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/) exact brand/site permit not recovered, no absence assertion. Next actual source-specific starch measurement with moisture and tissue ID; no recipe/consumption/outreach.

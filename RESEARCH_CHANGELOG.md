@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R250
+- CORE organic plot record; AIR tissue rank; FUEL cultivation energy denominator; FOOD native fibre identity. [Core](datasets/pg-core-r250-plot-record-trace.json), [special](datasets/pg-r250-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R249
 - CORE exact forage form scope; AIR crop N fraction; FUEL credit basis; FOOD acclimation source. [Core](datasets/pg-core-r249-form3-required-scope.json), [special](datasets/pg-r249-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
