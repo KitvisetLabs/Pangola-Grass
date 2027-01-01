@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R263
+- CORE aggregate disbursement scope; AIR accession hold and model F; FUEL price sensitivity; FOOD starch decimal conflict. [Core](datasets/pg-core-r263-disbursement-scope.json), [special](datasets/pg-r263-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R262
 - CORE sales scope; AIR phenology; FUEL blend boundary; FOOD primary fractions. [Core](datasets/pg-core-r262-sales-category-reconciliation.json), [special](datasets/pg-r262-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

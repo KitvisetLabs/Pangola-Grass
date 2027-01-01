@@ -1,0 +1,5 @@
+# PG-CORE-R263 — การเบิกจ่ายรวมจังหวัด ไม่ใช่เงินรับจริงจากแปลงแพงโกล่า
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 4b099fba8db7e9a5902400af143976259066c608 | A11 original
+
+Chainat provincial official [Jan-labelled chart PDF15](https://www.opsmoac.go.th/chainat-dwl-files-481891791105#page=15) and [July-labelled chart PDF13](https://www.opsmoac.go.th/chainat-dwl-files-482791791072#page=13), source indexed PDF; reuse rights not established, citation-only. January fiscal aggregate budget 1515.593 million THB, disbursements 0.001+76.148=76.149 million THB; July-labelled chart budget 1575.797, disbursements 35.879+755.059=790.938 million THB. Ratios 5.02437% and 50.19289%. Difference of aggregate snapshots 714.789 million THB is not an identified payment or stable-cohort increase, budget also changed and July source includes later contexts. No attribution to Pangola growers, field lots or subsidies. Next verified contract/receipt/paid ledger matched anonymized lot and actual date; no outreach.

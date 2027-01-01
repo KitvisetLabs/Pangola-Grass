@@ -1,0 +1,5 @@
+# PG-AIR-N-R263 — ขอบเขตทะเบียนข้อมูลและสถิติระยะข้าว
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 4b099fba8db7e9a5902400af143976259066c608 | B5 special, independent
+
+Wang et al. Soil Biology and Biochemistry 218 (2026) 110165, [publisher section snippets](https://www.sciencedirect.com/science/article/pii/S0038071726000842), DOI10.1016/j.soilbio.2026.110165, rights unresolved citation only. Model reports stage F=9.67, p<.001; fertilizer F=4.82, p=.016, Fig1/TableS4. F ratio 9.67/4.82=2.006224; not an effect size ratio without degrees of freedom and model terms. Data availability gives [PRJNA1348985](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1348985), [PRJNA1353063](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1353063), [Figshare](https://figshare.com/s/3329b8361d86d1ef8033); all three openings inaccessible, no independent metadata/sample IDs or raw data downloaded. Hold paired mass, actual crop N, fertilizer output. Next try public accession metadata only and original S4; no procedures or hazardous operations.

@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R263 — ความไวของผลวัฏจักรชีวิตต่อการจัดสรรมูลค่า
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 4b099fba8db7e9a5902400af143976259066c608 | B5 special, independent
+
+Soam et al. Applied Energy 184 (2016) 353–364, [primary author abstract](https://www.sciencedirect.com/science/article/abs/pii/S0306261916314738), DOI10.1016/j.apenergy.2016.10.034, citation-only, rights unresolved. Author sensitivity: 12.5% change rice straw price associated with 2.3% change modeled GHG emissions. Local relative quotient 2.3/12.5=.184; not universal elasticity, price forecast or causal market response. Conditional normalized baseline100 rises to102.3 in reported positive variation; if hypothetically applying the reciprocal denominator, return to100 would be -2.2483% of102.3, not -2.3%; denominator must be pinned. Prior scope included displacement credit and ethanol compared with gasoline, not qualified finished gasoline/diesel. No recipe/production operation. Next independent primary full allocation formula and units; actual null.

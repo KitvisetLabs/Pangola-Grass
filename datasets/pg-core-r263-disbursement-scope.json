@@ -1,0 +1,23 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "4b099fba8db7e9a5902400af143976259066c608",
+  "round": 263,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://www.opsmoac.go.th/chainat-dwl-files-482791791072#page=13",
+  "rights": "citation only",
+  "budget_million_thb": [
+    1515.593,
+    1575.797
+  ],
+  "disbursements_million_thb": [
+    76.149,
+    790.938
+  ],
+  "ratios": [
+    0.05024369999069671,
+    0.5019288652028148
+  ],
+  "actual_paid_lot": null
+}

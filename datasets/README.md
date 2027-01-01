@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R263](pg-core-r263-disbursement-scope.json)
+- [R263 three special lanes](pg-r263-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R262](pg-core-r262-sales-category-reconciliation.json)
 - [R262 three special lanes](pg-r262-mandatory-lane-evidence.json) — actual endpoints null.
 
