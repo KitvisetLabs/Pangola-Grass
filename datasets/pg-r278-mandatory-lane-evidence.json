@@ -1,0 +1,88 @@
+{
+  "round": 278,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "876144aeca72e525813f6e964b35ba6e242db710",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "CT_main": [
+          88.1,
+          105.1
+        ],
+        "CT_ratoon": [
+          9.5,
+          9.19
+        ],
+        "zeroN_main": [
+          62.7,
+          61.7
+        ],
+        "zeroN_ratoon": [
+          10.9,
+          6.3
+        ],
+        "CT_sum": [
+          97.6,
+          114.29
+        ],
+        "zeroN_sum": [
+          73.6,
+          68
+        ],
+        "CT_ratoon_share": [
+          0.0973360655737705,
+          0.08040948464432583
+        ],
+        "zeroN_ratoon_share": [
+          0.14809782608695654,
+          0.09264705882352942
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "nominal": 0.15,
+        "inflation": 0.083,
+        "source_linear_real": 0.067,
+        "conditional_fisher_real": 0.06186518928901186,
+        "difference_pp": 0.5134810710988147
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "sources": [
+        "https://doi.org/10.3168/jds.S0022-0302(99)75457-3",
+        "https://slidetodoc.com/presentation_image/4a782c8a5a018458cd8313d7be99079f/image-32.jpg",
+        "https://slideum.com/doc/1801078/digestion-rate-of-ndf-n-in-tropical-forages."
+      ],
+      "rights": "citation-only; presentation rights unverified",
+      "values": {
+        "peer_table": {
+          "NSC_DM": 0.135,
+          "DM_asfed": 0.268
+        },
+        "slide_starch_NSC": [
+          0.05,
+          0.282,
+          0.282
+        ],
+        "conditional_starch_DM": 0.03807,
+        "conditional_g_kg_asfed": 10.20276,
+        "isolated_starch_assay": null,
+        "permit": null
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "round": 278,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "876144aeca72e525813f6e964b35ba6e242db710",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "sources": [
+    "https://www.opsmoac.go.th/phichit-dwl-files-451991791967#page=5",
+    "https://www.opsmoac.go.th/phichit-dwl-files-461591791182#page=7",
+    "https://www.opsmoac.go.th/phichit-dwl-files-481991791987#page=9"
+  ],
+  "rights": "official public citation-only",
+  "values": {
+    "snapshots": [
+      {
+        "data": "2566-02-01",
+        "people": 1,
+        "rai": 5
+      },
+      {
+        "data": "2567-07-31",
+        "people": 4,
+        "plots": 4,
+        "rai": 28
+      },
+      {
+        "data": "2568-12-25",
+        "people": 4,
+        "plots": 4,
+        "rai": 28
+      }
+    ],
+    "area_difference": 23,
+    "average_rai_per_record": [
+      5,
+      7,
+      7
+    ],
+    "actual_paid_lot": null
+  },
+  "paid_lot": null
+}

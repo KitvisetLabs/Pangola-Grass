@@ -1,0 +1,5 @@
+# PG-CORE-R278 — พิจิตร ข้อมูลรับรอง GAP ต่างช่วงเวลา
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 876144aeca72e525813f6e964b35ba6e242db710 | A11 original
+
+Official Phichit [1 Feb2566 source PDF5](https://www.opsmoac.go.th/phichit-dwl-files-451991791967#page=5), [31 July2567 PDF7](https://www.opsmoac.go.th/phichit-dwl-files-461591791182#page=7) and [Feb2569 report PDF9 with data as of25 Dec2568](https://www.opsmoac.go.th/phichit-dwl-files-481991791987#page=9); indexed public source citation-only rights unverified. Pangola GAP recorded 1 grower/5rai in first snapshot, 4 people/4 plots/28rai in later two. Difference +23rai between reported snapshots and mean area per recorded person5→7→7 rai; aggregate stable later does not prove same participants/certificates, renewal, actual harvest or payments. Last report month is not data date. No matched paid lot. Next anonymized actual accepted weight and payment or certificate identifier, no outreach. Yala forecast hold preserved.

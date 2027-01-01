@@ -3,6 +3,13 @@
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R278 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R278](research/operations/PG_CORE_R278_PHICHIT_GAP_SNAPSHOT_2027-01-01.md)
+- [PG-AIR-N-R278](research/operations/PG_R278_AIR_N_MAIN_RATOON_POOL_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R278](research/operations/PG_R278_FUEL_DISCOUNT_DENOMINATOR_2027-01-01.md)
+- [PG-FOOD-R278](research/operations/PG_R278_FOOD_PANGOLA_STARCH_PRESENTATION_LEAD_2027-01-01.md)
+- [Core data](datasets/pg-core-r278-phichit-gap-snapshot.json); [special lanes](datasets/pg-r278-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R277 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R277](research/operations/PG_CORE_R277_YALA_COMPLETION_FORECAST_2027-01-01.md)
 - [PG-AIR-N-R277](research/operations/PG_R277_AIR_N_GRAIN_YIELD_RATIO_2027-01-01.md)

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R278
+- CORE Phichit GAP snapshots, AIR sequential pool accounting, FUEL discount convention, FOOD visually verified author-slide candidate starch %NSC separate from lab qualification. [Core](datasets/pg-core-r278-phichit-gap-snapshot.json), [special](datasets/pg-r278-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R277
 - CORE Yala reported planting vs forecast, AIR grain yield ratio, FUEL ripple horizon, FOOD recovered Cornell NSC source table not isolated starch. [Core](datasets/pg-core-r277-yala-completion-forecast.json), [special](datasets/pg-r277-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
