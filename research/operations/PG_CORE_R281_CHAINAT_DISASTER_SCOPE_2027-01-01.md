@@ -1,0 +1,5 @@
+# PG-CORE-R281 — แยกวงเงินภัยพิบัติหลายหมวดจากเงินที่จ่ายแปลงหญ้า
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 94b58d9577bc703256b4a424db6c69105adad2a9 | A11 original
+
+[Chainat official Jan2569 report PDF15](https://www.opsmoac.go.th/chainat-dwl-files-481891791105#page=15) indexed government citation-only rights unverified. BE2568 flood assistance request livestock23 people, affected mixed animal categories and grass plots31rai, mixed livestock assistance145390THB within three-domain total1492145. Dividing entire livestock envelope by grass area gives4690THB/rai exactly, a deliberately invalid crop-payment allocation because includes animals, and Pangola species/individual amounts absent; no actual disbursement proven. Next public species-specific verified receipt/accepted loss and matching transfer, no outreach.

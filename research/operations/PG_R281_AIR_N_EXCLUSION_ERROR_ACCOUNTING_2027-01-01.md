@@ -1,0 +1,5 @@
+# PG-AIR-N-R281 — ผลของการตัดข้อมูลต่อค่าความคลาดเคลื่อน
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 94b58d9577bc703256b4a424db6c69105adad2a9 | B5 special, independent
+
+Fumoto et al.2026 [original DOI](https://www.mdpi.com/2077-0472/16/2/239), CC BY4. Fig2 text reports soil N supply comparison RMSE11.4 mgN/kg n10, after excluding one AO3 observation RMSE6.3 n9. Conditional same-model sums of squared errors 10×11.4²=1299.6 vs9×6.3²=357.21; difference942.39, sqrt30.6984 mgN/kg approximate omitted residual magnitude if predictions unchanged and displayed rounded RMSEs exact. No sign or exact observation recovered, no independent validation or atmospheric attribution. Keep full-sample metric visible; exclusion not evidence of biological efficacy. Next direct matched source tracer or actual residual data.

@@ -1,0 +1,63 @@
+{
+  "round": 281,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "94b58d9577bc703256b4a424db6c69105adad2a9",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "full_n": 10,
+        "full_RMSE": 11.4,
+        "subset_n": 9,
+        "subset_RMSE": 6.3,
+        "conditional_full_SSE": 1299.6000000000001,
+        "conditional_subset_SSE": 357.21,
+        "conditional_removed_error_magnitude": 30.698371292301488
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "intermediate_multiplier": 1.1,
+        "labor_multiplier_range": [
+          0.94,
+          0.99
+        ],
+        "conditional_difference": [
+          0.1100000000000001,
+          0.16000000000000014
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "sources": [
+        "https://doi.org/10.2135/CROPSCI1972.0011183X001200020017X",
+        "https://www.academia.edu/115523804/Effect_of_Tillering_and_Cool_Nights_on_Photosynthesis_and_Chloroplast_Starch_in_Pangola1",
+        "https://doi.org/10.5962/bhl.title.119245"
+      ],
+      "rights": "citation-only",
+      "values": {
+        "original_1972_total_plants": 96,
+        "figure3_analyte": "isolated chloroplast starch, mg/g fresh weight",
+        "correlation_nontillering": -0.66,
+        "correlation_tillering": -0.04,
+        "conditional_r_squared": [
+          0.43560000000000004,
+          0.0016
+        ],
+        "numeric_absolute_mass_held": true
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

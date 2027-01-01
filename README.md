@@ -3,6 +3,13 @@
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R281 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R281](research/operations/PG_CORE_R281_CHAINAT_DISASTER_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R281](research/operations/PG_R281_AIR_N_EXCLUSION_ERROR_ACCOUNTING_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R281](research/operations/PG_R281_FUEL_LABOR_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R281](research/operations/PG_R281_FOOD_NATIVE_CHLOROPLAST_STARCH_CORRELATION_2027-01-01.md)
+- [Core data](datasets/pg-core-r281-chainat-disaster-scope.json); [special lanes](datasets/pg-r281-mandatory-lane-evidence.json); actual endpoints null. FOOD R280 CHO:B1 starch+pectic correction remains binding; R281 native chloroplast evidence separate.
+
 ## R280 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R280](research/operations/PG_CORE_R280_AMNAT_PROGRAM_PERIOD_2027-01-01.md)
 - [PG-AIR-N-R280](research/operations/PG_R280_AIR_N_SH6_POOL_COMPARISON_2027-01-01.md)

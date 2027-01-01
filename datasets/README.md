@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R281](pg-core-r281-chainat-disaster-scope.json)
+- [R281 three special lanes](pg-r281-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R280](pg-core-r280-amnat-program-period.json)
 - [R280 three special lanes](pg-r280-mandatory-lane-evidence.json) — actual endpoints null; B1 scope supersedes isolated starch interpretation.
 

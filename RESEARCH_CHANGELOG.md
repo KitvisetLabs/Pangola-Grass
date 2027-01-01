@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R281
+- CORE disaster mixed scope, AIR exclusion-sensitive RMSE, FUEL labor boundary, FOOD independent chloroplast analyte correlation and thesis lead (R280 B1 correction unchanged). [Core](datasets/pg-core-r281-chainat-disaster-scope.json), [special](datasets/pg-r281-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R280
 - CORE Amnat period distinction, AIR SH6 pools, FUEL annual/lifecycle distinction, FOOD original 2002 rows58/59 and B1 starch-plus-pectin scope supersedes prior model labels. [Core](datasets/pg-core-r280-amnat-program-period.json), [special](datasets/pg-r280-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
