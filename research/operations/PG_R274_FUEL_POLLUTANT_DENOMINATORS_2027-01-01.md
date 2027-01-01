@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R274 — ตัวหารมลพิษรายชนิด ไม่ใช่ GWP รวม
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 8c57b1e208f8adfa244914117d0869b7c7b7a3fc | B5 special, independent
+
+Singh & Basak (2019), [DOI](https://doi.org/10.1016/j.jclepro.2018.12.033), [accepted manuscript Table 3](https://www.academia.edu/99301410/Economic_and_environmental_evaluation_of_rice_straw_processing_technologies_for_energy_generation_A_case_study_of_Punjab_India). Publisher version rights unverified; citation-only numerical facts. Table 3 passenger-car use factors CH4 E15 0.01 vs gasoline 0.02 g/MJ (50% lower); NOx 0.19 vs 0.6 g/MJ (68.333% lower). Separate gasoline production NOx 16 mg/MJ = 0.016 g/MJ; do not add to use-only ratio unless matched upstream E15 scope exists. Distinct pollutant species not interchangeable, no conversion to combined climate impact by simple mass. E15 comparator not finished Pangola/rice straw gasoline or diesel. No operational or manufacturing details. Next independent finished product life-cycle boundary with exact upstream/downstream and functional unit; actual product null.

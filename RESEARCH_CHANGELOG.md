@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R274
+- CORE report scope, AIR modeled main-rice denominator, FUEL pollutant-specific use boundaries, FOOD assay variance components. [Core](datasets/pg-core-r274-report-scope-change.json), [special](datasets/pg-r274-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R273
 - CORE activity denominator; AIR ratio averaging; FUEL integrated cost; FOOD absolute spread. [Core](datasets/pg-core-r273-cert-activity-denominators.json), [special](datasets/pg-r273-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

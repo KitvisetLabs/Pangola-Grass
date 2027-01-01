@@ -1,0 +1,5 @@
+# PG-AIR-N-R274 — ตัวหารไนโตรเจนข้าวหลักกับค่าจำลอง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 8c57b1e208f8adfa244914117d0869b7c7b7a3fc | B5 special, independent
+
+Fumoto et al. 2026 [original DOI10.3390/agriculture16020239](https://www.mdpi.com/2077-0472/16/2/239) Tables 4–5, section 4.4; CC BY 4.0. NI4-0N main rice observed aboveground N 62.7 (2023) and 61.7 (2024) kg N/ha; modeled BNF contribution to main crop N uptake (S2−S3) 49 kg N/ha each year. Hybrid quotient 78.15% /79.42% (49/observed), residual 13.7/12.7 kg N/ha only arithmetic, not measured non-atmospheric N. Source comparison at control sites 9–29% is different scope; exceptionally long unfertilized plot not representative. 2024 row lacks uncertainty estimate. Not isotope-attributed actual N, not equipment or fertilizer output, no production technique. Supplement remains inaccessible; next independent paired observation with explicit source denominator and uncertainty.

@@ -1,0 +1,79 @@
+{
+  "round": 274,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "8c57b1e208f8adfa244914117d0869b7c7b7a3fc",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "observed_main_aboveground_N": [
+          62.7,
+          61.7
+        ],
+        "modeled_BNF_contribution": [
+          49,
+          49
+        ],
+        "ratios": [
+          0.7814992025518341,
+          0.7941653160453809
+        ],
+        "remaining": [
+          13.7,
+          12.7
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1016/j.jclepro.2018.12.033",
+      "rights": "citation-only",
+      "values": {
+        "E15_CH4": 0.01,
+        "gasoline_CH4": 0.02,
+        "E15_NOx": 0.19,
+        "gasoline_NOx": 0.6,
+        "ratios": [
+          0.5,
+          0.3166666666666667
+        ],
+        "gasoline_upstream_NOx_mg": 16
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3",
+      "rights": "citation-only",
+      "values": {
+        "intra": [
+          5.9,
+          2.5,
+          1.8
+        ],
+        "inter": [
+          6,
+          4.5,
+          3.7
+        ],
+        "overall": [
+          8.4,
+          5.1,
+          4.1
+        ],
+        "conditional_rss": [
+          8.414867794564572,
+          5.1478150704935,
+          4.114608122288197
+        ]
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}
