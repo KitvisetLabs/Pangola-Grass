@@ -1,0 +1,26 @@
+{
+  "id": "PG-CORE-R228",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "415b4e59f55e11eaaae7c6de55f074ca07550a81",
+  "stream": "A",
+  "sources": [
+    "https://www.nongplasawai.go.th/upload/documents_file/documents_file_3_2023_4_11_589785.pdf#page=87"
+  ],
+  "rights": "public factual citation only",
+  "training_2548_participants": 15,
+  "formation_2550_members": 5,
+  "trial_rai": 2,
+  "later": {
+    "rai": 60,
+    "members": 35
+  },
+  "historical_present": {
+    "rai": 80,
+    "members": null
+  },
+  "conditional_rai_per_member": 1.7142857142857142,
+  "invalid_cross_stage": 2.2857142857142856,
+  "contribution_percent": 10,
+  "contribution_denominator": null,
+  "qualified_actual": null
+}

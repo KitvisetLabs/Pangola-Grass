@@ -1,0 +1,59 @@
+{
+  "id": "PG-R228",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "415b4e59f55e11eaaae7c6de55f074ca07550a81",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R228",
+      "sources": [
+        "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1988878/full"
+      ],
+      "rights": "CC BY",
+      "trials": 37,
+      "combinations": 139,
+      "plots": 1806,
+      "yield_kg_ha": {
+        "meta": 595,
+        "ML": 464,
+        "CI": [
+          340,
+          572
+        ]
+      },
+      "same_trial_data": true,
+      "atmospheric_N": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R228",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S2772826925000690"
+      ],
+      "rights": "CC subtype unverified factual only",
+      "baseline": 228174,
+      "mobile_table": 11950.43,
+      "mobile_prose": 12837.68,
+      "scope_components": [
+        1242.56,
+        9280.69,
+        1604.92
+      ],
+      "sum_scope": 12128.17,
+      "source_discrepancy": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R228",
+      "sources": [
+        "https://webstore.kebs.org/index.php?product_id=6788&route=product%2Fproduct",
+        "https://qualityassurance.kebs.go.ke/faqs/"
+      ],
+      "rights": "copyright citation only",
+      "standard": "KS EAS742:2022",
+      "material": "cassava starch",
+      "kenya_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

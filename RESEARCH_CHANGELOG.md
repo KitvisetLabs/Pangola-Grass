@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R228
+- CORE Ban Nong Sun cohort membership/time scope; AIR multi-trial yield attribution; FUEL dual pellet lifecycle total discrepancy; FOOD cassava starch catalogue scope. [Core](datasets/pg-core-r228-ban-hong-cohort.json), [special](datasets/pg-r228-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R227
 - CORE Lamphun warehouse period ambiguity; AIR SH6 year and modeled rounding; FUEL denominator rank reversal; FOOD wheat starch-damage scope. [Core](datasets/pg-core-r227-lamphun-warehouse.json), [special](datasets/pg-r227-mandatory-lane-evidence.json); separate [owner dignity ethics](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), actual endpoints null.
 
