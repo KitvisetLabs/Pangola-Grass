@@ -1,0 +1,21 @@
+{
+  "id": "PG-CORE-R222",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "48ca47cf48a4a09d4113e5cd1152b1694fa3785b",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/wp-content/uploads/2024/06/4.-ข้อมูลสาระสำคัญในสัญญา-หญ้าแพงโกล่า.docx",
+    "https://www.dpo.go.th/wp-content/uploads/2024/02/คู่มือการจัดซื้อจัดจ้างตามข้อบังคับ-2565-1.pdf#page=5",
+    "https://www.dpo.go.th/wp-content/uploads/2024/12/วิเคราะห์จัดซื้อจัดจ้าง2567-เนื้อหา-1.pdf#page=4"
+  ],
+  "rights": "citation_only",
+  "order_id": "กงฟ.004/2567",
+  "contract_THB": 273600,
+  "method_budget_THB": 111449760.81,
+  "method_reported_actual_THB": 107789604.44,
+  "difference_THB": 3660156.37,
+  "aggregate_membership": null,
+  "accepted_kg": null,
+  "paid_amount": null,
+  "qualified_actual": null
+}

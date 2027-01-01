@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R222 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R222](research/operations/PG_CORE_R222_DPO_PAYMENT_EVIDENCE_GATE_2027-01-01.md)
+- [PG-AIR-N-R222](research/operations/PG_R222_AIR_N_LEGUME_ROTATION_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R222](research/operations/PG_R222_FUEL_REMOVED_MASS_DENOMINATOR_2027-01-01.md)
+- [PG-FOOD-R222](research/operations/PG_R222_FOOD_SEASONAL_SCOPE_AND_LAB_GATE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r222-dpo-payment-gate.json); [three special lanes](datasets/pg-r222-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R221 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R221](research/operations/PG_CORE_R221_DPO_CONTRACT_DELIVERY_STATUS_2027-01-01.md)
 - [PG-AIR-N-R221](research/operations/PG_R221_AIR_N_GROSS_NET_ORIGIN_2027-01-01.md)

@@ -1,0 +1,72 @@
+{
+  "id": "PG-R222",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "48ca47cf48a4a09d4113e5cd1152b1694fa3785b",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R222",
+      "source": "https://doi.org/10.1016/j.fcr.2024.109261",
+      "rights": "citation_only",
+      "legume_SNF_kg_ha": [
+        123,
+        182
+      ],
+      "legume_share_pct": [
+        58.1,
+        84.9
+      ],
+      "rice_yield_difference_pct": 3.5,
+      "rice_fixed_N": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R222",
+      "sources": [
+        "https://doi.org/10.1038/s41598-019-53072-x",
+        "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=7"
+      ],
+      "rights": "CC-BY-4.0",
+      "harvest_removed_pairs_Mg_dw_ha": [
+        [
+          2.6,
+          2.21
+        ],
+        [
+          3.44,
+          2.23
+        ]
+      ],
+      "ratio_of_means": [
+        0.85,
+        0.6482558139534884,
+        0.7350993377483445
+      ],
+      "actual_fuel": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R222",
+      "sources": [
+        "https://redcol.minciencias.gov.co/Record/Agrosavia2_70743d914908319a6941db89ec40ddda/Details",
+        "https://repository.agrosavia.co/bitstream/20.500.12324/19989/1/75708_1633.pdf",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://testing.kebs.go.ke/faq/",
+        "https://kenas.go.ke/sectors/agriculture",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "metadata_CC_BY_NC_SA4_citation_only_others_reserved_or_unverified",
+      "expected_pdf_md5": "786f0b99ea35743e6d030614ba672eef",
+      "actual_pdf_read": false,
+      "accreditation_ids": [
+        "T0705",
+        "T0718"
+      ],
+      "actual_lab_report": null,
+      "hunter_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

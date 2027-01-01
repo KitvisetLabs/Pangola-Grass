@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R222 (four distinct primary streams)
+- CORE DPO payment reconciliation gate; AIR vetch-specific fixation; FUEL recovered mass denominator; FOOD season provenance and laboratory accreditation versus permits. [Core](datasets/pg-core-r222-dpo-payment-gate.json), [special](datasets/pg-r222-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R221 (four distinct primary streams)
 - CORE DPO actual contract disclosure/delivery status; AIR reactive atmospheric gross/net; FUEL co-product sensitivity; FOOD distinct starch-state study and KIPI archive holds. [Core](datasets/pg-core-r221-dpo-contract.json), [special](datasets/pg-r221-mandatory-lane-evidence.json). Actual endpoints held.
 
