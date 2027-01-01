@@ -4,6 +4,13 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R261 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R261](PG_CORE_R261_GAP_FIELD_EVENT_2027-01-01.md)
+- [PG-AIR-N-R261](PG_R261_AIR_N_SOIL_RANGE_CHECK_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R261](PG_R261_FUEL_GRAIN_OUTPUT_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R261](PG_R261_FOOD_TISSUE_MIXTURE_SCOPE_2027-01-01.md)
+- [Core data](../../datasets/pg-core-r261-gap-field-event.json); [special lanes](../../datasets/pg-r261-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R260 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R260](PG_CORE_R260_GAP_TRAINING_EVENT_JOIN_2027-01-01.md)
 - [PG-AIR-N-R260](PG_R260_AIR_N_ROOT_NESTING_2027-01-01.md)

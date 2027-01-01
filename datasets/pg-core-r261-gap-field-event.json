@@ -1,0 +1,18 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "5771fbab3d53b42b4a45de203da927e499b4c80e",
+  "round": 261,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://www.opsmoac.go.th/chainat-dwl-files-481091791828#page=22",
+  "rights": "citation only; rights unresolved",
+  "event_start": "2026-02-11",
+  "event_end": "2026-02-12",
+  "inclusive_days": 2,
+  "days_before_planned_course": [
+    27,
+    26
+  ],
+  "actual_paid_lot": null
+}

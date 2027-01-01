@@ -1,0 +1,5 @@
+# PG-CORE-R261 — การลงพื้นที่ GAP แยกจากการอบรมและการจ่ายเงินจริง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 5771fbab3d53b42b4a45de203da927e499b4c80e | A11 original
+
+Primary public provincial agriculture ministry February 2026 newsletter printed p19/PDF22, [source](https://www.opsmoac.go.th/chainat-dwl-files-481091791828#page=22), indexed text, screenshot unavailable. Government publication rights not independently established; short factual summary only. Chainat forage center with district and ACFS personnel reported a Pangola field soil-sampling event Feb 11–12 2026 in Nong Mamong. Two inclusive calendar days, 26–27 days before the separately planned March 10 course (R260). No assertion that the same participants attended course or received certification. Not a lot receipt/payment or subsidy disbursement. No names or personal fields reproduced. Paid lots/actual cost/certification null. Next: exact post-event anonymized completed certificate or reconciled paid receipt; no outreach.

@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R261](pg-core-r261-gap-field-event.json)
+- [R261 three special lanes](pg-r261-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R260](pg-core-r260-gap-training-join.json)
 - [R260 three special lanes](pg-r260-mandatory-lane-evidence.json) — actual endpoints null.
 

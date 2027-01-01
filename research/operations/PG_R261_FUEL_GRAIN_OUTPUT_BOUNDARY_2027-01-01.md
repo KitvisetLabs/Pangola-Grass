@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R261 — ขอบเขตพลังงานผลผลิตข้าวและผลพลอยได้
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 5771fbab3d53b42b4a45de203da927e499b4c80e | B5 special, independent
+
+Gummert et al. Scientific Reports 2020 [Table 5](https://www.nature.com/articles/s41598-020-76639-5.pdf#page=8), DOI 10.1038/s41598-020-76639-5, CC BY4 citation/factual calculations; original indexed publisher PDF, screenshot unavailable. Whole grain component divided by total agricultural output GJ/ha for wet IPR, wet FP, dry IPR, dry FP respectively = 17.46/34.44, 7.20/27.95, 46.09/73.88, 38.97/68.75 = 50.697%, 25.760%, 62.385%, 56.684%. Total includes broken grain, bran, husk and straw; these ratios of reported group means are not fuel conversion or individual observations. Straw energy shares 5.07/34.44, 5.07/27.95, 9.01/73.88, 9.01/68.75; same absolute straw component but distinct total denominators. No qualified gasoline/diesel production or lifecycle actual. Next compare published finished-product functional-unit boundary independent of this agricultural energy balance. No operations.

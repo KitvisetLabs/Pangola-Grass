@@ -1,0 +1,62 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "5771fbab3d53b42b4a45de203da927e499b4c80e",
+  "round": 261,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://thericejournal.springeropen.com/counter/pdf/10.1186/s12284-025-00766-8#page=3",
+      "rights": "CC BY-NC-ND4 citation only",
+      "prose_range": [
+        0.97,
+        1.22
+      ],
+      "table_group_means": [
+        0.97,
+        1.22,
+        0.79,
+        1.98
+      ],
+      "range_width_ratio": 4.76,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.nature.com/articles/s41598-020-76639-5.pdf#page=8",
+      "rights": "CC BY4",
+      "whole_grain": [
+        17.46,
+        7.2,
+        46.09,
+        38.97
+      ],
+      "agricultural_total": [
+        34.44,
+        27.95,
+        73.88,
+        68.75
+      ],
+      "ratios": [
+        0.5069686411149826,
+        0.25760286225402507,
+        0.6238494856524094,
+        0.5668363636363636
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%201/Vol%2012%20%5B1%5D%20Paper%204%20Middleton.pdf#page=3",
+      "rights": "citation-only unresolved",
+      "hypothetical_p": [
+        0.5185185185185185,
+        0.3495145631067962,
+        0.30841121495327095
+      ],
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}

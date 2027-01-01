@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R261
+- CORE field event; AIR soil range discrepancy; FUEL grain boundary; FOOD tissue hypothetical mixture. [Core](datasets/pg-core-r261-gap-field-event.json), [special](datasets/pg-r261-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R260
 - CORE two documentary GAP notices, AIR nested root sampling, FUEL aggregate income boundaries, FOOD species-specific oxalate fraction negative control. [Core](datasets/pg-core-r260-gap-training-join.json), [special](datasets/pg-r260-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
