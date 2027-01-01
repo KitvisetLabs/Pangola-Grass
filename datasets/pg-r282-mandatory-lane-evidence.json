@@ -1,0 +1,51 @@
+{
+  "round": 282,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "56567c8e66d608fa45a682ba3a9963d3baf412a0",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "full": {
+        "r": 0.85,
+        "bias": -14.2,
+        "rmse": 21.1
+      },
+      "subset": {
+        "r": 0.91,
+        "bias": -8.2,
+        "rmse": 12.6
+      },
+      "rmse_fraction_fall": 0.40284360189573465,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "vietnam": 1.29,
+      "japan": 2.38,
+      "ratio_unmatched": 0.5420168067226891,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/0031942273800020",
+      "rights": "citation only; unverified",
+      "native_leaf_detected_bands": 7,
+      "synthetic_sums": [
+        7,
+        14
+      ],
+      "figure3": "https://doi.org/10.2135/CROPSCI1972.0011183X001200020017X",
+      "dissertation": "https://www.biodiversitylibrary.org/item/207959",
+      "absolute_native_mass": null,
+      "food_clearance": null,
+      "actual": null,
+      "R280_correction": "B1 starch+pectic, not isolated starch"
+    }
+  ]
+}

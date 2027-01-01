@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R282 — Cross-economy economic multiplier not product or profit
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 56567c8e66d608fa45a682ba3a9963d3baf412a0 | B5 special, independent
+
+Y. Kunimitsu & T. Ueda, Paddy Water Environ 11:411–421, DOI10.1007/s10333-012-0332-4 [primary source economic impacts](https://link.springer.com/article/10.1007/s10333-012-0332-4), CC BY2.0. Vietnam modeled rice-straw bioethanol construction induced production ratio1.29; authors contrast Japan historical private investment multiplier2.38 (2000). Conditional arithmetic 1.29/2.38=0.5420168067226891; difference1.09. Different economies, investment scopes and years: not matched technology efficiency, costs, measured product, emissions or profit. Ethanol displacement is not finished gasoline/diesel. No Pangola-specific operational evidence. No manufacture or equipment instructions. Next: independently matched product-class lifecycle denominator and allocation. Actual qualified finished fuel null.

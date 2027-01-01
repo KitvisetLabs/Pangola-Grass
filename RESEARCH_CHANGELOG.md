@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R282
+- CORE Chainat reported baled-hay aid aggregate; AIR northern-site fit sensitivity; FUEL unmatched national multiplier; FOOD native leaf seven bands, absolute original starch held. R280 correction unchanged. [Core](datasets/pg-core-r282-chainat-hay-aid-weight.json), [special](datasets/pg-r282-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R281
 - CORE disaster mixed scope, AIR exclusion-sensitive RMSE, FUEL labor boundary, FOOD independent chloroplast analyte correlation and thesis lead (R280 B1 correction unchanged). [Core](datasets/pg-core-r281-chainat-disaster-scope.json), [special](datasets/pg-r281-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

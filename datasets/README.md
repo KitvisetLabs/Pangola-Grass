@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R282](pg-core-r282-chainat-hay-aid-weight.json)
+- [R282 three special lanes](pg-r282-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R281](pg-core-r281-chainat-disaster-scope.json)
 - [R281 three special lanes](pg-r281-mandatory-lane-evidence.json) — actual endpoints null.
 
