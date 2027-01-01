@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R231
+- CORE Na Wa cohort; AIR residual fertilizer tracer negative control; FUEL paddy multi-impact units; FOOD primary chloroplast starch identity. [Core](datasets/pg-core-r231-na-wa-cohort.json), [special](datasets/pg-r231-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R230
 - CORE two dated plantings/conditional sales; AIR paired soil tracer potential; FUEL historical electricity functional unit; FOOD bilingual fresh/dry discrepancy. [Core](datasets/pg-core-r230-msu-dated-planting.json), [special](datasets/pg-r230-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

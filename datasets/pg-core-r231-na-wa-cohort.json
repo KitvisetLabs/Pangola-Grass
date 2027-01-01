@@ -1,0 +1,25 @@
+{
+  "id": "PG-CORE-R231",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a8a513b48a724ba9071e884adc01599339af851d",
+  "stream": "A",
+  "sources": [
+    "https://nbtworld.prd.go.th/th/news/detail/TCATG210302154743590",
+    "https://planning.dld.go.th/images/File/annualreport/Annual-2564.pdf#page=81"
+  ],
+  "rights": "factual only",
+  "district": {
+    "date": "2021-03-02",
+    "participants": 42,
+    "rai_approx": 283,
+    "conditional_rai_per_person": 6.738095238095238
+  },
+  "national_program": {
+    "year_BE": 2564,
+    "participants": 413,
+    "rai": 6538,
+    "conditional_rai_per_person": 15.830508474576272
+  },
+  "membership_link": null,
+  "qualified_actual": null
+}

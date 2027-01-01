@@ -1,0 +1,50 @@
+{
+  "id": "PG-R231",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a8a513b48a724ba9071e884adc01599339af851d",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R231",
+      "sources": [
+        "https://bsssjournals.onlinelibrary.wiley.com/doi/abs/10.1111/ejss.70443"
+      ],
+      "rights": "citation only",
+      "relative_uptake_index": 131.5,
+      "comparator_index": 100,
+      "tracer_origin": "residual fertilizer",
+      "atmospheric_N": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R231",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s11356-018-1961-y"
+      ],
+      "rights": "copyright factual only",
+      "unit": "per tonne paddy",
+      "GHG_kg": 640,
+      "energy_MJ": 1800,
+      "PM10_kg": 0.42,
+      "scope": "cradle-to-farm-gate",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R231",
+      "sources": [
+        "https://acsess.onlinelibrary.wiley.com/doi/abs/10.2135/cropsci1972.0011183X001200050020x"
+      ],
+      "rights": "all rights reserved citation only",
+      "species": "Digitaria decumbens",
+      "part": "leaf/chloroplast",
+      "analytes": [
+        "reducing sugar",
+        "sucrose",
+        "starch"
+      ],
+      "native_starch_mass": null,
+      "kenya_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}
