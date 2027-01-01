@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R208 (four distinct primary streams)
+- CORE exact historical cost-return; AIR sample accession scope; FUEL GWP component; FOOD KEBS full identifier and next page. [Core](datasets/pg-core-r208-jica-cost-return.json), [special](datasets/pg-r208-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R207 (four distinct primary streams)
 - CORE profitability scope; AIR tracer versus total-N rankings; FUEL Malaysia feedstock LCA; FOOD KEBS permit key and next page. [Core](datasets/pg-core-r207-jica-profitability.json), [special](datasets/pg-r207-mandatory-lane-evidence.json). Actual endpoints held.
 

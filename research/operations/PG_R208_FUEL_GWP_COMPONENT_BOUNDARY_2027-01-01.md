@@ -1,0 +1,5 @@
+# ชีวมวลฟาง: ตัวชี้วัด CO2 กับ CO2e
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R208 · stream B special · parent 11b1f7454dcb7a8e0ad9e8bb63d4db7c627f68c8
+
+Firdaus, Harun, Mohd Hanafiah, Nasri 2026 [DOI10.1016/j.resconrec.2026.108831](https://doi.org/10.1016/j.resconrec.2026.108831), [publisher Fig3 indexed result](https://www.sciencedirect.com/science/article/pii/S0921344926000558). Open-burning GWP model 1580 kgCO2e per tonne dry straw (R207); reported direct CO2 mass1460 g/kg =1460 kg/t. Conditional CO2 mass contribution1460/1580=.924051 if CO2 equivalence factor1 and same boundary; residual120 kgCO2e/t not an identified methane-only contribution or closed inventory. This is a modeled counterfactual, not actual net fuel emissions, no gas generation or operation. Rights unknown; facts, no copied figure. Preserve prior discrepancies and feedstock/product boundary. Next original complete category inventory and independently qualified product-equivalent LCA. Actual null.

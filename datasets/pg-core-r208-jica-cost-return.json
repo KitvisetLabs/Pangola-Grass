@@ -1,0 +1,33 @@
+{
+  "round": 208,
+  "date_ict": "2027-01-01",
+  "parent": "11b1f7454dcb7a8e0ad9e8bb63d4db7c627f68c8",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R208",
+  "stream": "A",
+  "source": "https://openjicareport.jica.go.jp/pdf/12128914.pdf#page=188",
+  "source_period": "2004/05",
+  "gross": [
+    8612.31,
+    8994.25,
+    2699.3,
+    2551.58
+  ],
+  "cost": [
+    5267.83,
+    6287.32,
+    1603.45,
+    2008.14
+  ],
+  "net": [
+    3344.48,
+    2706.93,
+    1095.85,
+    543.44
+  ],
+  "ratios": [
+    1.2355251151673667,
+    2.0165059620197257
+  ],
+  "qualified_actual": null
+}

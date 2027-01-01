@@ -1,0 +1,50 @@
+{
+  "round": 208,
+  "date_ict": "2027-01-01",
+  "parent": "11b1f7454dcb7a8e0ad9e8bb63d4db7c627f68c8",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R208",
+      "doi": "10.1186/s12284-025-00757-9",
+      "license": "CC BY-NC-ND 4.0",
+      "bioproject": "PRJDB14885",
+      "biosamples": 20,
+      "run_group_identifiers": 10,
+      "raw_read_verified": false,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R208",
+      "doi": "10.1016/j.resconrec.2026.108831",
+      "source_FU": "1 tonne dry rice straw",
+      "model_GWP": 1580,
+      "CO2_mass": 1460,
+      "conditional_ratio": 0.9240506329113924,
+      "conditional_residual": 120,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R208",
+      "source": "https://kebs.go.ke/products-with-smark/?act=&index=30&search=",
+      "displayed_approx": 40,
+      "total": 37008,
+      "coverage_approx": 0.00108084738434933,
+      "negative_identifier_controls": [
+        [
+          "10003",
+          "100030"
+        ],
+        [
+          "10004",
+          "100040"
+        ]
+      ],
+      "permit_number": null,
+      "hunter_value": null,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

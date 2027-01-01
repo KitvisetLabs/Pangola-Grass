@@ -1,0 +1,5 @@
+# ไนโตรเจนจากอากาศ: รหัสตัวอย่างแยกส่วนพืช
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-AIR-N-R208 · stream B special · parent 11b1f7454dcb7a8e0ad9e8bb63d4db7c627f68c8
+
+Okamoto et al. 2025 Rice18:2 [DOI10.1186/s12284-025-00757-9](https://doi.org/10.1186/s12284-025-00757-9), [original p13 Data Availability](https://pmc.ncbi.nlm.nih.gov/articles/PMC11757848/pdf/#page=13), CC BY-NC-ND4.0 (R188). BioProject PRJDB14885; BioSample contiguous SAMD00567222–00567241 in five groups of four for root, outer stem, inner stem, sheath, culm. Count20 distinct labels; not20 independently replicated field plants or actual uptake measurements. nifH run-group identifiers DRA015366–370 and 16S DRA015371,372,374,375,376; 10 distinct group identifiers, missing suffix373 not evidence of omitted samples. Not actual downloaded raw reads; no operational biological instructions. R207 tracer rank separate. Next independently resolve public accession metadata and sample-to-assay map. Actual qualified crop uptake/fertilizer null.
