@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R214 (four distinct primary streams)
+- CORE sales/production bound; AIR uptake origin distinction; FUEL reference credit denominator; FOOD grouped Digitaria stem sugars and Kenya/Hunter holds. [Core](datasets/pg-core-r214-chainat-sales.json), [special](datasets/pg-r214-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R213 (four distinct primary streams)
 - CORE farm/plot denominator; AIR rate unit; FUEL journal/thesis credit reconciliation; FOOD Antwi mixture identifiability and Kenya/Hunter holds. [Core](datasets/pg-core-r213-chainat-gap.json), [special](datasets/pg-r213-mandatory-lane-evidence.json). Actual endpoints held.
 

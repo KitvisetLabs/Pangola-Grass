@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R214 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R214](research/operations/PG_CORE_R214_CHAINAT_SALES_BOUND_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R214](research/operations/PG_R214_AIR_N_UPTAKE_PROVENANCE_CONTROL_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R214](research/operations/PG_R214_FUEL_DISPLACEMENT_ENERGY_DENOMINATOR_2027-01-01.md)
+- [PG-FOOD-R214](research/operations/PG_R214_FOOD_DIGITARIA_STEM_SOLUBLE_SCOPE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r214-chainat-sales.json); [three special lanes](datasets/pg-r214-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R213 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R213](research/operations/PG_CORE_R213_CHAINAT_GAP_COUNT_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R213](research/operations/PG_R213_AIR_N_RATE_UNIT_SCOPE_2027-01-01.md)

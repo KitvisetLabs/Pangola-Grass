@@ -1,0 +1,5 @@
+# ฟางชีวมวล: ตัวหารพลังงานทดแทนใน LCA
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R214 · stream B special · parent 47fca34f0d8f5f3de6fd31cdaef561c7104aa723
+
+Soam et al.2017 [DOI10.1016/j.biortech.2016.12.082](https://doi.org/10.1016/j.biortech.2016.12.082), [journal article mirror p94](https://studylib.net/doc/28121353/1-s2.0-s0960852416317606-main), [author thesis p132/PDF14](https://dr.ddn.upes.ac.in/server/api/core/bitstreams/21f44949-bd01-4f1f-91ce-051b1a492ed7/content#page=14). Both texts state equivalent replacement basis7.1 GJ modeled per tonne straw and R213 displacement credits1018/722kgCO2e/t. Conditional reference-credit intensity1018/7.1=143.380282 vs722/7.1=101.690141 kgCO2e/GJ; difference41.690141. Same stated denominator does not resolve differing reference emissions assumptions; exact source reference factor unavailable. No process yield optimization, actual fuel product or operating guidance. Rights unknown facts only. R211 photochemical discrepancy and R213 credit hold. Next exact cited reference boundary and edition change. Actual null.

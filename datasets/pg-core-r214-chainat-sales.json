@@ -1,0 +1,18 @@
+{
+  "round": 214,
+  "date_ict": "2027-01-01",
+  "parent": "47fca34f0d8f5f3de6fd31cdaef561c7104aa723",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R214",
+  "stream": "A",
+  "source": [
+    "https://www.opsmoac.go.th/chainat-dwl-files-471891791119#page=12",
+    "https://www.opsmoac.go.th/chainat-dwl-files-471491791963#page=84"
+  ],
+  "published_sales_token": 5640,
+  "published_production_lower_bound": 5056,
+  "conditional_difference": 584,
+  "conditional_ratio": 1.115506329113924,
+  "matched_lots": null,
+  "qualified_actual": null
+}
