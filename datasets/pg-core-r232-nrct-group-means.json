@@ -1,0 +1,24 @@
+{
+  "id": "PG-CORE-R232",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "76e8cc452e47e6a89272251649c5815c90d9b062",
+  "stream": "A",
+  "sources": [
+    "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=146"
+  ],
+  "rights": "factual only",
+  "table": "5.20",
+  "groups": [
+    8.54,
+    7.16,
+    8.72,
+    7.13
+  ],
+  "unit": "t/rai/year as table note",
+  "sum_of_group_rates": 31.55,
+  "unweighted_mean": 7.8875,
+  "all_forage_growers": 245,
+  "respondents": 275,
+  "pangola_specific_areas": null,
+  "qualified_actual": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R232
+- CORE NRCT group means; AIR direct tracer interaction contrast; FUEL straw availability boundary discrepancy; FOOD primary TableIII leaf starch rates. [Core](datasets/pg-core-r232-nrct-group-means.json), [special](datasets/pg-r232-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R231
 - CORE Na Wa cohort; AIR residual fertilizer tracer negative control; FUEL paddy multi-impact units; FOOD primary chloroplast starch identity. [Core](datasets/pg-core-r231-na-wa-cohort.json), [special](datasets/pg-r231-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

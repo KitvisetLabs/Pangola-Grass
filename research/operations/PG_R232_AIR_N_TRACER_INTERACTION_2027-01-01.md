@@ -1,0 +1,4 @@
+# PG-AIR-N-R232 — ปฏิสัมพันธ์ของตัวติดตามไนโตรเจนในกลุ่มนา
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent 76e8cc452e47e6a89272251649c5815c90d9b062
+
+Zhang et al. Pedosphere35(2)364–372 (2025) [author abstract/results excerpt](https://www.sciencedirect.com/science/article/abs/pii/S1002016023001303), DOI10.1016/j.pedsph.2023.12.007. Direct atmospheric isotope study 90 days, total fixed N soil+rice for two named irrigation classes CFI and IFI and straw/no-straw comparison; CFI6.59→14.3, IFI5.95→6.62 kgN/ha. Computed within-class changes7.71 and0.67, difference of differences7.04; between straw rows14.3/6.62=2.1601 or+116.01%. Authors report significant interaction; IFI straw effect not significant. These are source-scoped data contrasts, no recommendation, no crop-only recovered N/qualified product. Shared author lineage with Hu et al previous work not independent. Rights reserved facts only. Next direct crop tissue partition and confidence intervals.

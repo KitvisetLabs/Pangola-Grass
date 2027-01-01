@@ -1,0 +1,72 @@
+{
+  "id": "PG-R232",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "76e8cc452e47e6a89272251649c5815c90d9b062",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R232",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S1002016023001303"
+      ],
+      "rights": "citation only",
+      "CFI": [
+        6.59,
+        14.3
+      ],
+      "IFI": [
+        5.95,
+        6.62
+      ],
+      "interaction_difference": 7.04,
+      "unit": "kg N/ha total soil+rice",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R232",
+      "sources": [
+        "https://www.mdpi.com/1996-1073/11/2/270"
+      ],
+      "rights": "CC BY4.0",
+      "gross_Mt": [
+        26,
+        26.1
+      ],
+      "intermediate_Mt": [
+        12.05,
+        11
+      ],
+      "net_Mt": 3.85,
+      "intermediate_discrepancy_Mt": 1.05,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R232",
+      "sources": [
+        "https://academic.oup.com/plphys/article-pdf/78/4/710/35610717/plphys_v78_4_710.pdf#page=4"
+      ],
+      "rights": "citation only",
+      "table": "III",
+      "starch_rate": [
+        2.27,
+        4.94
+      ],
+      "starch_rate_SD_or_SE_unverified": [
+        0.37,
+        0.73
+      ],
+      "photosynthetic_rate": [
+        20.9,
+        22.2
+      ],
+      "unit": "mg/dm2/h",
+      "starch_share_ratio_mean": [
+        0.10861244019138756,
+        0.22252252252252255
+      ],
+      "native_mass": null,
+      "kenya_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

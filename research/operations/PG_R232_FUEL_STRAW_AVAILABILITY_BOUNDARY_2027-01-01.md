@@ -1,0 +1,4 @@
+# PG-BIOMASS-FUEL-R232 — ขอบเขตมวลฟางสุทธิและแหล่งชีวมวลก่อน LCA
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent 76e8cc452e47e6a89272251649c5815c90d9b062
+
+Cheewaphongphan, Junpen, Kamnoet, Garivait 2018 Energies11:270 [primary study](https://www.mdpi.com/1996-1073/11/2/270) DOI10.3390/en11020270 CC BY4.0. Historical 2015/16 model: section3.2 gross26.0Mt and left/burned5.92+6.13=12.05Mt; section3.4 gross26.1Mt and left/burned5.30+5.70=11.0Mt. Both state net3.85Mt. Conditional gross fractions14.8077% and14.7510%; intermediate available fractions of net3.85/12.05=31.95% vs3.85/11=35.00%; intermediate discrepancy1.05Mt unresolved, not silently joined. Source scope includes farmer willingness and collection constraints, not actual supply/contract or finished fuel. No operating detail or conversion. Next source figure reconciliation, matched lifecycle allocation for liquid fuel product class, actual endpoints null.

@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R232](pg-core-r232-nrct-group-means.json)
+- [R232 three special lanes](pg-r232-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R231](pg-core-r231-na-wa-cohort.json)
 - [R231 three special lanes](pg-r231-mandatory-lane-evidence.json) — actual endpoints null.
 
