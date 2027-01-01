@@ -1,0 +1,5 @@
+# PG-CORE-R254 — ตรวจตารางแผนต่ออายุจากภาพเอกสารจริง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 01b7f230eb75f4e1db8d0f26909b8aea528ac4d1 | A11 original
+
+DLD [official KPI PDF page5](https://person.dld.go.th/images/assets/pdf/news/2568/public2568/12-68/19/69.pdf#page=5), visual screenshot inspected; public official citation only, reuse license unverified. Distinct columns: region3 planned new inspection23, follow-up30, renewal11; regional totals40,130,86. Region3 conditional shares57.5%,23.077%,12.791%. Region5 follow-up55/130=42.308%, renewal56/86=65.116%. This independent denominator extraction corrects the earlier ambiguous text layout, not a new outcome. The conditional sum region3 64 is activities across categories, not distinct farms or Pangola lots; same national sum256 likewise not unique subjects. Specific Dec23 FY2570 inspection postdates FY69 plan, no matched new decision or paid lot in accessible search. Next seek exact signed certificate and actual accepted/paid lot; no outreach.

@@ -1,0 +1,73 @@
+{
+  "round": 254,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "01b7f230eb75f4e1db8d0f26909b8aea528ac4d1",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2504-3129/7/3/103",
+      "rights": "CC BY4",
+      "supplement_tables": 5,
+      "supplement_figures": 5,
+      "initial_seedlings_per_pot": 1,
+      "final_multiplicity": null,
+      "sites": 7,
+      "pots": 21,
+      "conditional_technical_count": 63,
+      "temperature_r2": 0.60671,
+      "rainfall_r2": 0.50704,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=8",
+      "rights": "CC BY4",
+      "paddy_energy_GJha": [
+        133.08,
+        133.34,
+        128.49,
+        132.55
+      ],
+      "coefficient_MJkg_dry": 15.2,
+      "implied_dry_Mgha": [
+        8.755263157894738,
+        8.772368421052633,
+        8.453289473684212,
+        8.720394736842106
+      ],
+      "table5": [
+        8.75,
+        8.77,
+        8.45,
+        8.72
+      ],
+      "ghgi_join": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/j.smallrumres.2015.05.002",
+      "author_copy": "https://www.researchgate.net/publication/276299109_In_vitro_gas_production_in_vivo_nutrient_digestibilities_and_metabolisable_energy_concentrations_for_sheep_of_fresh_and_conserved_pangola_grass",
+      "rights": "citation only rights unconfirmed",
+      "dm_gkg": [
+        226,
+        852
+      ],
+      "ndf_gkgDM": [
+        626,
+        635
+      ],
+      "conditional_ndf_as_received": [
+        141.476,
+        541.02
+      ],
+      "conditional_equal_solids_ratio": 0.2652582159624413,
+      "paired_sample": null,
+      "starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

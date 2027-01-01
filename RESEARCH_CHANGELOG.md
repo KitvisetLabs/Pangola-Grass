@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R254
+- CORE visual regional renewal planning scope, AIR supplementary inventory, FUEL dry grain cross-table reconciliation, FOOD matched-age matrix basis. [Core](datasets/pg-core-r254-renewal-scope.json), [special](datasets/pg-r254-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R253
 - CORE historical KPI denominators, AIR initial pot multiplicity, FUEL inverse grain denominators, FOOD matched-group fresh/dry basis. [Core](datasets/pg-core-r253-historic-kpi.json), [special](datasets/pg-r253-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
