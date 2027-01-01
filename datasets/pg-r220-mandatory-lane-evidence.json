@@ -1,0 +1,76 @@
+{
+  "id": "PG-R220",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "79a568f66cf709c754107e9c30cdb55b564d6a67",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R220",
+      "sources": [
+        "https://doi.org/10.1080/00380768.2015.1124024",
+        "https://www.tandfonline.com/doi/pdf/10.1080/00380768.2015.1124024?needAccess=true#page=4"
+      ],
+      "rights": "citation_only",
+      "site_gap_per_mille": 0.8,
+      "modeled_water_effect": [
+        0.1,
+        0.2
+      ],
+      "conditional_residual": [
+        0.7,
+        0.6
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R220",
+      "sources": [
+        "https://doi.org/10.1038/s41598-019-53072-x",
+        "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=8"
+      ],
+      "rights": "CC-BY-4.0",
+      "annual_GHGE_kg_ha": [
+        6826,
+        7612,
+        7404,
+        11217
+      ],
+      "conditional_reductions_pct": [
+        39.145939199429435,
+        32.138718017295176
+      ],
+      "actual_fuel": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R220",
+      "sources": [
+        "https://doi.org/10.1080/00288233.1976.10420979",
+        "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420979?needAccess=true#page=3",
+        "https://kabarak.ac.ke/innovation-projects",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "fermentable_carbohydrate_pct": {
+        "Pangola": [
+          8.1,
+          13.7
+        ],
+        "Bermuda": [
+          3.7,
+          4.7
+        ],
+        "rye": [
+          6.8,
+          null
+        ]
+      },
+      "isolated_starch": null,
+      "hunter_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

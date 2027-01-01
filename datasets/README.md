@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R220 core agronomy evidence](pg-core-r220-dpo-award.json)
+- [R220 separate three special lanes](pg-r220-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R219 core agronomy evidence](pg-core-r219-transfer-cohort.json)
 - [R219 separate three special lanes](pg-r219-mandatory-lane-evidence.json) — qualified endpoints null.
 

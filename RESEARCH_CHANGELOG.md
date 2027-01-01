@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R220 (four distinct primary streams)
+- CORE visually verified award; AIR regional isotope residual; FUEL distinct off-field co-product scope; FOOD taxon-specific comparator and Kenya/Hunter holds. [Core](datasets/pg-core-r220-dpo-award.json), [special](datasets/pg-r220-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R219 (four distinct primary streams)
 - CORE distinct transfer recipient bounds; AIR category ranking; FUEL off-field boundary; FOOD different soluble analyte denominators and Kenya/Hunter holds. [Core](datasets/pg-core-r219-transfer-cohort.json), [special](datasets/pg-r219-mandatory-lane-evidence.json). Actual endpoints held.
 

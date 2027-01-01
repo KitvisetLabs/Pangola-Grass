@@ -1,0 +1,20 @@
+{
+  "id": "PG-CORE-R220",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "79a568f66cf709c754107e9c30cdb55b564d6a67",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/ประกาศผู้ชนะการเสนอรา-34/",
+    "https://www.dpo.go.th/wp-content/uploads/2023/02/ประกาศ-หญ้าแพงโกล่า-1.pdf",
+    "https://www.dpo.go.th/ข้อมูลสัญญาซื้อหญ้าแห้/"
+  ],
+  "rights": "citation_only",
+  "visual_pdf": true,
+  "award_kg": 48000,
+  "award_THB_kg": 5.65,
+  "award_THB": 271200,
+  "farmgate_net": null,
+  "actual_accepted_kg": null,
+  "paid_amount": null,
+  "qualified_actual": null
+}
