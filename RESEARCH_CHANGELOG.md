@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R241
+- CORE organic scope application; AIR wild rice censored control; FUEL product FU; FOOD independent hay not determined. [Core](datasets/pg-core-r241-dld-organic-expansion.json), [special](datasets/pg-r241-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R240
 - CORE DLD local support scope; AIR covariance bounds; FUEL sensitivity scope; FOOD starch missingness pattern. [Core](datasets/pg-core-r240-dld-support-scope.json), [special](datasets/pg-r240-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

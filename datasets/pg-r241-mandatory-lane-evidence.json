@@ -1,0 +1,50 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a4fdc7ca6f30039e511469b62cf491421bd3e8d8",
+  "round": 241,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R241",
+      "source": "https://journals.asm.org/doi/full/10.1128/aem.67.11.5285-5293.2001",
+      "rights": "citation-only",
+      "wild_rice_atom_percent_excess": 0.135,
+      "control_upper_strict": 0.001,
+      "reported_source_n_percent": 0.14,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R241",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0961953424003921",
+      "rights": "citation-only",
+      "NER": [
+        1.2,
+        3.1,
+        3.28
+      ],
+      "GHG_extrema_corn_cassava": [
+        0.37,
+        1.1
+      ],
+      "rice_GHG": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R241",
+      "source": "https://era.dpi.qld.gov.au/5173/1/AN15660.pdf#page=4",
+      "rights": "citation-only",
+      "hay_OM_NDF_ADF": [
+        942,
+        653,
+        364
+      ],
+      "starch": null,
+      "explicit_not_determined": true,
+      "paired_fresh": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

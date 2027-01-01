@@ -1,0 +1,5 @@
+# PG-CORE-R241 — นครราชสีมา: พื้นที่รับรองเดิมและคำขอขยาย
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent a4fdc7ca6f30039e511469b62cf491421bd3e8d8 | A11 original
+
+DLD Region3 [11 Feb 2569 audit, published12 Feb](https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/11-2022569), [23 Dec 2569 renewal/expansion inspection, published24 Dec](https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569), primary official notices, facts/citation-only. Same animal feed center, historical certified 70 rai; later request adds 40 rai to 110. Conditional expansion57.14%, existing 70 of proposed110=63.64%. New 40 is application, not demonstrated successful certification; do not report 110 as approved or independent additional cohort. Organic animal forage standard is not human food clearance. No actual acreage planted/harvested at matching date, paid sale, stock, or organic premium. Next: certificate identifier, approved scope/validity and matched weight/payment; R237/R238 holds unchanged.

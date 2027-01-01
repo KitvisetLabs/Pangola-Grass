@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R241](pg-core-r241-dld-organic-expansion.json)
+- [R241 three special lanes](pg-r241-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R240](pg-core-r240-dld-support-scope.json)
 - [R240 three special lanes](pg-r240-mandatory-lane-evidence.json) — actual endpoints null.
 

@@ -1,0 +1,20 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a4fdc7ca6f30039e511469b62cf491421bd3e8d8",
+  "round": 241,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "id": "PG-CORE-R241",
+  "stream": "A11",
+  "sources": [
+    "https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/11-2022569",
+    "https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569"
+  ],
+  "rights": "citation-only",
+  "prior_certified_rai": 70,
+  "requested_extra_rai": 40,
+  "proposed_total_rai": 110,
+  "requested_expansion_fraction": 0.5714285714285714,
+  "actual_current_approved": null,
+  "paid_lot": null
+}

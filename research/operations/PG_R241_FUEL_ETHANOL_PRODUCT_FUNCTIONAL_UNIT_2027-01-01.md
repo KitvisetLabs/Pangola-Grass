@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R241 — หน่วยผลิตภัณฑ์เอทานอลและผลกระทบที่สลับอันดับ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent a4fdc7ca6f30039e511469b62cf491421bd3e8d8 | B5 special, independent
+
+Patel and Singh (2024), Biomass and Bioenergy191:107439 DOI10.1016/j.biombioe.2024.107439 [publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/S0961953424003921), [indexed bibliographic abstract](https://colab.ws/articles/10.1016%2Fj.biombioe.2024.107439). Citation/facts only, full source table inaccessible. Cradle-to-gate per litre ethanol FU; author abstract reports net energy ratios rice straw1.20, corn stover3.10, cassava straw3.28. Rice/corn .38710, rice/cassava .36585; distinct same product FU but NER dimensionless energy boundary. GHG extrema corn .37 and cassava1.10 kgCO2eq/FU (ratio2.973), not exact rice value; highest NER does not equate lowest GHG. No finished gasoline/diesel or Pangola product, no operating details. Next: full table and matched allocation/energy basis, no manufacture. Prior 2013 emission table remains held.
