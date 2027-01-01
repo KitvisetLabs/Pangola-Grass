@@ -1,0 +1,5 @@
+# ต้นทุน JICA: ส่วนต่างค่าเสื่อมราคาเหมือนกันทั้งสี่กลุ่ม
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-CORE-R209 · stream A original · parent 0a7573c26ae33bdf773d5230e873936119485da8
+
+JICA Technical Paper Series July2013 [PDF188 original indexed table](https://openjicareport.jica.go.jp/pdf/12128914.pdf#page=188), Chainat DLD2004/05. Ordered irrigated PG/paddy, nonirrigated PG/paddy. Variable3965.89/5049/1324.46/1707.01 and fixed1340.59/1332.91/420.20/412.05 produce sums5306.48/6381.91/1744.66/2119.06. Printed totals5267.83/6287.32/1603.45/2008.14 differ by38.65/94.59/141.21/110.92 exactly the fixed depreciation row. Printed totals support R208 net arithmetic; if all fixed depreciation counted the hypothetical net becomes3305.83/2612.34/954.64/432.52. No selected correction, accounting definition unresolved (could be deliberate noncash treatment, not established). Rights unknown, factual data only. No actual weighed paid lot. Next original DLD ledger and note/receipt linkage; actual null.

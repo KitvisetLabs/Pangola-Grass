@@ -1,0 +1,5 @@
+# ไนโตรเจนจากอากาศ: อัตราส่วนยีนขึ้นกับแผงวัด
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-AIR-N-R209 · stream B special · parent 0a7573c26ae33bdf773d5230e873936119485da8
+
+Okamoto et al. 2025 Rice18:2 [DOI10.1186/s12284-025-00757-9](https://doi.org/10.1186/s12284-025-00757-9), [indexed original p8 Fig3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11757848/pdf/#page=8), approximate visual readout not direct screenshot this pass. Universal nifH root3.1 vs sheath1.95 (10^9 copies/g DW), approximate ratio1.58974; letters a vs ab overlap, no stated significant pair difference. Universal nifD root2.9 vs sheath.85, approximate3.41176 and a vs b separate. Distinct markers, not actual mass N or interchangeable replicates, no exact values. CC BY-NC-ND4 (R188), facts only. [DDBJ BioProject](https://ddbj.nig.ac.jp/search/entry/bioproject/PRJDB14885) and BioSample/NCBI/ENA attempts blocked, no raw access. Next original raw sample metadata and direct figure readback. No operations; actual qualification null.

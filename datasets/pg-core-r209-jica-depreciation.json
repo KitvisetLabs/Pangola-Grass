@@ -1,0 +1,40 @@
+{
+  "round": 209,
+  "date_ict": "2027-01-01",
+  "parent": "0a7573c26ae33bdf773d5230e873936119485da8",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R209",
+  "stream": "A",
+  "source": "https://openjicareport.jica.go.jp/pdf/12128914.pdf#page=188",
+  "variable": [
+    3965.89,
+    5049,
+    1324.46,
+    1707.01
+  ],
+  "fixed": [
+    1340.59,
+    1332.91,
+    420.2,
+    412.05
+  ],
+  "printed_total": [
+    5267.83,
+    6287.32,
+    1603.45,
+    2008.14
+  ],
+  "residual": [
+    38.65,
+    94.59,
+    141.21,
+    110.92
+  ],
+  "hypothetical_net": [
+    3305.83,
+    2612.34,
+    954.64,
+    432.52
+  ],
+  "qualified_actual": null
+}
