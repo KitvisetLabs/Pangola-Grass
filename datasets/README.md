@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R226](pg-core-r226-dpo-lampang-area.json)
+- [R226 three special lanes](pg-r226-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R225](pg-core-r225-dpo-month-year.json)
 - [R225 three special lanes](pg-r225-mandatory-lane-evidence.json) — actual endpoints null.
 

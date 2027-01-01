@@ -1,0 +1,4 @@
+# PG-AIR-N-R226 — ไนโตรเจนในดินจำลอง แยกกลุ่ม OM1
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent b7f9d526717aa675f6275c281d9d8a86c542b283
+
+Fumoto et al., Agriculture 2026 16(2)239 [primary Table11](https://www.mdpi.com/2077-0472/16/2/239), DOI10.3390/agriculture16020239, CC BY 4.0. NI4-OM1 modeled S1/S2/S3 soil organic N 5726/5514/5205 kg N/ha; 5514−5205=309 BNF-associated, 5726−5514=212 ratoon-associated; total521. Percent of S1: 5.3964%, 3.7024%, sum 9.0988%, matching printed 5.39,3.71,9.10. This new plot is internally consistent at shown precision unlike R223 CT rounding difference. Negative control: share of scenario difference 309/521=59.31% is not share of crop uptake or total N stock. Authors explicitly note independent multi-site validation absent, no local atmospheric fertilizer qualification. Next seek actual rice tissue tracer matched with biomass and native background, not synthesis or modeled stock proxy.

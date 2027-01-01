@@ -1,5 +1,15 @@
 # Kitviset Pangola — multilingual static site
 
+## Owner ethics / บารมีและความเป็นอิสระ
+- [Non-harm, restraint and autonomy](research/operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Separate governance, not lane progress.
+
+## R226 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R226](research/operations/PG_CORE_R226_DPO_LAMPANG_AREA_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R226](research/operations/PG_R226_AIR_N_OM1_POOL_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R226](research/operations/PG_R226_FUEL_METHANE_BASELINE_SCOPE_2027-01-01.md)
+- [PG-FOOD-R226](research/operations/PG_R226_FOOD_HAY_FEED_SCOPE_2027-01-01.md)
+- [Core data](datasets/pg-core-r226-dpo-lampang-area.json); [special lanes](datasets/pg-r226-mandatory-lane-evidence.json); actual endpoints null.
+
 ## Owner ethics / จริยธรรมการวิจัย
 - [Non-harm, restraint, dignity and peace](research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Separate governance, not lane progress.
 

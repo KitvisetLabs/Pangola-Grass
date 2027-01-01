@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R226
+- CORE duplicate project records/area; AIR NI4 OM1 modeled pool; FUEL methane factor sensitivity; FOOD animal-feed standard scope. [Core](datasets/pg-core-r226-dpo-lampang-area.json), [special](datasets/pg-r226-mandatory-lane-evidence.json); separate [owner autonomy ethics](research/operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md), actual endpoints null.
+
 ## 2027-01-01 ICT R225
 - CORE May month-year conflict; AIR source distribution; FUEL LUC rank reversal; FOOD maize grain scope. [Core](datasets/pg-core-r225-dpo-month-year.json), [special](datasets/pg-r225-mandatory-lane-evidence.json); separate [owner ethics](research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md), actual endpoints null.
 

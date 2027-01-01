@@ -1,0 +1,20 @@
+{
+  "id": "PG-CORE-R226",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/พิธีปลูกหญ้าหว่านเมล็ด/",
+    "https://www.dpo.go.th/wp-content/uploads/2022/09/16.-รายงานผลการดำเนินงานประจำปี-2564-ของสำนักงาน-อ.ส.ค.-ภาคเหนือตอนบน.pdf#page=18"
+  ],
+  "rights": "DPO factual citation only",
+  "event_date": "2021-06-04",
+  "same_event": true,
+  "total_rai": 144,
+  "pangola_rai": 44,
+  "ruzi_rai": 100,
+  "pangola_share": 0.3055555555555556,
+  "pangola_ha": 7.04,
+  "prior_fy67_rows": 33,
+  "qualified_actual": null
+}

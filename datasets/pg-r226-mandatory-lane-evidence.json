@@ -1,0 +1,57 @@
+{
+  "id": "PG-R226",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R226",
+      "sources": [
+        "https://www.mdpi.com/2077-0472/16/2/239"
+      ],
+      "rights": "CC BY 4.0",
+      "S1": 5726,
+      "S2": 5514,
+      "S3": 5205,
+      "BNF": 309,
+      "ratoon": 212,
+      "total": 521,
+      "share": 0.05396437303527768,
+      "model_only": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R226",
+      "sources": [
+        "https://www.cari-project.org/downloads?cid=1051&file=files%2Fupload_cari%2FDocuments%2FScreening+Life+Cycle+Analysis+-+Final+report.pdf#page=48"
+      ],
+      "rights": "citation only",
+      "regional": 0.79,
+      "global": 1.19,
+      "ratio": 1.5063291139240504,
+      "reported_methane_increase_pct": 51,
+      "reported_footprint_increase_pct": {
+        "irrigated": 19,
+        "rainfed": 6,
+        "average": 16
+      },
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R226",
+      "sources": [
+        "https://webstore.kebs.org/index.php?product_id=20272&route=product%2Fproduct",
+        "https://webstore.kebs.org/index.php?page=29&path=4_1_5&route=product%2Fcategory"
+      ],
+      "rights": "all rights reserved citation only",
+      "standards": [
+        "KS ARS 1825-1:2025",
+        "KS EAS 1096-1:2023",
+        "KS EAS 1096-2:2023"
+      ],
+      "intended_use": "animal feed",
+      "kenya_exact_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}
