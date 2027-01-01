@@ -1,0 +1,29 @@
+{
+  "id": "PG-CORE-R219",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+  "stream": "A",
+  "sources": [
+    "https://region1.dld.go.th/index.php/th/news-office1/news-activity/ntb-news-68014",
+    "https://www.dld.go.th/webnew/index.php/dld-news/head/head-moac/2568/xthibdi-krm-psusatw-rwm-tidtam-khna-rmw-kestr-lngphun-thi-trwc-rachkar-phrxm-mx-bn-yo-bay-ni-phunthi-canghwad-rxyxed"
+  ],
+  "rights": "citation_only",
+  "event_kg_bales": [
+    [
+      5000,
+      250
+    ],
+    [
+      8000,
+      400
+    ]
+  ],
+  "report_total": [
+    13000,
+    650
+  ],
+  "affected_grower_entries_first": 47,
+  "second_venues": 3,
+  "actual_paid_lot": null,
+  "qualified_actual": null
+}

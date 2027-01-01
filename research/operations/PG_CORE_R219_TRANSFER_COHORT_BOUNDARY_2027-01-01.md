@@ -1,0 +1,7 @@
+# เศรษฐกิจแพงโกล่า: รายงานส่งมอบคนละขอบเขตผู้รับ
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-CORE-R219 · A11 original
+Parent main: `cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7` (R218). Separate evidence, no duplicate credit.
+
+Primary DLD [Nonthaburi 19 Nov 2568](https://region1.dld.go.th/index.php/th/news-office1/news-activity/ntb-news-68014) and [Roi Et 1 Aug 2568](https://www.dld.go.th/webnew/index.php/dld-news/head/head-moac/2568/xthibdi-krm-psusatw-rwm-tidtam-khna-rmw-kestr-lngphun-thi-trwc-rachkar-phrxm-mx-bn-yo-bay-ni-phunthi-canghwad-rxyxed). Official pages reserve copyright, cite aggregate facts only. Nonthaburi received 250 bales/5,000 kg supported by Chainat center; region report lists 47 affected growers and 196 cattle/buffalo + 528 sheep/goats. Roi Et reports 400 bales/8,000 kg across three venues, without venue-specific recipient counts. Each reported ratio 20 kg/bale; event-total 13,000kg/650 bales conditional summed reports, no physical stock lineage. Neither sale nor actual scale individual.
+
+Negative control: 5,000/47≈106.38 kg per affected-grower entry is only a total-to-report ratio, not actual distribution; 8,000/3≈2,666.67 kg per venue cannot infer delivery per venue. Do not substitute recipient denominator into paid sales. Actual paid lot/individual weighing null. Next actual anonymized buyer invoice with joined scale ticket; retain R218 incomplete event hold.

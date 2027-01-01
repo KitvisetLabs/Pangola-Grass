@@ -1,0 +1,69 @@
+{
+  "id": "PG-R219",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R219",
+      "sources": [
+        "https://doi.org/10.1093/oxfordjournals.pcp.a078199",
+        "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10770810#page=5"
+      ],
+      "rights": "citation_only",
+      "whole_mg": [
+        [
+          104.7,
+          95.9
+        ],
+        [
+          83,
+          87.2
+        ]
+      ],
+      "differences_mg": [
+        8.8,
+        -4.2
+      ],
+      "rank_reversal": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R219",
+      "source": "https://www.cari-project.org/downloads?cid=1051&file=files%2Fupload_cari%2FDocuments%2FScreening+Life+Cycle+Analysis+-+Final+report.pdf#page=46",
+      "rights": "citation_only",
+      "rice_GWP_approx": [
+        1.147,
+        1.375
+      ],
+      "difference": 0.228,
+      "conditional_pct": 16.581818181818182,
+      "off_field_burden": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R219",
+      "sources": [
+        "https://doi.org/10.1079/BJN19850073",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/534022E3B2030B299DFDEBE88B8607F5/S0007114585001337a.pdf/div-class-title-utilization-of-low-quality-roughage-by-span-class-italic-bos-taurus-span-and-span-class-italic-bos-indicus-span-cattle-div.pdf#page=4",
+        "https://kabarak.ac.ke/innovation-projects",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "cell_soluble_g_kg_DM": [
+        212.52,
+        151.753
+      ],
+      "water_soluble_g_kg_DM": [
+        189,
+        190
+      ],
+      "rank_reversal": true,
+      "hunter1970_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

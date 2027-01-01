@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R219 (four distinct primary streams)
+- CORE distinct transfer recipient bounds; AIR category ranking; FUEL off-field boundary; FOOD different soluble analyte denominators and Kenya/Hunter holds. [Core](datasets/pg-core-r219-transfer-cohort.json), [special](datasets/pg-r219-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R218 (four distinct primary streams)
 - CORE invalid cross-event weight join; AIR mass versus isotope; FUEL cultivation boundary; FOOD solubility versus starch and Kenya/Hunter holds. [Core](datasets/pg-core-r218-bale-mass-hold.json), [special](datasets/pg-r218-mandatory-lane-evidence.json). Actual endpoints held.
 
