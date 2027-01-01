@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R244
+- CORE certification label evidence; AIR plant-part rank; FUEL scope ledger; FOOD field dry starch bound. [Core](datasets/pg-core-r244-acfs-label-scope.json), [special](datasets/pg-r244-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R243
 - CORE organic conversion clock scope; AIR surface mass discrepancy; FUEL transport unit conflict; FOOD field tissue basis. [Core](datasets/pg-core-r243-acfs-conversion-clock.json), [special](datasets/pg-r243-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

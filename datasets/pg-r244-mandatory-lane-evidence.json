@@ -1,0 +1,75 @@
+{
+  "round": 244,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "aa0a2e94b04b8999fa5fb57c28b11f6c9601fa7d",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.researchgate.net/publication/343567233_Unveiling_of_active_diazotrophs_in_a_flooded_rice_soil_by_combination_of_NanoSIMS_and_15N2-DNA-stable_isotope_probing",
+      "doi": "10.1007/s00374-020-01497-2",
+      "rights": "unverified citation only",
+      "bnf_mg_pot": [
+        0.14,
+        0.41,
+        0.06
+      ],
+      "plant_total": 0.61,
+      "stem_share": 0.6721311475409836,
+      "root_share": 0.09836065573770492,
+      "ndfa_percent": [
+        0.13,
+        0.22,
+        0.33
+      ],
+      "root_stem_percentage_ratio": 1.5,
+      "root_stem_mass_ratio": 0.14634146341463414,
+      "total_n_rounded_sum": 0.32,
+      "total_n_reported": 0.31,
+      "nonplanted_surface_share": 0.330078125,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.mdpi.com/2071-1050/18/9/4426",
+      "rights": "CC BY 4.0",
+      "unit": "million kg CO2eq",
+      "table5_straw_transport_1": 75.72,
+      "table3_transport_1": 75.73,
+      "ash": [
+        8.55,
+        9.67
+      ],
+      "scope3": [
+        5338.47,
+        5329.49
+      ],
+      "all_scenario2_cluster_sum": 11998.48,
+      "scope_sum": 11998.51,
+      "gap": 0.03,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980#page=2",
+        "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420979?needAccess=true#page=3",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "citation only",
+      "field_starch_strict_upper_g_kg_dry": 10,
+      "foliar_forde_percent": 55.9,
+      "foliar_taylor_single_percent": 95,
+      "foliar_taylor_seasonal_percent": 85,
+      "difference_pp": [
+        39.1,
+        29.1
+      ],
+      "conditional_not_paired": true,
+      "paired_fresh_dry": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "round": 244,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "aa0a2e94b04b8999fa5fb57c28b11f6c9601fa7d",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": [
+    "https://tas2go.acfs.go.th/upload_standard/442_th.pdf#page=28",
+    "https://region3.dld.go.th/index.php/th/news-head/khaw-prachasamphanth/24122569"
+  ],
+  "rights": "official normative/notice citation only",
+  "clauses": [
+    "11.3.7",
+    "11.4",
+    "11.5"
+  ],
+  "prior_rai": 70,
+  "requested_rai": 40,
+  "conditional_combined_rai": 110,
+  "conditional_requested_share": 0.36363636363636365,
+  "states": [
+    "application",
+    "verified_conversion",
+    "certified_organic"
+  ],
+  "actual_certificate": null,
+  "actual_paid_lot": null
+}
