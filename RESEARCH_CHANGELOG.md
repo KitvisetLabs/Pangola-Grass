@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R259
+- CORE comparative planned payment windows, AIR accession counts, FUEL two-season grain denominator, FOOD age/season total oxalate. [Core](datasets/pg-core-r259-disbursement-window.json), [special](datasets/pg-r259-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R258
 - CORE planned subsidy timing, AIR sequencing read sum discrepancy, FUEL aggregate climate denominator, FOOD authentic tissue total oxalate. [Core](datasets/pg-core-r258-disbursement-window.json), [special](datasets/pg-r258-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

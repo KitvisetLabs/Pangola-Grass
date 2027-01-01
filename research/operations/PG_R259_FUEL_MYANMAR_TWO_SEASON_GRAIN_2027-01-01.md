@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R259 — ยืนยันการรวมผลผลิตสองฤดูจากพลังงานเมล็ดเต็ม
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent bb9b0051d9a7109948f60af11c01b44e0403dbb3 | B5 special, independent
+
+Gummert et al. 2020 [primary Table5](https://www.nature.com/articles/s41598-020-76639-5.pdf#page=8), [Table4 primary](https://pmc.ncbi.nlm.nih.gov/articles/PMC7666140/), CC BY4. Dry-season whole-grain energy IPR 46.09, FP38.97 GJ/ha; article coefficient15.2 MJ/kg gives 3032.237 and2563.816 kg/ha. Table4 DS2015/2016 means average (2628+3437)/2=3032.5 and (2130+2997)/2=2563.5 kg/ha. This cross-table near identity supports aggregate two-season grain basis, not DS2015-specific. R258 area GHGE2039/2933 recovery-adjusted; conditional quotient using paired aggregate whole means .672382/1.144919 kgCO2eq/kg if boundary same, not accepted conventional product footprint due Eq6 recovery adjustment (double-counting risk). Actual finished diesel/gasoline null. Next exact aggregate normalization; no operations.

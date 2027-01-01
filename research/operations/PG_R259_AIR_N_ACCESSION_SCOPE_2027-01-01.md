@@ -1,0 +1,5 @@
+# PG-AIR-N-R259 — ขอบเขต accession ไม่ใช่ตัวอย่างพืชอิสระ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent bb9b0051d9a7109948f60af11c01b44e0403dbb3 | B5 special, independent
+
+Liu/Cao et al. 2025 [primary PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC11909318/pdf/#page=4) DOI10.1186/s12284-025-00766-8, CC BY-NC-ND4 citation-only. Article gives public repository ranges SRR28759958–SRR28759980 for nifH and SRR28727921–SRR28727932 for pmoA. Inclusive range arithmetic 23 and12 accession labels (35 total). This contradicts a simplistic reading of R258 page11 data statement as no data anywhere; identifiers explicitly listed but exact metadata access endpoint [NCBI](https://www.ncbi.nlm.nih.gov/sra/SRR28759958) inaccessible in this check, no files fetched. No claim all IDs valid, independently observed, or equal distinct roots; 35 is count of labels if contiguous. pmoA R258 discrepancy10000 retained, group read counts vs run IDs different units. Root dry mass/sample ID join null. Next public metadata per exact accession and source reported table S4 without contact; no operational methods.

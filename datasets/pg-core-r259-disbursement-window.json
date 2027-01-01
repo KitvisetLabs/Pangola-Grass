@@ -1,0 +1,25 @@
+{
+  "round": 259,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "bb9b0051d9a7109948f60af11c01b44e0403dbb3",
+  "qualified_actual": null,
+  "id": "PG-CORE",
+  "source": "https://product.dld.go.th/images/stories/News/Operational%20plan%20of%20the%20Department%20of%20Livestock%20Development/PDF/Manual_2569.pdf#page=43",
+  "rights": "official public citation only",
+  "visual": true,
+  "fy69_disbursement": [
+    "2026-04",
+    "2026-08"
+  ],
+  "fy70_disbursement": [
+    "2027-03",
+    "2027-06"
+  ],
+  "inclusive_months": [
+    5,
+    4
+  ],
+  "actual_paid_lot": null,
+  "renewal": null
+}

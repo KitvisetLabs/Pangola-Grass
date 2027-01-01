@@ -1,0 +1,79 @@
+{
+  "round": 259,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "bb9b0051d9a7109948f60af11c01b44e0403dbb3",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11909318/pdf/#page=4",
+      "rights": "CC BY-NC-ND4 citation only",
+      "accession_ranges": [
+        [
+          28759958,
+          28759980
+        ],
+        [
+          28727921,
+          28727932
+        ]
+      ],
+      "conditional_label_counts": [
+        23,
+        12
+      ],
+      "metadata_verified": false,
+      "pmo_discrepancy": 10000,
+      "sample_mass": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.nature.com/articles/s41598-020-76639-5.pdf#page=8",
+      "rights": "CC BY4",
+      "dry_energy_GJha": [
+        46.09,
+        38.97
+      ],
+      "coefficient": 15.2,
+      "implied_kg": [
+        3032.2368421052633,
+        2563.815789473684
+      ],
+      "two_season_means": [
+        3032.5,
+        2563.5
+      ],
+      "conditional_quotients": [
+        0.6723825226710635,
+        1.1441388726350692
+      ],
+      "accepted_footprint": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%201/Vol%2012%20%5B1%5D%20Paper%204%20Middleton.pdf#page=3",
+      "rights": "citation only rights unverified",
+      "total_oxalate_dry_percent": {
+        "June3": 1.34,
+        "June12": 0.44,
+        "Sept3": 1.01,
+        "Sept12": 0.62,
+        "Feb3": 1.13,
+        "Feb12": 0.28
+      },
+      "ratios": [
+        1.3267326732673268,
+        2.214285714285714,
+        3.0454545454545454,
+        4.035714285714285
+      ],
+      "soluble_paired": null,
+      "starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

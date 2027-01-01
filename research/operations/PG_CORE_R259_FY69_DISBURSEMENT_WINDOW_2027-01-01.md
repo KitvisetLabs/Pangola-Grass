@@ -1,0 +1,5 @@
+# PG-CORE-R259 — หน้าต่างเบิกจ่ายปีก่อนและปีปัจจุบัน
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent bb9b0051d9a7109948f60af11c01b44e0403dbb3 | A11 original
+
+DLD FY2569 [manual PDF43](https://product.dld.go.th/images/stories/News/Operational%20plan%20of%20the%20Department%20of%20Livestock%20Development/PDF/Manual_2569.pdf#page=43), actual visual annex inspected. Public official citation-only, reuse rights unverified. Provincial planned disbursement and e-Operation reporting April–August 2026 (5 inclusive months); R258 FY2570 March–June 2027 (4 inclusive months). Difference one month in span and earlier month index within fiscal year, not verified earlier payment. FY69 training Dec25–Feb26, reporting Jan–Mar26; target two coordination groups vs three selected unchanged. Past plan expired, no actual disbursement found in accessible searches. Same budget ceiling cannot establish paid lot, new certificate or farmer identity. Next exact public disbursement ledger, acceptance and payment join, no outreach.
