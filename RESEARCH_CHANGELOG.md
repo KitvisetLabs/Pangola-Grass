@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R205 (four distinct primary streams)
+- CORE DOAE gross estimates; AIR variant counts; FUEL distinct category ranks; FOOD official KEBS register access and incomplete coverage. [Core](datasets/pg-core-r205-doae-estimate.json), [special](datasets/pg-r205-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R204 (four distinct primary streams)
 - CORE standing crop price bounds; AIR single-cell vs bulk scope; FUEL avoidance vs substitution credits; FOOD KEBS product/brand/site gate and Hunter hold. [Core](datasets/pg-core-r204-standing-crop-bounds.json), [special](datasets/pg-r204-mandatory-lane-evidence.json). Actual endpoints held.
 

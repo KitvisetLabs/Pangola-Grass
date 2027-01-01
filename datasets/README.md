@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R205 core agronomy evidence](pg-core-r205-doae-estimate.json)
+- [R205 separate three special lanes](pg-r205-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R204 core agronomy evidence](pg-core-r204-standing-crop-bounds.json)
 - [R204 separate three special lanes](pg-r204-mandatory-lane-evidence.json) — qualified endpoints null.
 

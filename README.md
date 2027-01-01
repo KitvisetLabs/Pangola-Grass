@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R205 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R205](research/operations/PG_CORE_R205_DOAE_GROSS_ESTIMATE_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R205](research/operations/PG_R205_AIR_N_SEQUENCE_VARIANT_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R205](research/operations/PG_R205_FUEL_PRODUCT_CATEGORY_RANK_2027-01-01.md)
+- [PG-FOOD-R205](research/operations/PG_R205_FOOD_KEBS_REGISTER_ACCESS_2027-01-01.md)
+- [Original core data](datasets/pg-core-r205-doae-estimate.json); [three special lanes](datasets/pg-r205-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R204 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R204](research/operations/PG_CORE_R204_STANDING_CROP_PRICE_BOUNDS_2027-01-01.md)
 - [PG-AIR-N-R204](research/operations/PG_R204_AIR_N_SINGLE_CELL_BULK_SCOPE_2027-01-01.md)
