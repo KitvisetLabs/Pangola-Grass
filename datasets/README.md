@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R262](pg-core-r262-sales-category-reconciliation.json)
+- [R262 three special lanes](pg-r262-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R261](pg-core-r261-gap-field-event.json)
 - [R261 three special lanes](pg-r261-mandatory-lane-evidence.json) — actual endpoints null.
 

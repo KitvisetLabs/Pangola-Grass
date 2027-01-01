@@ -1,0 +1,59 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "bc49e0452cd93968dab9342a79c013845bb76725",
+  "round": 262,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0038071726000842",
+      "rights": "citation only",
+      "stage_means": [
+        0.33,
+        0.05,
+        0.07,
+        0.13,
+        0.14
+      ],
+      "units": "nmol N/g/h",
+      "accessions": [
+        "PRJNA1348985",
+        "PRJNA1353063"
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0306261916314738",
+      "rights": "citation only",
+      "relative_reductions": [
+        77,
+        89
+      ],
+      "e5": [
+        4.3,
+        4.8
+      ],
+      "e20": [
+        17.4,
+        18.8
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980#page=3",
+      "rights": "citation only",
+      "dry_tissue_percent": [
+        31.3,
+        24.6,
+        44.1
+      ],
+      "dates": 3,
+      "samples": 6,
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}

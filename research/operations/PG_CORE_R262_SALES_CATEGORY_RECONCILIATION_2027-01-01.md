@@ -1,0 +1,5 @@
+# PG-CORE-R262 — กระทบยอดหมวดหญ้าจำหน่าย 2569
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent bc49e0452cd93968dab9342a79c013845bb76725 | A11 original
+
+Official Chainat provincial monthly infographic [January BE2569 PDF15](https://www.opsmoac.go.th/chainat-dwl-files-481891791105#page=15) and [July-labelled infographic PDF13](https://www.opsmoac.go.th/chainat-dwl-files-482791791072#page=13), indexed original text; government rights not verified, citation-only. Both carry 5,388 t/year and historical prices 2,500 and 3,600 THB/rai fresh/dry; not two independent annual observations. R215 December 2568 detailed categories 2,526 fresh +2,862 dry=5,388, plus 252 propagation=5,640. Difference 252/5,640=4.468085%; plausible category exclusion, not year-on-year decline. July document also mentions later dated context; do not treat PDF13 label as entire publication date. No proof cohort unchanged, actual weighed sales, receipt or settlement. Next exact paid ledger/receipt or category source vintage. No outreach.

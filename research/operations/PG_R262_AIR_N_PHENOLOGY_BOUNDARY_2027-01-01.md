@@ -1,0 +1,5 @@
+# PG-AIR-N-R262 — ตรึงไนโตรเจนในดินเปรียบเทียบช่วงการเจริญเติบโต
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent bc49e0452cd93968dab9342a79c013845bb76725 | B5 special, independent
+
+Wang et al. Soil Biology and Biochemistry 218 (2026) 110165 [author abstract and data statement](https://www.sciencedirect.com/science/article/pii/S0038071726000842), DOI 10.1016/j.soilbio.2026.110165, publication reuse rights unresolved; citation only. Soil biological fixation group means at seedling/tillering/heading/maturing/harvest stages .33/.05/.07/.13/.14 nmol N/g/h. Seedling/tillering=6.6, harvest/seedling=.424242; unweighted equally timed mean .144 only an artificial comparator, not seasonal rate because stage durations and paired masses not supplied. Data statement lists PRJNA1348985 and PRJNA1353063, [Figshare project](https://figshare.com/s/3329b8361d86d1ef8033). No raw files downloaded, no verified sample crosswalk. Not root uptake or actual fertilizer. Next source metadata and matched IDs/units. No procedures.

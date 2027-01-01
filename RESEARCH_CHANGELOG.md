@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R262
+- CORE sales scope; AIR phenology; FUEL blend boundary; FOOD primary fractions. [Core](datasets/pg-core-r262-sales-category-reconciliation.json), [special](datasets/pg-r262-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R261
 - CORE field event; AIR soil range discrepancy; FUEL grain boundary; FOOD tissue hypothetical mixture. [Core](datasets/pg-core-r261-gap-field-event.json), [special](datasets/pg-r261-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
