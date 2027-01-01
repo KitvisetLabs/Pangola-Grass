@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R218 core agronomy evidence](pg-core-r218-bale-mass-hold.json)
+- [R218 separate three special lanes](pg-r218-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R217 core agronomy evidence](pg-core-r217-bale-transfers.json)
 - [R217 separate three special lanes](pg-r217-mandatory-lane-evidence.json) — qualified endpoints null.
 

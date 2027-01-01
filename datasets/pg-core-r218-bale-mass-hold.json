@@ -1,0 +1,27 @@
+{
+  "id": "PG-CORE-R218",
+  "owner": "Kanutsanan Pongpanna",
+  "stream": "A",
+  "parent": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+  "sources": [
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-103",
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-105"
+  ],
+  "rights": "citation_only",
+  "events": [
+    {
+      "event": "Wang Yen 2569-10-12",
+      "reported_kg": 3500,
+      "reported_bales": null
+    },
+    {
+      "event": "Si Sawat 2569-10-07",
+      "reported_kg": null,
+      "reported_bales": 175
+    }
+  ],
+  "invalid_cross_event_quotient": 20,
+  "actual_matched_weight": null,
+  "actual_paid_lot": null,
+  "qualified_actual": null
+}

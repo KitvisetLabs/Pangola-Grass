@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R218 (four distinct primary streams)
+- CORE invalid cross-event weight join; AIR mass versus isotope; FUEL cultivation boundary; FOOD solubility versus starch and Kenya/Hunter holds. [Core](datasets/pg-core-r218-bale-mass-hold.json), [special](datasets/pg-r218-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R217 (four distinct primary streams)
 - CORE reported bale transfers, not payments; AIR isotope fractionation; FUEL economic allocation denominator; FOOD Kabarak institutional route, product distinction and Hunter/KEBS holds. [Core](datasets/pg-core-r217-bale-transfers.json), [special](datasets/pg-r217-mandatory-lane-evidence.json). Actual endpoints held.
 

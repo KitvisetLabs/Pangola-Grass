@@ -1,0 +1,70 @@
+{
+  "id": "PG-R218",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R218",
+      "sources": [
+        "https://doi.org/10.1093/oxfordjournals.pcp.a078199",
+        "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10770810#page=4"
+      ],
+      "rights": "citation_only",
+      "whole_N_mg": [
+        11.15,
+        9.66
+      ],
+      "root_N_mg": [
+        1.75,
+        1.5
+      ],
+      "root_share_pct": [
+        15.695067264573991,
+        15.527950310559007
+      ],
+      "whole_delta15N_per_mille": [
+        -11.2,
+        -11.2
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R218",
+      "sources": [
+        "https://doi.org/10.1016/j.apenergy.2013.06.028",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0306261913005357"
+      ],
+      "rights": "citation_only",
+      "scenario_GWP_gCO2e_MJ": [
+        72,
+        25
+      ],
+      "difference": 47,
+      "ratio": 2.88,
+      "conditional_fraction": 0.6527777777777778,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R218",
+      "sources": [
+        "https://doi.org/10.1017/S0021859600027301",
+        "https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/abs/potential-digestibility-of-leaf-and-stem-fractions-of-grasses/0441F76243A6D619A5E1B002AA1EF4E3",
+        "https://kabarak.ac.ke/innovation-projects",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "pooled_solubility_pct": [
+        53.6,
+        63.8
+      ],
+      "difference_pp": 10.2,
+      "relative_change_pct": 19.029850746268647,
+      "hunter_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

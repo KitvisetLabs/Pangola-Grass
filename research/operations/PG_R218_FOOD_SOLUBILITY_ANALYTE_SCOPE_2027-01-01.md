@@ -1,0 +1,9 @@
+# แป้งแพงโกล่า: ความสามารถละลายมวลแห้งไม่ใช่ปริมาณแป้ง
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-FOOD-R218 · B5 special
+Parent main: `6135279928d3d31a28a1fa854bf9d712288f5b90` (R217). Separate evidence, no duplicate credit.
+
+Primary I. Goto and D.J. Minson (1977), Journal of Agricultural Science 89:143–149 [DOI](https://doi.org/10.1017/S0021859600027301), [publisher abstract](https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/abs/potential-digestibility-of-leaf-and-stem-fractions-of-grasses/0441F76243A6D619A5E1B002AA1EF4E3), Cambridge copyright 1977; citation-only, paid full article not obtained. Two grasses including Pangola, four leaf and four stem samples pooled. Reported mean dry-matter solubility changes from 53.6% to 63.8% over separate assay endpoints, +10.2 percentage points, relative +19.0299%. Reported leaf/stem increases14.9 and5.7, pooled species; neither is isolated starch, material purity, food digestibility or Pangola-specific edible result. No method/procedure copied.
+
+Negative control: synthetic 100g dry material with 63.8g assay-soluble could contain many constituents; starch mass not identified, no human consumption inference. Require authenticated species/plant part and native starch assay.
+
+R217 public [Kabarak institution route](https://kabarak.ac.ke/innovation-projects) remains available; no outreach undertaken. [KEBS FAQ](https://qualityassurance.kebs.go.ke/faqs/) exact brand/product/site gate remains; register index70 inaccessible, [Hunter original DOI](https://doi.org/10.1002/jsfa.2740210802) inaccessible, no numeric isolated starch. Preserve owner's [video lead](https://youtu.be/UuyXtcOgIGA?si=XLk5_hquXbhu1DYZ) and separate newer non-food product claims. Next public records/approved source route only. Actual accepted safety/flour null; no recipes/tasting/consumption.
