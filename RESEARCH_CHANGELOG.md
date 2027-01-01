@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R284
+- CORE matched species and aid bales, not payment; AIR rounded table differences; FUEL unmatched marginal intervals; FOOD separate assay/ranking cohorts. R280 correction unchanged. [Core](datasets/pg-core-r284-kanchanaburi-aid-matched-bales.json), [special](datasets/pg-r284-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R283
 - CORE Pangola-labelled aid event, cross-lot mass rejected; AIR modeled source partition; FUEL cultivation-excluded comparator; FOOD original physiological starch direction, not mass. R280 correction unchanged. [Core](datasets/pg-core-r283-samut-songkhram-pangola-aid.json), [special](datasets/pg-r283-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

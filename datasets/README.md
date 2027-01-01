@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R284](pg-core-r284-kanchanaburi-aid-matched-bales.json)
+- [R284 three special lanes](pg-r284-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R283](pg-core-r283-samut-songkhram-pangola-aid.json)
 - [R283 three special lanes](pg-r283-mandatory-lane-evidence.json) — actual endpoints null.
 

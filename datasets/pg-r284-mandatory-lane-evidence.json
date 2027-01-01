@@ -1,0 +1,58 @@
+{
+  "round": 284,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "08b5ad1b42f3314c011f3400b5641cda5bd757f9",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "pools": [
+        5303,
+        5127,
+        4777
+      ],
+      "recomputed": [
+        350,
+        176,
+        526
+      ],
+      "printed": [
+        349,
+        177,
+        526
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22342582/",
+      "rights": "citation-only; unverified",
+      "co2_bounds": [
+        -0.5,
+        1.6
+      ],
+      "cost_yen_bounds": [
+        84.9,
+        144.3
+      ],
+      "joint_scenario": null,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.academia.edu/115523804/Effect_of_Tillering_and_Cool_Nights_on_Photosynthesis_and_Chloroplast_Starch_in_Pangola1",
+      "rights": "citation-only; unverified",
+      "first_cohort": 96,
+      "ranking_cohort": 22,
+      "conditional_combined_count": 118,
+      "actual_starch_sample_n": null,
+      "absolute_native_mass": null,
+      "food_clearance": null,
+      "actual": null,
+      "R280_correction": "B1 starch+pectic, not isolated starch"
+    }
+  ]
+}
