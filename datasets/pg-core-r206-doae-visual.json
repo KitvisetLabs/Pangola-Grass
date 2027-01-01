@@ -1,0 +1,26 @@
+{
+  "round": 206,
+  "date_ict": "2027-01-01",
+  "parent": "e96a649e7d490d4cf79497c25bb953abe3500d0f",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R206",
+  "stream": "A",
+  "source": "https://esc.doae.go.th/หญ้าแพงโกล่า/",
+  "visual_inspected": true,
+  "area_basis": null,
+  "annual_fresh_kg": 15000,
+  "annual_dry_kg": 10000,
+  "cycles": [
+    5,
+    6
+  ],
+  "conditional_fresh_cycle": [
+    2500,
+    3000
+  ],
+  "conditional_dry_cycle": [
+    1666.6666666666667,
+    2000
+  ],
+  "qualified_actual": null
+}

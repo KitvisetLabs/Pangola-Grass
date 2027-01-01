@@ -3,6 +3,13 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## R206 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R206](operations/PG_CORE_R206_DOAE_VISUAL_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R206](operations/PG_R206_AIR_N_PART_RELATIVE_ABUNDANCE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R206](operations/PG_R206_FUEL_REGIONAL_DENOMINATOR_2027-01-01.md)
+- [PG-FOOD-R206](operations/PG_R206_FOOD_KEBS_PAGINATION_SCOPE_2027-01-01.md)
+- [Original core data](../datasets/pg-core-r206-doae-visual.json); [three special lanes](../datasets/pg-r206-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R205 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R205](operations/PG_CORE_R205_DOAE_GROSS_ESTIMATE_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R205](operations/PG_R205_AIR_N_SEQUENCE_VARIANT_SCOPE_2027-01-01.md)

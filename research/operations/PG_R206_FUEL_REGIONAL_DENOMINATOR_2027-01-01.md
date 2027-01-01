@@ -1,0 +1,5 @@
+# ชีวมวลฟาง: ตัวหารระดับภูมิภาคไม่ตรงช่วงเวลา
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R206 · stream B special · parent e96a649e7d490d4cf79497c25bb953abe3500d0f
+
+Alengebawy et al. 2022 [DOI10.1016/j.envres.2022.113404](https://doi.org/10.1016/j.envres.2022.113404), [publisher indexed primary text](https://www.sciencedirect.com/science/article/pii/S0013935122007319), modeled average energy potential from rice straw46.62×10^9 MJ over2011–2020, cites external Sun2021 average all crop residues44.80 million tonnes2015–2019. Quotient1040.625 MJ/t would mix different feedstocks and periods, explicitly rejected as actual rice-straw product intensity. Unit conversion46.62×10^9 MJ=46.62 PJ only, not measured supply. [University repository](https://research.unipd.it/handle/11577/3454370) full PDF marked private access; factual summary only. R205 product-category ranking separate; no gasoline/diesel or actual Pangola output. All earlier discrepancy holds; next same period and feedstock energy inventory. No procedures.

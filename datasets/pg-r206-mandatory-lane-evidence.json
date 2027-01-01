@@ -1,0 +1,52 @@
+{
+  "round": 206,
+  "date_ict": "2027-01-01",
+  "parent": "e96a649e7d490d4cf79497c25bb953abe3500d0f",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R206",
+      "doi": "10.1186/s12284-025-00757-9",
+      "license": "CC BY-NC-ND 4.0",
+      "relative_abundance_percent": [
+        2.5,
+        0.4
+      ],
+      "ratio": 6.25,
+      "synthetic_counts": [
+        2.5,
+        4
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R206",
+      "doi": "10.1016/j.envres.2022.113404",
+      "source_energy_MJ": 46620000000,
+      "source_energy_period": [
+        2011,
+        2020
+      ],
+      "cited_different_all_crop_tonnes": 44800000,
+      "cited_period": [
+        2015,
+        2019
+      ],
+      "rejected_mixed_quotient": 1040.625,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R206",
+      "source": "https://kebs.go.ke/products-with-smark/?act=&index=10&search=",
+      "displayed_approx": 20,
+      "header_total": 37009,
+      "footer_total": 37008,
+      "query_form_verified": false,
+      "permit_number": null,
+      "hunter_value": null,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

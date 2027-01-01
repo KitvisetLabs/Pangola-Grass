@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R206 (four distinct primary streams)
+- CORE visual original scope; AIR relative abundance; FUEL incompatible regional denominators; FOOD KEBS next page and denominator discrepancy. [Core](datasets/pg-core-r206-doae-visual.json), [special](datasets/pg-r206-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R205 (four distinct primary streams)
 - CORE DOAE gross estimates; AIR variant counts; FUEL distinct category ranks; FOOD official KEBS register access and incomplete coverage. [Core](datasets/pg-core-r205-doae-estimate.json), [special](datasets/pg-r205-mandatory-lane-evidence.json). Actual endpoints held.
 
