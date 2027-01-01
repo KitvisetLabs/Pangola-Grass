@@ -1,0 +1,67 @@
+{
+  "round": 257,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "2c714018135b6b2c18ce0f6eb42efac269366ef7",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1186/s12284-025-00766-8",
+      "rights": "CC BY-NC-ND4 citation only",
+      "root_unit": "umol N2/g dry root/h",
+      "rates": [
+        1.1,
+        3.17,
+        5.76,
+        4.85
+      ],
+      "mass_ug_per_g_h": [
+        30.8,
+        88.76,
+        161.28,
+        135.8
+      ],
+      "individual_root_mass": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1038/s41598-020-76639-5",
+      "primary_table": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666140/",
+      "rights": "CC BY4",
+      "paddy": 4875,
+      "whole": [
+        2628,
+        2130
+      ],
+      "direct_ratios": [
+        0.5390769230769231,
+        0.4369230769230769
+      ],
+      "conditional_eq7_ratios": [
+        0.516597956,
+        0.41445365
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1071/EA9910631",
+      "rights": "copyright CSIRO citation only",
+      "genotypes": 6,
+      "pangola_comparator": 1,
+      "tissues": 3,
+      "stages": 2,
+      "conditional_grid": 42,
+      "dmd_contrast_pp": [
+        1.9,
+        4.5
+      ],
+      "native_starch": null,
+      "paired_mass": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

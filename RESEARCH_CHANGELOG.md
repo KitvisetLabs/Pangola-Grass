@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R257
+- CORE three-year market plan, AIR dry-root molar unit, FUEL postharvest recovery denominator, FOOD defined anatomical tissues. [Core](datasets/pg-core-r257-fy69-market-program.json), [special](datasets/pg-r257-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R256
 - CORE FY68/FY70 market plan scope, AIR cultivar-specific opposed activity, FUEL early slide lineage, FOOD pooled vs species-specific fraction purity. [Core](datasets/pg-core-r256-market-comparator.json), [special](datasets/pg-r256-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

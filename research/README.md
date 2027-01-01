@@ -6,6 +6,13 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R257 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R257](operations/PG_CORE_R257_FY69_MARKET_PROGRAM_2027-01-01.md)
+- [PG-AIR-N-R257](operations/PG_R257_AIR_N_DRY_ROOT_UNIT_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R257](operations/PG_R257_FUEL_MYANMAR_RECOVERY_DENOMINATOR_2027-01-01.md)
+- [PG-FOOD-R257](operations/PG_R257_FOOD_DEFINED_ANATOMICAL_TISSUES_2027-01-01.md)
+- [Core data](../datasets/pg-core-r257-fy69-market-program.json); [special lanes](../datasets/pg-r257-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R256 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R256](operations/PG_CORE_R256_FY68_FY70_MARKET_COMPARATOR_2027-01-01.md)
 - [PG-AIR-N-R256](operations/PG_R256_AIR_N_CULTIVAR_INTERACTION_2027-01-01.md)

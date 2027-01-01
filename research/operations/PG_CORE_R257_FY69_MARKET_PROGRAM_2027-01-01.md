@@ -1,0 +1,5 @@
+# PG-CORE-R257 — ครบสามปีของแผนตลาดอินทรีย์
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 2c714018135b6b2c18ce0f6eb42efac269366ef7 | A11 original
+
+DLD FY2569 [manual printed38/PDF41](https://product.dld.go.th/images/stories/News/Operational%20plan%20of%20the%20Department%20of%20Livestock%20Development/PDF/Manual_2569.pdf#page=41), actual visual budget and region table. Official public citation-only; reuse rights unverified. FY69 190400 THB, training94000, travel6400, subsidy90000, three provinces Ubon Ratchathani, Phrae, Prachin Buri; target30 people and 3 products. Together FY68,69,70 plan nominal total571200 THB and 90 person-year places, nine distinct provincial names, same three product research centers; not actual paid out or 90 known unique people. FY69 annex PDF43 lists three groups for selection but two for provincial coordination, report scope mismatch not proof missing participant. No signed target renewal/actual weighed paid lot. Next trace e-Operation completed records or exact payment, no outreach.

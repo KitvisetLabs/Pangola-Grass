@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R257 — ตัวหารผลผลิตเมล็ดเต็มหลังการสูญเสีย
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 2c714018135b6b2c18ce0f6eb42efac269366ef7 | B5 special, independent
+
+Nguyen et al., Scientific Reports 2020 10:19797 [primary DOI](https://doi.org/10.1038/s41598-020-76639-5), [PMC Table4, eq6–7](https://pmc.ncbi.nlm.nih.gov/articles/PMC7666140/), CC BY4. Distinct Myanmar 2014–16 case from IRRI 2015–16 field study. DS2015 same paddy4875 kg/ha at 14% MC; whole grains2628 vs2130 kg/ha, direct quotients .539077/.436923. Equation7 product recovery conditional mean product (1−harvest loss)×HRR×(1−discoloration) using reported group values gives .516598/.414454, equivalent 2518.415/2020.462kg/ha; mismatch with whole grain row likely different aggregation/class accounting, do not infer cause. Eq6 divides emissions by recovery ratio and source also discusses product kg denominator; guard against double adjustment. Exact aggregate product-class fossil displacement not present. Next exact Table6 GHGE paired entries and source accounting scope. No operations or actual finished fuel claim.

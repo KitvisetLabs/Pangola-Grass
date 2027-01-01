@@ -1,0 +1,5 @@
+# PG-FOOD-R257 — แยกใบกาบปล้องเป็นหลักฐานเชิงอนุกรมวิธาน
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 2c714018135b6b2c18ce0f6eb42efac269366ef7 | B5 special, independent
+
+Masaoka, Wilson, Hacker (1991) [CSIRO primary DOI](https://doi.org/10.1071/EA9910631), copyright authors/employer, journal copyright CSIRO, citation only, abstract accessible not full table. Distinguishes three anatomical tissues (leaf blade, sheath, stem internode), six D. milanjiana genotypes from three families plus D. eriantha ssp. pentzii Pangola comparator, vegetative and reproductive stages. Reported DMD high vs low genotype gain1.9–4.5 percentage points for blades; range width2.6 points, not exact Pangola contrast nor starch. Conditional investigation grid (6+1)×3×2=42 genotype/tissue/stage cells only if full factorial, not actual observations; identity of separate tissue is valuable but no numeric Pangola sample fresh/dry mass or starch. Prior R255 mixed fractions cannot substitute. Public KEBS exact brand/site permit still unmatched, no absence assertion; no consumption, recipe or outreach. Next original tissue table and authenticated measurement.

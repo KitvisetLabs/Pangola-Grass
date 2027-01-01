@@ -1,0 +1,31 @@
+{
+  "round": 257,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "2c714018135b6b2c18ce0f6eb42efac269366ef7",
+  "qualified_actual": null,
+  "id": "PG-CORE",
+  "source": "https://product.dld.go.th/images/stories/News/Operational%20plan%20of%20the%20Department%20of%20Livestock%20Development/PDF/Manual_2569.pdf#page=41",
+  "rights": "official public citation only",
+  "visual": true,
+  "fy69": {
+    "budget": 190400,
+    "target_people": 30,
+    "products": 3,
+    "provinces": [
+      "Ubon Ratchathani",
+      "Phrae",
+      "Prachin Buri"
+    ],
+    "training": 94000,
+    "travel": 6400,
+    "subsidy": 90000
+  },
+  "three_year_nominal": 571200,
+  "target_person_years": 90,
+  "province_names": 9,
+  "annex_selected_groups": 3,
+  "annex_coordinated_groups": 2,
+  "paid_lot": null,
+  "renewal": null
+}
