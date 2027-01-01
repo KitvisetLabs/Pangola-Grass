@@ -6,6 +6,13 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R287 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R287](operations/PG_CORE_R287_WANG_YEN_AID_MASS_ONLY_2027-01-01.md)
+- [PG-AIR-N-R287](operations/PG_R287_AIR_N_NI4_ZERO_N_STOCK_COMPONENT_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R287](operations/PG_R287_FUEL_CORN_STOVER_SIGN_CONFLICT_2027-01-01.md)
+- [PG-FOOD-R287](operations/PG_R287_FOOD_NATIVE_LEAF_AREA_MASS_BASIS_2027-01-01.md)
+- [Core data](../datasets/pg-core-r287-wang-yen-aid-mass-only.json); [special lanes](../datasets/pg-r287-mandatory-lane-evidence.json); actual endpoints null. FOOD R280 CHO:B1 starch+pectic correction remains binding.
+
 ## R286 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R286](operations/PG_CORE_R286_THA_MAKA_AID_COHORT_2027-01-01.md)
 - [PG-AIR-N-R286](operations/PG_R286_AIR_N_SH5_OM_COMPONENT_SUM_2027-01-01.md)

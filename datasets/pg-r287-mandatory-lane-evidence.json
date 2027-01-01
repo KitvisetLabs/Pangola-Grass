@@ -1,0 +1,66 @@
+{
+  "round": 287,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "397af4387d98e269bf93c47169ab6e34b0a72d3f",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "pools": [
+        5142,
+        4975,
+        4589
+      ],
+      "recomputed": [
+        386,
+        167,
+        553
+      ],
+      "printed": [
+        386,
+        166,
+        553
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.mdpi.com/1996-1073/19/16/3772",
+      "rights": "CC BY 4.0",
+      "rice_gwp": 12.71,
+      "corn_abstract": -1.04,
+      "corn_body": 1.04,
+      "conditional_gaps": [
+        13.75,
+        11.67
+      ],
+      "sign_conflict": true,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "citation-only; unverified",
+      "dry_mass_starch": [
+        8.6,
+        18
+      ],
+      "area_starch": [
+        23.3,
+        45.8
+      ],
+      "conditional_mass_per_area": [
+        270.93023255813955,
+        254.44444444444443
+      ],
+      "separate_plants_per_time": 6,
+      "actual_isolated_native_yield": null,
+      "food_clearance": null,
+      "actual": null,
+      "R280_correction": "B1 starch+pectic, not isolated starch"
+    }
+  ]
+}

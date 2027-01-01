@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R287
+- CORE Wang Yen aid mass only; AIR NI4-0N component hold; FUEL corn stover GWP sign conflict; FOOD conditional original native leaf area/dry mass basis. R280 correction unchanged. [Core](datasets/pg-core-r287-wang-yen-aid-mass-only.json), [special](datasets/pg-r287-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R286
 - CORE Tha Maka aid denominators; AIR SH5 component sum hold; FUEL GWP/EP rank reversal; FOOD conditional start starch on original native leaf Table2 basis. R280 correction unchanged. [Core](datasets/pg-core-r286-tha-maka-aid-cohort.json), [special](datasets/pg-r286-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
