@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R242 — แบบจำลองฟางข้าวอียิปต์: หารผลผลิตรวมกับสุทธิ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 5042f5be18b313867d7a42d5a9d5584435e1faff | B5 special, independent
+
+Noha Said, Mahmoud M. Abdel-Daiem, Yasser A. Almoshawah, Amany A. Metwally, Noha A. Mostafa (2026) Sustainability18:4426 DOI10.3390/su18094426 [primary article](https://www.mdpi.com/2071-1050/18/9/4426), [CC BY notice and attribution](https://www.mdpi.com/2071-1050/18/9/4426/pdf?version=1778316313#page=1). Facts and own arithmetic, source CC BY. Modeled historical supply-chain total12007.5 million kg CO2eq, reported major categories5158+3630+3039=11827, residual180.5 million kg; not inferred source. Gross5525 and net4973 GWh differ552 (9.991% of gross). If identical modeled emissions boundary for either denominator, conditional 2.17330 vs2.41454 kgCO2eq/kWh, denominator effect1.1110. These are modeled electricity values, not liquid fuel or dry Pangola, not actual current emissions, no manufacturing. Next full category balance and explicit comparison to actual finished product boundaries.

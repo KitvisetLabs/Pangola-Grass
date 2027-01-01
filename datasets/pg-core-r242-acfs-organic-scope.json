@@ -1,0 +1,23 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "5042f5be18b313867d7a42d5a9d5584435e1faff",
+  "round": 242,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "id": "PG-CORE-R242",
+  "stream": "A11",
+  "sources": [
+    "https://tas2go.acfs.go.th/app/standard.php?id=19",
+    "https://tas2go.acfs.go.th/upload_standard/442_th.pdf#page=6",
+    "https://tas2go.acfs.go.th/upload_standard/442_th.pdf#page=18"
+  ],
+  "rights": "citation-only",
+  "prior_notice_versions": [
+    "9000 Part1-2552",
+    "9000 Part2-2561"
+  ],
+  "new_general_standard": "9000-2564",
+  "renewal_version": null,
+  "approved_current_rai": null,
+  "paid_lot": null
+}

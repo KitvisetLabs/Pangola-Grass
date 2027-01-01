@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R242
+- CORE official standards version scope; AIR plant/soil partition; FUEL electricity LCA gross/net; FOOD separate hay analytical basis. [Core](datasets/pg-core-r242-acfs-organic-scope.json), [special](datasets/pg-r242-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R241
 - CORE organic scope application; AIR wild rice censored control; FUEL product FU; FOOD independent hay not determined. [Core](datasets/pg-core-r241-dld-organic-expansion.json), [special](datasets/pg-r241-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
