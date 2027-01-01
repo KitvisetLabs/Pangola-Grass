@@ -1,0 +1,80 @@
+{
+  "id": "PG-R223",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cddf791306c455b9007c132d9d44cf31d92e1c6b",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R223",
+      "sources": [
+        "https://doi.org/10.3390/agriculture16020239",
+        "https://www.mdpi.com/2077-0472/16/2/239"
+      ],
+      "rights": "CC-BY",
+      "modeled_NI4_CT_pool": [
+        5303,
+        5127,
+        4777
+      ],
+      "recomputed_components": [
+        176,
+        350
+      ],
+      "printed_components": [
+        177,
+        349
+      ],
+      "combined": 526,
+      "actual_BNF_measurement": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R223",
+      "sources": [
+        "https://doi.org/10.1038/s41598-019-53072-x",
+        "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=7"
+      ],
+      "rights": "CC-BY-4.0",
+      "partial_harvest_removed_pairs_Mg_dry": [
+        [
+          2.41,
+          0.91
+        ],
+        [
+          3.54,
+          0.86
+        ]
+      ],
+      "ratio_of_means": [
+        0.3775933609958506,
+        0.24293785310734461,
+        0.29747899159663865
+      ],
+      "actual_fuel": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R223",
+      "sources": [
+        "https://webstore.kebs.go.ke/index.php?limit=50&path=4_6_1&product_id=9560&route=product%2Fproduct",
+        "https://kebs.go.ke/products-with-smark/?act=&index=35625&search=",
+        "https://lod.nal.usda.gov/nalt-taxon/en/page/?uri=https%3A%2F%2Flod.nal.usda.gov%2Fnalt%2F33596",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "candidate_standard": "KS EAS782:2019",
+      "catalogue_pages": 4,
+      "full_standard_read": false,
+      "live_page_scope": [
+        35626,
+        35635
+      ],
+      "target_permit": null,
+      "taxon_authority_id": 33596,
+      "hunter_numeric": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

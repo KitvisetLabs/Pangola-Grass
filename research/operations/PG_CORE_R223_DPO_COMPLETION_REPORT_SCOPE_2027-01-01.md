@@ -1,0 +1,7 @@
+# เศรษฐกิจแพงโกล่า: ตรวจรายงานจัดซื้อแล้วเสร็จรายเดือน
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-CORE-R223 · A11 original
+Parent main: `cddf791306c455b9007c132d9d44cf31d92e1c6b` (R222). Separate evidence, no duplicate credit.
+
+Primary DPO [Aug2567 completion report page](https://www.dpo.go.th/รายงานผลการจัดซื้อจัด-20/) published5 Sep2024; [original PDF](https://www.dpo.go.th/wp-content/uploads/2024/09/20240905091108712.pdf) 247,002 bytes SHA256 21cde0403a9b8205e9255b4e968c251b2e70367e622805c897c8e5635c37b97d, one scanned page, visually inspected seven rows. Three copier amendments and four vehicle-related rows, no target order กงฟ.004/2567; table contains contract/order/date and price, not separate payment time or accepted weighed quantity. [Sep2567 completion report page](https://www.dpo.go.th/รายงานผลการจัดซื้อจัด-21/) published8 Oct2024; [original PDF](https://www.dpo.go.th/wp-content/uploads/2024/10/ประจำเดือนกันยายน.pdf) retrieved publicly 886,346 bytes SHA256 7b1dad821b8d137b3a872288cf13bec2ce60aabaae7b05459a21eb7fb70043e9, three scanned pages no text layer. Not visually inspected yet; zero text hits is not evidence of absence. Official rights unverified, citation facts only.
+
+Negative control: even an exact order in a completion listing is not a payment voucher unless actual disbursement is recorded. August checked 7/7; September 0/3 visual, scope-limited, no claim exhaustive. Actual FY67 accepted weight/payment null. Next inspect Sep pages and obtain June/July/March archive and matched source acceptance/payment.

@@ -1,0 +1,24 @@
+{
+  "id": "PG-CORE-R223",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "cddf791306c455b9007c132d9d44cf31d92e1c6b",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/รายงานผลการจัดซื้อจัด-20/",
+    "https://www.dpo.go.th/wp-content/uploads/2024/09/20240905091108712.pdf",
+    "https://www.dpo.go.th/รายงานผลการจัดซื้อจัด-21/",
+    "https://www.dpo.go.th/wp-content/uploads/2024/10/ประจำเดือนกันยายน.pdf"
+  ],
+  "rights": "citation_only",
+  "order_id": "กงฟ.004/2567",
+  "aug_pdf_sha256": "21cde0403a9b8205e9255b4e968c251b2e70367e622805c897c8e5635c37b97d",
+  "aug_visual_rows": 7,
+  "aug_target": false,
+  "sept_pdf_sha256": "7b1dad821b8d137b3a872288cf13bec2ce60aabaae7b05459a21eb7fb70043e9",
+  "sept_pages": 3,
+  "sept_visual_pages": 0,
+  "sept_target": null,
+  "accepted_kg": null,
+  "paid_amount": null,
+  "qualified_actual": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R223 (four distinct primary streams)
+- CORE monthly DPO completion scan scope; AIR modeled pool partition; FUEL partial mass denominator; FOOD catalogue and taxonomic scope. [Core](datasets/pg-core-r223-dpo-completion-scope.json), [special](datasets/pg-r223-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R222 (four distinct primary streams)
 - CORE DPO payment reconciliation gate; AIR vetch-specific fixation; FUEL recovered mass denominator; FOOD season provenance and laboratory accreditation versus permits. [Core](datasets/pg-core-r222-dpo-payment-gate.json), [special](datasets/pg-r222-mandatory-lane-evidence.json). Actual endpoints held.
 
