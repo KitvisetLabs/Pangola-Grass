@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R221 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R221](PG_CORE_R221_DPO_CONTRACT_DELIVERY_STATUS_2027-01-01.md)
+- [PG-AIR-N-R221](PG_R221_AIR_N_GROSS_NET_ORIGIN_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R221](PG_R221_FUEL_CO_PRODUCT_NET_ENERGY_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R221](PG_R221_FOOD_STARCH_STATE_AND_IP_ARCHIVE_2027-01-01.md)
+- [Original core data](../../datasets/pg-core-r221-dpo-contract.json); [three special lanes](../../datasets/pg-r221-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R220 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R220](PG_CORE_R220_DPO_AWARDED_PRICE_2027-01-01.md)
 - [PG-AIR-N-R220](PG_R220_AIR_N_REGIONAL_ISOTOPE_RESIDUAL_2027-01-01.md)

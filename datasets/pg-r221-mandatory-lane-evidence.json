@@ -1,0 +1,67 @@
+{
+  "id": "PG-R221",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "6cd9562fb127097efc383c8662fc72bfd833c677",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R221",
+      "sources": [
+        "https://doi.org/10.1021/acs.jafc.2c04467",
+        "https://pubmed.ncbi.nlm.nih.gov/36121704/"
+      ],
+      "rights": "citation_only",
+      "gross_phase_kgN_ha": [
+        23.1,
+        38.2
+      ],
+      "net_kgN_ha": 34.3,
+      "conditional_residual": 27,
+      "source": "reactive_N_not_dinitrogen_fixation",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R221",
+      "sources": [
+        "https://doi.org/10.1038/s41598-019-53072-x",
+        "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=8"
+      ],
+      "rights": "CC-BY-4.0",
+      "annual_net_energy_GJ_ha": [
+        116.37,
+        110.69999999999999,
+        99.28,
+        105.28999999999999
+      ],
+      "conditional_without_mushroom_output": [
+        103.05,
+        105.39
+      ],
+      "actual_fuel": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R221",
+      "sources": [
+        "https://doi.org/10.1093/oxfordjournals.aob.a085971",
+        "https://academic.oup.com/aob/article-abstract/46/6/739/190270",
+        "https://www.kipi.go.ke/ip-journal?page=1",
+        "https://kabarak.ac.ke/innovation-projects",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "kipi_archive_available_index_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "archive_contents_verified": false,
+      "exact_food_patent": null,
+      "hunter_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

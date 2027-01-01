@@ -1,0 +1,29 @@
+{
+  "id": "PG-CORE-R221",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "6cd9562fb127097efc383c8662fc72bfd833c677",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/ข้อมูลสัญญาซื้อหญ้าแห้/",
+    "https://www.dpo.go.th/wp-content/uploads/2024/06/4.-ข้อมูลสาระสำคัญในสัญญา-หญ้าแพงโกล่า.docx",
+    "https://www.dpo.go.th/wp-content/uploads/2023/02/ประกาศ-หญ้าแพงโกล่า-1.pdf"
+  ],
+  "rights": "citation_only",
+  "source_bytes": 17911,
+  "source_sha256": "672d05c3bbedbc8f4b28da76d7209abf2f47ebf9b5b004334c7e534c27c1307e",
+  "order_id": "กงฟ.004/2567",
+  "order_date": "2024-03-21",
+  "disclosure_date": "2024-06-13",
+  "contract_kg": 48000,
+  "offer_total_THB": [
+    273600,
+    287616,
+    280800
+  ],
+  "selected_THB": 273600,
+  "reference_THB_kg": 5.7,
+  "reported_status": "delivery_in_progress",
+  "actual_accepted_kg": null,
+  "paid_amount": null,
+  "qualified_actual": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R221 (four distinct primary streams)
+- CORE DPO actual contract disclosure/delivery status; AIR reactive atmospheric gross/net; FUEL co-product sensitivity; FOOD distinct starch-state study and KIPI archive holds. [Core](datasets/pg-core-r221-dpo-contract.json), [special](datasets/pg-r221-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R220 (four distinct primary streams)
 - CORE visually verified award; AIR regional isotope residual; FUEL distinct off-field co-product scope; FOOD taxon-specific comparator and Kenya/Hunter holds. [Core](datasets/pg-core-r220-dpo-award.json), [special](datasets/pg-r220-mandatory-lane-evidence.json). Actual endpoints held.
 

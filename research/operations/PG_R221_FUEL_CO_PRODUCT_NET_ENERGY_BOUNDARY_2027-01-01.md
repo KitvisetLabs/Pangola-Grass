@@ -1,0 +1,7 @@
+# เชื้อเพลิงชีวมวล: พลังงานสุทธิระบบข้าวกับเครดิตผลิตภัณฑ์ร่วม
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R221 · B5 special
+Parent main: `6cd9562fb127097efc383c8662fc72bfd833c677` (R220). Separate evidence, no duplicate credit.
+
+Primary Nguyen-Van-Hung, Sander, Quilty et al. 2019 [DOI](https://doi.org/10.1038/s41598-019-53072-x), [original Table6 PDF8](https://www.nature.com/articles/s41598-019-53072-x.pdf#page=8). CC BY4.0 https://creativecommons.org/licenses/by/4.0/; adapted numerical facts and own arithmetic, no artwork. Summing wet/dry stated net energies GJ/ha gives complete removal116.37, partial110.70, burned99.28, retained105.29. Complete versus burned conditional +17.21394037066882%, partial +11.502820306204661%. Authors cite10–15% broad net benefit; difference for complete conditional aggregation not same exact estimate; no correction asserted. Co-product mushroom-energy entries6.62+6.70=13.32 for complete and2.72+2.59=5.31 for partial, included in reported system output. Subtracting these only as sensitivity yields103.05 vs105.39 (rank reverses), not alternate fully reallocated LCA. Seasonal/annual significance not inferred from sums.
+
+High-level system energy accounting only, not finished gasoline/diesel output or operating procedure. Next matched functional units, coproduct allocation and qualified fuel product class; actual endpoints null.
