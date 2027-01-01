@@ -1,0 +1,5 @@
+# PG-CORE-R283 — Species-labelled Pangola aid event, independent mass hold
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 6fea2597085f1493d2b904bc12006f38675417ac | A11 original
+
+[Official MOAC release](https://www.opsmoac.go.th/news-preview-482791791711), 14 October BE2569, Samut Songkhram, Phraek Nam Daeng, Amphawa: 185 bales of dried Pangola forage handed out with support from Phetchaburi Animal Nutrition Research and Development Center. Source public institutional release; reuse rights unstated, cite only. This is a species-labelled event, not a commercial paid lot. Separate from Chainat R282 1,973 mixed hay bales. Multiplication 185×20 = 3700 kg is only a cross-event hypothetical and explicitly REJECTED as this event's actual mass: no local bale weighing or matched itemized receipt. Neither event supplies price/paid invoice or beneficiary-level joins. No personal names republished. Next seek same dated institutional load acceptance + actual net weight and settlement. Actual paid lot and accepted net mass null.

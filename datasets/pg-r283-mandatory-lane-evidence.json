@@ -1,0 +1,52 @@
+{
+  "round": 283,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "6fea2597085f1493d2b904bc12006f38675417ac",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "ratoon": [
+        8.3,
+        9.4
+      ],
+      "BNF": [
+        16,
+        15.2
+      ],
+      "conditional_sums": [
+        24.3,
+        24.6
+      ],
+      "conditional_BNF_fractions": [
+        0.6584362139917695,
+        0.6178861788617885
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.jstage.jst.go.jp/article/lca/5/4/5_501/_article/-char/en",
+      "rights": "unverified; citation only",
+      "ethanol_modeled_kgCO2_per_GJ": 39,
+      "relative_reduction": 0.51,
+      "implied_comparator": 79.59183673469389,
+      "cultivation_excluded": true,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/17838130/",
+      "rights": "citation only; unverified",
+      "temperature_contrast_C": 20,
+      "reported_direction": "retention versus disappearance",
+      "absolute_native_mass": null,
+      "food_clearance": null,
+      "actual": null,
+      "R280_correction": "B1 starch+pectic, not isolated starch"
+    }
+  ]
+}

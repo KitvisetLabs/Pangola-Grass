@@ -4,6 +4,13 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R283 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R283](PG_CORE_R283_SAMUT_SONGKHRAM_PANGOLA_AID_2027-01-01.md)
+- [PG-AIR-N-R283](PG_R283_AIR_N_MODEL_SOURCE_PARTITION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R283](PG_R283_FUEL_CULTIVATION_BOUNDARY_2027-01-01.md)
+- [PG-FOOD-R283](PG_R283_FOOD_NATIVE_CHLOROPLAST_RETENTION_2027-01-01.md)
+- [Core data](../../datasets/pg-core-r283-samut-songkhram-pangola-aid.json); [special lanes](../../datasets/pg-r283-mandatory-lane-evidence.json); actual endpoints null. FOOD R280 CHO:B1 starch+pectic correction remains binding.
+
 ## R282 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R282](PG_CORE_R282_CHAINAT_HAY_AID_WEIGHT_2027-01-01.md)
 - [PG-AIR-N-R282](PG_R282_AIR_N_NORTHERN_SITE_MODEL_ERROR_2027-01-01.md)

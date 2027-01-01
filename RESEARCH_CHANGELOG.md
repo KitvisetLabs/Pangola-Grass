@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R283
+- CORE Pangola-labelled aid event, cross-lot mass rejected; AIR modeled source partition; FUEL cultivation-excluded comparator; FOOD original physiological starch direction, not mass. R280 correction unchanged. [Core](datasets/pg-core-r283-samut-songkhram-pangola-aid.json), [special](datasets/pg-r283-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R282
 - CORE Chainat reported baled-hay aid aggregate; AIR northern-site fit sensitivity; FUEL unmatched national multiplier; FOOD native leaf seven bands, absolute original starch held. R280 correction unchanged. [Core](datasets/pg-core-r282-chainat-hay-aid-weight.json), [special](datasets/pg-r282-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
