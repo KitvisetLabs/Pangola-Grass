@@ -1,0 +1,29 @@
+{
+  "round": 252,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "ebd7d8162803108a6b4f802dee37930627bcd2fd",
+  "qualified_actual": null,
+  "id": "PG-CORE",
+  "source": "https://certify.dld.go.th/images/plan/2569/strategic-plan/o5-eo69.pdf#page=12",
+  "rights": "official public citation only; license unverified",
+  "visual": true,
+  "targets": {
+    "r1": 1,
+    "r3": 23,
+    "r5": 12,
+    "r7": 4,
+    "total": 40
+  },
+  "shares": [
+    0.025,
+    0.575,
+    0.3,
+    0.1
+  ],
+  "prior_area_rai": 70,
+  "requested_extra_rai": 40,
+  "renewal": null,
+  "paid_lot": null,
+  "next": "FY2570 decision or signed receipt"
+}

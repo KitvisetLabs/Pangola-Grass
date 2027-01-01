@@ -1,0 +1,85 @@
+{
+  "round": 252,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "ebd7d8162803108a6b4f802dee37930627bcd2fd",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.3390/nitrogen7030103",
+      "figure": "https://mdpi-res.com/nitrogen/nitrogen-07-00103/article_deploy/html/images/nitrogen-07-00103-g001-550.jpg",
+      "rights": "CC BY 4.0",
+      "plot_axis": "g/pot",
+      "caption": "g/plant",
+      "n_sites": 7,
+      "n_se": 3,
+      "plant_unit_join": null,
+      "conditional_k1": 0.006091954022988506,
+      "conditional_k2": 0.012183908045977012,
+      "rda_axis_sum": 64.39,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.nature.com/articles/s41598-019-53072-x.pdf",
+      "rights": "CC BY 4.0",
+      "annual": [
+        6826,
+        7612,
+        7404,
+        11217
+      ],
+      "dry_grain_kg": [
+        8750,
+        8770,
+        8450,
+        8720
+      ],
+      "conditional_quotients": [
+        0.7801142857142858,
+        0.8679589509692133,
+        0.8762130177514793,
+        1.2863532110091742
+      ],
+      "printed_ghgi": [
+        0.64,
+        0.65,
+        0.54,
+        1.02
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1016/S0377-8401(00)00207-8",
+      "indexed_table": "https://www.academia.edu/48160934/Effect_of_regrowth_age_on_intake_and_digestion_of_Digitaria_decumbens_consumed_by_Black_belly_sheep",
+      "rights": "citation only rights unconfirmed",
+      "matrix_dry_basis": {
+        "age14": {
+          "om": 840,
+          "ndf": 740,
+          "adf": 380
+        },
+        "age56": {
+          "om": 879,
+          "ndf": 790,
+          "adf": 441
+        }
+      },
+      "om_minus_ndf": [
+        100,
+        89
+      ],
+      "ndf_minus_adf": [
+        360,
+        349
+      ],
+      "middle_age": null,
+      "fresh_mass": null,
+      "starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

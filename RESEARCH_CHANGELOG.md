@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R252
+- CORE official regional target visual, AIR figure unit contradiction, FUEL annual/dry-grain denominator, FOOD dry-basis operational fractions. [Core](datasets/pg-core-r252-region-plan.json), [special](datasets/pg-r252-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R251
 - CORE committee visual decision scope; AIR matched tissue means; FUEL grain/area denominators; FOOD water basis negative control. [Core](datasets/pg-core-r251-committee-visual-scope.json), [special](datasets/pg-r251-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

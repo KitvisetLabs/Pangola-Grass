@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R252 — ผลรวมพื้นที่ต่อปี vs เมล็ดแห้ง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ebd7d8162803108a6b4f802dee37930627bcd2fd | B5 special, independent
+
+Nguyen et al. Scientific Reports 2019 9:16887 [primary PDF Table5 p7 and Table7 p8](https://www.nature.com/articles/s41598-019-53072-x.pdf#page=8), CC BY4; citation and derived values only. Table7 annual total kgCO2-eq/ha CSRm6826, PSRm7612, SB7404, SRt11217; reductions relative SRt 39.146%,32.139%,33.993%. Table5 same scenario mean dry grain wet+dry Mg/ha: CSRm5.10+3.65=8.75; PSRm5.21+3.56=8.77; SB4.95+3.50=8.45; SRt4.93+3.79=8.72. Conditional annual total divided by summed dry-grain means kg/kg: .780114,.867959,.876213,1.286353. R251 printed Figure GHGI .64,.65,.54,1.02 not reproduced by these ratios; rank reversal SB/CSRm exists across boundary, do not force equality, no replicate covariance or exact plotted denominator. This is crop-system inventory, not energy per MJ or finished diesel/gasoline output. No operating instructions. Next: inspect GHGI definition and figure denominator; obtain independent high-level product LCA. Finished product and actual emissions null.
