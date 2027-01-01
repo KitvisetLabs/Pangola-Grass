@@ -1,0 +1,50 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "d68581745e21e2887f64f8070656c1ad56102ede",
+  "round": 237,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R237",
+      "source": "https://www.researchgate.net/publication/345640720_Rice_Planting_Increases_Biological_Nitrogen_Fixation_in_Acidic_Soil_and_the_Influence_of_Light_and_Flood_Layer_Thickness",
+      "rights": "citation-only",
+      "soil_sr_mg_pot": 0.328,
+      "soil_sf_mg_pot": 0.08,
+      "soil_ratio": 4.1,
+      "conditional_plant_mg_pot": 0.10991722296395193,
+      "conditional_aboveground_mg_pot": 0.08595526835781041,
+      "area_scope_conflict": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R237",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S1352231012005407",
+      "rights": "citation-only",
+      "regional_pm25_kt": 15.56,
+      "oc_kt": 7.1,
+      "ec_kt": 2.25,
+      "conditional_carbon_fraction": 0.6008997429305912,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R237",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "citation-only",
+      "starch_dry_mg_per100mg": [
+        8.6,
+        18
+      ],
+      "starch_area_mg_dm2": [
+        23.3,
+        45.8
+      ],
+      "conditional_leaf_density_mg_dm2": [
+        270.93023255813955,
+        254.44444444444446
+      ],
+      "qualified_actual": null
+    }
+  ]
+}

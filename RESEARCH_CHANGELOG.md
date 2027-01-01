@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R237
+- CORE savings band conflict; AIR soil vs system denominator; FUEL regional inventory scope; FOOD leaf mass/area basis. [Core](datasets/pg-core-r237-nrct-savings-bands.json), [special](datasets/pg-r237-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R236
 - CORE group-join bounds; AIR version lineage; FUEL Thai source mass basis; FOOD chloroplast tissue scope. [Core](datasets/pg-core-r236-nrct-group-join.json), [special](datasets/pg-r236-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

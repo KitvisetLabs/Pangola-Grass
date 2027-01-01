@@ -1,0 +1,27 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "d68581745e21e2887f64f8070656c1ad56102ede",
+  "round": 237,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "id": "PG-CORE-R237",
+  "stream": "A11",
+  "source": "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=130",
+  "rights": "citation-only",
+  "respondents": 165,
+  "common_counts": [
+    6,
+    48,
+    5,
+    36,
+    8,
+    21,
+    13
+  ],
+  "table_top_count": 28,
+  "prose_lower": 907165,
+  "prose_upper": 1072000,
+  "table_lower": 935165,
+  "table_upper": null,
+  "paid_lot": null
+}
