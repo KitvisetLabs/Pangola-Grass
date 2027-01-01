@@ -1,0 +1,21 @@
+{
+  "id": "PG-CORE-R234",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "6ec29cf274f7ef2f9e42382cffd5e7e6565d8091",
+  "stream": "A",
+  "sources": [
+    "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=147"
+  ],
+  "rights": "factual citation only",
+  "group_interval_days": [
+    51,
+    48,
+    53,
+    52
+  ],
+  "printed_mean": 51,
+  "conditional_area_weighted": 50.588815789473685,
+  "area_period_matched": null,
+  "unit_label_conflict": true,
+  "qualified_actual": null
+}

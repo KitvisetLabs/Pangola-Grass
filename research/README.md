@@ -6,6 +6,13 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R234 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R234](operations/PG_CORE_R234_NRCT_CUT_INTERVAL_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R234](operations/PG_R234_AIR_N_STAGE_REVERSAL_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R234](operations/PG_R234_FUEL_ECONOMIC_SET_OVERLAP_2027-01-01.md)
+- [PG-FOOD-R234](operations/PG_R234_FOOD_LEAF_STARCH_TABLE2_MISSING_SCOPE_2027-01-01.md)
+- [Core data](../datasets/pg-core-r234-nrct-cut-interval.json); [special lanes](../datasets/pg-r234-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R233 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R233](operations/PG_CORE_R233_NRCT_AREA_WEIGHTING_GATE_2027-01-01.md)
 - [PG-AIR-N-R233](operations/PG_R233_AIR_N_PREPRINT_PARTITION_SCOPE_2027-01-01.md)

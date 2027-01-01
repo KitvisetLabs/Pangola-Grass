@@ -1,0 +1,79 @@
+{
+  "id": "PG-R234",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "6ec29cf274f7ef2f9e42382cffd5e7e6565d8091",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R234",
+      "sources": [
+        "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2435.70272"
+      ],
+      "rights": "citation only",
+      "tillering_proxy": [
+        0.057,
+        0.07
+      ],
+      "printed_relative_increase_pct": 20.9,
+      "calculated_relative_increase_pct": 22.807017543859654,
+      "maturation_reference": 0.126,
+      "maturation_comparison_conditional": 0.089838,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R234",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S2590174525002272",
+        "https://www.ufz.de/index.php?en=20939&pub_data%5Bdbaf%5D%5Bdbaf_page%5D=view&pub_data%5Bdbaf%5D%5Bpk%5D%5BPUB_ID%5D=30911"
+      ],
+      "rights": "CC subtype unverified citation only",
+      "universe": 71,
+      "positive_NPV": 23,
+      "price_competitive": 47,
+      "high_potential": 34,
+      "conditional_overlap": [
+        10,
+        34
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R234",
+      "sources": [
+        "https://academic.oup.com/plphys/article-pdf/78/4/710/35610717/plphys_v78_4_710.pdf#page=4"
+      ],
+      "rights": "citation only",
+      "table": "II",
+      "normalized_starch_rate_pct": {
+        "blue": [
+          74.7,
+          91.8,
+          null
+        ],
+        "green": [
+          60.9,
+          72.3,
+          null
+        ],
+        "red": [
+          67.5,
+          71.8,
+          80.4
+        ],
+        "far-red": [
+          null,
+          null,
+          73.1
+        ],
+        "white": [
+          61.2,
+          40.1,
+          47.2
+        ]
+      },
+      "native_mass": null,
+      "kenya_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

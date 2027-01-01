@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R234
+- CORE NRCT harvest interval unit; AIR stage proxy reversal; FUEL mixed ethanol facility overlap; FOOD TableII missing session control. [Core](datasets/pg-core-r234-nrct-cut-interval.json), [special](datasets/pg-r234-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R233
 - CORE NRCT area weighting gate; AIR preprint partition and precision; FUEL regional residual discrepancy; FOOD primary TableI starch and export ratios. [Core](datasets/pg-core-r233-nrct-area-weighting.json), [special](datasets/pg-r233-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
