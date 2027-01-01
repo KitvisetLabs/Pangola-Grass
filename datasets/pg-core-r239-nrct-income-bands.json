@@ -1,0 +1,27 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "43aa8cd224b3f7d9665567554bb777c6a870c6b5",
+  "round": 239,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "id": "PG-CORE-R239",
+  "stream": "A11",
+  "source": "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=129",
+  "rights": "citation-only",
+  "respondents": 165,
+  "counts": [
+    45,
+    87,
+    28,
+    5
+  ],
+  "income_total_conditional": [
+    790120,
+    1614955
+  ],
+  "main_supplementary": [
+    108,
+    57
+  ],
+  "paid_lot": null
+}

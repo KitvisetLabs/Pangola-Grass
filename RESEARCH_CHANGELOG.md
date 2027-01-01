@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R239
+- CORE income bounds; AIR tracer area normalization; FUEL LCA indices; FOOD Pangola hay starch missing. [Core](datasets/pg-core-r239-nrct-income-bands.json), [special](datasets/pg-r239-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R238
 - CORE species membership bounds; AIR direct original Table1 crop tracer; FUEL two estimators; FOOD leaf cohort and permit scope. [Core](datasets/pg-core-r238-nrct-pangola-membership.json), [special](datasets/pg-r238-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

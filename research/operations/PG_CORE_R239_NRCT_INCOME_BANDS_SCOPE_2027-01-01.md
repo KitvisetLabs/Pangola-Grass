@@ -1,0 +1,5 @@
+# PG-CORE-R239 — ช่วงรายได้รวมของกลุ่มสำรวจ ไม่ใช่รายรับแพงโกล่า
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 43aa8cd224b3f7d9665567554bb777c6a870c6b5 | A11 original
+
+NRCT FY2567 Nakhon Phanom University [Table5.3/5.4 printed105 PDF129](https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=129) indexed primary; no visual. Citation/facts only. 165 year2 mixed forage/buffalo respondents: income categories <5000 (45), 5001–10000 (87), 10001–15000 (28), 15001–20000 (5), others zero. Conditional integer nonnegative income and one person per row gives aggregate lower 790120 and upper 1614955 THB/month; mean bounds 4788.61–9787.61. 108 main income and57 supplementary are separate marginals. R238 PG conditional membership4–108; unknown cross-tab with income. Savings bands R237 conflict and unit per farm vs income respondent prohibits subtraction or actual profit. The exact 5,000 boundary is absent from printed bins and not silently assigned. No actual PG revenue/paid lot. Next: respondent/lot identity and raw income/saving cross-tab or accepted receipt.

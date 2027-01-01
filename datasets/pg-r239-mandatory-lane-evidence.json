@@ -1,0 +1,58 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "43aa8cd224b3f7d9665567554bb777c6a870c6b5",
+  "round": 239,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R239",
+      "source": "https://www.researchgate.net/publication/345640720_Rice_Planting_Increases_Biological_Nitrogen_Fixation_in_Acidic_Soil_and_the_Influence_of_Light_and_Flood_Layer_Thickness",
+      "rights": "citation-only",
+      "soil_ratio": 4.1,
+      "system_ratio": 5.475,
+      "area_ratio": 5.52132701421801,
+      "soil_area_conversion": [
+        35.51829268292683,
+        26.374999999999996
+      ],
+      "area_scope_conflict": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R239",
+      "source": "https://downloads.hindawi.com/journals/amse/2020/4781805.pdf#page=13",
+      "rights": "Creative Commons Attribution, version not established",
+      "co2_index": [
+        1235,
+        1423
+      ],
+      "gwp_arrow_comparator": [
+        600,
+        2600
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R239",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10915187/pdf/#page=3",
+      "rights": "CC BY4",
+      "pangola_hay_dry_g_kg": {
+        "OM": 950,
+        "NDF": 779,
+        "ADF": 418,
+        "ADL": 65,
+        "sugar": 90,
+        "starch": null
+      },
+      "difference": [
+        361,
+        353
+      ],
+      "paired_fresh": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}
