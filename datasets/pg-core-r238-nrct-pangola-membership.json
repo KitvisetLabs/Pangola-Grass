@@ -1,0 +1,28 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "21c16fe3519b6cb70c46e11e510efd56caa2fc5e",
+  "round": 238,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "id": "PG-CORE-R238",
+  "stream": "A11",
+  "source": "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=132",
+  "rights": "citation-only",
+  "respondents": 165,
+  "single_pg": 4,
+  "mixed_counts": [
+    38,
+    59,
+    7,
+    0
+  ],
+  "conditional_pg_range": [
+    4,
+    108
+  ],
+  "conditional_pg_savings_group_overlap": [
+    0,
+    28
+  ],
+  "paid_lot": null
+}

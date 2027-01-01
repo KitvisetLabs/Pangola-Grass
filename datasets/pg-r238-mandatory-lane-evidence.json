@@ -1,0 +1,62 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "21c16fe3519b6cb70c46e11e510efd56caa2fc5e",
+  "round": 238,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R238",
+      "source": "https://www.researchgate.net/publication/345640720_Rice_Planting_Increases_Biological_Nitrogen_Fixation_in_Acidic_Soil_and_the_Influence_of_Light_and_Flood_Layer_Thickness",
+      "rights": "citation-only",
+      "aboveground_tracer_mg_pot": 0.086,
+      "root_tracer_mg_pot": 0.024,
+      "soil_tracer_mg_pot": 0.328,
+      "plant_fraction": 0.2511415525114155,
+      "aboveground_fraction": 0.7818181818181817,
+      "area_scope_conflict": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R238",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1352231015300807",
+      "rights": "CC BY4",
+      "pm25_estimator_g_kg": [
+        20.3,
+        9.6
+      ],
+      "bc_estimator_g_kg": [
+        0.56,
+        0.25
+      ],
+      "same_study": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R238",
+      "sources": [
+        "https://www.academia.edu/115523804/Effect_of_Tillering_and_Cool_Nights_on_Photosynthesis_and_Chloroplast_Starch_in_Pangola1",
+        "https://qualityassurance.kebs.go.ke/wp-content/uploads/2026/08/20230405KIMS-Manufacturer_User_Interface_Manual-QualityAssurance.pdf#page=61"
+      ],
+      "rights": "citation-only",
+      "history_days": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "conditional_difference_days": [
+        4,
+        7
+      ],
+      "whole_tissue_mass": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

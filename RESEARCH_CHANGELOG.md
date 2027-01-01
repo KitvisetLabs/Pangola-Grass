@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R238
+- CORE species membership bounds; AIR direct original Table1 crop tracer; FUEL two estimators; FOOD leaf cohort and permit scope. [Core](datasets/pg-core-r238-nrct-pangola-membership.json), [special](datasets/pg-r238-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R237
 - CORE savings band conflict; AIR soil vs system denominator; FUEL regional inventory scope; FOOD leaf mass/area basis. [Core](datasets/pg-core-r237-nrct-savings-bands.json), [special](datasets/pg-r237-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
