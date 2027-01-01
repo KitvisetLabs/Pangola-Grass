@@ -1,0 +1,5 @@
+# ฟางชีวมวล: ค่าผลกระทบในบทความและวิทยานิพนธ์ต่างกัน
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R212 · stream B special · parent 7937102d0834915f41c1b3a0b2ea6a6860bd7eb0
+
+Soam et al.2017 [DOI10.1016/j.biortech.2016.12.082](https://doi.org/10.1016/j.biortech.2016.12.082) [author abstract](https://pubmed.ncbi.nlm.nih.gov/28056373/) net GWP reduction electricity1471 and biogas1023 kgCO2e/t. [Author thesis institutional PDF14 Table7.6](https://dr.ddn.upes.ac.in/server/api/core/bitstreams/21f44949-bd01-4f1f-91ce-051b1a492ed7/content#page=14) explicitly links chapter to article; net electricity−1471, biogas−727. Difference in biogas reduction magnitude296; electricity equal across these entries. Thesis later Figure7.8 also has electricity−1468, biogas−727, ethanol−746; separate comparison scope. Do not silently merge or select corrected number. Article vs thesis scope/edition explanation unresolved, rights unknown; facts only. No manufacturing or actual finished fuel. R211 photochemical unit hold preserved. Next original journal table and correction/version comparison; approved actual null.

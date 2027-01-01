@@ -1,0 +1,28 @@
+{
+  "round": 212,
+  "date_ict": "2027-01-01",
+  "parent": "7937102d0834915f41c1b3a0b2ea6a6860bd7eb0",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R212",
+  "stream": "A",
+  "area": [
+    2278,
+    2592
+  ],
+  "value_band": [
+    25000000,
+    33000000
+  ],
+  "conditional_value_per_rai": [
+    [
+      10974.539069359087,
+      14486.391571553995
+    ],
+    [
+      9645.061728395061,
+      12731.481481481482
+    ]
+  ],
+  "conditional_fixed_numerator_ratio": 0.878858024691358,
+  "qualified_actual": null
+}

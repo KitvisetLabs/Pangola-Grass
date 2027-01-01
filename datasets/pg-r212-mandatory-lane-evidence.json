@@ -1,0 +1,70 @@
+{
+  "round": 212,
+  "date_ict": "2027-01-01",
+  "parent": "7937102d0834915f41c1b3a0b2ea6a6860bd7eb0",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R212",
+      "doi": "10.1016/j.soilbio.2026.110165",
+      "arithmetic_endpoint_ranges": [
+        [
+          0.2,
+          0.46
+        ],
+        [
+          0.03,
+          0.07
+        ],
+        [
+          0.06,
+          0.08
+        ],
+        [
+          0.05,
+          0.21
+        ],
+        [
+          0.11,
+          0.17
+        ]
+      ],
+      "conditional_ratio_bounds": [
+        2.857142857142857,
+        15.333333333333334
+      ],
+      "uncertainty_type": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R212",
+      "doi": "10.1016/j.biortech.2016.12.082",
+      "thesis": "https://dr.ddn.upes.ac.in/server/api/core/bitstreams/21f44949-bd01-4f1f-91ce-051b1a492ed7/content#page=14",
+      "article_net": [
+        -1471,
+        -1023
+      ],
+      "thesis_net": [
+        -1471,
+        -727
+      ],
+      "biogas_magnitude_difference": 296,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R212",
+      "source": "Antwi1977 Ghana J agric Sci10:117–120 Table1",
+      "range_overlap_widths": [
+        1.4,
+        3.8,
+        9.3
+      ],
+      "hunter_value": null,
+      "kenya_approval": null,
+      "register_snapshot_total": 36963,
+      "prior_total": 37008,
+      "qualified_actual": null
+    }
+  ]
+}

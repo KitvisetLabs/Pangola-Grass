@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R212 (four distinct primary streams)
+- CORE area/value denominator; AIR stage uncertainty bounds; FUEL author thesis/article discrepancy; FOOD Antwi range overlap and Kenya/Hunter holds. [Core](datasets/pg-core-r212-chainat-denominator.json), [special](datasets/pg-r212-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R211 (four distinct primary streams)
 - CORE Chainat area and bound; AIR new rice stage tracer rates; FUEL net category ranks and unit discrepancy; FOOD Antwi analyte ranks and Kenya/Hunter holds. [Core](datasets/pg-core-r211-chainat-area-value.json), [special](datasets/pg-r211-mandatory-lane-evidence.json). Actual endpoints held.
 
