@@ -1,0 +1,5 @@
+# PG-FOOD-R264 — น้ำตาลละลาย: ค่าเฉลี่ยแยกเนื้อเยื่อไม่ใช่แป้ง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent fdfd7e0389dade75e7fc6ccec8a4905bc6cf962f | B5 special, independent
+
+Forde et al. (1976), DOI10.1080/00288233.1976.10420980 [publisher Table3](https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=5), indexed original; rights unresolved citation-only. Pangola lamina 4.34%, sheath4.47%, remainder7.46%, herbage5.04% soluble sugar (not soluble oxalate or starch). Combining R262 Table1 proportions .313/.246/.441 as if common gives 5.74790%, difference 0.70790 percentage points; actual herbage mean uses sample-level weights, and Table1/3 scope dates differ, so do not replace published number. Indexed decimal conflict R263 still held; visual original p494 inaccessible. Kabarak [booklet](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) and [KEBS gate](https://qualityassurance.kebs.go.ke/standardization-mark/) remain permit hold. Native paired starch, soluble oxalate, food clearance null. Next exact matched assay and visual; no consumption/recipe/outreach.

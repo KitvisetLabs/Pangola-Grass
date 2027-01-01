@@ -1,0 +1,18 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "fdfd7e0389dade75e7fc6ccec8a4905bc6cf962f",
+  "round": 264,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://finance.dld.go.th/files/tecmiq/Re_funding.pdf#page=44",
+  "rights": "citation only",
+  "institutional_project_amounts_thb": [
+    48560,
+    79065,
+    128453
+  ],
+  "subtotal": 256078,
+  "aggregate_discrepancy": 40,
+  "actual_paid_lot": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R264
+- CORE institutional memo; AIR scope of spreads; FUEL displaced product boundary; FOOD sugar weights. [Core](datasets/pg-core-r264-research-fund-memo.json), [special](datasets/pg-r264-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R263
 - CORE aggregate disbursement scope; AIR accession hold and model F; FUEL price sensitivity; FOOD starch decimal conflict. [Core](datasets/pg-core-r263-disbursement-scope.json), [special](datasets/pg-r263-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

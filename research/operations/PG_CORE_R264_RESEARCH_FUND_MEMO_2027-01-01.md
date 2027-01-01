@@ -1,0 +1,5 @@
+# PG-CORE-R264 — เงินสนับสนุนสถาบันวิจัย ไม่ใช่รายได้ขายหญ้าของเกษตรกร
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent fdfd7e0389dade75e7fc6ccec8a4905bc6cf962f | A11 original
+
+DLD Finance public official [June20 BE2556 memo p44](https://finance.dld.go.th/files/tecmiq/Re_funding.pdf#page=44) and [June24 p43](https://finance.dld.go.th/files/tecmiq/Re_funding.pdf#page=43) visually inspected, government rights unknown, citation-only. Three research project special institutional allocations listed RDG4820001 = 48,560 THB, RDG4920044 = 79,065 THB, RDG5120087 = 128,453 THB, sum 256,078. They concern alternative Pangola grower business, quality research and beef research; memo requests retention/use permission and states funds not yet usable for requested purpose. Later p43 flags whole-account total difference 964,711.89 vs 964,671.89 THB (40 THB). Not grower sale receipts or individual actual payments; no bank/account/person details copied. Actual paid lot null. Next reconcile anonymized transaction to exact purchase and receipt; no outreach.

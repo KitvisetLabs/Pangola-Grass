@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R264 — แหล่งอ้างอิงเปรียบเทียบการทดแทนเชื้อเพลิงแยกชนิด
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent fdfd7e0389dade75e7fc6ccec8a4905bc6cf962f | B5 special, independent
+
+Silalertruksa et al. Applied Energy 112 (2013) 560–567, [publisher original abstract](https://www.sciencedirect.com/science/article/abs/pii/S0306261913005357), DOI10.1016/j.apenergy.2013.06.028, rights unresolved citation-only. Reported modeled reduction ranges 14–70% diesel comparison and 2–66% LPG comparison, each relative to distinct displaced product; absolute span 56 and64 percentage points. Numeric interval intersection [14,66] is 52 percentage points but not a common functional unit or common case; no ranking by overlap. Cultivation as by-product allocation reportedly about half total emissions, not fixed independent factor. Bio-DME differs from finished gasoline/diesel. Actual lifecycle/fuel output/qualification null. Next original allocation scenario matched functional unit; no manufacturing or operations.

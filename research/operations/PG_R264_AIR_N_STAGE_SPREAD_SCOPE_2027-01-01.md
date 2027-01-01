@@ -1,0 +1,5 @@
+# PG-AIR-N-R264 — ค่ากระจายตามช่วงข้าว ไม่ใช่หลักฐานจับคู่รายตัวอย่าง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent fdfd7e0389dade75e7fc6ccec8a4905bc6cf962f | B5 special, independent
+
+Wang et al. (2026), [publisher abstract](https://www.sciencedirect.com/science/article/pii/S0038071726000842), DOI10.1016/j.soilbio.2026.110165, rights unresolved citation-only. Five stage reported means/spreads 0.33±.13, .05±.02, .07±.01, .13±.08, .14±.03 nmol N/g/h; normalized listed spread/mean=.3939,.4,.1429,.6154,.2143. These are relative printed spread quotients, not coefficients of variation unless spread definition confirmed. Maturing vs harvesting central difference .01 while printed spread ranges overlap; no hypothesis test inferred. R263 NCBI projects blocked; this pass ENA project openings [1348985](https://www.ebi.ac.uk/ena/browser/view/PRJNA1348985) and [1353063](https://www.ebi.ac.uk/ena/browser/view/PRJNA1353063) also inaccessible; S4 raw not recovered. No actual paired crop N or fertilizer output. Next original supplement/units and sample IDs; no procedures.
