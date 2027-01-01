@@ -1,0 +1,67 @@
+{
+  "id": "PG-R217",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "016183157f4a1807e7519fcf76719c89a3002f70",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R217",
+      "source": "https://doi.org/10.1046/j.1365-3040.2001.00663.x",
+      "rights": "citation_only",
+      "reference_fractionation_per_mille": [
+        [
+          -6.1,
+          -12
+        ],
+        [
+          -13.4,
+          -28.9
+        ]
+      ],
+      "absolute_differences": [
+        5.9,
+        15.5
+      ],
+      "difference_of_differences": 9.6,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R217",
+      "sources": [
+        "https://doi.org/10.1016/j.biortech.2016.12.082",
+        "https://studylib.net/doc/28121353/1-s2.0-s0960852416317606-main",
+        "https://dr.ddn.upes.ac.in/server/api/core/bitstreams/21f44949-bd01-4f1f-91ce-051b1a492ed7/content#page=9"
+      ],
+      "rights": "citation_only",
+      "printed_allocation": 0.29,
+      "conditional_recomputed_allocation": 0.27835051546391754,
+      "source_correction": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R217",
+      "sources": [
+        "https://kabarak.ac.ke/innovation-projects",
+        "https://kabarak.ac.ke/ibi/ibiss",
+        "https://kabarak.ac.ke/ibi/ibiss?start=10",
+        "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+        "https://www.standardmedia.co.ke/amp/counties/article/2001462687/faith-wandia-student-who-birthed-idea-of-converting-grass-into-flour",
+        "https://ke.linkedin.com/in/faith-wandia-11a702167",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "institution_story_page_counts": [
+        10,
+        9
+      ],
+      "target_title_visible": false,
+      "exhaustive_catalogue": false,
+      "outreach": false,
+      "food_vs_nonfood_scope_distinct": true,
+      "hunter_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

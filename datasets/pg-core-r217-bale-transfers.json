@@ -1,0 +1,31 @@
+{
+  "id": "PG-CORE-R217",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "016183157f4a1807e7519fcf76719c89a3002f70",
+  "stream": "A",
+  "sources": [
+    "https://region7.dld.go.th/index.php/th/news-office8/activity-news/news25690218",
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-102",
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-104"
+  ],
+  "rights": "copyright_citation_only",
+  "reported_event_pairs_kg_bales": [
+    [
+      5000,
+      250
+    ],
+    [
+      2000,
+      100
+    ],
+    [
+      3000,
+      150
+    ]
+  ],
+  "reported_total_kg": 10000,
+  "reported_total_bales": 500,
+  "ratio_kg_bale": 20,
+  "actual_paid_lots": null,
+  "qualified_actual": null
+}

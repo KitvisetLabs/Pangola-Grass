@@ -1,5 +1,12 @@
 # Kitviset Pangola — multilingual static site
 
+## R217 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R217](research/operations/PG_CORE_R217_REPORTED_BALE_TRANSFERS_2027-01-01.md)
+- [PG-AIR-N-R217](research/operations/PG_R217_AIR_N_ISOTOPE_FRACTIONATION_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R217](research/operations/PG_R217_FUEL_ECONOMIC_ALLOCATION_2027-01-01.md)
+- [PG-FOOD-R217](research/operations/PG_R217_FOOD_KABARAK_INSTITUTIONAL_ROUTE_2027-01-01.md)
+- [Original core data](datasets/pg-core-r217-bale-transfers.json); [three special lanes](datasets/pg-r217-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R216 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R216](research/operations/PG_CORE_R216_CHAINAT_SNAPSHOT_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R216](research/operations/PG_R216_AIR_N_GROWTH_PROVENANCE_CONTROL_2027-01-01.md)

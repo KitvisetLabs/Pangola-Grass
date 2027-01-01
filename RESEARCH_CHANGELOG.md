@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R217 (four distinct primary streams)
+- CORE reported bale transfers, not payments; AIR isotope fractionation; FUEL economic allocation denominator; FOOD Kabarak institutional route, product distinction and Hunter/KEBS holds. [Core](datasets/pg-core-r217-bale-transfers.json), [special](datasets/pg-r217-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R216 (four distinct primary streams)
 - CORE repeated annual snapshot scope; AIR growth versus atmospheric origin; FUEL grid credit denominator; FOOD pooled tissue purity and Hunter/Kenya holds. [Core](datasets/pg-core-r216-chainat-snapshots.json), [special](datasets/pg-r216-mandatory-lane-evidence.json). Actual endpoints held.
 
