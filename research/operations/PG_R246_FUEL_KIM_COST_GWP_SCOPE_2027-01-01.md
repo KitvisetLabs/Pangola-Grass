@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R246 — แยกเครดิต GWP และต้นทุนแบบจำลองผลิตภัณฑ์
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 0718604b826553601cea399b6f8e038c957df0b2 | B5 special, independent
+
+Kim et al 2026 [publisher primary abstract DOI10.1016/j.indcrop.2026.124148](https://www.sciencedirect.com/science/article/pii/S0926669026015360), CC notice exact variant unverified, citation only. Alongside rice straw SAF modeled cost1944 USD/t, abstract reports e-SAF comparator7096 USD/t, distinct feedstock/product chain. Difference5152 and ratio3.650206; not market prices or motor gasoline/diesel. Credited GWP rice/wood pooled interval −.58 to −.57tCO2eq/t SAF, e-SAF reported up to −4.02tCO2eq/t; not same baseline or independently matched attribution. With symbolic G_net = G_unc − credit, uncredited GWP cannot be inferred without credit. Publisher says raw data available on request, no outreach. [Said version notes](https://www.mdpi.com/2071-1050/18/9/4426/notes) remain, no verified numerical correction. Next independent published high-level finished fuel product functional unit and exact credit boundary; no operations.

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R246
+- CORE exact institutional XLS match; AIR original 27 sample IDs; FUEL product cost and credit scope; FOOD native chloroplast scope. [Core](datasets/pg-core-r246-dld-matched-certificates.json), [special](datasets/pg-r246-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R245
 - CORE DLD register/schema; AIR area denominator; FUEL product-class cost and version records; FOOD enzyme form vs mass. [Core](datasets/pg-core-r245-dld-certificate-register.json), [special](datasets/pg-r245-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

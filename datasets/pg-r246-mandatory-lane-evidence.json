@@ -1,0 +1,76 @@
+{
+  "round": 246,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "0718604b826553601cea399b6f8e038c957df0b2",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S1002016023001005",
+        "https://doi.org/10.6084/m9.figshare.20453658.v3",
+        "https://ndownloader.figshare.com/files/37664007"
+      ],
+      "rights": "figshare license null; citation only",
+      "sha256": "963e7169bb45227cd9ac199c6626fec655a30b833049969b6534bfc0b4eef9e3",
+      "bytes": 10006,
+      "rows": 27,
+      "unique_ids": 27,
+      "bnf_range": [
+        0.66,
+        12.36
+      ],
+      "mean": 3.644074074,
+      "median": 2.97,
+      "threshold_counts": [
+        4,
+        4,
+        4
+      ],
+      "overlap_first_two": 2,
+      "conditional_means": [
+        1.035,
+        1.71,
+        1.53
+      ],
+      "raw_coordinates_disclosed": false,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": [
+        "https://www.sciencedirect.com/science/article/pii/S0926669026015360",
+        "https://www.mdpi.com/2071-1050/18/9/4426/notes"
+      ],
+      "rights": "CC variant unknown; citation",
+      "cost_usd_t": [
+        1944,
+        7096
+      ],
+      "ratio": 3.6502057613168724,
+      "difference": 5152,
+      "credited_gwp_range": [
+        -0.58,
+        -0.57
+      ],
+      "esaf_reported_up_to": -4.02,
+      "uncorrected_gwp": null,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://pubmed.ncbi.nlm.nih.gov/17838130/",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "citation only",
+      "species": "Digitaria decumbens",
+      "part": "leaf chloroplasts",
+      "contexts_temperature_difference_C": 20,
+      "native_mass_pair": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}

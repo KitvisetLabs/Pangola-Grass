@@ -1,0 +1,47 @@
+{
+  "round": 246,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "0718604b826553601cea399b6f8e038c957df0b2",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "records": [
+    {
+      "year": 2568,
+      "source": "https://certify.dld.go.th/images/pdfs/organic/organic4/org2568.xls",
+      "bytes": 184832,
+      "sha256": "5e93357c1a3ab621d72c39d27586902250769b8fcc27476fcf88fb27c29f7789",
+      "row": 88,
+      "shape": [
+        237,
+        24
+      ],
+      "asof": "2025-09-30"
+    },
+    {
+      "year": 2567,
+      "source": "https://certify.dld.go.th/images/pdfs/organic/organic4/org2567.xls",
+      "bytes": 176640,
+      "sha256": "d0cb70afb0b7d7372832636506b8b6cc75dca239ff956ff14589421cacff6e87",
+      "row": 101,
+      "shape": [
+        214,
+        24
+      ],
+      "asof": "2024-09-30"
+    }
+  ],
+  "rights": "reserved, factual institutional-only",
+  "sheet": "ฟาร์มอินทรีย์",
+  "same_registration": true,
+  "registration_number_disclosed": false,
+  "historical_rai": 70,
+  "first_issue": "2021-01-25",
+  "first_expiry": "2024-01-24",
+  "renewal": "2024-01-25",
+  "renewal_expiry": "2027-01-24",
+  "inspection": "2026-12-23",
+  "requested_extra_rai": 40,
+  "new_renewal": null,
+  "actual_paid_lot": null
+}
