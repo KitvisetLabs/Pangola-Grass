@@ -1,0 +1,5 @@
+# PG-FOOD-R273 — ความแปรปรวนสัมบูรณ์ของออกซาเลตละลายในเมทริกซ์เปรียบเทียบ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ae996eb0fb8b3b05862dedfadc2ea923c84d295e | B5 special, independent
+
+Miyazaki et al. (2003), DOI10.1177/104063870301500516 [primary Table1](https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3), indexed original, rights unresolved citation-only. Guinea sample1 and Setaria samples2/3 reported soluble oxalate means .73/1.48/5.35%, overall RSD8.4/5.1/4.1%. Conditional absolute SD equivalents 0.06132, 0.07548, 0.21935 percentage points; relative variability decreases but absolute spread increases. No Pangola sampled in this table; cannot apply matrix-specific precision to Pangola or human food. R271 spike/recovery and R272 nitrate agreement separate. [KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/) and [Kabarak booklet](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) exact permit not recovered. Native paired tissue starch/soluble oxalate and qualification null. No procedure, recipe, consumption or outreach.

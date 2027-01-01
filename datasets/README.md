@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R273](pg-core-r273-cert-activity-denominators.json)
+- [R273 three special lanes](pg-r273-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R272](pg-core-r272-phatthalung-cert-scope.json)
 - [R272 three special lanes](pg-r272-mandatory-lane-evidence.json) — actual endpoints null.
 

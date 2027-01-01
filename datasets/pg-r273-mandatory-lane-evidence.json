@@ -1,0 +1,69 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "ae996eb0fb8b3b05862dedfadc2ea923c84d295e",
+  "round": 273,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "citation only",
+      "C_kg_ha": [
+        317.5,
+        357.9
+      ],
+      "N_kg_ha": [
+        9.5,
+        10.9
+      ],
+      "ratio_of_means": [
+        33.421052631578945,
+        32.834862385321095
+      ],
+      "printed_mean_ratio": [
+        33.7,
+        33.6
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://pubs.acs.org/doi/abs/10.1021/ie900680d",
+      "rights": "citation only",
+      "historic_integrated_RMB_t": 2685,
+      "components": [
+        2347,
+        337.6
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3",
+      "rights": "citation only",
+      "matrix": [
+        "guinea",
+        "Setaria",
+        "Setaria"
+      ],
+      "mean_pct": [
+        0.73,
+        1.48,
+        5.35
+      ],
+      "overall_RSD": [
+        8.4,
+        5.1,
+        4.1
+      ],
+      "conditional_absolute_sd": [
+        0.06132,
+        0.07547999999999999,
+        0.21934999999999996
+      ],
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}

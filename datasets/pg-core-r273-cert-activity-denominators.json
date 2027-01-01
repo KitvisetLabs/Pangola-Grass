@@ -1,0 +1,18 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "ae996eb0fb8b3b05862dedfadc2ea923c84d295e",
+  "round": 273,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://www.opsmoac.go.th/phatthalung-dwl-files-482991791893#page=59",
+  "rights": "citation only",
+  "soil_samples": 3,
+  "forage_samples": 6,
+  "training_roles": [
+    2,
+    1
+  ],
+  "conditional_budget_per_certified_rai": 30643.7,
+  "actual_paid_lot": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R273
+- CORE activity denominator; AIR ratio averaging; FUEL integrated cost; FOOD absolute spread. [Core](datasets/pg-core-r273-cert-activity-denominators.json), [special](datasets/pg-r273-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R272
 - CORE institutional certification scope; AIR ratoon C/N; FUEL use-factor boundary; FOOD nitrate agreement. [Core](datasets/pg-core-r272-phatthalung-cert-scope.json), [special](datasets/pg-r272-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
