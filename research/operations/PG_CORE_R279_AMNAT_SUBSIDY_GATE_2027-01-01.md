@@ -1,0 +1,5 @@
+# PG-CORE-R279 — เกณฑ์อุดหนุนอำนาจเจริญ ไม่ใช่การจ่ายจริง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 17b2dc51a685a3003d3fb4a205b89b9efd00781e | A11 original
+
+Official [MOAC provincial FY62 announcement](https://www.opsmoac.go.th/datacenter-news-preview-402891791493), public citation-only rights unverified. Amnat Charoen target 1000rai for mixed forage alternatives including Pangola; eligible area1–15 rai per grower and 2000THB/rai, prior field improvement/planting required before support. Conditional target 2m THB and minimum ceil(1000/15)=67 grower places, maximum1000 if all target enrolled equally bounded, not actual beneficiaries, Pangola allocation, disbursement or paid lot. Original announcement period through20 Dec2561, not current assistance. Next exact completion verification and anonymized paid ledger; no outreach.

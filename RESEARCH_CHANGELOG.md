@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R279
+- CORE Amnat subsidy gate, AIR SH5 pools, FUEL multiplier scopes, FOOD visually verified author-hosted library starch discrepancy. [Core](datasets/pg-core-r279-amnat-subsidy-gate.json), [special](datasets/pg-r279-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R278
 - CORE Phichit GAP snapshots, AIR sequential pool accounting, FUEL discount convention, FOOD visually verified author-slide candidate starch %NSC separate from lab qualification. [Core](datasets/pg-core-r278-phichit-gap-snapshot.json), [special](datasets/pg-r278-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

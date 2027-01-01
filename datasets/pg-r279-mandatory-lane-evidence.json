@@ -1,0 +1,76 @@
+{
+  "round": 279,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "17b2dc51a685a3003d3fb4a205b89b9efd00781e",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "CT_main": 99,
+        "OM_main": 138.7,
+        "CT_ratoon": 37.6,
+        "OM_ratoon": 34.9,
+        "CT_total": 136.6,
+        "OM_total": 173.6,
+        "CT_ratoon_share": 0.2752562225475842,
+        "OM_ratoon_share": 0.201036866359447
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "construction_multiplier": 1.29,
+        "scrap_multiplier": 1.8,
+        "conditional_ratio": 1.3953488372093024,
+        "relative_difference": 0.39534883720930236
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "sources": [
+        "https://www.nutritionmodels.com/documents/CNCPS5manual.pdf#page=224",
+        "https://www.nutritionmodels.com/documents/CNCPS5manual.pdf#page=225",
+        "https://slidetodoc.com/presentation_image/4a782c8a5a018458cd8313d7be99079f/image-32.jpg",
+        "https://doi.org/10.3168/jds.S0022-0302(99)75457-3"
+      ],
+      "rights": "citation-only",
+      "values": {
+        "library_fresh_id": 1137,
+        "IFN": "2-01-668",
+        "DM_pct": 26.8,
+        "NDF_pct_DM": 70,
+        "CP_pct_DM": 7,
+        "fat_pct_DM": 1.8,
+        "ash_pct_DM": 8,
+        "NDIP_pct_CP": 31.3,
+        "NSC_pct_DM_arithmetic": 15.391000000000002,
+        "starch_pct_NSC": 31.5,
+        "starch_pct_DM_conditional": 4.848165000000001,
+        "starch_g_kg_asfed_conditional": 12.993082200000003,
+        "presentation_starch_pct_NSC": 28.2,
+        "difference_pp": 3.3,
+        "hay_ids": [
+          1138,
+          1139,
+          1140
+        ],
+        "hay_starch_pct_NSC": [
+          6,
+          6,
+          6
+        ],
+        "actual_starch": null
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

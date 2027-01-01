@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R279](pg-core-r279-amnat-subsidy-gate.json)
+- [R279 three special lanes](pg-r279-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R278](pg-core-r278-phichit-gap-snapshot.json)
 - [R278 three special lanes](pg-r278-mandatory-lane-evidence.json) — actual endpoints null.
 

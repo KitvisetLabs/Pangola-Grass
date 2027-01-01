@@ -1,0 +1,21 @@
+{
+  "round": 279,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "17b2dc51a685a3003d3fb4a205b89b9efd00781e",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://www.opsmoac.go.th/datacenter-news-preview-402891791493",
+  "rights": "official public citation-only",
+  "values": {
+    "target_rai": 1000,
+    "thb_per_rai": 2000,
+    "cap_rai": 15,
+    "minimum_rai": 1,
+    "conditional_target_max_thb": 2000000,
+    "min_places_if_all": 67,
+    "max_places_if_all": 1000,
+    "actual_paid": null
+  },
+  "paid_lot": null
+}
