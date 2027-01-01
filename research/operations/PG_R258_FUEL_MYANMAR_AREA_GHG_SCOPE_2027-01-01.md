@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R258 — เปรียบเทียบผลรวมพื้นที่และการปรับ recovery
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent d0f56e9c6161f829d66558e0691be272fa9f54d0 | B5 special, independent
+
+Gummert et al. (first author corrected from shorthand Nguyen in R257; Nguyen-Van-Hung coauthor), Scientific Reports 2020 10:19797 [Table6 PDF9](https://pmc.ncbi.nlm.nih.gov/articles/PMC7666140/pdf/#page=9), CC BY4. Wet IPR5297 vs FP5734 kgCO2eq/ha, 7.621% lower; dry IPR2039 vs FP2933, 30.481% lower. Table5–6 aggregate wet and dry categories not simply DS2015-only Table4; do not divide dry aggregate by a DS2015-only whole-grain denominator. Paper reports no significant difference, not efficacy claim. Eq6 recovery-adjusted area totals, not raw direct emissions; inverse division by product mass would need matching scope and avoid double count. Rounded component sums5296,5735,2041,2932 vs totals above (last milling cell text 1793.0 parsed as179 with SD3.0 provisional; no correction). No finished fuel production or operational details. Next actual independent product lifecycle and original visual Table6 last cell; all qualification null.

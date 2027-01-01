@@ -1,0 +1,5 @@
+# PG-CORE-R258 — กำหนดเบิกจ่ายตามแผนไม่ใช่หลักฐานจ่ายจริง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent d0f56e9c6161f829d66558e0691be272fa9f54d0 | A11 original
+
+DLD FY2570 [manual printed46/PDF50](https://product.dld.go.th/images/Manual/2570/Manual%2070-1.pdf#page=50), actual visual schedule. Official public source citation-only, rights unverified. Provincial coordination two groups Oct–Nov 2026; training target30 people Dec 2026–Feb 2027; e-Operation reporting same three-month plan; reporting to DLD within30 days Jan–Mar 2027 planned. Subsidy disbursement three products March–June 2027 (four inclusive months); as of Jan1 2027, plan window starts later, not an actual payment schedule/guarantee. Same two-group coordination anomaly as R257 despite planned three groups; not evidence of exclusion. Prior total190400 and subsidy90000 only allocations; actual paid lot and signed renewal null. Next public outcome report within scope and exact anonymized accepted/paid lot, no contact.

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R258
+- CORE planned subsidy timing, AIR sequencing read sum discrepancy, FUEL aggregate climate denominator, FOOD authentic tissue total oxalate. [Core](datasets/pg-core-r258-disbursement-window.json), [special](datasets/pg-r258-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R257
 - CORE three-year market plan, AIR dry-root molar unit, FUEL postharvest recovery denominator, FOOD defined anatomical tissues. [Core](datasets/pg-core-r257-fy69-market-program.json), [special](datasets/pg-r257-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

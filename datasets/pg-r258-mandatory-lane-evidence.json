@@ -1,0 +1,59 @@
+{
+  "round": 258,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "d0f56e9c6161f829d66558e0691be272fa9f54d0",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1186/s12284-025-00766-8",
+      "rights": "CC BY-NC-ND4 citation only",
+      "nif_sum": 295271,
+      "pmo_sum": 216615,
+      "pmo_printed": 226615,
+      "discrepancy": 10000,
+      "sample_mass": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666140/pdf/#page=9",
+      "rights": "CC BY4",
+      "wet": [
+        5297,
+        5734
+      ],
+      "dry": [
+        2039,
+        2933
+      ],
+      "conditional_reductions": [
+        0.07621206836414374,
+        0.30480736447323564
+      ],
+      "component_sums": [
+        5296,
+        5735,
+        2041,
+        2932
+      ],
+      "matching_product_denominator": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%201/Vol%2012%20%5B1%5D%20Paper%204%20Middleton.pdf#page=3",
+      "rights": "citation only license unverified",
+      "visual": true,
+      "analyte": "total oxalate as anhydrous oxalic acid dry mass",
+      "leaf_mean_percent": 1.48,
+      "stem_mean_percent": 0.33,
+      "ratio": 4.484848484848484,
+      "native_starch": null,
+      "fresh_mass": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}
