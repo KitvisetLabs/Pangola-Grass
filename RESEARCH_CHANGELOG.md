@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R269
+- CORE return deadline; AIR model form; FUEL Table4 equivalent cost; FOOD three-analyte tolerance. [Core](datasets/pg-core-r269-return-deadline-scope.json), [special](datasets/pg-r269-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R268
 - CORE target revisions; AIR Table9 year scope; FUEL exact Table3 comparator; FOOD minimum residual. [Core](datasets/pg-core-r268-target-revision-scope.json), [special](datasets/pg-r268-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
