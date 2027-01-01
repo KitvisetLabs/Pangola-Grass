@@ -1,0 +1,16 @@
+{
+  "round": 213,
+  "date_ict": "2027-01-01",
+  "parent": "4b21b1d65b9a5ad4faba4a4a803c049a949dbe36",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R213",
+  "stream": "A",
+  "source": "https://www.opsmoac.go.th/chainat-dwl-files-471891791119#page=12",
+  "gap_farms_all": 196,
+  "pangola_plots": 9,
+  "printed_share": 0.0439,
+  "conditional_quotient": 0.04591836734693878,
+  "conditional_implied_denominator": 205.0113895216401,
+  "actual_denominator": null,
+  "qualified_actual": null
+}

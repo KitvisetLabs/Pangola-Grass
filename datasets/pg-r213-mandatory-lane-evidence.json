@@ -1,0 +1,70 @@
+{
+  "round": 213,
+  "date_ict": "2027-01-01",
+  "parent": "4b21b1d65b9a5ad4faba4a4a803c049a949dbe36",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R213",
+      "doi": "10.1016/j.soilbio.2026.110165",
+      "reported_rates_nmol_g_h": [
+        0.33,
+        0.05,
+        0.07,
+        0.13,
+        0.14
+      ],
+      "equivalent_rates_umol_kg_h": [
+        0.33,
+        0.05,
+        0.07,
+        0.13,
+        0.14
+      ],
+      "conditional_daily": [
+        7.92,
+        1.2
+      ],
+      "synthetic_mass_weighted": [
+        0.33,
+        0.5
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R213",
+      "doi": "10.1016/j.biortech.2016.12.082",
+      "article_positive": 36,
+      "thesis_positive": 36,
+      "avoided_burning_credit": 41,
+      "article_displacement": 1018,
+      "thesis_displacement": 722,
+      "article_net": -1023,
+      "thesis_net": -727,
+      "difference": 296,
+      "reason_for_credit_change": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R213",
+      "source": "Antwi1977 Ghana J agric Sci10:117–120 Table1",
+      "soluble_pure_mixed_percent": [
+        3.8,
+        2.9
+      ],
+      "synthetic_mixture_fraction": [
+        0.5,
+        0.25
+      ],
+      "synthetic_legume_values": [
+        2,
+        2.6
+      ],
+      "actual_mixture_fraction": null,
+      "hunter_value": null,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

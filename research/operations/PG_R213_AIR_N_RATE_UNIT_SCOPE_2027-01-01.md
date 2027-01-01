@@ -1,0 +1,5 @@
+# ไนโตรเจนจากอากาศ: หน่วยอัตราไม่ใช่มวลสะสม
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-AIR-N-R213 · stream B special · parent 4b21b1d65b9a5ad4faba4a4a803c049a949dbe36
+
+Wang et al.2026 Soil Biology Biochemistry218:110165 [DOI10.1016/j.soilbio.2026.110165](https://doi.org/10.1016/j.soilbio.2026.110165), [indexed primary author abstract](https://www.sciencedirect.com/science/article/pii/S0038071726000842). Reported five measured soil-stage rates nmol N/g/h .33/.05/.07/.13/.14; dimensional identity 1 nmol N/g/h =1 µmol N/kg/h, hence same numeric values in new units. Conditional seedling .33×24=7.92 µmol/kg/day vs tillering1.2, only if constant within one day, NOT observed cumulative mass or application recommendation. Synthetic two soil masses 1kg and10kg at rates .33 and.05 yield .33 vs.5 µmol/h (ranking reversal); mass weighting needed. R212 ± uncertainty semantics unresolved. Rights unknown, facts only, no procedure. Next actual matched mass and time weights. Qualified fertilizer null.
