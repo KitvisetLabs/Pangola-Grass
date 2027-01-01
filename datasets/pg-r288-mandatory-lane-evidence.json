@@ -1,0 +1,70 @@
+{
+  "round": 288,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "e8ea6b312cff57d6608eef4cc2370b69af333439",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "pools": [
+        5772,
+        5695,
+        5356
+      ],
+      "recomputed": [
+        339,
+        77,
+        416
+      ],
+      "printed": [
+        339,
+        77,
+        416
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.mdpi.com/1996-1073/19/16/3772",
+      "figure": "https://mdpi-res.com/energies/energies-19-03772/article_deploy/html/images/energies-19-03772-g003.png",
+      "rights": "CC BY 4.0",
+      "visual_confirmed": true,
+      "rice_gwp": 12.71,
+      "corn_figure": -1.04,
+      "corn_body": 1.04,
+      "chart_gap": 13.75,
+      "publisher_correction": null,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "citation-only; unverified",
+      "pangola_endpoint": [
+        18,
+        45.8
+      ],
+      "soybean_endpoint": [
+        14.9,
+        37.2
+      ],
+      "pangola_rate": [
+        1.87,
+        5.3
+      ],
+      "soybean_rate": [
+        1.94,
+        5.6
+      ],
+      "rank_reversal": true,
+      "separate_plants_per_time": 6,
+      "actual_isolated_native_yield": null,
+      "food_clearance": null,
+      "actual": null,
+      "R280_correction": "B1 starch+pectic, not isolated starch"
+    }
+  ]
+}

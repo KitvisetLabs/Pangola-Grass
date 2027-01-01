@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R288](pg-core-r288-suphanburi-reserve-receipt.json)
+- [R288 three special lanes](pg-r288-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R287](pg-core-r287-wang-yen-aid-mass-only.json)
 - [R287 three special lanes](pg-r287-mandatory-lane-evidence.json) — actual endpoints null.
 

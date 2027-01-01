@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R288
+- CORE Suphanburi forage reserve receipt; AIR AO3 positive stock control; FUEL visually verified figure corn-stover sign−1.04 vs prose+1.04; FOOD native leaf rate-versus-content rank reversal. R280 correction unchanged. [Core](datasets/pg-core-r288-suphanburi-reserve-receipt.json), [special](datasets/pg-r288-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R287
 - CORE Wang Yen aid mass only; AIR NI4-0N component hold; FUEL corn stover GWP sign conflict; FOOD conditional original native leaf area/dry mass basis. R280 correction unchanged. [Core](datasets/pg-core-r287-wang-yen-aid-mass-only.json), [special](datasets/pg-r287-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
