@@ -1,0 +1,5 @@
+# PG-FOOD-R266 — ควบคุมการถ่วงน้ำหนักค่าการย่อยในหลอดทดลอง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent ab55c34dd2b7f3a0729cc12d88ee6bd8bd96eb5a | B5 special, independent
+
+Forde et al. (1976) DOI10.1080/00288233.1976.10420980 [original Table5](https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=7), indexed text, rights unknown citation-only. Pangola historical forage in vitro DMD lamina72.8%, sheath70.9%, remainder63.6%, herbage67.9%. R262 Table1 mean tissue proportions hypothetical weighted 68.27540% versus herbage67.9%, gap 0.37540pp. This does not resolve same-sample identity or validate conversion to human food, and digestibility is not starch. Preserve R263 decimal conflict, R264 sugar weighting and R265 total nitrogen checks. Kabarak [booklet](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) and [KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/) exact permit unverified. Actual paired native starch/soluble oxalate and food qualification null. No consumption, recipes or outreach. Next original paired tissue mass starch assay.

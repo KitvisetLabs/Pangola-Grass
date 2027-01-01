@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R266
+- CORE historical support plan; AIR Table11 plot scope; FUEL historical residue cost; FOOD DMD weight control. [Core](datasets/pg-core-r266-support-target-scope.json), [special](datasets/pg-r266-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R265
 - CORE funding lineage; AIR soil and uptake denominators; FUEL cost alternatives; FOOD nitrogen weights. [Core](datasets/pg-core-r265-research-fund-join.json), [special](datasets/pg-r265-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

@@ -1,0 +1,18 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "ab55c34dd2b7f3a0729cc12d88ee6bd8bd96eb5a",
+  "round": 266,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://office.cpd.go.th/old-web/secretary/images/mati60/mati_28_11-JUL-60.pdf#page=2",
+  "rights": "citation only",
+  "phase_targets_rai": [
+    100000,
+    530000
+  ],
+  "planned_thb_per_rai": 6000,
+  "conditional_total_thb": 3780000000,
+  "household_capacity_rai": 15,
+  "actual_paid_lot": null
+}
