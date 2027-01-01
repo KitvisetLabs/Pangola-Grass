@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R215 (four distinct primary streams)
+- CORE cohort reconciliation; AIR shoot/root endpoint; FUEL reference factor reconciliation; FOOD Ford modeled tissue endpoint and Kenya/Hunter holds. [Core](datasets/pg-core-r215-chainat-cohorts.json), [special](datasets/pg-r215-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R214 (four distinct primary streams)
 - CORE sales/production bound; AIR uptake origin distinction; FUEL reference credit denominator; FOOD grouped Digitaria stem sugars and Kenya/Hunter holds. [Core](datasets/pg-core-r214-chainat-sales.json), [special](datasets/pg-r214-mandatory-lane-evidence.json). Actual endpoints held.
 

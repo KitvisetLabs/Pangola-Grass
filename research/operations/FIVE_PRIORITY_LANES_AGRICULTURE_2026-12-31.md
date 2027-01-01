@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R215 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R215](PG_CORE_R215_CHAINAT_COHORT_RECONCILIATION_2027-01-01.md)
+- [PG-AIR-N-R215](PG_R215_AIR_N_SHOOT_ROOT_ENDPOINT_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R215](PG_R215_FUEL_REFERENCE_FACTOR_RECONCILIATION_2027-01-01.md)
+- [PG-FOOD-R215](PG_R215_FOOD_FORD_TISSUE_ENDPOINT_SCOPE_2027-01-01.md)
+- [Original core data](../../datasets/pg-core-r215-chainat-cohorts.json); [three special lanes](../../datasets/pg-r215-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R214 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R214](PG_CORE_R214_CHAINAT_SALES_BOUND_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R214](PG_R214_AIR_N_UPTAKE_PROVENANCE_CONTROL_2027-01-01.md)

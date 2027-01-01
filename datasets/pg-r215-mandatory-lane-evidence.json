@@ -1,0 +1,57 @@
+{
+  "round": 215,
+  "date_ict": "2027-01-01",
+  "parent": "2535eb00c011bfe81e400acb3a0caffd3424e2c4",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R215",
+      "doi": "10.3390/plants9070861",
+      "license": "CC BY 4.0",
+      "synthetic_root": [
+        4,
+        4
+      ],
+      "synthetic_shoot": [
+        8,
+        4
+      ],
+      "synthetic_total": [
+        12,
+        8
+      ],
+      "atmospheric_provenance": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R215",
+      "doi": "10.1016/j.biortech.2016.12.082",
+      "reference_CO2": 140.2,
+      "reference_CH4": 0.13,
+      "source_GWP_factor": 25,
+      "conditional_GHG_per_GJ": 143.45,
+      "conditional_credit": 1018.495,
+      "article_credit": 1018,
+      "thesis_credit": 722,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R215",
+      "doi": "10.1071/AR9781157",
+      "estimated_digestibility_maxima": [
+        96.6,
+        88.1,
+        82.8
+      ],
+      "range_pp": 13.8,
+      "source_age_discrepancy": [
+        87,
+        89
+      ],
+      "hunter_value": null,
+      "kenya_approval": null,
+      "qualified_actual": null
+    }
+  ]
+}

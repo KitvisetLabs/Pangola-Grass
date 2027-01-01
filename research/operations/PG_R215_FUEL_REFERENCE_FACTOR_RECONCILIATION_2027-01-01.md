@@ -1,0 +1,5 @@
+# ฟางชีวมวล: กระทบยอดตัวคูณเครดิตอ้างอิง
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R215 · stream B special · parent 2535eb00c011bfe81e400acb3a0caffd3424e2c4
+
+Soam et al.2017 [DOI10.1016/j.biortech.2016.12.082](https://doi.org/10.1016/j.biortech.2016.12.082), [journal mirror Table5 p93](https://studylib.net/doc/28121353/1-s2.0-s0960852416317606-main), [institutional thesis Table7.5 PDF12](https://dr.ddn.upes.ac.in/server/api/core/bitstreams/21f44949-bd01-4f1f-91ce-051b1a492ed7/content#page=12). Both give displaced reference CO2 140.2 and CH4 .13 kg/GJ. Under source GWP CH4 factor25, conditional 140.2+.13×25=143.45kgCO2e/GJ and ×7.1=1018.495kgCO2e/t, within .495 of article credit1018, but296.495 above thesis722. This matches article rounding more closely, does not resolve thesis assumption or establish correction; excludes unlisted gases. No fuel production/optimization/finished product or actual LCA claim. Rights unknown, facts only. R211 photochemical unit hold. Next original cited reference boundary and exact unrounded factor. Actual null.
