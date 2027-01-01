@@ -1,6 +1,13 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+## R210 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R210](PG_CORE_R210_JICA_ACCOUNTING_RANK_SENSITIVITY_2027-01-01.md)
+- [PG-AIR-N-R210](PG_R210_AIR_N_CARBON_POOL_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R210](PG_R210_FUEL_THAI_MALAYSIA_LCA_SCOPE_2027-01-01.md)
+- [PG-FOOD-R210](PG_R210_FOOD_ANTWI_PAIRWISE_SCOPE_2027-01-01.md)
+- [Original core data](../../datasets/pg-core-r210-jica-accounting.json); [three special lanes](../../datasets/pg-r210-mandatory-lane-evidence.json); actual qualified endpoints null.
+
 ## R209 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R209](PG_CORE_R209_JICA_DEPRECIATION_RESIDUAL_2027-01-01.md)
 - [PG-AIR-N-R209](PG_R209_AIR_N_GENE_PANEL_SCOPE_2027-01-01.md)

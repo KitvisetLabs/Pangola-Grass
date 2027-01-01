@@ -1,0 +1,19 @@
+{
+  "round": 210,
+  "date_ict": "2027-01-01",
+  "parent": "9910f0f37686cb236e55573cebb7c062629cedc3",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R210",
+  "stream": "A",
+  "source": "https://openjicareport.jica.go.jp/pdf/12128914.pdf#page=188",
+  "published_ratios": [
+    1.2355251151673667,
+    2.0165059620197257
+  ],
+  "hypothetical_full_cost_ratios": [
+    1.265466975967906,
+    2.2071580504947748
+  ],
+  "accounting_interpretation": null,
+  "qualified_actual": null
+}

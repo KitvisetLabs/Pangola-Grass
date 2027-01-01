@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R210 (four distinct primary streams)
+- CORE accounting rank sensitivity; AIR carbon pool; FUEL Thai/Malaysia LCA scope; FOOD Antwi pairwise evidence and Kenya/Hunter holds. [Core](datasets/pg-core-r210-jica-accounting.json), [special](datasets/pg-r210-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R209 (four distinct primary streams)
 - CORE fixed depreciation residual; AIR marker panel; FUEL category shares; FOOD Antwi direct soluble carbohydrate and Kenya/Hunter holds. [Core](datasets/pg-core-r209-jica-depreciation.json), [special](datasets/pg-r209-mandatory-lane-evidence.json). Actual endpoints held.
 
