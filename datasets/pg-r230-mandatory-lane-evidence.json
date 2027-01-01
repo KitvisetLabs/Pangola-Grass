@@ -1,0 +1,52 @@
+{
+  "id": "PG-R230",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "334764a36e8478608dc6374cb701b383d208d352",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R230",
+      "sources": [
+        "https://enviromicro-journals.onlinelibrary.wiley.com/doi/abs/10.1111/1462-2920.70253"
+      ],
+      "rights": "factual only",
+      "paddy_rate": 14.9,
+      "ratio": 18.2,
+      "conditional_upland": 0.8186813186813188,
+      "unit": "mg N/kg soil/day under study condition",
+      "crop_N": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R230",
+      "sources": [
+        "https://www.thaiscience.info/Journals/Article/JOSE/10889620.pdf#page=4"
+      ],
+      "rights": "copyright factual only",
+      "historical_grid": 621,
+      "husk": 67,
+      "straw": 180,
+      "avoided_husk": 554,
+      "avoided_straw": 441,
+      "unit": "kg CO2e/MWh electricity",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R230",
+      "sources": [
+        "https://static1.squarespace.com/static/5bb88ab5aadd347e10f9c704/t/5bcf0eb871c10b8fc62b8833/1540296387206/CFCS_1970_Vol.%2B8%2BSanto%2BDomingo%2C%2BDominican%2BRepublic.pdf#page=38"
+      ],
+      "rights": "citation only",
+      "visual_verified": true,
+      "upper_green_spanish": 23.2,
+      "upper_green_english": 32.2,
+      "upper_dry": 8.5,
+      "conditional_share": [
+        0.3663793103448276,
+        0.2639751552795031
+      ],
+      "kenya_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

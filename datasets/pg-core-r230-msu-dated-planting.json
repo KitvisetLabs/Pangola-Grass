@@ -1,0 +1,38 @@
+{
+  "id": "PG-CORE-R230",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "334764a36e8478608dc6374cb701b383d208d352",
+  "stream": "A",
+  "sources": [
+    "https://clinictech.ops.go.th/online/cmo/finalreport/2025101175211.pdf#page=22",
+    "https://clinictech.ops.go.th/online/cmo/finalreport/2025101175211.pdf#page=29"
+  ],
+  "rights": "public factual citation",
+  "access": "indexed source text",
+  "planting": [
+    {
+      "date": "2025-05-29",
+      "rai": 5
+    },
+    {
+      "date": "2025-06-08",
+      "rai": 5
+    }
+  ],
+  "elapsed_days": 10,
+  "nominal_rai": 10,
+  "forecast_kg_year": 6000,
+  "reported_price_range_THB": [
+    1,
+    5
+  ],
+  "reported_revenue_THB": [
+    18000,
+    30000
+  ],
+  "conditional_full_range_THB": [
+    6000,
+    30000
+  ],
+  "qualified_actual": null
+}

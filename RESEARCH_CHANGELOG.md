@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R230
+- CORE two dated plantings/conditional sales; AIR paired soil tracer potential; FUEL historical electricity functional unit; FOOD bilingual fresh/dry discrepancy. [Core](datasets/pg-core-r230-msu-dated-planting.json), [special](datasets/pg-r230-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R229
 - CORE MSU scenario/actual expenditure scope; AIR soil proxy and plant uptake variation; FUEL license narrowing and normalization of unresolved discrepancy; FOOD potato starch standard scope. [Core](datasets/pg-core-r229-msu-project-scope.json), [special](datasets/pg-r229-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
