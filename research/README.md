@@ -3,6 +3,16 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 - [PG-CORE-R150](operations/PG_CORE_R150_LOEI_TWO_HARVEST_YIELD_SCOPE_2026-12-31.md)
 - [Core evidence packet](../datasets/pg-core-r150-loei-two-harvest.json)
 
+## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
+- [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
+
+## R227 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R227](operations/PG_CORE_R227_LAMPHUN_WAREHOUSE_COST_2027-01-01.md)
+- [PG-AIR-N-R227](operations/PG_R227_AIR_N_SH6_POOL_SCOPE_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R227](operations/PG_R227_FUEL_AREA_YIELD_RANK_REVERSAL_2027-01-01.md)
+- [PG-FOOD-R227](operations/PG_R227_FOOD_WHEAT_STARCH_DAMAGE_SCOPE_2027-01-01.md)
+- [Core data](../datasets/pg-core-r227-lamphun-warehouse.json); [special lanes](../datasets/pg-r227-mandatory-lane-evidence.json); actual endpoints null.
+
 ## Owner ethics / บารมีและความเป็นอิสระ
 - [Non-harm, restraint and autonomy](operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Separate governance, not lane progress.
 

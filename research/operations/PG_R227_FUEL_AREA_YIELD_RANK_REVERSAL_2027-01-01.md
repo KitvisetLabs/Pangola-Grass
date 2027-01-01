@@ -1,0 +1,4 @@
+# PG-BIOMASS-FUEL-R227 — ตัวหารพื้นที่และผลผลิตเปลี่ยนลำดับคาร์บอน
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent a831bac594ebbebf435ac77ac26ea3b3569774f9
+
+Toolkiattiwong, Arunrat, Sereenonchai 2023 [primary Table3, Mae Chaem Chiang Mai 2020–22](https://www.mdpi.com/1660-4601/20/3/2738/), DOI10.3390/ijerph20032738, CC BY4.0. Lowland net GHG 4734.0 vs terraced4020.5 kg CO2e/ha/year, rice yield4632.5 vs3491.3 kg/ha/year. Ratio of printed means 1.02191 vs 1.15158 kg CO2e/kg grain, consistent rounded reported1.02 vs1.15. Per hectare lowland exceeds terraced by 17.75%, but per kg grain lower by 11.26%. Ratio-of-means is not raw sample intensity; upstream crop, not finished gasoline/diesel, no straw/Pangola product yield, no operational pathway. Next independent finished-product life cycle with stated co-product allocation and functional unit; qualification null.

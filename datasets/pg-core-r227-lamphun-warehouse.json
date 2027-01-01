@@ -1,0 +1,17 @@
+{
+  "id": "PG-CORE-R227",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a831bac594ebbebf435ac77ac26ea3b3569774f9",
+  "stream": "A",
+  "sources": [
+    "https://region5.dld.go.th/index.php/th/news-office8/news-activity/69ss12161"
+  ],
+  "rights": "DLD public factual citation only",
+  "visit_date": "2025-12-16",
+  "reported_rent_THB": 120000,
+  "period": "ambiguous",
+  "conditional_monthly_if_annual": 10000,
+  "conditional_annual_if_monthly": 1440000,
+  "lease_payment": null,
+  "qualified_actual": null
+}

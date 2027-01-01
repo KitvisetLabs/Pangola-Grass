@@ -1,0 +1,64 @@
+{
+  "id": "PG-R227",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a831bac594ebbebf435ac77ac26ea3b3569774f9",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R227",
+      "sources": [
+        "https://www.mdpi.com/2077-0472/16/2/239"
+      ],
+      "rights": "CC BY4.0",
+      "year": 2024,
+      "S1": 5212,
+      "S2": 5104,
+      "S3": 4931,
+      "calculated": {
+        "BNF": 173,
+        "ratoon": 108,
+        "total": 281
+      },
+      "printed": {
+        "BNF": 172,
+        "ratoon": 108,
+        "total": 280
+      },
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R227",
+      "sources": [
+        "https://www.mdpi.com/1660-4601/20/3/2738/"
+      ],
+      "rights": "CC BY4.0",
+      "net_GHG": [
+        4734,
+        4020.5
+      ],
+      "yield": [
+        4632.5,
+        3491.3
+      ],
+      "ratio": [
+        1.0219104155423637,
+        1.151576776558875
+      ],
+      "scope": "rice grain upstream",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R227",
+      "sources": [
+        "https://www.iso.org/standard/76510.html",
+        "https://webstore.kebs.org/index.php?page=22&path=4_1_5&route=product%2Fcategory"
+      ],
+      "rights": "copyright citation only",
+      "standard": "ISO 17715:2025",
+      "species": "Triticum aestivum L.",
+      "endpoint": "damaged starch in flour",
+      "kenya_exact_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

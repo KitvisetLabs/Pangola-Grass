@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R227
+- CORE Lamphun warehouse period ambiguity; AIR SH6 year and modeled rounding; FUEL denominator rank reversal; FOOD wheat starch-damage scope. [Core](datasets/pg-core-r227-lamphun-warehouse.json), [special](datasets/pg-r227-mandatory-lane-evidence.json); separate [owner dignity ethics](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), actual endpoints null.
+
 ## 2027-01-01 ICT R226
 - CORE duplicate project records/area; AIR NI4 OM1 modeled pool; FUEL methane factor sensitivity; FOOD animal-feed standard scope. [Core](datasets/pg-core-r226-dpo-lampang-area.json), [special](datasets/pg-r226-mandatory-lane-evidence.json); separate [owner autonomy ethics](research/operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md), actual endpoints null.
 

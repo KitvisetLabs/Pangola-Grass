@@ -1,0 +1,4 @@
+# PG-AIR-N-R227 — ขอบเขตปีและการปัดเศษของกลุ่ม SH6
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent a831bac594ebbebf435ac77ac26ea3b3569774f9
+
+Fumoto et al 2026 [Table11](https://www.mdpi.com/2077-0472/16/2/239) DOI10.3390/agriculture16020239 CC BY4.0. The SH6-CT modeled stock is year-end 2024 while other listed plots are year-end 2023. S1/S2/S3 5212/5104/4931 kg N/ha. Displayed arithmetic gives BNF-associated 173 vs printed172; ratoon 108 vs108; total281 vs280. 173/5212=3.3193%, printed3.31; 108/5212=2.0721%, printed2.07; 281/5212=5.3914%, printed5.38. Keep rounding/underlying values unresolved; no silent correction. Not measured rice uptake, no cross-year site comparison without matched scope. R226 NI4 OM1 and R223 CT remain separate. Next native matched tracer sample mass and crop/soil attribution.
