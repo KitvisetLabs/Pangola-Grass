@@ -1,0 +1,19 @@
+{
+  "round": 286,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7449e681320bf5077b2d21b3c6f853783577d6af",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-102",
+  "rights": "copyright reserved; citation-only",
+  "bales": 100,
+  "kg": 2000,
+  "growers": 6,
+  "cattle": 122,
+  "event_ratio": 20,
+  "conditional_mean": 333.3333333333333,
+  "comparison_prior_mean": 214.28571428571428,
+  "pooled_assumes_unique": 250,
+  "actual_paid_lot": null
+}

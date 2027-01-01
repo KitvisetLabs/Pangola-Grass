@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R286](pg-core-r286-tha-maka-aid-cohort.json)
+- [R286 three special lanes](pg-r286-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R285](pg-core-r285-si-sawat-aid-bale-count.json)
 - [R285 three special lanes](pg-r285-mandatory-lane-evidence.json) — actual endpoints null.
 
