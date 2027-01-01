@@ -1,0 +1,4 @@
+# PG-AIR-N-R229 — ความผันแปรศักยภาพตรึงไนโตรเจนและไนโตรเจนพืช
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent c7c34af75c8121337432d5a3c432eb29f38086b7
+
+Shahzad, Sheikh, Ahmad, Yu, Guan and Zhuang, Environments 15 Sep2026 [primary Fig1 and Fig2](https://www.mdpi.com/2076-3298/13/9/509), DOI10.3390/environments13090509, CC BY4.0. Twelve paddy soil sites. Indirect biological nitrogenase activity-derived BNF estimates 24±3 and 368±13 kg N/ha extreme site means, ratio 15.3333; plant uptake range 2.22±.07 to3.79±1.16g, ratio 1.7072, range of biomass5.18–25.77g ratio 4.9749. Different denominators, extremes not asserted paired. Reported negative biomass-BNF association R² .33 p=.049 (sample scope), contrary to simple proportionality. Indirect proxy is not direct atmospheric crop mass. Separate source from R228 trial yield, no procedure detail or fertilizer production. Next sample-matched direct isotope source partition; local actual qualified N null.

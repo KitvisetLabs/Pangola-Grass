@@ -1,0 +1,59 @@
+{
+  "id": "PG-R229",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "c7c34af75c8121337432d5a3c432eb29f38086b7",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R229",
+      "sources": [
+        "https://www.mdpi.com/2076-3298/13/9/509"
+      ],
+      "rights": "CC BY4.0",
+      "sites": 12,
+      "proxy_BNF_kg_N_ha": [
+        24,
+        368
+      ],
+      "plant_N_g": [
+        2.22,
+        3.79
+      ],
+      "biomass_g": [
+        5.18,
+        25.77
+      ],
+      "R2_negative": 0.33,
+      "p": 0.049,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R229",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S2772826925000690",
+        "https://www.researchgate.net/publication/396093496_Carbon_Footprint_Reduction_through_Mobile_Pelletizing_of_Rice_Straw_in_Thailand",
+        "https://research.pit.ac.th/?p=10510"
+      ],
+      "rights": "CC BY-NC-ND4.0, factual only",
+      "input_kg": 204000,
+      "central_total": 22382.3,
+      "mobile_table": 11950.43,
+      "mobile_prose": 12837.68,
+      "mobile_scope_sum": 12128.17,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R229",
+      "sources": [
+        "https://webstore.kebs.org/index.php?limit=25&page=10&path=2_5&route=product%2Fcategory",
+        "https://webstore.kebs.org/index.php?product_id=6788&route=product%2Fproduct"
+      ],
+      "rights": "copyright citation only",
+      "potato_standard": "KS2964:2022",
+      "potato_catalogue_KES": 2100,
+      "cassava_catalogue_KES": 2400,
+      "kenya_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

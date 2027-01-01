@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R229
+- CORE MSU scenario/actual expenditure scope; AIR soil proxy and plant uptake variation; FUEL license narrowing and normalization of unresolved discrepancy; FOOD potato starch standard scope. [Core](datasets/pg-core-r229-msu-project-scope.json), [special](datasets/pg-r229-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R228
 - CORE Ban Nong Sun cohort membership/time scope; AIR multi-trial yield attribution; FUEL dual pellet lifecycle total discrepancy; FOOD cassava starch catalogue scope. [Core](datasets/pg-core-r228-ban-hong-cohort.json), [special](datasets/pg-r228-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

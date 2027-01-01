@@ -1,0 +1,35 @@
+{
+  "id": "PG-CORE-R229",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "c7c34af75c8121337432d5a3c432eb29f38086b7",
+  "stream": "A",
+  "sources": [
+    "https://clinictech.ops.go.th/online/cmo/finalreport/2025101175211.pdf#page=28",
+    "https://clinictech.ops.go.th/online/cmo/finalreport/2025101175211.pdf#page=18",
+    "https://clinictech.ops.go.th/online/cmo/finalreport/2025101175211.pdf#page=25"
+  ],
+  "rights": "factual only",
+  "access": "indexed source text; full PDF direct failed",
+  "scenario_area_rai": 150,
+  "demo_area_rai": 5,
+  "model_gross_THB": 900000,
+  "plan_budget_THB": 167520,
+  "completed_activity_amounts": [
+    90000,
+    37520
+  ],
+  "extension_amount": 40000,
+  "model_per_rai": {
+    "PG": {
+      "revenue": 6000,
+      "cost": 2500,
+      "margin": 3500
+    },
+    "rice": {
+      "revenue": 4400,
+      "cost": 3000,
+      "margin": 1400
+    }
+  },
+  "qualified_actual": null
+}

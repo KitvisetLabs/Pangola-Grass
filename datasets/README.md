@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R229](pg-core-r229-msu-project-scope.json)
+- [R229 three special lanes](pg-r229-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R228](pg-core-r228-ban-hong-cohort.json)
 - [R228 three special lanes](pg-r228-mandatory-lane-evidence.json) — actual endpoints null.
 
