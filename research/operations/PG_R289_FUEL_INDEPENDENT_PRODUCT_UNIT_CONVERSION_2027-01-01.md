@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R289 — Independent modeled product-volume to mass denominator
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent c6d99139faee4b3e90135137099958d881b73c92 | B5 special, independent
+
+Boro & Verma, Journal Cleaner Production 2026 article149515, DOI10.1016/j.jclepro.2026.149515 [indexed publisher primary text](https://www.sciencedirect.com/science/article/pii/S0959652626020561), rights unverified; citation only. Authors model cradle-to-gate rice straw ethanol GHG2.90kg CO₂e/L, minimum selling price ₹81.6/L and define 1L anhydrous ethanol as789g. Conditional normalization 2.90/.789=3.6755386565272494 kgCO₂e/kg and81.6/.789=103.42205323193915 INR/kg under source's mass definition. Not directly comparable to Khoo2026 visual Fig3 rice12.71 kgCO2e/kg because transport and allocation scopes differ; R288 corn stover −1.04 visual/abstract vs +1.04 prose discrepancy remains unresolved at publisher. Neither model is actual Pangola, finished gasoline/diesel or commercial price. No operational guidance. Next aligned comparator boundaries and actual product evidence. Qualified actual fuel null.
