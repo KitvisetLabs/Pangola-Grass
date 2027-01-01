@@ -1,0 +1,5 @@
+# PG-AIR-N-R248 — แยกค่าประมาณ activity กับ tracer nitrogen โดยตัวหาร
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 364c9927d091312d822143f8ca69987e4e7f5db2 | B5 special, independent
+
+Hu 2024 Table S1 original supplementary exact units not recovered; R246–247 hold. New primary Shahzad et al. 15Sep2026 [DOI10.3390/environments13090509](https://www.mdpi.com/2076-3298/13/9/509) CC BY4.0 publisher, 12 soils ×3 replicate units=36, Fig1 biological activity-derived potential range24±3–368±13 kgN/ha (SD), ratio15.333; biomass range5.18–25.77g ratio4.9749; plant N uptake range2.22–3.79g ratio1.7072. Not co-located extreme pairing, not isotopic plant attribution. Distinct ARA-derived estimate vs Hu isotope BNF .66–12.36, no pooled mean or inter-study efficacy. Figure1 caption distinguishes SD panel a from SE in panel d; prose TN described as grams then g/kg, hold denominator. 13 repeated weeks not 468 independent units. Next Fig1 site matched underlying data/units and exact Hu supplement.

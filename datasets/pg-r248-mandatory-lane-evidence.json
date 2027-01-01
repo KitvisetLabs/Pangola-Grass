@@ -1,0 +1,76 @@
+{
+  "round": 248,
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "364c9927d091312d822143f8ca69987e4e7f5db2",
+  "checked": "2027-01-01 ICT",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2076-3298/13/9/509",
+      "rights": "CC BY4",
+      "soil_count": 12,
+      "replicates": 3,
+      "units": 36,
+      "bnf_range": [
+        24,
+        368
+      ],
+      "bnf_ratio": 15.333333333333334,
+      "biomass_ratio": 4.974903474903475,
+      "plant_n_uptake_ratio": 1.707207207207207,
+      "hu_s1_verified": false,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://theicct.org/wp-content/uploads/2021/06/ICCT_biofuels_wastes-residues_20140130.pdf#page=20",
+      "rights": "citation only",
+      "unit": "gCO2e/MJ",
+      "with_credit": [
+        -61,
+        -63,
+        -34
+      ],
+      "without_credit": [
+        17,
+        17,
+        12
+      ],
+      "difference": [
+        78,
+        80,
+        46
+      ],
+      "comparator": 83.8,
+      "rank_reversal": true,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": [
+        "https://eurekamag.com/research/005/325/005325114.php",
+        "https://academic.oup.com/plphys/article/194/1/475/7277555?login=false",
+        "https://qualityassurance.kebs.go.ke/standardization-mark/"
+      ],
+      "rights": "citation only",
+      "source_class": "1982 secondary lead plus 2023 primary comparator",
+      "original_1982_verified": false,
+      "fictional_rates": [
+        2,
+        1
+      ],
+      "fictional_durations": [
+        1,
+        3
+      ],
+      "fictional_integrals": [
+        2,
+        3
+      ],
+      "native_mass_pair": null,
+      "permit": null,
+      "actual": null
+    }
+  ]
+}

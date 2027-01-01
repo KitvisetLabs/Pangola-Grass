@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R248 — ผลของเครดิตมีเทนเปลี่ยนอันดับผลิตภัณฑ์แบบจำลอง
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 364c9927d091312d822143f8ca69987e4e7f5db2 | B5 special, independent
+
+ICCT 2014 [original modeling report Table4 printed p15/PDF20](https://theicct.org/wp-content/uploads/2021/06/ICCT_biofuels_wastes-residues_20140130.pdf#page=20), source rights not verified citation only. Rice-straw carbon intensity with versus without avoided methane credit: ethanol −61 vs17, FT-diesel product −63 vs17, pyrolysis-derived diesel −34 vs12 gCO2e/MJ. Differences78,80,46 are scenario credits, not operational measurements. With credit lowest FT-diesel; without credit lowest pyrolysis-derived diesel (12 vs17), rank reversal. Comparator83.8gCO2e/MJ, conditional savings from rounded values 175.18% vs79.71% FT, published176/80; small rounded discrepancy preserved. These are modeled fuels, not validated gasoline/diesel or current regulatory comparator. Next exact unrounded inventory and actual product-grade evidence only; no manufacturing.
