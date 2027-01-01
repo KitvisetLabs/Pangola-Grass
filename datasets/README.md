@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R240](pg-core-r240-dld-support-scope.json)
+- [R240 three special lanes](pg-r240-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R239](pg-core-r239-nrct-income-bands.json)
 - [R239 three special lanes](pg-r239-mandatory-lane-evidence.json) — actual endpoints null.
 

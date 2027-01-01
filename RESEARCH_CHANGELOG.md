@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R240
+- CORE DLD local support scope; AIR covariance bounds; FUEL sensitivity scope; FOOD starch missingness pattern. [Core](datasets/pg-core-r240-dld-support-scope.json), [special](datasets/pg-r240-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R239
 - CORE income bounds; AIR tracer area normalization; FUEL LCA indices; FOOD Pangola hay starch missing. [Core](datasets/pg-core-r239-nrct-income-bands.json), [special](datasets/pg-r239-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

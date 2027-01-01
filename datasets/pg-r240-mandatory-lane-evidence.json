@@ -1,0 +1,51 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "f459259d9b6062841bbb9f9f8044fa0dd9cb26e9",
+  "round": 240,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R240",
+      "source": "https://www.researchgate.net/publication/345640720_Rice_Planting_Increases_Biological_Nitrogen_Fixation_in_Acidic_Soil_and_the_Influence_of_Light_and_Flood_Layer_Thickness",
+      "rights": "citation-only",
+      "sd_aboveground": 0.01,
+      "sd_root": 0.004,
+      "sd_soil": 0.021,
+      "conditional_plant_sd": [
+        0.006,
+        0.014
+      ],
+      "conditional_system_sd": [
+        0.007,
+        0.035
+      ],
+      "replicate_data": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R240",
+      "source": "https://downloads.hindawi.com/journals/amse/2020/4781805.pdf#page=13",
+      "rights": "Creative Commons Attribution version unverified",
+      "sensitivity_scenario3": [
+        58.3,
+        41.7
+      ],
+      "scenario1_power_share": 62.9,
+      "scenario2_power_share": 45,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R240",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10915187/pdf/#page=3",
+      "rights": "CC BY4",
+      "fresh_grass_starch_dash": 11,
+      "preserved_dash": 4,
+      "preserved_numeric": 2,
+      "paired_pangola_starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

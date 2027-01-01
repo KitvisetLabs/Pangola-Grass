@@ -3,6 +3,13 @@
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R240 — four independent primary streams / ผลวิจัยแยกสี่สาย
+- [PG-CORE-R240](research/operations/PG_CORE_R240_DLD_MAHASARAKHAM_SUPPORT_SCOPE_2027-01-01.md)
+- [PG-AIR-N-R240](research/operations/PG_R240_AIR_N_TRACER_COVARIANCE_LIMIT_2027-01-01.md)
+- [PG-BIOMASS-FUEL-R240](research/operations/PG_R240_FUEL_LCA_VARIANCE_SCOPE_2027-01-01.md)
+- [PG-FOOD-R240](research/operations/PG_R240_FOOD_HAY_STARCH_REPORTING_PATTERN_2027-01-01.md)
+- [Core data](datasets/pg-core-r240-dld-support-scope.json); [special lanes](datasets/pg-r240-mandatory-lane-evidence.json); actual endpoints null.
+
 ## R239 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R239](research/operations/PG_CORE_R239_NRCT_INCOME_BANDS_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R239](research/operations/PG_R239_AIR_N_TRACER_AREA_SCOPE_CHECK_2027-01-01.md)
