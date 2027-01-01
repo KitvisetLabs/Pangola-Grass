@@ -1,0 +1,80 @@
+{
+  "round": 253,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "369e4755b4a31a8e3649868b424bc39595fb5fe2",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2504-3129/7/3/103",
+      "rights": "CC BY4",
+      "initial_seedlings_per_pot": 1,
+      "harvested_multiplicity": null,
+      "sites": 7,
+      "pots": 21,
+      "zh6_ratio_of_means": 0.006091954022988506,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.nature.com/articles/s41598-019-53072-x.pdf#page=10",
+      "rights": "CC BY4",
+      "annual": [
+        6826,
+        7612,
+        7404,
+        11217
+      ],
+      "printed": [
+        0.64,
+        0.65,
+        0.54,
+        1.02
+      ],
+      "implied_grain": [
+        10665.625,
+        11710.76923076923,
+        13711.11111111111,
+        10997.05882352941
+      ],
+      "hypothetical_wet_14": [
+        0.6708982857142858,
+        0.7464446978335234,
+        0.7535431952662722,
+        1.1062637614678899
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.5713/ajas.2007.914",
+      "pdf": "https://pdfs.semanticscholar.org/eacf/d5fe8b1265edf670ad527460947a961214bd.pdf#page=3",
+      "rights": "citation only license unconfirmed",
+      "dm_gkg_fresh": [
+        180,
+        192
+      ],
+      "ndf_gkg_dry": [
+        727,
+        751
+      ],
+      "adf_gkg_dry": [
+        362,
+        406
+      ],
+      "conditional_ndf_fresh": [
+        130.85999999999999,
+        144.192
+      ],
+      "conditional_adf_fresh": [
+        65.16,
+        77.952
+      ],
+      "sample_ids": null,
+      "native_starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

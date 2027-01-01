@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R253
+- CORE historical KPI denominators, AIR initial pot multiplicity, FUEL inverse grain denominators, FOOD matched-group fresh/dry basis. [Core](datasets/pg-core-r253-historic-kpi.json), [special](datasets/pg-r253-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R252
 - CORE official regional target visual, AIR figure unit contradiction, FUEL annual/dry-grain denominator, FOOD dry-basis operational fractions. [Core](datasets/pg-core-r252-region-plan.json), [special](datasets/pg-r252-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R253](pg-core-r253-historic-kpi.json)
+- [R253 three special lanes](pg-r253-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R252](pg-core-r252-region-plan.json)
 - [R252 three special lanes](pg-r252-mandatory-lane-evidence.json) — actual endpoints null.
 
