@@ -1,0 +1,24 @@
+{
+  "id": "PG-CORE-R216",
+  "owner": "Kanutsanan Pongpanna",
+  "stream": "A",
+  "parent": "37bcebcf533ce76d58a0bcdf725b6b0cf10e21f8",
+  "sources": [
+    "https://www.opsmoac.go.th/chainat-dwl-files-461491791079#page=12",
+    "https://www.opsmoac.go.th/chainat-dwl-files-471091791189#page=3",
+    "https://www.opsmoac.go.th/chainat-dwl-files-472991791029#page=3"
+  ],
+  "rights": "citation_only",
+  "july_sale_t": 6416,
+  "march_dec_repeated_annual_categories_t": [
+    2526,
+    2862,
+    252
+  ],
+  "sum_t": 5640,
+  "conditional_change_t": -776,
+  "conditional_change_pct": -12.094763092269327,
+  "scope_matched": null,
+  "actual_paid_lots": null,
+  "qualified_actual": null
+}

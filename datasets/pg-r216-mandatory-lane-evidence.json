@@ -1,0 +1,59 @@
+{
+  "id": "PG-R216",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "37bcebcf533ce76d58a0bcdf725b6b0cf10e21f8",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R216",
+      "source": "https://acsess.onlinelibrary.wiley.com/doi/full/10.2136/sssaj2000.6451644x",
+      "rights": "OA_label_exact_license_unverified_citation_only",
+      "uptake_increase_pct": [
+        10,
+        28
+      ],
+      "isotope_atom_pct_excess": {
+        "control": 0.0738,
+        "E11": 0.0763,
+        "IRBG71": 0.0695
+      },
+      "marginal_BNF_pct_upper_exclusive": 4,
+      "negative_control": "uptake not atmospheric attribution",
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R216",
+      "sources": [
+        "https://doi.org/10.1016/j.biortech.2016.12.082",
+        "https://studylib.net/doc/28121353/1-s2.0-s0960852416317606-main",
+        "https://dr.ddn.upes.ac.in/server/api/core/bitstreams/21f44949-bd01-4f1f-91ce-051b1a492ed7/content#page=12"
+      ],
+      "rights": "citation_only",
+      "reference_credit": 1644,
+      "reference_displacement_kWh": 1367,
+      "conditional_two_gas": 2679.32,
+      "CO2_only": 1654.07,
+      "actual_finished_fuel": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R216",
+      "source": "https://doi.org/10.1071/AR9730875",
+      "rights": "copyright_citation_only",
+      "pooled_species_count": 5,
+      "mean_tissue_purity_pct": [
+        78,
+        93
+      ],
+      "complements_pct": [
+        22,
+        7
+      ],
+      "hunter": "https://doi.org/10.1002/jsfa.2740210802",
+      "hunter_numeric": null,
+      "kenya": "https://qualityassurance.kebs.go.ke/faqs/",
+      "exact_product_brand_site_permit": null,
+      "qualified_actual": null
+    }
+  ]
+}
