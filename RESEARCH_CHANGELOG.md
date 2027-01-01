@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R275
+- CORE quote footnote bounds, AIR crop-part N, FUEL benefit signs, FOOD nitrate precision. [Core](datasets/pg-core-r275-price-footnote-scope.json), [special](datasets/pg-r275-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R274
 - CORE report scope, AIR modeled main-rice denominator, FUEL pollutant-specific use boundaries, FOOD assay variance components. [Core](datasets/pg-core-r274-report-scope-change.json), [special](datasets/pg-r274-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

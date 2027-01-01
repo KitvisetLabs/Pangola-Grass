@@ -1,0 +1,5 @@
+# PG-FOOD-R275 — ความแม่นยำไนเตรตแบบสัมบูรณ์และสัมพัทธ์
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 141b6fda4c7c319297ee21876775674a6ed108f5 | B5 special, independent
+
+Miyazaki Yamanaka & Guruge2003 [original Table1](https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3), DOI10.1177/104063870301500516 citation-only rights unverified. Guinea/Setaria/Setaria nitrate-N mean118/293/1690 ppm and overall RSD5.4/7.9/3.1%; absolute spread6.372/23.147/52.39ppm; sample3 best relative but greatest absolute spread. Nitrate distinct from soluble oxalate and starch; non-Pangola. Roughan/Slack1973 original [bibliography](https://pubmed.ncbi.nlm.nih.gov/4740979/) DOI10.1002/jsfa.2740240708 publisher blocked, no numeric inference. [Kabarak booklet p9](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) safety refinement, [KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/) exact permit unverified. No matched native tissue, recipes, consumption or outreach. Next authenticated paired fresh/dry mass, exact product/brand/site permit.

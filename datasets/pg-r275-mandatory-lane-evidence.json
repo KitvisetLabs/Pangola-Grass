@@ -1,0 +1,86 @@
+{
+  "round": 275,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "141b6fda4c7c319297ee21876775674a6ed108f5",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "aboveground": [
+          62.7,
+          61.7
+        ],
+        "straw": [
+          21.4,
+          17.6
+        ],
+        "fraction": [
+          0.3413078149920255,
+          0.2852512155591572
+        ],
+        "arithmetic_remainder": [
+          41.3,
+          44.1
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "scenario_signs": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "environment_positive": 2,
+        "economic_positive": 1,
+        "displacement_pct": 22,
+        "investment_pct": [
+          8,
+          22
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3",
+      "rights": "citation-only",
+      "values": {
+        "mean_N_ppm": [
+          118,
+          293,
+          1690
+        ],
+        "rsd_percent": [
+          5.4,
+          7.9,
+          3.1
+        ],
+        "absolute_spread_ppm": [
+          6.372,
+          23.147,
+          52.39
+        ]
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

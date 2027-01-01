@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R275](pg-core-r275-price-footnote-scope.json)
+- [R275 three special lanes](pg-r275-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R274](pg-core-r274-report-scope-change.json)
 - [R274 three special lanes](pg-r274-mandatory-lane-evidence.json) — actual endpoints null.
 

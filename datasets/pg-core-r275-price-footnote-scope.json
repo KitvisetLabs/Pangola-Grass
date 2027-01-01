@@ -1,0 +1,49 @@
+{
+  "round": 275,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "141b6fda4c7c319297ee21876775674a6ed108f5",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "sources": [
+    "https://www.opsmoac.go.th/chainat-dwl-files-462991791053#page=3",
+    "https://www.opsmoac.go.th/chainat-dwl-files-471891791119#page=3"
+  ],
+  "rights": "official public citation-only",
+  "values": {
+    "fresh_kg_rai": 3000,
+    "fresh_thb_kg": [
+      1,
+      2
+    ],
+    "fresh_equivalent_thb_rai": [
+      3000,
+      6000
+    ],
+    "dry_bales_rai": [
+      50,
+      60
+    ],
+    "dry_thb_bale": [
+      80,
+      120
+    ],
+    "dry_equivalent_thb_rai": [
+      4000,
+      7200
+    ],
+    "dec": [
+      6000,
+      4000
+    ],
+    "jan": [
+      2500,
+      3600
+    ],
+    "shortfalls": [
+      500,
+      400
+    ]
+  },
+  "paid_lot": null
+}
