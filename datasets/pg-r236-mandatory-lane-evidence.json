@@ -1,0 +1,45 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "a924fdb4eb780a6bc59a6026432b909f94362463",
+  "round": 236,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R236",
+      "sources": [
+        "https://doi.org/10.1007/s42729-020-00364-1",
+        "https://paper.edu.cn/releasepaper/content/201803-63"
+      ],
+      "rights": "citation-only",
+      "shared_authors": 4,
+      "system_ratio": 5.52132701421801,
+      "prior_per_pot_ratio": 3.7,
+      "plant_fraction_later": 25.1,
+      "dataset_identity": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R236",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018782/",
+      "rights": "citation-only",
+      "pm25_g_per_kg": 8.3,
+      "pm10_g_per_kg": 9.4,
+      "n_per_mass_metric": 4,
+      "pm25_g_per_m2": 5.1,
+      "conditional_mass_kg_per_m2": 0.6144578313253011,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R236",
+      "source": "https://doi.org/10.2135/CROPSCI1972.0011183X001200020017X",
+      "rights": "citation-only",
+      "taxon": "Digitaria decumbens Stent.",
+      "developmental_groups": 2,
+      "reported_significance_level": 0.01,
+      "whole_leaf_starch_mass_fraction": null,
+      "qualified_actual": null
+    }
+  ]
+}

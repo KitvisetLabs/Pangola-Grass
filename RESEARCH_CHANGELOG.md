@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R236
+- CORE group-join bounds; AIR version lineage; FUEL Thai source mass basis; FOOD chloroplast tissue scope. [Core](datasets/pg-core-r236-nrct-group-join.json), [special](datasets/pg-r236-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R235
 - CORE conditional overlap; AIR bilingual tracer disagreement; FUEL PM nesting; FOOD matched sessions. [Core](datasets/pg-core-r235-nrct-cohort-overlap.json), [special](datasets/pg-r235-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
