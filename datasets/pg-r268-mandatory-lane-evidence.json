@@ -1,0 +1,49 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "4db317c7fca8197e1608bb31c1e643d2446274f1",
+  "round": 268,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "citation only",
+      "NI4_CT_BNF": 58.7,
+      "NI4_0N_BNF": 62.6,
+      "flooded_days": 88,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.jstage.jst.go.jp/article/lca/5/4/5_501/_pdf#page=5",
+      "rights": "citation only",
+      "gasoline_reference": [
+        1197,
+        78.4
+      ],
+      "ethanol": [
+        728.03,
+        38.66
+      ],
+      "reduction_pct": [
+        39.17878028404345,
+        50.68877551020409
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=5",
+      "rights": "citation only",
+      "minimax_weights": [
+        0,
+        0.7811704834605598,
+        0.2188295165394402
+      ],
+      "minimax_residual": 0.08430025445292622,
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}

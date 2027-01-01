@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R268
+- CORE target revisions; AIR Table9 year scope; FUEL exact Table3 comparator; FOOD minimum residual. [Core](datasets/pg-core-r268-target-revision-scope.json), [special](datasets/pg-r268-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R267
 - CORE selection/transfer request; AIR same-year modeled rate; FUEL inverse reference; FOOD point mixture infeasibility. [Core](datasets/pg-core-r267-selection-transfer-request.json), [special](datasets/pg-r267-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

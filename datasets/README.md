@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R268](pg-core-r268-target-revision-scope.json)
+- [R268 three special lanes](pg-r268-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R267](pg-core-r267-selection-transfer-request.json)
 - [R267 three special lanes](pg-r267-mandatory-lane-evidence.json) — actual endpoints null.
 

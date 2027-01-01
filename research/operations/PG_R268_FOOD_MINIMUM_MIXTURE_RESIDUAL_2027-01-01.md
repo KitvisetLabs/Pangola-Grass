@@ -1,0 +1,5 @@
+# PG-FOOD-R268 — ระยะคลาดเคลื่อนต่ำสุดของสมการน้ำตาลและไนโตรเจน
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 4db317c7fca8197e1608bb31c1e643d2446274f1 | B5 special, independent
+
+Forde et al. (1976), DOI10.1080/00288233.1976.10420980 [original Tables2/3](https://www.tandfonline.com/doi/pdf/10.1080/00288233.1976.10420980?needAccess=true#page=5), indexed, rights unresolved citation-only. R267 no common nonnegative mixture exactly. For weights x,y,z sum1, residual S=−.57−.13x+2.99z and N=.29+.51x−.94z, in percentage points. Weighted combination .94S+2.99N = .3313+1.4027x (verify coefficient arithmetic). Since max(|S|,|N|)≥(.3313+1.4027x)/3.93≥.08430025; attained at x=0, z=.86/3.93=0.21882952, y=1−z, residuals=0.08430025 each. This is model minimum tolerance for rounded means, not experimental error, true composition, starch or oxalate. Exact native paired mass and [KEBS product gate](https://qualityassurance.kebs.go.ke/standardization-mark/) plus [Kabarak booklet](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) held. No consumption, recipes or outreach; next actual matched tissue assay.
