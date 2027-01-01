@@ -1,0 +1,20 @@
+{
+  "round": 207,
+  "date_ict": "2027-01-01",
+  "parent": "ba18ae9821d0a23a1a5b2b4b42d813c19ae83f08",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R207",
+  "stream": "A",
+  "source": "https://openjicareport.jica.go.jp/pdf/12128898.pdf#page=193",
+  "source_period": "2004/05",
+  "relative_profit": [
+    1.24,
+    2.02
+  ],
+  "conditional_ratio": 1.6290322580645162,
+  "synthetic_pangola": [
+    124,
+    101
+  ],
+  "qualified_actual": null
+}

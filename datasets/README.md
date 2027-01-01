@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R207 core agronomy evidence](pg-core-r207-jica-profitability.json)
+- [R207 separate three special lanes](pg-r207-mandatory-lane-evidence.json) — qualified endpoints null.
+
 - [PG-CORE-R206 core agronomy evidence](pg-core-r206-doae-visual.json)
 - [R206 separate three special lanes](pg-r206-mandatory-lane-evidence.json) — qualified endpoints null.
 

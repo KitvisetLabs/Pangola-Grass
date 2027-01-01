@@ -1,0 +1,5 @@
+# ชีวมวลฟางมาเลเซีย: LCA ต่อวัตถุดิบไม่ใช่เชื้อเพลิงสำเร็จ
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R207 · stream B special · parent ba18ae9821d0a23a1a5b2b4b42d813c19ae83f08
+
+Firdaus, Harun, Mohd Hanafiah, Nasri 2026 Resources Conservation & Recycling229:108831 [DOI10.1016/j.resconrec.2026.108831](https://doi.org/10.1016/j.resconrec.2026.108831), [primary publisher](https://www.sciencedirect.com/science/article/pii/S0921344926000558) goal/scope and Fig3 snippets. Modeled Malaysia cradle-to-gate per1 metric tonne dry rice straw, five categories, not product-equivalent output. Open-burning GWP model 1.58E3 kgCO2e/t, conditional 1.58 kgCO2e/kg feedstock. Synthetic alternatives differing modeled impact A100/B150 per tonne but service output A1/B3 give100 vs50 per service, reverse order; no actual product efficiency. Rights not confirmed, facts only. R206 rejected mixed denominator and R183/R185 discrepancies retained. No hazardous operating details. Next same product functional unit and independent allocation, actual fuel/cost/emissions null.

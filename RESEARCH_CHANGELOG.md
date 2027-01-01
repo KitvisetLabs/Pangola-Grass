@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R207 (four distinct primary streams)
+- CORE profitability scope; AIR tracer versus total-N rankings; FUEL Malaysia feedstock LCA; FOOD KEBS permit key and next page. [Core](datasets/pg-core-r207-jica-profitability.json), [special](datasets/pg-r207-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R206 (four distinct primary streams)
 - CORE visual original scope; AIR relative abundance; FUEL incompatible regional denominators; FOOD KEBS next page and denominator discrepancy. [Core](datasets/pg-core-r206-doae-visual.json), [special](datasets/pg-r206-mandatory-lane-evidence.json). Actual endpoints held.
 
