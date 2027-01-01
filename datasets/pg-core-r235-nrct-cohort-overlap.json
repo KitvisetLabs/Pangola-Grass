@@ -1,0 +1,27 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "7650e975c668d7de5c0301c4303773f32dbf2b2a",
+  "round": 235,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "id": "PG-CORE-R235",
+  "stream": "A11",
+  "source": "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf#page=148",
+  "rights": "citation-only",
+  "management_counts": [
+    96,
+    61,
+    44,
+    37,
+    30,
+    5,
+    2
+  ],
+  "growers": 245,
+  "universe": 275,
+  "conditional_overlap": [
+    66,
+    96
+  ],
+  "paid_lot": null
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R235](pg-core-r235-nrct-cohort-overlap.json)
+- [R235 three special lanes](pg-r235-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R234](pg-core-r234-nrct-cut-interval.json)
 - [R234 three special lanes](pg-r234-mandatory-lane-evidence.json) — actual endpoints null.
 

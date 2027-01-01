@@ -1,0 +1,70 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "7650e975c668d7de5c0301c4303773f32dbf2b2a",
+  "round": 235,
+  "checked": "2027-01-01",
+  "qualified_actual": null,
+  "stream": "B5",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R235",
+      "source": "https://paper.edu.cn/releasepaper/content/201803-63",
+      "rights": "citation-only",
+      "plant_english": [
+        24.6,
+        29.9
+      ],
+      "plant_chinese": [
+        25.1,
+        30.4
+      ],
+      "system_kg_ha": [
+        11.65,
+        10.13
+      ],
+      "conditional_plant_english": [
+        2.8659,
+        3.02887
+      ],
+      "conditional_plant_chinese": [
+        2.92415,
+        3.07952
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R235",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2590174525002272",
+      "rights": "CC BY 4.0",
+      "pm10": [
+        17.3,
+        3.99
+      ],
+      "pm25": [
+        15.2,
+        3.77
+      ],
+      "fine_fraction": [
+        0.8786127167630057,
+        0.9448621553884712
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R235",
+      "source": "https://academic.oup.com/plphys/article-pdf/78/4/710/35610717/plphys_v78_4_710.pdf#page=4",
+      "rights": "citation-only",
+      "far_red_red_shared_pp": -7.3,
+      "green_red_shared_pp": [
+        -6.6,
+        0.5
+      ],
+      "red_white_shared_pp": [
+        6.3,
+        31.7,
+        33.2
+      ],
+      "qualified_actual": null
+    }
+  ]
+}

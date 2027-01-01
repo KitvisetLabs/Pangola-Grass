@@ -1,0 +1,7 @@
+# PG-BIOMASS-FUEL-R235 — ขอบเขต PM ของ LCA ฟางข้าว ไม่รวมซ้ำ
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 7650e975c668d7de5c0301c4303773f32dbf2b2a | B5 special, independent
+
+Strobel, Bezama, Gheewala, Thrän (2025), Energy Conversion and Management: X 27:101095, DOI 10.1016/j.ecmx.2025.101095, [source Table 4](https://www.sciencedirect.com/science/article/pii/S2590174525002272), CC BY 4.0 [license](https://creativecommons.org/licenses/by/4.0/) confirmed publisher link. Values and own calculations only; authors credited, no table copied. This is a published modeled ethanol study, whose background emissions inventory is itself literature-derived (not new actual emissions measured by this study).
+
+Rice straw PM10 17.30 and PM2.5 15.20 g/kg reference residue; sugarcane leaves 3.99 and 3.77 g/kg. Comparative inventory ratios 4.33584 and 4.03183. If nested same-basis fractions, fine shares 87.861% and 94.486%, residual 2.10/0.22 g/kg; but individual literature sources and consistent measurement boundaries must be established before treating residuals as standalone coarse measurements. Do not add PM2.5 to PM10. Dashes for rice straw N2O, CH4 and NOx mean unavailable/unspecified, not verified zero. No dry Pangola emissions, finished gasoline/diesel, or local product lifecycle established. Prior discrepancy holds unchanged. Next: disentangle primary inventory studies and reference mass basis, avoid product substitution claims; high-level lifecycle only, no manufacturing.
