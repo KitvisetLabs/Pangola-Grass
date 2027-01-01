@@ -1,0 +1,66 @@
+{
+  "id": "PG-R224",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R224",
+      "sources": [
+        "https://doi.org/10.1016/j.pedsph.2023.09.002",
+        "https://www.ufz.de/index.php?en=20939&pub_id=27912"
+      ],
+      "rights": "citation_only",
+      "soil_count": 27,
+      "BNF_range_kg_ha": [
+        0.66,
+        12.3
+      ],
+      "variance_partition_pct": [
+        42,
+        17,
+        13,
+        28
+      ],
+      "actual_crop_N": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R224",
+      "source": "https://www.cari-project.org/downloads?cid=1051&file=files%2Fupload_cari%2FDocuments%2FScreening+Life+Cycle+Analysis+-+Final+report.pdf#page=46",
+      "rights": "citation_only",
+      "GWP_diesel_husk": [
+        0.1909,
+        0.02352
+      ],
+      "PM_diesel_husk": [
+        0.00046,
+        0.00087
+      ],
+      "conditional_GWP_lower_pct": 87.6794133053955,
+      "conditional_PM_higher_pct": 89.13043478260869,
+      "actual_fuel": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R224",
+      "sources": [
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1226254",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1166931",
+        "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1116766/1/GUIA-DE-FORRAGEIRAS-2019-ERRATA.pdf#page=133",
+        "https://qualityassurance.kebs.go.ke/faqs/",
+        "https://doi.org/10.1002/jsfa.2740210802"
+      ],
+      "rights": "citation_only",
+      "accession_ids": [
+        "PI299601",
+        "PI196342"
+      ],
+      "identity_join": null,
+      "hunter_numeric": null,
+      "exact_product_brand_site_permit": null,
+      "outreach": false,
+      "qualified_actual": null
+    }
+  ]
+}

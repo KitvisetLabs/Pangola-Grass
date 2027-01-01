@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R224 (four distinct primary streams)
+- CORE full three-page September visual audit; AIR variance partition scope; FUEL category reversal; FOOD accession identity and Kenya/Hunter holds. [Core](datasets/pg-core-r224-dpo-september-visual.json), [special](datasets/pg-r224-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R223 (four distinct primary streams)
 - CORE monthly DPO completion scan scope; AIR modeled pool partition; FUEL partial mass denominator; FOOD catalogue and taxonomic scope. [Core](datasets/pg-core-r223-dpo-completion-scope.json), [special](datasets/pg-r223-mandatory-lane-evidence.json). Actual endpoints held.
 

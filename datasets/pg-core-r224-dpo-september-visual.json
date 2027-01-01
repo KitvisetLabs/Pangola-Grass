@@ -1,0 +1,42 @@
+{
+  "id": "PG-CORE-R224",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+  "stream": "A",
+  "sources": [
+    "https://www.dpo.go.th/รายงานผลการจัดซื้อจัด-21/",
+    "https://www.dpo.go.th/wp-content/uploads/2024/10/ประจำเดือนกันยายน.pdf",
+    "https://www.dpo.go.th/wp-content/uploads/2024/09/20240905091108712.pdf"
+  ],
+  "rights": "citation_only",
+  "order_id": "กงฟ.004/2567",
+  "sept_pdf_sha256": "7b1dad821b8d137b3a872288cf13bec2ce60aabaae7b05459a21eb7fb70043e9",
+  "visual_pages": 3,
+  "visual_row_ranges": [
+    [
+      1,
+      9
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      18,
+      26
+    ]
+  ],
+  "visual_rows": 26,
+  "target_match": false,
+  "negative_quantity_collision": {
+    "row": 7,
+    "quantity": 48000,
+    "unit": "L",
+    "product": "gasoline",
+    "price_THB": 2316336
+  },
+  "aug_rows": 7,
+  "accepted_kg": null,
+  "paid_amount": null,
+  "qualified_actual": null
+}
