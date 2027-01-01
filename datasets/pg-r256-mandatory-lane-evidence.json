@@ -1,0 +1,57 @@
+{
+  "round": 256,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "1e1b857c5cf32a4af42fc15c656ba0a1fcb13b24",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1186/s12284-025-00766-8",
+      "rights": "CC BY-NC-ND4 citation only",
+      "root_activity_reported": [
+        1.1,
+        3.17,
+        5.76,
+        4.85
+      ],
+      "differences": [
+        2.07,
+        -0.91
+      ],
+      "conditional_difference_in_differences": 2.98,
+      "paired_sample": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://un-csam.org/sites/default/files/2020-12/3.%20PPT_IRRI_Dr.%20Hung.pdf#page=25",
+      "rights": "citation only unverified",
+      "attributed_data_year": 2016,
+      "matched_control_labels": 5,
+      "paddy": 10.2,
+      "ghge": 7.3,
+      "ratio": 0.7156862745098039,
+      "independent_replication": false,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://doi.org/10.1071/AR9730875",
+      "rights": "copyright CSIRO citation only",
+      "pooled_1973_purity": [
+        0.78,
+        0.93
+      ],
+      "species_1975_purity": [
+        0.74,
+        0.95
+      ],
+      "conditional_context_count": 15,
+      "native_starch": null,
+      "wet_dry_pair": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

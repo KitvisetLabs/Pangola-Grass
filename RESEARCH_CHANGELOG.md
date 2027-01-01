@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R256
+- CORE FY68/FY70 market plan scope, AIR cultivar-specific opposed activity, FUEL early slide lineage, FOOD pooled vs species-specific fraction purity. [Core](datasets/pg-core-r256-market-comparator.json), [special](datasets/pg-r256-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R255
 - CORE FY70 market program, AIR microbial richness and BNF ranks, FUEL linked book chapter boundary, FOOD actual leaf/stem fraction purity. [Core](datasets/pg-core-r255-market-program.json), [special](datasets/pg-r255-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

@@ -1,0 +1,5 @@
+# PG-CORE-R256 — เปรียบเทียบโครงการตลาดอินทรีย์คนละปี
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 1e1b857c5cf32a4af42fc15c656ba0a1fcb13b24 | A11 original
+
+DLD [FY2568 project manual printed26/PDF29](https://product.dld.go.th/images/Manual/2568/manual_2568.pdf#page=29) actual visual table, cite official source only; reuse license unverified. FY68 same planned total190400 THB and 30 people as R255 FY70, but provinces Surin, Chiang Mai, Phetchaburi vs Nakhon Pathom, Kalasin, Mae Hong Son: overlap0 of6 named provinces. The three product research centers remain Pathum Thani, Mahasarakham and Chiang Mai. Provincial seminar allocations FY68 1300+1300+1400=4000; FY70 1200+1200+1600=4000; same total despite different recipients. Shared three centers each30000; six group-years and 60 planned participant places across FY68/70 are not 60 distinct individuals. Equal budget/targets not equal actual disbursement or payout, no Pangola linkage; exact paid lot and actual renewal null. Next source realized individual/aggregate program outcomes, signed receipt/decision, no contact.

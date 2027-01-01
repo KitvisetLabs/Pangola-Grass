@@ -1,0 +1,5 @@
+# PG-FOOD-R256 — ความบริสุทธิ์เฉลี่ยหลายชนิดไม่แทนหญ้าแพงโกล่า
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 1e1b857c5cf32a4af42fc15c656ba0a1fcb13b24 | B5 special, independent
+
+Laredo & Minson 1973 [CSIRO publisher DOI](https://doi.org/10.1071/AR9730875), primary abstract, copyright author(s)/employer and journal CSIRO; citation only, Table-specific full text not accessible. Across five grasses including D.decumbens, each at three growth stages, mean leaf-labelled purity78%, stem-labelled93%. Conditional nominal opposite fractions22%,7%; R255 1975 specific D.decumbens 56-day fractions74%/95%, nominal impurities26%/5%. Differences +4/−2 percentage points compare pooled 1973 with one species/age 1975, not evidence purity improved or worsened, no binary mixture correction. Potential 5×3=15 species-age contexts, not replicate sample count. Exact native leaf/stem wet/dry starch assay still absent; Kenyan product/brand/site permit remains null. No recipes, ingestion, outreach. Next exact primary tissue assay or authorized permit publication.

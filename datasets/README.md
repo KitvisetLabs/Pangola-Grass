@@ -1,5 +1,8 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R256](pg-core-r256-market-comparator.json)
+- [R256 three special lanes](pg-r256-mandatory-lane-evidence.json) — actual endpoints null.
+
 - [PG-CORE-R255](pg-core-r255-market-program.json)
 - [R255 three special lanes](pg-r255-mandatory-lane-evidence.json) — actual endpoints null.
 

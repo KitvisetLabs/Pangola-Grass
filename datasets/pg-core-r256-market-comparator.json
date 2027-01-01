@@ -1,0 +1,42 @@
+{
+  "round": 256,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "1e1b857c5cf32a4af42fc15c656ba0a1fcb13b24",
+  "qualified_actual": null,
+  "id": "PG-CORE",
+  "source": "https://product.dld.go.th/images/Manual/2568/manual_2568.pdf#page=29",
+  "rights": "official public citation only",
+  "visual": true,
+  "fy68": {
+    "budget": 190400,
+    "target": 30,
+    "provinces": [
+      "Surin",
+      "Chiang Mai",
+      "Phetchaburi"
+    ],
+    "seminar": [
+      1300,
+      1300,
+      1400
+    ]
+  },
+  "fy70": {
+    "budget": 190400,
+    "target": 30,
+    "provinces": [
+      "Nakhon Pathom",
+      "Kalasin",
+      "Mae Hong Son"
+    ],
+    "seminar": [
+      1200,
+      1200,
+      1600
+    ]
+  },
+  "overlap": 0,
+  "actual_paid_lot": null,
+  "renewal": null
+}
