@@ -1,0 +1,5 @@
+# PG-CORE-R260 — ประกาศอบรม GAP สองจังหวัดเหตุการณ์เดียว
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent fdf9392033583a6f47945dd4d2b4cb535e46f9ae | A11 original
+
+DLD [Ang Thong meeting p15](https://region1.dld.go.th/images/ant/dld-c/2569/1/R125699.pdf#page=15) and [Lopburi DLD-C meeting p6](https://region1.dld.go.th/images/lbr/news-lbr/DLDC/1.69/reportDLD-C4.69.pdf#page=6), public official citations only, reuse rights unverified. Both refer Chainat Animal Nutrition R&D center Pangola/forage GAP training dated 10 March 2026. Ang Thong gives Pathum Thani and hybrid format; Lopburi gives planned applicant name forwarding by 30 Jan 2026. Date gap39 days, no personal participant data acquired. Distinct notices of likely same event, not two classes or participant cohorts, and GAP training not organic certification decision. No confirmed attendance/actual purchase/disbursement. Next verify public post-event completion and actual anonymously matched acceptance/payment. No contact or enrollment.

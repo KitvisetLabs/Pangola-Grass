@@ -1,0 +1,20 @@
+{
+  "round": 260,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "fdf9392033583a6f47945dd4d2b4cb535e46f9ae",
+  "qualified_actual": null,
+  "id": "PG-CORE",
+  "sources": [
+    "https://region1.dld.go.th/images/ant/dld-c/2569/1/R125699.pdf#page=15",
+    "https://region1.dld.go.th/images/lbr/news-lbr/DLDC/1.69/reportDLD-C4.69.pdf#page=6"
+  ],
+  "rights": "official public citation only",
+  "planned_event": "2026-03-10",
+  "planned_registration_deadline": "2026-01-30",
+  "gap_days": 39,
+  "event_count_hypothesis": 1,
+  "actual_attendance": null,
+  "paid_lot": null,
+  "renewal": null
+}

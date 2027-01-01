@@ -1,0 +1,72 @@
+{
+  "round": 260,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "fdf9392033583a6f47945dd4d2b4cb535e46f9ae",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://doi.org/10.1186/s12284-025-00766-8",
+      "rights": "CC BY-NC-ND4 citation only",
+      "stage_DAT": 76,
+      "cultivars": 2,
+      "fertilization_categories": 2,
+      "conditional_groups": 4,
+      "conditional_roots": 12,
+      "conditional_subsamples": 36,
+      "accession_labels_conditional": 35,
+      "individual_mass": null,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://doi.org/10.1038/s41598-020-76639-5",
+      "primary_table": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7666140/pdf/#page=9",
+      "rights": "CC BY4",
+      "wet_net": [
+        81.69999999999993,
+        -50.799999999999955
+      ],
+      "dry_net": [
+        962.6999999999999,
+        747.4000000000001
+      ],
+      "printed_dry": [
+        962.7,
+        747.5
+      ],
+      "conditional_net_ratio": [
+        1.157230436350523,
+        0.8315531820204718
+      ],
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/PDFs/2009%20issue%20pdfs/Vol_43_02_2009_p73_78.pdf#page=1",
+      "rights": "citation only license unverified",
+      "species": "Pennisetum purpureum (not Pangola)",
+      "soluble": [
+        15.2,
+        14.9
+      ],
+      "insoluble": [
+        11.1,
+        12
+      ],
+      "total": [
+        26.3,
+        26.8
+      ],
+      "conditional_soluble_fraction": [
+        0.5779467680608364,
+        0.5559701492537313
+      ],
+      "transfer_to_pangola": null,
+      "starch": null,
+      "permit": null,
+      "qualified_actual": null
+    }
+  ]
+}

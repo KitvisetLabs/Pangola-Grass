@@ -1,0 +1,5 @@
+# PG-AIR-N-R260 — โครงสร้างตัวอย่างรากและแปลงซ้อนกัน
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent fdf9392033583a6f47945dd4d2b4cb535e46f9ae | B5 special, independent
+
+Liu/Cao et al. 2025 [primary DOI](https://doi.org/10.1186/s12284-025-00766-8), [primary methods PDF3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11909318/pdf/#page=3), CC BY-NC-ND4 citation only. Methods state heading-stage 76 DAT plant samples, three parallel plots and at least three individual roots, with subsamples associated with the tracer/control groups; no exact root ID map. 2 cultivars × 2 fertilization categories=4 groups; hypothetical 3 roots/group gives12 root identifiers, and 3 assay subsamples/root gives36 measurement units, not 36 independent roots or 35 accession labels from R259. Plot and plant counts cannot be inferred as full factorial; distinct scopes. ENA public metadata lookup failed, no sequence content retrieved. R258 count discrepancy retained. No raw dry mass or actual crop nitrogen retained; no operational steps, no contact. Next public S4 sample identifiers or new primary biological tracer.
