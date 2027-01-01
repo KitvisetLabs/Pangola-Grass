@@ -1,0 +1,69 @@
+{
+  "round": 211,
+  "date_ict": "2027-01-01",
+  "parent": "c61afb004657221af34ff3df08ee85050af09bc7",
+  "research_owner": "Kanutsanan Pongpanna",
+  "stream": "B",
+  "lanes": [
+    {
+      "id": "PG-AIR-N-R211",
+      "doi": "10.1016/j.soilbio.2026.110165",
+      "rates": [
+        0.33,
+        0.05,
+        0.07,
+        0.13,
+        0.14
+      ],
+      "reported_plus_minus": [
+        0.13,
+        0.02,
+        0.01,
+        0.08,
+        0.03
+      ],
+      "equal_stage_mean": 0.144,
+      "synthetic_weighted_mean": 0.10875000000000001,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL-R211",
+      "doi": "10.1016/j.biortech.2016.12.082",
+      "GWP_avoided": [
+        1471,
+        1023
+      ],
+      "acidification_avoided": [
+        15,
+        3.4
+      ],
+      "photochemical_avoided": [
+        6.7,
+        7.1
+      ],
+      "photochemical_unit_hold": true,
+      "qualified_actual": null
+    },
+    {
+      "id": "PG-FOOD-R211",
+      "source": "Antwi1977 Ghana J agric Sci10:117–120 Table1",
+      "pure_mixed_protein": [
+        10.1,
+        12.4
+      ],
+      "pure_mixed_soluble": [
+        3.8,
+        2.9
+      ],
+      "pure_mixed_forage_digestibility": [
+        51.1,
+        51.6
+      ],
+      "hunter_value": null,
+      "kenya_approval": null,
+      "register_display": 70,
+      "register_total": 37008,
+      "qualified_actual": null
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R211 (four distinct primary streams)
+- CORE Chainat area and bound; AIR new rice stage tracer rates; FUEL net category ranks and unit discrepancy; FOOD Antwi analyte ranks and Kenya/Hunter holds. [Core](datasets/pg-core-r211-chainat-area-value.json), [special](datasets/pg-r211-mandatory-lane-evidence.json). Actual endpoints held.
+
 ## 2027-01-01 ICT R210 (four distinct primary streams)
 - CORE accounting rank sensitivity; AIR carbon pool; FUEL Thai/Malaysia LCA scope; FOOD Antwi pairwise evidence and Kenya/Hunter holds. [Core](datasets/pg-core-r210-jica-accounting.json), [special](datasets/pg-r210-mandatory-lane-evidence.json). Actual endpoints held.
 

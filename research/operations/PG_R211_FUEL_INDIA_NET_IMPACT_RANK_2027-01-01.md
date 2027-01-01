@@ -1,0 +1,5 @@
+# ฟางชีวมวล: อันดับผลกระทบสุทธิใน LCA อินเดีย
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · PG-BIOMASS-FUEL-R211 · stream B special · parent c61afb004657221af34ff3df08ee85050af09bc7
+
+Soam et al.2017 Bioresource Technology228:89–98 [DOI10.1016/j.biortech.2016.12.082](https://doi.org/10.1016/j.biortech.2016.12.082), [author abstract PubMed](https://pubmed.ncbi.nlm.nih.gov/28056373/), [publisher](https://www.sciencedirect.com/science/article/pii/S0960852416317606). Modeled 1t straw with distinct services electricity/biogas, GWP avoided1471/1023 kgCO2e difference448; acidification avoided15/3.4 kgSO2e difference11.6; photochemical oxidation avoided6.7/7.1 difference−.4 (opposite rank). Abstract labels C2H6-equivalent vs methods C2H4-equivalent; preserve unit discrepancy, no correction selected. Rights unknown, facts only. No production details, no liquid gasoline/diesel equivalence, actual fuel null. Next original table/figure and exact category label, product-equivalent inventory.

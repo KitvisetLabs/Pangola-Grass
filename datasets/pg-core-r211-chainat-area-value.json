@@ -1,0 +1,24 @@
+{
+  "round": 211,
+  "date_ict": "2027-01-01",
+  "parent": "c61afb004657221af34ff3df08ee85050af09bc7",
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "PG-CORE-R211",
+  "stream": "A",
+  "source": [
+    "https://www.opsmoac.go.th/chainat-dwl-files-431491791991#page=12",
+    "https://www.opsmoac.go.th/chainat-dwl-files-471491791963#page=84"
+  ],
+  "area": [
+    2278,
+    2592
+  ],
+  "difference": 314,
+  "relative_change": 0.13784021071115013,
+  "production_lower_bounds": [
+    5066,
+    5056
+  ],
+  "actual_production_change": null,
+  "qualified_actual": null
+}
