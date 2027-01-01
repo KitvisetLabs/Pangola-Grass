@@ -1,0 +1,5 @@
+# PG-FOOD-R271 — การกู้คืนการวัดออกซาเลตละลายคนละเมทริกซ์กับแพงโกล่า
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 69ddfed91975002c97bb0baf9e01592c34255070 | B5 special, independent
+
+Miyazaki, Yamanaka & Guruge (2003) J Vet Diagn Invest 15:480–483, DOI10.1177/104063870301500516 [original publisher p3](https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3), rights unresolved citation-only. Guinea grass sample1 oxalate recovery96.4%/99.8%, RSD5.3%/3.4% at .5%/5% spikes (n3). Lower relative RSD at high level but conditional absolute spread .0265/.17 percentage points if applied to nominal levels; rank reverses, not measured actual Pangola uncertainty. Matrix guinea, not Pangola; soluble analyte distinct from R270 total oxalate. No assay procedure, consumption or recipe. Kenya [Kabarak booklet](https://kabarak.ac.ke/images/downloads/graduation/graduation_booklet_2023.pdf#page=9) and [KEBS](https://qualityassurance.kebs.go.ke/standardization-mark/) permit gate not verified. Paired native mass/starch and actual safety null. Next validated Pangola sample-level assay and exact permit, no outreach.

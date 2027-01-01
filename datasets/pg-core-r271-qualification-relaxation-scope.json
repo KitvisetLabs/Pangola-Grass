@@ -1,0 +1,17 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "69ddfed91975002c97bb0baf9e01592c34255070",
+  "round": 271,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://planning.dld.go.th/images/File/report/report148.pdf#page=14",
+  "rights": "citation only",
+  "eligibility_years": 5,
+  "targets_rai": [
+    48000,
+    44000
+  ],
+  "approved_waiver": null,
+  "actual_paid_lot": null
+}

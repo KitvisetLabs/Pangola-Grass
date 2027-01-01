@@ -1,0 +1,61 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "69ddfed91975002c97bb0baf9e01592c34255070",
+  "round": 271,
+  "checked_ict": "2027-01-01",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "citation only",
+      "DM_t_ha": [
+        0.59,
+        0.39
+      ],
+      "N_kg_ha": [
+        9.19,
+        6.3
+      ],
+      "conditional_N_g_kg": [
+        15.576271186440678,
+        16.153846153846153
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0959652618337351",
+      "rights": "citation only",
+      "economic_order_ranks": [
+        3,
+        5,
+        4,
+        1,
+        2
+      ],
+      "rho": -0.6,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://journals.sagepub.com/doi/pdf/10.1177/104063870301500516#page=3",
+      "rights": "citation only",
+      "matrix": "guinea grass",
+      "recovery_pct": [
+        96.4,
+        99.8
+      ],
+      "relative_sd": [
+        5.3,
+        3.4
+      ],
+      "conditional_spread_pp": [
+        0.0265,
+        0.17
+      ],
+      "actual_native_starch": null,
+      "actual_qualified_food": null
+    }
+  ]
+}
