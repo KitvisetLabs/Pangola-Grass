@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R233
+- CORE NRCT area weighting gate; AIR preprint partition and precision; FUEL regional residual discrepancy; FOOD primary TableI starch and export ratios. [Core](datasets/pg-core-r233-nrct-area-weighting.json), [special](datasets/pg-r233-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R232
 - CORE NRCT group means; AIR direct tracer interaction contrast; FUEL straw availability boundary discrepancy; FOOD primary TableIII leaf starch rates. [Core](datasets/pg-core-r232-nrct-group-means.json), [special](datasets/pg-r232-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

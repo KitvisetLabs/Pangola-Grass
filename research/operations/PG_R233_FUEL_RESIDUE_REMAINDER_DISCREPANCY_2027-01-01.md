@@ -1,0 +1,4 @@
+# PG-BIOMASS-FUEL-R233 — ยอดคงเหลือฟางตามภูมิภาคและขอบเขตพื้นที่ไม่สอดคล้อง
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT · parent f80e0d46a70d99bf84aea3efea3ef6e854b9ef2a
+
+Cheewaphongphan et al 2018 [primary §3.5 and Table7](https://www.mdpi.com/1996-1073/11/2/270), DOI10.3390/en11020270 CC BY4.0. Historical modeled net residue3.85Mt, Table7 nationwide categorized amount3.52Mt in stated boundary; conditional difference .33Mt consistent prose residual. However listed regional residuals .22+.16+.11+.04=.53Mt, exceeds prose .33 by .20Mt; not explained by displayed rounding. Table6 national fuel demand12.12Mt and Table7 3.52Mt ratio29.04% (printed29.0%). Distinct reconciliation from R232 12.05/11 intermediate availability discrepancy. No actual supply, liquid fuel, operational details or emissions qualification. Next verify source figure and corrected regional subtotal or separate dataset source, then product-level high-level LCA.
