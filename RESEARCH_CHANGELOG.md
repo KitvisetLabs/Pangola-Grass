@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R267
+- CORE selection/transfer request; AIR same-year modeled rate; FUEL inverse reference; FOOD point mixture infeasibility. [Core](datasets/pg-core-r267-selection-transfer-request.json), [special](datasets/pg-r267-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R266
 - CORE historical support plan; AIR Table11 plot scope; FUEL historical residue cost; FOOD DMD weight control. [Core](datasets/pg-core-r266-support-target-scope.json), [special](datasets/pg-r266-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
