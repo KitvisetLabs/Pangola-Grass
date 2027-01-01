@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R285
+- CORE independent Si Sawat aid event; AIR HO2 total rounding hold; FUEL transport-excluded comparative LCA; FOOD native starch rate acclimation, not absolute mass. R280 correction unchanged. [Core](datasets/pg-core-r285-si-sawat-aid-bale-count.json), [special](datasets/pg-r285-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R284
 - CORE matched species and aid bales, not payment; AIR rounded table differences; FUEL unmatched marginal intervals; FOOD separate assay/ranking cohorts. R280 correction unchanged. [Core](datasets/pg-core-r284-kanchanaburi-aid-matched-bales.json), [special](datasets/pg-r284-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

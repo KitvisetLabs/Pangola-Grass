@@ -1,0 +1,51 @@
+{
+  "round": 285,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0624845575f232c6f02cb5e8bd3cbce66085b3c6",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-01",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "pools": [
+        5227,
+        5213,
+        4973
+      ],
+      "components": [
+        240,
+        14
+      ],
+      "recomputed_total": 254,
+      "printed_total": 253,
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.mdpi.com/1996-1073/19/16/3772",
+      "rights": "CC BY 4.0",
+      "rice_straw_gwp": 12.71,
+      "microalgae_gwp": 11.32,
+      "difference": 1.39,
+      "ratio": 1.122791519434629,
+      "farm_transport_excluded": true,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://academic.oup.com/aob/article-abstract/46/6/739/190270",
+      "rights": "citation-only; unverified",
+      "evidence": "next-day acclimation reported",
+      "synthetic_sums": [
+        2,
+        4
+      ],
+      "absolute_native_mass": null,
+      "food_clearance": null,
+      "actual": null,
+      "R280_correction": "B1 starch+pectic, not isolated starch"
+    }
+  ]
+}
