@@ -1,0 +1,102 @@
+{
+  "round": 277,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "5e08bdd10b8ae27353149c49f135b0bcbd500fb6",
+  "qualified_actual": null,
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "values": {
+        "year": [
+          2023,
+          2024
+        ],
+        "CT_grain": [
+          5.43,
+          5.26
+        ],
+        "CT_N": [
+          88.1,
+          105.1
+        ],
+        "zeroN_grain": [
+          3.8,
+          4.06
+        ],
+        "zeroN_N": [
+          62.7,
+          61.7
+        ],
+        "CT_ratio": [
+          16.224677716390424,
+          19.980988593155892
+        ],
+        "zeroN_ratio": [
+          16.5,
+          15.197044334975372
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://link.springer.com/article/10.1007/s10333-012-0332-4",
+      "rights": "CC BY 2.0",
+      "values": {
+        "first_step_fraction": [
+          0.75,
+          0.85
+        ],
+        "later_fraction": [
+          0.15,
+          0.25
+        ],
+        "total_to_first_ratio": [
+          1.1764705882352942,
+          1.3333333333333333
+        ]
+      },
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "sources": [
+        "https://www.nutritionmodels.com/documents/CNCPS5manual.pdf#page=127",
+        "https://nutritionmodels.com/documents/tutorials/LRNS_dual-purpose_cow.pdf#page=4"
+      ],
+      "rights": "citation-only",
+      "values": {
+        "fresh_mexico": {
+          "DM_pct": 26.8,
+          "NSC_pct_DM": 13.5,
+          "CP": 8.9,
+          "fat": 2.4,
+          "ash": 8.6,
+          "unavailable_NDF": 12.5,
+          "available_NDF": 54.1
+        },
+        "NRC_tabular": {
+          "DM_pct": 21,
+          "NSC_pct_DM": 13.2,
+          "CP": 9.1,
+          "fat": 2.3,
+          "ash": 7.6,
+          "unavailable_NDF": 19.2,
+          "available_NDF": 48.7
+        },
+        "fresh_NSC_g_kg_asfed": 36.18,
+        "NRC_NSC_g_kg_asfed": 27.72,
+        "recomputed_NSC_pct_DM": [
+          13.5,
+          13.1
+        ],
+        "actual_starch": null
+      },
+      "actual": null,
+      "permit": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "round": 277,
+  "checked": "2027-01-01 ICT",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "5e08bdd10b8ae27353149c49f135b0bcbd500fb6",
+  "qualified_actual": null,
+  "lane": "PG-CORE",
+  "source": "https://www.opsmoac.go.th/yala-dwl-files-481191791844#page=12",
+  "rights": "official public citation-only",
+  "values": {
+    "selection_day": "2568-02-05",
+    "reported_planting_done": "2568-02-17",
+    "training_done": "2568-02-27",
+    "selection_to_plant_days": 12,
+    "plant_to_training_days": 10,
+    "target_rai": 10,
+    "forecast_kg_rai": 2000,
+    "conditional_forecast_kg": 20000,
+    "actual_kg": null
+  },
+  "paid_lot": null
+}

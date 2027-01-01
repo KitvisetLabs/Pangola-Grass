@@ -1,0 +1,5 @@
+# PG-CORE-R277 — ยะลา รายงานปลูกเสร็จแยกจากน้ำหนักเก็บเกี่ยว
+
+2027-01-01 ICT | Research-owner: Kanutsanan Pongpanna | parent 5e08bdd10b8ae27353149c49f135b0bcbd500fb6 | A11 original
+
+[Yala official meeting packet p12](https://www.opsmoac.go.th/yala-dwl-files-481191791844#page=12) indexed public source citation-only, rights unverified; previous p11 target 2×5rai. Reported forage planting completed17 February2568, 12d after visit5 Feb; training completed27 Feb, 10d later. Forecast first harvest around3 months and 2000 kg/rai; if all 10rai applies, 20,000kg projected, not actual, weight basis unspecified, species allocation not provided. Thus actual planting event reported but not exact Pangola tonnage, receipt, sale or paid lot; no outreach. Next public harvest and acceptance/settlement documents with matching plot and date.

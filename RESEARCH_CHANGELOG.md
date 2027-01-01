@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-01 ICT R277
+- CORE Yala reported planting vs forecast, AIR grain yield ratio, FUEL ripple horizon, FOOD recovered Cornell NSC source table not isolated starch. [Core](datasets/pg-core-r277-yala-completion-forecast.json), [special](datasets/pg-r277-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
+
 ## 2027-01-01 ICT R276
 - CORE Yala pilot scope, AIR control straw partition, FUEL displacement denominator, FOOD native starch basis source lead. [Core](datasets/pg-core-r276-yala-pilot-scope.json), [special](datasets/pg-r276-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 
