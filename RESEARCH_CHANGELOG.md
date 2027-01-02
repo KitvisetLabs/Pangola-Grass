@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R304
+- CORE named Pangola aid; AIR duration quotient; FUEL historical energy range; FOOD spinach ratios; CARBON issuer identity and feed matrix negative control. [Core](datasets/pg-core-r304-wang-yen-pangola-aid-scope.json), [special](datasets/pg-r304-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r304-dss-sut-scope-negative-control.json). No actual endpoints.
+
 ## 2027-01-02 ICT R303
 - CORE distinct aid event; AIR duration denominator; FUEL historical cost spread; FOOD spinach leaf comparator; CARBON SUT general charcoal/biomass matrix and exact accreditation scope held. [Core](datasets/pg-core-r303-chorakhe-aid-scope.json), [special](datasets/pg-r303-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r303-sut-char-matrix-accreditation-scope.json). No actual endpoints.
 

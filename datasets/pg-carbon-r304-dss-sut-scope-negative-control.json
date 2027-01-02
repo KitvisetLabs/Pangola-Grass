@@ -1,0 +1,23 @@
+{
+  "round": 304,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "3665966e0da6001d297f28df4ad872f3cde5a813",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://bla.dss.go.th/lab-accredited/en/accreditation/testing_laboratories",
+  "rights": "Official DSS identification facts citation-only",
+  "issuer_row": 15,
+  "accreditation_no": "Testing-0023",
+  "issuer_branches": 2,
+  "provider_scope_extension_news": "https://analytical.sut.ac.th/news.php",
+  "provider_review_date": "2026-02-20",
+  "reviewed_extension_feed_moisture_ash": true,
+  "provider_issue14_2026_04_28_reported_scope_count": 28,
+  "actual_char_CHNS_scope": null,
+  "actual_local_lot": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Locate exact issuer certificate annex and matrix/method range, no contact/purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
