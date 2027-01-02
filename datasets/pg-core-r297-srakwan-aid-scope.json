@@ -1,0 +1,17 @@
+{
+  "round": 297,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "ec4f56cf1f103170530a2d455d0669405f12a260",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://orgweb.ldd.go.th/main_org_news_detail?ORG_ID=10023&REC_ID=31749",
+  "rights": "Official LDD facts citation-only",
+  "date": "2026-10-08",
+  "place": "Sa Khwan, Sa Kaeo",
+  "reported_pangola_t": 4.5,
+  "recipients": 20,
+  "conditional_kg_per_recipient": 225,
+  "actual_paid_lot": null,
+  "next": "Exact anonymized delivered/accepted quantities and payment."
+}

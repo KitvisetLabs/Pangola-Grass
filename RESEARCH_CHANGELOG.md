@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R297
+- CORE Sa Khwan aid; AIR straw N denominator; FUEL lifecycle boundary reversal; FOOD dry/area ranking; CARBON commercial grade basis comparator, no buyer or eligibility. [Core](datasets/pg-core-r297-srakwan-aid-scope.json), [special](datasets/pg-r297-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r297-commercial-graphene-grade-basis.json). No actual endpoints.
+
 ## 2027-01-02 ICT R296
 - CORE conditional value decomposition; AIR crop partition boundary; FUEL temporal metric distinctions; FOOD corn leaf comparator; CARBON rice straw few-layer graphene reported carbon loss and impurity different bases. [Core](datasets/pg-core-r296-reserve-counterfactual-value.json), [special](datasets/pg-r296-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r296-rice-straw-graphene-qualification-gap.json). No actual endpoints.
 

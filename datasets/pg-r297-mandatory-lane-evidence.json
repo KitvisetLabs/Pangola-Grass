@@ -1,0 +1,75 @@
+{
+  "round": 297,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "ec4f56cf1f103170530a2d455d0669405f12a260",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Table5 2024 HO1",
+      "aboveground_N": [
+        82.2,
+        76.2
+      ],
+      "straw_N": [
+        23.6,
+        24
+      ],
+      "conditional_straw_shares": [
+        0.2871046228710462,
+        0.31496062992125984
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Matched component masses and direct atmospheric tracer.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=11",
+      "rights": "CC BY4",
+      "reference": "Röder et al 2024 section4.1/4.3",
+      "initial_reductions_pct": {
+        "burning": 18,
+        "incorporation": 39
+      },
+      "extended_pct_intervals": {
+        "burning": [
+          63,
+          68
+        ],
+        "incorporation": [
+          55,
+          63
+        ]
+      },
+      "actual_finished_fuel": null,
+      "next": "Independent matched finished-fuel LCA product basis only.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 copyright citation-only",
+      "reference": "Chatterton and Silvius Table2 p143 control groups",
+      "Pangola_dry_area": [
+        8.6,
+        23.3
+      ],
+      "corn_dry_area": [
+        6.8,
+        24
+      ],
+      "differences": [
+        1.8,
+        -0.7
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native authenticated fresh/dry paired mass; exact KEBS permit no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}

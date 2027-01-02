@@ -1,0 +1,27 @@
+{
+  "round": 297,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "ec4f56cf1f103170530a2d455d0669405f12a260",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://nanotechenergy.com/graphene-products/graphene-powder/ultra-graphene-powder/",
+  "rights": "2026 manufacturer all rights reserved, citation-only facts",
+  "commercial_grade": "Nanotech Ultra Graphene Powder",
+  "elemental_C_wt_pct": [
+    85,
+    88
+  ],
+  "surface_XPS_C_at_pct": 96.5,
+  "ash_at_pct_upper_strict": 0.5,
+  "secondary_source": "https://www.graphite-shop.com/media/products/TDS%20Standard%20Graphene%20Nanoplatelets%20PG6350%20V2-1.pdf#page=1",
+  "secondary_grade": "ProGraphite PG6350 v2.1 15 Nov 2023",
+  "secondary_reported_carbon_pct": 99,
+  "secondary_reported_ash_upper_pct": 1,
+  "secondary_basis": "not explicitly declared in TDS",
+  "actual_local_assay": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Exact buyer acceptance limits and analytical basis independently documented; no outreach or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
