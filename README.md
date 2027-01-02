@@ -81,6 +81,14 @@
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R311 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R311](research/operations/PG_CORE_R311_DON_SALAEP_RESERVE_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R311](research/operations/PG_R311_AIR_N_NI4_OM1_POOL_SCOPE_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R311](research/operations/PG_R311_FUEL_CO_PRODUCT_RATIO_SCOPE_2027-01-02.md)
+- [PG-FOOD-R311](research/operations/PG_R311_FOOD_RESPONSE_RATIO_OF_RATIOS_2027-01-02.md)
+- [PG-CARBON-R311](research/operations/PG_CARBON_R311_HISTORICAL_CATALOG_DESCRIPTOR_2027-01-02.md)
+- [Core data](datasets/pg-core-r311-don-salaep-reserve-scope.json); [special lanes](datasets/pg-r311-mandatory-lane-evidence.json); [additive carbon](datasets/pg-carbon-r311-historical-catalog-descriptor.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R310 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R310](research/operations/PG_CORE_R310_HUAI_KHAYENG_RESERVE_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R310](research/operations/PG_R310_AIR_N_NI4_RS_ROUNDING_HOLD_2027-01-02.md)

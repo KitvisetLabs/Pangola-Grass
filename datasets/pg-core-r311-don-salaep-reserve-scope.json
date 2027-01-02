@@ -1,0 +1,18 @@
+{
+  "round": 311,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "73c9c68708dfe574a27ac63f2111b60a907197ff",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/images/knr/DLD-C2569/DLD-C2569-1/picreportAction9.pdf#page=1",
+  "rights": "DLD official report; numerical facts and citation only",
+  "date_be": "2569-02-13",
+  "reserve_kg": 5000,
+  "beneficiary_reports": 15,
+  "cattle": 398,
+  "kg_per_reported_beneficiary": 333.3333333333333,
+  "kg_per_reported_cattle": 12.56281407035176,
+  "actual_payment": null,
+  "next": "Find anonymous matched stock movement and paid settlement; do not treat intended beneficiaries as deliveries."
+}

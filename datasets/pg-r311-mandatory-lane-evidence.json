@@ -1,0 +1,96 @@
+{
+  "round": 311,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "73c9c68708dfe574a27ac63f2111b60a907197ff",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0; attribution",
+      "doi": "10.3390/agriculture16020239",
+      "table": 11,
+      "site": "NI4-OM1",
+      "pool_kgN_ha": [
+        5726,
+        5514,
+        5205
+      ],
+      "printed_contributions": [
+        309,
+        212,
+        521
+      ],
+      "recomputed": [
+        309,
+        212,
+        521
+      ],
+      "printed_percent": [
+        5.39,
+        3.71,
+        9.1
+      ],
+      "recomputed_percent": [
+        5.396437303527768,
+        3.7024100593782743,
+        9.098847362906042
+      ],
+      "actual_tracer": null,
+      "next": "Seek matched unrounded simulation outputs and independent crop-source tracer.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2213138821005580",
+      "rights": "Publisher open access Creative Commons; exact license unconfirmed, facts/citation only",
+      "doi": "10.1016/j.seta.2021.101546",
+      "model_year": "2030–31 benchmark",
+      "pathway_labels": [
+        "DA",
+        "SE"
+      ],
+      "ethanol_million_L": [
+        10547,
+        11165
+      ],
+      "surplus_electricity_GWh": [
+        5295,
+        6928
+      ],
+      "aggregate_kWh_per_L": [
+        0.5020384943585854,
+        0.6205105239587998
+      ],
+      "relative_co_product_ratio": 1.2359819633981985,
+      "actual_qualified_fuel": null,
+      "next": "Check original allocation boundaries and independent product-grade source; do not interpret aggregate quotient as measured process metric.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 journal copyright; indexed original text, facts and citation only",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x",
+      "table": 2,
+      "printed_sugarbeet_rate_ratio": [
+        4.79,
+        2.56
+      ],
+      "printed_sugarbeet_content_ratio": [
+        1.6,
+        1.27
+      ],
+      "rate_to_content_ratio": [
+        2.99375,
+        2.015748031496063
+      ],
+      "cross_basis_relative_ratio": 1.4851806640625,
+      "actual_paired_native_mass": null,
+      "food_clearance": null,
+      "next": "Find authenticated independent paired native starch mass and exact KEBS product-brand-site permit.",
+      "qualified_actual": null
+    }
+  ]
+}
