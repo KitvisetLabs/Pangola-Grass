@@ -1,6 +1,8 @@
 # Pangola — Mandatory agricultural research lanes each cycle
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
+> PG-CARBON เป็น lane เพิ่มเติมและส่งต่อหลักฐานเชิงวัสดุจาก PG-BIOMASS-FUEL โดยไม่แทนผลวิจัย A11/B5 หรืออ้างรับรองผลิตภัณฑ์ · [เกณฑ์และแผนส่งต่องาน](PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md) · [ยุทธศาสตร์กลาง](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_GRAND_STRATEGY_2027-01-02.md).
+
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 

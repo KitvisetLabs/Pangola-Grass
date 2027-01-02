@@ -1,5 +1,7 @@
 ## Dual-stream research / สองสายงานแยกกัน
 
+> PG-CARBON เป็น lane เพิ่มเติมและส่งต่อหลักฐานเชิงวัสดุจาก PG-BIOMASS-FUEL โดยไม่แทนผลวิจัย A11/B5 หรืออ้างรับรองผลิตภัณฑ์ · [เกณฑ์และแผนส่งต่องาน](operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md) · [ยุทธศาสตร์กลาง](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_GRAND_STRATEGY_2027-01-02.md).
+
 > **บารมีจากความสำรวมและความเป็นธรรมต่อผู้ปลูก** [คำถามประกอบงานหลักและงานพิเศษ](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md) ให้ตรวจการชั่งและการหักน้ำหนักในงานหญ้า ต้นทุนที่ผู้ปลูกต้องรับในงานไนโตรเจนและเชื้อเพลิง และข้อจำกัดด้านความปลอดภัยในงานแป้ง
 
 > [!IMPORTANT]
