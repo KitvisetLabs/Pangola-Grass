@@ -1,0 +1,65 @@
+{
+  "round": 300,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "f940909cd9fe91ccf97cf59280df55f7b0c322c0",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Tables6–7 HO1 CT",
+      "ratoon_N_kg_ha": [
+        4.9,
+        5.16
+      ],
+      "dry_mass_t_ha": [
+        0.21,
+        0.19
+      ],
+      "conditional_N_kg_t": [
+        23.333333333333336,
+        27.157894736842106
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Matched sample IDs and atmospheric tracer.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39112898/",
+      "rights": "Original author abstract citation-only",
+      "reference": "Cradle-to-gate bioethanol life cycle",
+      "rice_straw_GWP_kg_CO2e_l": 2.1,
+      "MSW_GWP_kg_CO2e_l": 4.4,
+      "conditional_difference": 2.3,
+      "conditional_ratio": 0.47727272727272724,
+      "actual_finished_fuel": null,
+      "next": "Matched finished gasoline/diesel functional unit and scope only.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 copyright citation-only",
+      "reference": "Chatterton & Silvius Table2 p143",
+      "reported_Pangola_rate_ratios": [
+        2.88,
+        2.65
+      ],
+      "reported_Pangola_content_ratios": [
+        2.09,
+        1.97
+      ],
+      "display_differences": [
+        0.79,
+        0.68
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native fresh/dry paired assay and exact KEBS permit; no contact.",
+      "qualified_actual": null
+    }
+  ]
+}

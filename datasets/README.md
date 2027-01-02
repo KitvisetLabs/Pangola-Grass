@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R300](pg-core-r300-suphanburi-second-flood-event.json)
+- [R300 three special lanes](pg-r300-mandatory-lane-evidence.json)
+- [PG-CARBON-R300](pg-carbon-r300-thai-xps-service-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R299](pg-core-r299-suphanburi-flood-aid-scope.json)
 - [R299 three special lanes](pg-r299-mandatory-lane-evidence.json)
 - [PG-CARBON-R299](pg-carbon-r299-iec-analytical-denominator-scope.json) — independent additive; actual endpoints null.

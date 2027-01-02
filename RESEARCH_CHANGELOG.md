@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R300
+- CORE distinct aid event; AIR dry mass denominator; FUEL cradle-to-gate comparator; FOOD rate/content ratio; CARBON Thai XPS tariff and local matrix hold. [Core](datasets/pg-core-r300-suphanburi-second-flood-event.json), [special](datasets/pg-r300-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r300-thai-xps-service-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R299
 - CORE flood aid scope; AIR ratoon ratio; FUEL historical scenario ranges; FOOD rate ratio; CARBON four IEC analytical scopes, no qualification. [Core](datasets/pg-core-r299-suphanburi-flood-aid-scope.json), [special](datasets/pg-r299-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r299-iec-analytical-denominator-scope.json). No actual endpoints.
 

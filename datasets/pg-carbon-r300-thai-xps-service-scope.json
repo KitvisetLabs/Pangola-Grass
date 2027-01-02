@@ -1,0 +1,30 @@
+{
+  "round": 300,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "f940909cd9fe91ccf97cf59280df55f7b0c322c0",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.ppc.chula.ac.th/analytical-and-testing-service-center-new/spectroscopy-2/",
+  "rights": "Official Chulalongkorn tariff factual citation-only",
+  "public_private_XPS_wide_THB": 2500,
+  "public_private_XPS_narrow_THB": 2500,
+  "interpret_per_element_THB": 200,
+  "listed_powder_mass_g": [
+    1,
+    2
+  ],
+  "listed_measurement_days": [
+    5,
+    10
+  ],
+  "hypothetical_wide_3_samples_THB": 7500,
+  "combined_with_R295_3_samples_if_compatible_THB": 24300,
+  "provider_matrix_specific_eligibility": null,
+  "IEC_scope": null,
+  "buyer": null,
+  "local_assay": null,
+  "qualified_grade": null,
+  "next": "Owner approval before inquiry; confirm matrix acceptance, report basis, method, buyer limits and full quote.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

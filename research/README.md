@@ -22,6 +22,14 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R300 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R300](operations/PG_CORE_R300_SUPHANBURI_SECOND_FLOOD_EVENT_2027-01-02.md)
+- [PG-AIR-N-R300](operations/PG_R300_AIR_N_RATOON_MASS_NORMALIZER_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R300](operations/PG_R300_FUEL_UNIT_SCOPE_PRIMARY_COMPARATOR_2027-01-02.md)
+- [PG-FOOD-R300](operations/PG_R300_FOOD_PANGOLA_RATE_CONTENT_RATIO_2027-01-02.md)
+- [PG-CARBON-R300](operations/PG_CARBON_R300_THAI_XPS_SERVICE_SCOPE_2027-01-02.md)
+- [Core data](../datasets/pg-core-r300-suphanburi-second-flood-event.json); [special lanes](../datasets/pg-r300-mandatory-lane-evidence.json); [additive carbon](../datasets/pg-carbon-r300-thai-xps-service-scope.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R299 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R299](operations/PG_CORE_R299_SUPHANBURI_FLOOD_AID_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R299](operations/PG_R299_AIR_N_RATOON_RATIO_BOUNDARY_2027-01-02.md)

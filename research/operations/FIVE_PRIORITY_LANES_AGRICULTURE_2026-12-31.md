@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R300 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R300](PG_CORE_R300_SUPHANBURI_SECOND_FLOOD_EVENT_2027-01-02.md)
+- [PG-AIR-N-R300](PG_R300_AIR_N_RATOON_MASS_NORMALIZER_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R300](PG_R300_FUEL_UNIT_SCOPE_PRIMARY_COMPARATOR_2027-01-02.md)
+- [PG-FOOD-R300](PG_R300_FOOD_PANGOLA_RATE_CONTENT_RATIO_2027-01-02.md)
+- [PG-CARBON-R300](PG_CARBON_R300_THAI_XPS_SERVICE_SCOPE_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r300-suphanburi-second-flood-event.json); [special lanes](../../datasets/pg-r300-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r300-thai-xps-service-scope.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R299 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R299](PG_CORE_R299_SUPHANBURI_FLOOD_AID_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R299](PG_R299_AIR_N_RATOON_RATIO_BOUNDARY_2027-01-02.md)
