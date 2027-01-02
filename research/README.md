@@ -3,6 +3,11 @@
 > **บารมีจากความสำรวมและความเป็นธรรมต่อผู้ปลูก** [คำถามประกอบงานหลักและงานพิเศษ](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md) ให้ตรวจการชั่งและการหักน้ำหนักในงานหญ้า ต้นทุนที่ผู้ปลูกต้องรับในงานไนโตรเจนและเชื้อเพลิง และข้อจำกัดด้านความปลอดภัยในงานแป้ง
 
 > [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> ให้รายงานสมดุลคาร์บอนในสายชีวมวลควบคู่กับงาน รายได้และทรัพยากรที่ต้องใช้เมื่อชุมชนพัฒนาเป็นเมือง  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
+> [!IMPORTANT]
 > **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ต้นทางและโรงแปรรูป**  
 > [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
 > รวมผลทดสอบวัสดุและสมดุลคาร์บอนไว้ในสาย PG-BIOMASS-FUEL แยกสถานะการรับรองน้ำมันออกจากการรับรองผลิตภัณฑ์คาร์บอน  
