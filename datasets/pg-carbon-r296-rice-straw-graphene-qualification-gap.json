@@ -1,0 +1,23 @@
+{
+  "round": 296,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "293e2a74f90aa4389afb9e4a1f7237f08cfd0460",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.nature.com/articles/s41467-024-47603-y.pdf#page=3",
+  "rights": "CC BY4 factual paraphrase",
+  "doi": "10.1038/s41467-024-47603-y",
+  "authors": "Zhu, Lin, Pang et al.",
+  "reference": "Nature Communications 15:3218 (2024), pp3–4, supplementary Fig44–47",
+  "carbon_element_loss_pct": 51.3,
+  "conditional_retained_fraction_pct": 48.7,
+  "product_impurity_pct": 33.2,
+  "conditional_nonimpurity_fraction_pct": 66.8,
+  "photothermal_absorption_pct": 94.9,
+  "local_assay": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Separate source and product mass denominators, exact independent civilian buyer impurity criteria; no contact.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

@@ -1,0 +1,27 @@
+{
+  "round": 296,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "293e2a74f90aa4389afb9e4a1f7237f08cfd0460",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/band/awards/dldaward/68Award_1.pdf#page=8",
+  "rights": "DLD official facts citation-only",
+  "estimated_avoided_weight_kg": [
+    36000,
+    43000
+  ],
+  "price_THB_kg": [
+    85,
+    80
+  ],
+  "implied_value_THB": [
+    3060000,
+    3440000
+  ],
+  "change": 380000,
+  "weight_effect_at_old_price": 595000,
+  "price_effect_at_new_weight": -215000,
+  "actual_paid_lot": null,
+  "next": "Find distinct matched acceptance and payment source."
+}

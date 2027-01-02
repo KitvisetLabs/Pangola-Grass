@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R296
+- CORE conditional value decomposition; AIR crop partition boundary; FUEL temporal metric distinctions; FOOD corn leaf comparator; CARBON rice straw few-layer graphene reported carbon loss and impurity different bases. [Core](datasets/pg-core-r296-reserve-counterfactual-value.json), [special](datasets/pg-r296-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r296-rice-straw-graphene-qualification-gap.json). No actual endpoints.
+
 ## 2027-01-02 ICT R295
 - CORE aggregate reserve value; AIR observed vs modeled contrast; FUEL lifecycle sensitivity; FOOD conditional area start; CARBON JGSEE budget estimate5600 THB/sample, unsent draft and scope hold. [Core](datasets/pg-core-r295-reserve-aggregate-value-scope.json), [special](datasets/pg-r295-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r295-local-assay-quote-preparation.json). No actual endpoints.
 

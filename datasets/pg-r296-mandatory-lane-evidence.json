@@ -1,0 +1,69 @@
+{
+  "round": 296,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "293e2a74f90aa4389afb9e4a1f7237f08cfd0460",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Table5 2024 HO1",
+      "aboveground_N": [
+        82.2,
+        76.2
+      ],
+      "straw_N": [
+        23.6,
+        24
+      ],
+      "conditional_nonstraw_N": [
+        58.6,
+        52.2
+      ],
+      "contrast": -6.4,
+      "actual_atmospheric_N": null,
+      "next": "Matched atmospheric tracer and independent tissue identities.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=11",
+      "rights": "CC BY4",
+      "reference": "Röder et al section3.6 pulse model",
+      "radiative_forcing_cross_year": 88,
+      "temperature_response_cross_year": [
+        34,
+        57
+      ],
+      "different_metric": true,
+      "actual_finished_fuel": null,
+      "next": "Matched finished liquid-fuel LCA functional unit only.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "Copyright1980 citation-only",
+      "reference": "Chatterton Silvius Table2 p143",
+      "Pangola_dry_area": [
+        18,
+        45.8
+      ],
+      "corn_dry_area": [
+        11.9,
+        40.7
+      ],
+      "differences": [
+        6.1,
+        5.1
+      ],
+      "different_light_context": true,
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native paired mass and exact KEBS permit; no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}

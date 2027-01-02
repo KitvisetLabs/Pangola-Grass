@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R296](pg-core-r296-reserve-counterfactual-value.json)
+- [R296 three special lanes](pg-r296-mandatory-lane-evidence.json)
+- [PG-CARBON-R296](pg-carbon-r296-rice-straw-graphene-qualification-gap.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R295](pg-core-r295-reserve-aggregate-value-scope.json)
 - [R295 three special lanes](pg-r295-mandatory-lane-evidence.json)
 - [PG-CARBON-R295](pg-carbon-r295-local-assay-quote-preparation.json) — independent additive; actual endpoints null.

@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R296 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R296](PG_CORE_R296_RESERVE_COUNTERFACTUAL_VALUE_2027-01-02.md)
+- [PG-AIR-N-R296](PG_R296_AIR_N_CROP_PARTITION_BOUNDARY_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R296](PG_R296_FUEL_TEMPORAL_SCOPE_2027-01-02.md)
+- [PG-FOOD-R296](PG_R296_FOOD_CORN_LEAF_COMPARATOR_2027-01-02.md)
+- [PG-CARBON-R296](PG_CARBON_R296_RICE_STRAW_GRAPHENE_QUALIFICATION_GAP_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r296-reserve-counterfactual-value.json); [special lanes](../../datasets/pg-r296-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r296-rice-straw-graphene-qualification-gap.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R295 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R295](PG_CORE_R295_RESERVE_AGGREGATE_VALUE_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R295](PG_R295_AIR_N_OBSERVED_CROP_MODEL_DIVERGENCE_2027-01-02.md)
