@@ -5,6 +5,11 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
 > [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> ให้โจทย์วัสดุและเชื้อเพลิงทุกวงรอบชี้ว่าเกษตรกรได้รายได้เพิ่มจริงหรือไม่ และกิจกรรมใดควรทำในพื้นที่ก่อนขยายการลงทุน  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
+> [!IMPORTANT]
 > **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ต้นทางและโรงแปรรูป**  
 > [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
