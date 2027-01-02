@@ -22,6 +22,14 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R293 — four independent primary streams + PG-CARBON additive / ผลวิจัยแยกสี่สายและวัสดุเพิ่ม
+- [PG-CORE-R293](operations/PG_CORE_R293_SINGBURI_AID_UNIT_CONFLICT_2027-01-02.md)
+- [PG-AIR-N-R293](operations/PG_R293_AIR_N_MODEL_CLASS_CONTRAST_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R293](operations/PG_R293_FUEL_REFERENCE_PERCENT_DENOMINATOR_2027-01-02.md)
+- [PG-FOOD-R293](operations/PG_R293_FOOD_LEAF_RATIO_ROUNDING_CONTROL_2027-01-02.md)
+- [PG-CARBON-R293](operations/PG_CARBON_R293_DIRECT_PANGOLA_CHAR_TOTAL_C_2027-01-02.md)
+- [Core data](../datasets/pg-core-r293-singburi-aid-unit-conflict.json); [special lanes](../datasets/pg-r293-mandatory-lane-evidence.json); [additive carbon](../datasets/pg-carbon-r293-direct-pangola-char-total-c.json); actual endpoints null. FOOD R280 CHO:B1 starch+pectic correction binding. No lane substitution.
+
 ## R292 — four independent primary streams + PG-CARBON additive / ผลวิจัยแยกสี่สายและวัสดุเพิ่ม
 - [PG-CORE-R292](operations/PG_CORE_R292_NONTHABURI_AID_LOT_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R292](operations/PG_R292_AIR_N_NI4_MATCHED_PLOT_CONTRAST_2027-01-02.md)

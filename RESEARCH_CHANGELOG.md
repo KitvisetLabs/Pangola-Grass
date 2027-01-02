@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R293
+- CORE Sing Buri unit conflict; AIR matched model-class contrast; FUEL counterfactual reference denominator; FOOD rounded-input ratio negative control; CARBON original Taiwan direct Pangola char total C 64.2%, historical not local qualification. [Core](datasets/pg-core-r293-singburi-aid-unit-conflict.json), [special](datasets/pg-r293-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r293-direct-pangola-char-total-c.json). Ethics and actual-null gates unchanged.
+
 ## 2027-01-02 ICT R292
 - CORE Nonthaburi aid aggregate; AIR matched modeled plot contrasts; FUEL counterfactual reference difference; FOOD internal species comparator; CARBON congener fixed carbon boundary. [Core](datasets/pg-core-r292-nonthaburi-aid-lot-scope.json), [special](datasets/pg-r292-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r292-congener-fixed-carbon-boundary.json). Ethics and actual-null gates unchanged.
 

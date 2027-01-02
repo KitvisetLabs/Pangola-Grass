@@ -1,0 +1,20 @@
+{
+  "round": 293,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "3545228c92ca6317de8bed34829a7ebbf51036ac",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region1.dld.go.th/index.php/th/news-office7/news-activity/news-7-10-68-2",
+  "rights": "Official DLD copyright 2568, citation-only",
+  "event": "2025-10-07",
+  "stated_total_kg": 5000,
+  "site1_kg": 3600,
+  "site2_printed_g": 1400,
+  "site2_literal_kg": 1.4,
+  "literal_sum_kg": 3601.4,
+  "literal_gap_kg": 1398.6,
+  "counterfactual_kg_sum": 5000,
+  "actual_paid_lot": null,
+  "next": "Find corrected official district ledger and matched anonymous receipt/payment."
+}

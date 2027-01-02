@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R293 — four independent primary streams + PG-CARBON additive / ผลวิจัยแยกสี่สายและวัสดุเพิ่ม
+- [PG-CORE-R293](PG_CORE_R293_SINGBURI_AID_UNIT_CONFLICT_2027-01-02.md)
+- [PG-AIR-N-R293](PG_R293_AIR_N_MODEL_CLASS_CONTRAST_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R293](PG_R293_FUEL_REFERENCE_PERCENT_DENOMINATOR_2027-01-02.md)
+- [PG-FOOD-R293](PG_R293_FOOD_LEAF_RATIO_ROUNDING_CONTROL_2027-01-02.md)
+- [PG-CARBON-R293](PG_CARBON_R293_DIRECT_PANGOLA_CHAR_TOTAL_C_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r293-singburi-aid-unit-conflict.json); [special lanes](../../datasets/pg-r293-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r293-direct-pangola-char-total-c.json); actual endpoints null. FOOD R280 CHO:B1 starch+pectic correction binding. No lane substitution.
+
 ## R292 — four independent primary streams + PG-CARBON additive / ผลวิจัยแยกสี่สายและวัสดุเพิ่ม
 - [PG-CORE-R292](PG_CORE_R292_NONTHABURI_AID_LOT_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R292](PG_R292_AIR_N_NI4_MATCHED_PLOT_CONTRAST_2027-01-02.md)

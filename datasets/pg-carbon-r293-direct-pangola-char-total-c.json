@@ -1,0 +1,31 @@
+{
+  "round": 293,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "3545228c92ca6317de8bed34829a7ebbf51036ac",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://kmweb.moa.gov.tw/files/document/403356/c7cd3b639242685e8b6e95576fe25a61_v1.pdf#page=3",
+  "rights": "Rights unstated, citation-only",
+  "authors": "Shu-Min Wang, Hsin-Hung Liu, Tsui-Huang Yu, Chia-Sheng Chen",
+  "reference": "Taiwan Livestock Research 51(3), 209–216 (2018), Table 1 p211",
+  "sample": "Taiwan spoiled Pangolagrass hay biochar",
+  "total_C_percent": {
+    "mean": 64.2,
+    "min": 54.2,
+    "max": 73,
+    "cv": 20
+  },
+  "total_C_g_per_kg_same_reported_basis": 642,
+  "range_g_per_kg": [
+    542,
+    730
+  ],
+  "ash_percent_mean": 12.9,
+  "basis": "reported wt% denominator moisture correction unverified",
+  "local_char_C": null,
+  "civilian_qualified_material": null,
+  "paid_customer": null,
+  "next": "Verify exact lot C moisture basis and independent industrial qualification before value assessment.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

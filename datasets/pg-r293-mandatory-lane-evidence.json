@@ -1,0 +1,89 @@
+{
+  "round": 293,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "3545228c92ca6317de8bed34829a7ebbf51036ac",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "site": "HO1 2024, Table 10 baseline",
+      "photosynthetic_model": 44.9,
+      "soil_Fe_reduction_coupled_model": 24.6,
+      "unit": "kg N/ha/year",
+      "difference": 20.3,
+      "ratio": 1.82520325203252,
+      "actual_atmospheric_N_mass": null,
+      "actual_fertilizer": null,
+      "next": "Find paired actual biological source tracer or crop sample IDs; no application guidance.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=9",
+      "rights": "CC BY 4.0",
+      "reference": "Table 7, first & last service",
+      "unit": "kg CO2e/t straw",
+      "burning_first": [
+        191,
+        188,
+        117
+      ],
+      "burning_last": [
+        247,
+        188,
+        173
+      ],
+      "incorporation_first": [
+        142,
+        139,
+        117
+      ],
+      "incorporation_last": [
+        198,
+        139,
+        173
+      ],
+      "percent": [
+        62.62295081967213,
+        68.42105263157895,
+        55.46875,
+        63.46153846153846
+      ],
+      "finished_fuel": null,
+      "next": "Independent finished gasoline/diesel LCA with exact matched product unit/boundary; no operations.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 publisher copyright, citation-only",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x",
+      "reference": "Table 2 p143",
+      "sugarbeet_area_rate_display": [
+        4.7,
+        1.8
+      ],
+      "printed_ratio": 2.56,
+      "rounded_inputs_ratio": 2.611111111111111,
+      "conditional_rounding_bounds": [
+        2.5135135135135136,
+        2.7142857142857144
+      ],
+      "native_pangola_endpoint_dry": [
+        8.6,
+        18
+      ],
+      "native_pangola_endpoint_area": [
+        23.3,
+        45.8
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Legitimate original absolute fresh/dry native assay and KEBS exact product-brand-site; no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}
