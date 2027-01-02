@@ -1,0 +1,25 @@
+{
+  "round": 308,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "31a276401466980b12b77ebc2b4f0b53c7cf3ff3",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-103",
+  "rights": "DLD facts citation-only",
+  "other_sources": [
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-102",
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-104",
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-105"
+  ],
+  "reported_event_mass_kg": [
+    3500,
+    2000,
+    3000
+  ],
+  "arithmetic_event_mass_sum": 8500,
+  "excluded_event_bales": 175,
+  "unique_delivered_mass": null,
+  "actual_paid_lot": null,
+  "next": "Match lot/receipt identifiers and deduplicate; no implied unique volume."
+}

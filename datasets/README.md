@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R308](pg-core-r308-kanchanaburi-named-event-sum-scope.json)
+- [R308 three special lanes](pg-r308-mandatory-lane-evidence.json)
+- [PG-CARBON-R308](pg-carbon-r308-nanografi-grade-card-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R307](pg-core-r307-sri-sawat-bale-only-scope.json)
 - [R307 three special lanes](pg-r307-mandatory-lane-evidence.json)
 - [PG-CARBON-R307](pg-carbon-r307-buyer-spec-blank-card.json) — independent additive; actual endpoints null.

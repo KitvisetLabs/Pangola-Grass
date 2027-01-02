@@ -1,0 +1,56 @@
+{
+  "round": 308,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "31a276401466980b12b77ebc2b4f0b53c7cf3ff3",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://shop.nanografi.com/graphene/graphene-nanoplatelets/",
+  "rights": "Manufacturer product facts citation-only",
+  "catalog_grades": [
+    {
+      "sku": "NG01GNP0109",
+      "thickness_nm": 3,
+      "diameter_um": 1.5,
+      "area_m2_g": 800,
+      "purity_label": "99.9%",
+      "source": "https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-3-nm-s-a-800-m2-g-dia-1-5-m/",
+      "lot_coa": null
+    },
+    {
+      "sku": "NG01GNP0101",
+      "thickness_nm": 5,
+      "diameter_um": 7,
+      "area_m2_g": 135,
+      "purity_label": "99.9+%",
+      "source": "https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-7-m/",
+      "lot_coa": null
+    },
+    {
+      "sku": "NG01GNP0102",
+      "thickness_nm": 5,
+      "diameter_um": 18,
+      "area_m2_g": 135,
+      "purity_label": "99.9+%",
+      "source": "https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-18-m/",
+      "lot_coa": null
+    },
+    {
+      "sku": "NG01GNP0103",
+      "thickness_nm": 5,
+      "diameter_um": 30,
+      "area_m2_g": 135,
+      "purity_label": "99.9+%",
+      "source": "https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-30-m/",
+      "lot_coa": null
+    }
+  ],
+  "conditional_area_ratio": 5.925925925925926,
+  "conditional_same_thickness_diameter_ratio": 4.285714285714286,
+  "lot_coa": null,
+  "actual_local_grade": null,
+  "buyer": null,
+  "quote": null,
+  "next": "Find matched lot CoA and independent buyer-specific method/tolerance; no contact or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

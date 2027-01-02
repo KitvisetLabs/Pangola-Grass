@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R308
+- CORE event sum only; AIR crop pool boundary; FUEL Thai LCA endpoint specificity; FOOD sugarbeet leaf comparator; CARBON four Nanografi separate catalog grades, not lot qualification. [Core](datasets/pg-core-r308-kanchanaburi-named-event-sum-scope.json), [special](datasets/pg-r308-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r308-nanografi-grade-card-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R307
 - CORE bale-only aid; AIR period scope; FUEL relative model comparator; FOOD control basis rank; CARBON G2 blank buyer card and same-product CoAs, no actual tolerance. [Core](datasets/pg-core-r307-sri-sawat-bale-only-scope.json), [special](datasets/pg-r307-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r307-buyer-spec-blank-card.json). No actual endpoints.
 

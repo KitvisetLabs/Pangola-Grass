@@ -1,0 +1,9 @@
+# PG-CARBON-R308 — Nanografi grade-specific source card
+
+2027-01-02 ICT | Research-owner: Kanutsanan Pongpanna | parent 31a276401466980b12b77ebc2b4f0b53c7cf3ff3 | additive grand strategy
+
+Nanografi official product portfolio and individual grade pages describe four distinct SKUs: [NG01GNP0109](https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-3-nm-s-a-800-m2-g-dia-1-5-m/): 3nm, 1.5µm, 800m²/g, purity label 99.9%; [NG01GNP0101](https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-7-m/): 5nm, 7µm, 135m²/g, purity label 99.9+%; [NG01GNP0102](https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-18-m/): 5nm, 18µm, 135m²/g, purity label 99.9+%; [NG01GNP0103](https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-30-m/): 5nm, 30µm, 135m²/g, purity label 99.9+%. Catalog descriptors only, no lot CoA or method-specific tolerance. Area ratio800/135≈5.9259; among 5nm grade family diameter ratio30/7≈4.2857 while listed area identical. Neither establishes superior battery, composites or chip performance. Purity label basis and actual uncertainty unverified. Grade-specific G2 blank card remains blank, no substitute for Pangola char assay/qualification or price proxy. [G2 R307](PG_CARBON_R307_BUYER_SPEC_BLANK_CARD_2027-01-02.md), [G3 voluntary retention](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/05304648c6e2c58d1a049118638de1011f592649/research/integration/LM_STRATEGY_G3_R300_FARMER_RETENTION.md), [PG strategy](PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md). No contact, sample, purchase or operational details.
+
+Source: [original](https://shop.nanografi.com/graphene/graphene-nanoplatelets/). Rights: Manufacturer product facts citation-only. Facts only.
+
+Next: Find matched lot CoA and independent buyer-specific method/tolerance; no contact or purchase.

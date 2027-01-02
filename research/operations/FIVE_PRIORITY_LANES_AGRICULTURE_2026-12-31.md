@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R308 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R308](PG_CORE_R308_KANCHANABURI_NAMED_EVENT_SUM_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R308](PG_R308_AIR_N_HO1_MAIN_RATOON_POOL_BOUNDARY_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R308](PG_R308_FUEL_THAI_MULTI_ENDPOINT_RANK_SCOPE_2027-01-02.md)
+- [PG-FOOD-R308](PG_R308_FOOD_SUGARBEET_NATIVE_LEAF_COMPARATOR_2027-01-02.md)
+- [PG-CARBON-R308](PG_CARBON_R308_NANOGRAFI_GRADE_CARD_SCOPE_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r308-kanchanaburi-named-event-sum-scope.json); [special lanes](../../datasets/pg-r308-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r308-nanografi-grade-card-scope.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R307 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R307](PG_CORE_R307_SRI_SAWAT_BALE_ONLY_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R307](PG_R307_AIR_N_RATOON_PERIOD_NONJOIN_2027-01-02.md)
