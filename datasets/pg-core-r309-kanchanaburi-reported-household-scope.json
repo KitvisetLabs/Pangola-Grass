@@ -1,0 +1,30 @@
+{
+  "round": 309,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "d44fbae7ab57ff0da1f0ae898cb98fd825665241",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-103",
+  "rights": "Official DLD facts citation-only",
+  "other_sources": [
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-102",
+    "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-104"
+  ],
+  "reported_growers": [
+    36,
+    6,
+    14
+  ],
+  "reported_cattle": [
+    1109,
+    122,
+    309
+  ],
+  "arithmetic_grower_count_sum": 56,
+  "arithmetic_cattle_count_sum": 1540,
+  "unique_growers": null,
+  "unique_cattle": null,
+  "actual_paid_lot": null,
+  "next": "Actual anonymous accepted lot and payment, cross-event dedup."
+}

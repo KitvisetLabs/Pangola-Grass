@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R309
+- CORE reported household counts not dedup; AIR model rounding; FUEL endpoint weighting nonjoin; FOOD sugarbeet control; CARBON independent application source and percentage wording discrepancy. [Core](datasets/pg-core-r309-kanchanaburi-reported-household-scope.json), [special](datasets/pg-r309-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r309-application-test-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R308
 - CORE event sum only; AIR crop pool boundary; FUEL Thai LCA endpoint specificity; FOOD sugarbeet leaf comparator; CARBON four Nanografi separate catalog grades, not lot qualification. [Core](datasets/pg-core-r308-kanchanaburi-named-event-sum-scope.json), [special](datasets/pg-r308-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r308-nanografi-grade-card-scope.json). No actual endpoints.
 

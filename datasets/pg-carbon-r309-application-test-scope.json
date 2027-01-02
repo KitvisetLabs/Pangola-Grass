@@ -1,0 +1,29 @@
+{
+  "round": 309,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "d44fbae7ab57ff0da1f0ae898cb98fd825665241",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.mdpi.com/2073-4360/15/11/2451",
+  "rights": "CC BY4 facts only",
+  "doi": "10.3390/polym15112451",
+  "authors": "Anzum Al Abir, Dipto Chakrabarti, Bruno Trindade",
+  "reported_Nanografi_GNP": {
+    "thickness_nm": 5,
+    "length_um": 30,
+    "purity_pct": 99.9,
+    "lot": null,
+    "SKU": null
+  },
+  "reported_PLA_elastic_modulus_GPa": 1.86,
+  "reported_composite_elastic_modulus_GPa": 4.11,
+  "conditional_ratio": 2.209677419354839,
+  "conditional_percent_increase": 120.9677419354839,
+  "abstract_printed_increase_pct": 220,
+  "method_scope": "PLA composite study; both SCF and GNP confounded",
+  "actual_local_grade": null,
+  "buyer": null,
+  "next": "Seek author clarification of increase wording and actual lot-specific grade/acceptance, no contact.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
