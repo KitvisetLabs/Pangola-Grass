@@ -1,0 +1,102 @@
+{
+  "round": 312,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0ec320ab5b74706ec4e5c16df0dad5ae60184b84",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4 attribution",
+      "doi": "10.3390/agriculture16020239",
+      "table": 11,
+      "site": "NI4-CT",
+      "pool_kgN_ha": [
+        5303,
+        5127,
+        4777
+      ],
+      "printed_contribution": [
+        349,
+        177,
+        526
+      ],
+      "recomputed": [
+        350,
+        176,
+        526
+      ],
+      "printed_percent": [
+        6.58,
+        3.34,
+        9.92
+      ],
+      "recomputed_percent": [
+        6.600037714501225,
+        3.3188761078634736,
+        9.918913822364699
+      ],
+      "actual_tracer": null,
+      "next": "Find original unrounded simulation values and direct independent biological tracer; preserve compensating rounded differences.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2213138821005580",
+      "rights": "Publisher marked open access CC; precise license not confirmed, numerical facts and citation",
+      "doi": "10.1016/j.seta.2021.101546",
+      "model_year": "2030–31 benchmark",
+      "ethanol_million_L": [
+        10547,
+        11165
+      ],
+      "avoided_ghg_kt_oil": [
+        11954,
+        14375
+      ],
+      "avoided_ghg_kt_coal": [
+        11498,
+        14498
+      ],
+      "scenario_normalization_kgCO2e_per_L_oil": [
+        1.1334028633734712,
+        1.2875055978504255
+      ],
+      "scenario_normalization_kgCO2e_per_L_coal": [
+        1.0901678202332417,
+        1.2985221674876848
+      ],
+      "actual_finished_fuel": null,
+      "next": "Seek allocation and functional-unit documentation; scenario quotient is not an ethanol-specific intensity or measured fuel.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 journal copyright; indexed primary text, citation and numbers only",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x",
+      "table": 2,
+      "alfalfa_rate_ratios": [
+        1.08,
+        1.05
+      ],
+      "alfalfa_content_ratios": [
+        0.94,
+        0.91
+      ],
+      "alfalfa_relative_response_quotient": [
+        1.148936170212766,
+        1.153846153846154
+      ],
+      "pangola_relative_response_quotient": [
+        1.3779904306220097,
+        1.3451776649746192
+      ],
+      "actual_paired_mass": null,
+      "food_clearance": null,
+      "next": "Find authenticated paired native starch and exact Kenya product/site permit, not leaf physiology alone.",
+      "qualified_actual": null
+    }
+  ]
+}

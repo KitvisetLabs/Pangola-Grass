@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R312
+- CORE event dedup; AIR NI4-CT compensating rounding; FUEL national scenario quotient; FOOD alfalfa response; CARBON distinct grade code. [Core](datasets/pg-core-r312-reserve-event-dedup-scope.json), [special](datasets/pg-r312-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r312-distinct-sku-descriptor-hold.json). No actual endpoints.
+
 ## 2027-01-02 ICT R311
 - CORE Don Salaep reserve; AIR NI4-OM1 pool audit; FUEL co-product quotient; FOOD response ratio; CARBON historical vendor descriptor. [Core](datasets/pg-core-r311-don-salaep-reserve-scope.json), [special](datasets/pg-r311-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r311-historical-catalog-descriptor.json). No actual endpoints.
 

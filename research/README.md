@@ -22,6 +22,14 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R312 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R312](operations/PG_CORE_R312_RESERVE_EVENT_DEDUP_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R312](operations/PG_R312_AIR_N_NI4_CT_POOL_SCOPE_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R312](operations/PG_R312_FUEL_SCENARIO_NORMALIZATION_SCOPE_2027-01-02.md)
+- [PG-FOOD-R312](operations/PG_R312_FOOD_ALFALFA_RESPONSE_QUOTIENT_2027-01-02.md)
+- [PG-CARBON-R312](operations/PG_CARBON_R312_DISTINCT_SKU_DESCRIPTOR_HOLD_2027-01-02.md)
+- [Core data](../datasets/pg-core-r312-reserve-event-dedup-scope.json); [special lanes](../datasets/pg-r312-mandatory-lane-evidence.json); [additive carbon](../datasets/pg-carbon-r312-distinct-sku-descriptor-hold.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R311 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R311](operations/PG_CORE_R311_DON_SALAEP_RESERVE_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R311](operations/PG_R311_AIR_N_NI4_OM1_POOL_SCOPE_2027-01-02.md)

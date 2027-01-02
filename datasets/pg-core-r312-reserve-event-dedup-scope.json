@@ -1,0 +1,18 @@
+{
+  "round": 312,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0ec320ab5b74706ec4e5c16df0dad5ae60184b84",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/images/knr/DLD-C2569/DLD-C2569-1/picreportAction9.pdf",
+  "rights": "DLD official report; cite factual aggregates only",
+  "duplicate_source": "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-17",
+  "events_distinct": 2,
+  "documentary_mentions": 3,
+  "unique_event_reported_mass_kg": 10000,
+  "naive_mention_sum_kg": 15000,
+  "overcount": 5000,
+  "actual_paid_lot": null,
+  "next": "Seek anonymous stock movement and accepted paid lot; exact date/site/commodity/quantity/beneficiary scope must match."
+}

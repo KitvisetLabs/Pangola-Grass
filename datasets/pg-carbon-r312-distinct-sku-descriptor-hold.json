@@ -1,0 +1,30 @@
+{
+  "round": 312,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0ec320ab5b74706ec4e5c16df0dad5ae60184b84",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.mdpi.com/1996-1944/19/21/4713",
+  "rights": "CC BY4 attribution",
+  "doi": "10.3390/ma19214713",
+  "publication": "2026-11-05",
+  "source_product_code": "NG01GNP0105",
+  "source_vendor_descriptors": {
+    "thickness_nm": 5,
+    "diameter_um": 18,
+    "specific_surface_area_m2_g": 170,
+    "purity_percent": 99.9
+  },
+  "catalog_distinct_code": "NG01GNP0102",
+  "catalog_source": "https://shop.nanografi.com/graphene/graphene-nanoplatelet-purity-99-9-size-5-nm-s-a-135-m2-g-dia-18-m/",
+  "catalog_area_m2_g": 135,
+  "area_descriptor_gap": 35,
+  "area_ratio": 1.2592592592592593,
+  "figure11_identity_independently_confirmed": false,
+  "actual_lot": null,
+  "actual_local_grade": null,
+  "actual_buyer": null,
+  "next": "Seek exact NG01GNP0105 dated CoA, methods, tolerance and buyer acceptance separately; no contact or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
