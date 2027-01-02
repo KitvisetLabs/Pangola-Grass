@@ -1,5 +1,8 @@
 # AI Agent Handoff Protocol — Pangola-Grass
 
+> **หลักสำคัญด้านบารมีและการไม่เบียดเบียน** ผู้ปลูกตรวจน้ำหนัก ความชื้น ค่าใช้จ่าย และทักท้วงเงื่อนไขรับซื้อก่อนตกลงได้อย่างไร [ดูแนวปฏิบัติและบันทึกประกอบงานวิจัย](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
+
 Version 1.0.0 | Created 2026-12-28 | Applies to humans and agents from any provider.
 
 ## 1. Durable source of truth
