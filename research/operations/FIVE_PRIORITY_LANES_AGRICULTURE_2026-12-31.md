@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R315 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R315](PG_CORE_R315_KHON_KAEN_EVENT_WEIGHTING_2027-01-02.md)
+- [PG-AIR-N-R315](PG_R315_AIR_N_STAGE_MODEL_STATISTIC_SCOPE_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R315](PG_R315_FUEL_COPRODUCT_DENOMINATOR_SCOPE_2027-01-02.md)
+- [PG-FOOD-R315](PG_R315_FOOD_KIPI_PUBLICATION_WINDOW_SCOPE_2027-01-02.md)
+- [PG-CARBON-R315](PG_CARBON_R315_IMPURITY_AND_DATING_GATE_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r315-khon-kaen-event-weighting.json); [special lanes](../../datasets/pg-r315-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r315-impurity-and-dating-gate.json); actual endpoints null. FOOD R280 correction binding; R313 draft UNSENT. No lane substitution.
+
 ## R314 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R314](PG_CORE_R314_KUT_THAT_RESERVE_IMAGE_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R314](PG_R314_AIR_N_STAGE_TRACER_SCOPE_2027-01-02.md)

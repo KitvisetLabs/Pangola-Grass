@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R315
+- CORE event weighting; AIR model F scope; FUEL co-product quotient; FOOD source publication timing; CARBON impurity/date and hypothetical threshold boundary. [Core](datasets/pg-core-r315-khon-kaen-event-weighting.json), [special](datasets/pg-r315-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r315-impurity-and-dating-gate.json). No actual endpoints.
+
 ## 2027-01-02 ICT R314
 - CORE Kut That visual reserve; AIR tracer stage source; FUEL co-product boundary; FOOD KIPI directory versions; CARBON fifth CoA. [Core](datasets/pg-core-r314-kut-that-reserve-image-scope.json), [special](datasets/pg-r314-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r314-fifth-lot-coa-scope.json). No actual endpoints.
 

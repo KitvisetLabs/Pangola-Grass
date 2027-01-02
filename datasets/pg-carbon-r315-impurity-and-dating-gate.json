@@ -1,0 +1,40 @@
+{
+  "round": 315,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "c47a0012b84c83a287a21a08bf20076504dd6c3b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.sigmaaldrich.com/US/en/product/aldrich/900407",
+  "rights": "Supplier public catalogue/technical support statements, facts only",
+  "product": "900407",
+  "surface_area_average_m2_g": 750,
+  "trace_metal_testing_declared": false,
+  "specific_lot": null,
+  "stable_shelf_life_without_date": null,
+  "prior_R314_five_lots_m2_g": [
+    476,
+    484.5,
+    491,
+    493,
+    502
+  ],
+  "hypothetical_thresholds_m2_g": [
+    480,
+    485,
+    490,
+    495,
+    500
+  ],
+  "conditional_pass_counts": [
+    4,
+    3,
+    3,
+    1,
+    1
+  ],
+  "actual_buyer_spec": null,
+  "actual_local_grade": null,
+  "next": "Collect exact lot CoA, impurity assays and retest/uncertainty requirements; no contact or purchase, G2/G3 retained.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

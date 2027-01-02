@@ -1,0 +1,61 @@
+{
+  "round": 315,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "c47a0012b84c83a287a21a08bf20076504dd6c3b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0038071726000842",
+      "rights": "Indexed primary publisher section; factual citation only",
+      "doi": "10.1016/j.soilbio.2026.110165",
+      "figure": "1A/B; Table S4",
+      "stage_F": 9.67,
+      "stage_p_upper_bound": 0.001,
+      "fertilizer_F": 4.82,
+      "fertilizer_p": 0.016,
+      "F_quotient": 2.0062240663900415,
+      "df": null,
+      "actual_effect_size": null,
+      "actual_fertilizer": null,
+      "next": "Verify model degrees of freedom and sample count in original supplemental table, no application recommendation.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0921344924005445",
+      "rights": "Publisher public snippets; numerical facts citation only",
+      "doi": "10.1016/j.resconrec.2024.107952",
+      "reference_straw_t": 1,
+      "reported_ash_kg": 120,
+      "reported_electricity_kWh": 684,
+      "coproduct_quotient_kWh_per_kg": 5.7,
+      "grid_comparator_reported_GWI_reduction_pct": 69,
+      "actual_finished_fuel": null,
+      "next": "Find original Table2 and separate co-product allocation rather than quoting net result as a fuel metric.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.kipi.go.ke/sites/default/files/KIPI/Acts%20and%20Regulations/IndustrialPropertyAct3of2001.pdf#page=22",
+      "rights": "Government statutory source and KIPI guidelines; cite factual bibliographic scope; no legal advice",
+      "section": 42,
+      "version": "Rev.2022",
+      "guide": "https://kipi.go.ke/sites/default/files/KIPI/Acts%20and%20Regulations/guidelines%20to%20patenting.pdf#page=17",
+      "public_profile_claimed_date": "2022-11-22",
+      "conditional_18_calendar_month_date": "2024-05-22",
+      "claimed_IDs": [
+        "KE/P/2022/4356",
+        "KE/P/2025/5269"
+      ],
+      "actual_publication_date": null,
+      "actual_grant": null,
+      "actual_species": null,
+      "actual_food_permit": null,
+      "draft_status": "UNSENT",
+      "next": "Seek matching official Gazette/Journal publication and separate grant/KEBS record; no assumption absence/contact.",
+      "qualified_actual": null
+    }
+  ]
+}

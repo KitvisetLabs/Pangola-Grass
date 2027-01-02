@@ -1,0 +1,23 @@
+{
+  "round": 315,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "c47a0012b84c83a287a21a08bf20076504dd6c3b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/station/1khonkaen/680326.jpg",
+  "second": "https://nutrition.dld.go.th/images/station/1khonkaen/680402.jpg",
+  "rights": "DLD images visually viewed, fact/citation only, no personal information/photos",
+  "reported_mass_kg": [
+    5000,
+    5000
+  ],
+  "grower_reports": [
+    199,
+    21
+  ],
+  "pooled_kg_per_report": 45.45454545454545,
+  "unweighted_event_ratio": 131.6104331179708,
+  "actual_paid_lot": null,
+  "next": "Seek anonymous physical weighing and paid settlement evidence; maintain separate event reporting denominators."
+}
