@@ -1,0 +1,26 @@
+{
+  "round": 317,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7ecaf1a75bdf1daaec7ddcfe523a37b77ed32049",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.npl.co.uk/products-services/graphene-2d-materials/characterisation-of-graphene/quotation-request-form",
+  "service": "https://www.npl.co.uk/products-services/graphene-2d-materials/characterisation-of-graphene",
+  "rights": "NPL public institutional service and intake page; facts/citations only",
+  "interpretation_requires": [
+    "structural characterisation",
+    "chemical characterisation"
+  ],
+  "documentary_gate_count": 2,
+  "flake_structural_fields": 3,
+  "flake_chemical_fields": 3,
+  "sheet_structural_fields": 3,
+  "sheet_chemical_fields": 1,
+  "actual_local_assay": null,
+  "actual_quote": null,
+  "actual_buyer": null,
+  "request_status": "NOT_SUBMITTED",
+  "next": "Match intended civilian use and exact form to buyer thresholds/method scope, actual quote and lot evidence; no contact/purchase. G2/G3 retained.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

@@ -1,0 +1,28 @@
+{
+  "round": 317,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7ecaf1a75bdf1daaec7ddcfe523a37b77ed32049",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/plan-reportyears/65report.pdf#page=24",
+  "rights": "DLD official indexed report; citation and numbers only; visual screenshot unavailable",
+  "fiscal_BE": 2565,
+  "narrative_plan_plots": 103,
+  "table3_plan_plots": 95,
+  "reported_aggregate": 74,
+  "subrow_plots_plan": [
+    32,
+    38
+  ],
+  "subrow_plots_actual": [
+    32,
+    33
+  ],
+  "certification_people_plan": 25,
+  "certification_people_actual": 9,
+  "mixed_arithmetic_plan": 95,
+  "mixed_arithmetic_actual": 74,
+  "actual_paid_lot": null,
+  "next": "Verify printed table visually and exact definition of aggregate counts, no sum across plot/person units or actual payment."
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R317
+- CORE mixed plot/person KPI; AIR separate fertilizer tracer; FUEL common CF numerator; FOOD bounded July journal search; CARBON two-category interpretation gate. [Core](datasets/pg-core-r317-dld-fy65-kpi-mixed-units.json), [special](datasets/pg-r317-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r317-interpretation-scope-gate.json). No actual endpoints.
+
 ## 2027-01-02 ICT R316
 - CORE herd reporting estimand; AIR declared data accessions; FUEL national model bounds; FOOD bounded journal search; CARBON distinct dating fields. [Core](datasets/pg-core-r316-khon-kaen-herd-report-scope.json), [special](datasets/pg-r316-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r316-product-dating-fields.json). No actual endpoints.
 

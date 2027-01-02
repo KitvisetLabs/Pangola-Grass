@@ -1,0 +1,78 @@
+{
+  "round": 317,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7ecaf1a75bdf1daaec7ddcfe523a37b77ed32049",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378429026004673",
+      "rights": "Publisher indexed primary abstract; exact reuse license unconfirmed, cite facts only",
+      "doi": "10.1016/j.fcr.2026.110791",
+      "source_context": "seven-year field study fertilizer isotope attribution, distinct from free-living atmospheric tracer",
+      "fertilizer_input_ratio": 1.7,
+      "yield_ratio_range": [
+        1.52,
+        2.09
+      ],
+      "relative_yield_per_input_quotient_bounds": [
+        0.8941176470588236,
+        1.2294117647058822
+      ],
+      "ratoon_mean_Mg_ha": 4.58,
+      "actual_ATM_N": null,
+      "actual_fertilizer": null,
+      "next": "Read exact year matched sample outcomes and denominator/figure; no fertilizer recommendation.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pure.qub.ac.uk/en/publications/assessing-rice-straw-availability-and-associated-carbon-footprint/",
+      "publisher": "https://www.sciencedirect.com/science/article/pii/S0961953424005336",
+      "rights": "CC BY 4.0; institutional final author source",
+      "doi": "10.1016/j.biombioe.2024.107580",
+      "modeled_annual_CF_tCO2e": 421.84,
+      "reference_straw_t": 4411,
+      "reference_methanol_t": 1215,
+      "reported_normalization": [
+        0.096,
+        0.347
+      ],
+      "derived_normalization": [
+        0.09563364316481524,
+        0.34719341563786005
+      ],
+      "denominator_caveat": "distinct modeled mass reference, not two emissions totals",
+      "actual_finished_gasoline_diesel": null,
+      "next": "Inspect independent product-class emissions functional units; no operational output optimization, no blending advice.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.kipi.go.ke/sites/default/files/2024-08/July%202024%20Journal.pdf#page=1",
+      "rights": "Official indexed journal; public factual search references only",
+      "issue": "2024/07",
+      "date": "2024-07-31",
+      "indexed_lines": 8404,
+      "query_terms": [
+        "4356",
+        "Wandia"
+      ],
+      "exact_text_matches": [
+        0,
+        0
+      ],
+      "prior_months": [
+        "2024/05",
+        "2024/06"
+      ],
+      "actual_publication": null,
+      "actual_permit": null,
+      "actual_species": null,
+      "draft_status": "UNSENT",
+      "next": "Continue later issues and exact identity, no full-coverage or absence claim, no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}
