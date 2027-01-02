@@ -1,0 +1,26 @@
+{
+  "round": 291,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "9c79aeeef2111e56b947b943e059a03a1b1f0343",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8100495/",
+  "rights": "CC BY 4.0",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md",
+  "moisture_g_kg": [
+    125,
+    78
+  ],
+  "ash_g_kg_DM": [
+    84,
+    123
+  ],
+  "conditional_ash_per_received_kg": [
+    73.5,
+    113.406
+  ],
+  "local_char_carbon": null,
+  "qualified_material": null,
+  "paid_customer": null
+}

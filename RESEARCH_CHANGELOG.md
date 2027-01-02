@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R291
+- CORE Non Sa-at visual event; AIR HO1 annual/day rank; FUEL independent product unit modeled NER; FOOD native starch ratio rounding; CARBON direct feedstock ash basis, not char. [Core](datasets/pg-core-r291-non-sa-at-reserve-visual.json), [special](datasets/pg-r291-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r291-native-feedstock-ash-basis.json). Ethics and actual-null gates unchanged.
+
 ## 2027-01-02 ICT R290
 - CORE visual dated reserve evidence; AIR matched modeled year; FUEL independent feedstock functional unit; FOOD rounding-only native starch bounds; CARBON direct A254 soil vs industrial material. [Core](datasets/pg-core-r290-khon-kaen-reserve-visual.json), [special](datasets/pg-r290-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r290-native-feedstock-vs-soil-carbon.json). Ethics and actual-null gates unchanged.
 

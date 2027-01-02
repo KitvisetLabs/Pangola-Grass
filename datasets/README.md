@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R291](pg-core-r291-non-sa-at-reserve-visual.json)
+- [R291 three special lanes](pg-r291-mandatory-lane-evidence.json)
+- [PG-CARBON-R291](pg-carbon-r291-native-feedstock-ash-basis.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R290](pg-core-r290-khon-kaen-reserve-visual.json)
 - [R290 three special lanes](pg-r290-mandatory-lane-evidence.json)
 - [PG-CARBON-R290](pg-carbon-r290-native-feedstock-vs-soil-carbon.json) — independent additive; actual endpoints null.
