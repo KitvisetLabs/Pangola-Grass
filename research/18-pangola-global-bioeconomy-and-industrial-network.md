@@ -3,6 +3,11 @@
 - Version: 1.0.0 | Date: 2026-12-28
 - Status: Strategic research framework. No market size, investment return or industrial feasibility is claimed.
 
+> [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> เริ่มจากผู้ซื้อและความต้องการที่ตรวจสอบได้ วัดงานใหม่สุทธิและจำนวนผู้ผลิตที่ส่งมอบซ้ำได้ก่อนวางแผนขยายจากชุมชนสู่เมือง  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
 ## Purpose
 Study how Pangola and compatible regional biomass feedstocks can support a distributed bioeconomy connecting growers, planting-material suppliers, harvest contractors, aggregation/drying centres, feed processors, energy facilities, materials manufacturers, laboratories, logistics providers and buyers. Pangola is the initial case; other crops require separate evidence and validation.
 
