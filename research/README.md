@@ -22,6 +22,14 @@ Original PG core: agronomy, forage yield/quality, producer economics/market and 
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R306 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R306](operations/PG_CORE_R306_KLONDO_PANGOLA_AID_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R306](operations/PG_R306_AIR_N_HO1_DURATION_RATIO_BOUNDARY_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R306](operations/PG_R306_FUEL_MODEL_CROSS_SOURCE_BOUNDARY_2027-01-02.md)
+- [PG-FOOD-R306](operations/PG_R306_FOOD_SPINACH_RATE_CONTENT_CONTRAST_2027-01-02.md)
+- [PG-CARBON-R306](operations/PG_CARBON_R306_IEC_MARKET_CLASS_PRICE_SCOPE_2027-01-02.md)
+- [Core data](../datasets/pg-core-r306-klondo-pangola-aid-scope.json); [special lanes](../datasets/pg-r306-mandatory-lane-evidence.json); [additive carbon](../datasets/pg-carbon-r306-iec-market-class-price-scope.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R305 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R305](operations/PG_CORE_R305_THA_MAKA_PANGOLA_AID_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R305](operations/PG_R305_AIR_N_RATOON_DURATION_RANK_2027-01-02.md)

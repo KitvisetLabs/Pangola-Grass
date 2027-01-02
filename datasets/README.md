@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R306](pg-core-r306-klondo-pangola-aid-scope.json)
+- [R306 three special lanes](pg-r306-mandatory-lane-evidence.json)
+- [PG-CARBON-R306](pg-carbon-r306-iec-market-class-price-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R305](pg-core-r305-tha-maka-pangola-aid-scope.json)
 - [R305 three special lanes](pg-r305-mandatory-lane-evidence.json)
 - [PG-CARBON-R305](pg-carbon-r305-sut-proximate-matrix-scope.json) — independent additive; actual endpoints null.

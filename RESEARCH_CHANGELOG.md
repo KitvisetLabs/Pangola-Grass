@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R306
+- CORE Klon Do aid; AIR ratio denominator; FUEL cross-source nonjoin; FOOD rate/content contrast; CARBON historical IEC general nanoplatelet price scope, no local revenue. [Core](datasets/pg-core-r306-klondo-pangola-aid-scope.json), [special](datasets/pg-r306-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r306-iec-market-class-price-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R305
 - CORE Tha Maka Pangola aid; AIR duration contrast; FUEL marginal ranges nonjoin; FOOD spinach rate; CARBON SUT proximate public matrix and tariff separate from accredited scope. [Core](datasets/pg-core-r305-tha-maka-pangola-aid-scope.json), [special](datasets/pg-r305-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r305-sut-proximate-matrix-scope.json). No actual endpoints.
 

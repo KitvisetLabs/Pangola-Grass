@@ -1,0 +1,22 @@
+{
+  "round": 306,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "b95f4a3534d3d783a860657ec145e7cada3c2b15",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://etech.iec.ch/issue/2025-03/on-the-path-to-sustainability-with-graphene",
+  "rights": "IEC e-tech article reuse with author/source attribution; facts paraphrased",
+  "source_author": "Adrian Pennington, 13 May 2025, IEC e-tech; direct GEIC CEO James Baker interview",
+  "reported_generic_nanoplatelet_USD_kg": [
+    50,
+    200
+  ],
+  "reported_range_ratio": 4,
+  "local_price": null,
+  "paid_buyer": null,
+  "qualified_grade": null,
+  "actual_assay": null,
+  "next": "Independent dated quote/paid acceptance for exact civilian grade; G3 retained grower margin and no local char sale assumptions.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
