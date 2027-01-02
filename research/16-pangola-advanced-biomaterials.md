@@ -3,6 +3,11 @@
 - Version: 1.0.0 | Date: 2026-12-28
 - Status: Research opportunity map only. No extraction yield, product performance or commercial readiness is claimed.
 
+> [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> เปรียบเทียบการแยกสารตั้งต้นก่อนเผากับการคัดถ่านหลังผลิตน้ำมัน วัดมูลค่าเพิ่มสุทธิที่พื้นที่รักษาไว้ได้ต่อหนึ่งตันแห้ง  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
 ## Purpose
 Investigate Pangola biomass fractions and potential uses in fibre, pulp, cellulose-rich fractions, lignin-containing streams, bio-based composites, molded packaging, absorbents and chemical intermediates. The goal is to identify technically credible, safe and economically plausible routes—not to assume every product can be made from grass.
 
