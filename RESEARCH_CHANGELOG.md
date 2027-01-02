@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R305
+- CORE Tha Maka Pangola aid; AIR duration contrast; FUEL marginal ranges nonjoin; FOOD spinach rate; CARBON SUT proximate public matrix and tariff separate from accredited scope. [Core](datasets/pg-core-r305-tha-maka-pangola-aid-scope.json), [special](datasets/pg-r305-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r305-sut-proximate-matrix-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R304
 - CORE named Pangola aid; AIR duration quotient; FUEL historical energy range; FOOD spinach ratios; CARBON issuer identity and feed matrix negative control. [Core](datasets/pg-core-r304-wang-yen-pangola-aid-scope.json), [special](datasets/pg-r304-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r304-dss-sut-scope-negative-control.json). No actual endpoints.
 

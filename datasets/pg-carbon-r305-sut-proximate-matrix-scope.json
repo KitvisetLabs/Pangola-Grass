@@ -1,0 +1,22 @@
+{
+  "round": 305,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "da66dee787a8d458dd16b69b180ddea318b8c220",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://analytical.sut.ac.th/eq_page.php?id=3012",
+  "rights": "SUT public facts citation-only",
+  "public_feed_scope": "moisture/ash dry feed (AOAC family)",
+  "public_energy_scope": "moisture/ash/volatile/fixed carbon coal/biomass/wood chips/rice husk (ASTM family)",
+  "tariff_source": "https://cste.sut.ac.th/?page_id=679",
+  "public_A11900_THB_sample": 1000,
+  "conditional_3_THB": 3000,
+  "conditional_CHNS_O_with_R302_3_THB": 7700,
+  "actual_exact_matrix": null,
+  "actual_accredited_method": null,
+  "actual_local_assay": null,
+  "buyer": null,
+  "next": "Verify certificate annex and reporting basis, price category & distinct matrix acceptance only after approval.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

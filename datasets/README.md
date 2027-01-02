@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R305](pg-core-r305-tha-maka-pangola-aid-scope.json)
+- [R305 three special lanes](pg-r305-mandatory-lane-evidence.json)
+- [PG-CARBON-R305](pg-carbon-r305-sut-proximate-matrix-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R304](pg-core-r304-wang-yen-pangola-aid-scope.json)
 - [R304 three special lanes](pg-r304-mandatory-lane-evidence.json)
 - [PG-CARBON-R304](pg-carbon-r304-dss-sut-scope-negative-control.json) — independent additive; actual endpoints null.
