@@ -1,0 +1,26 @@
+{
+  "round": 320,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "fae6ab88c7e3eba15a6a07521f46ba8097023b41",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/index.php/th/about/planning/report-year/skr1-68",
+  "second": "https://nutrition.dld.go.th/index.php/th/about/planning/report-year/skr1-69",
+  "rights": "DLD official public index; facts only",
+  "fiscal_BE": [
+    2568,
+    2569
+  ],
+  "month_labels_visible": [
+    12,
+    6
+  ],
+  "fiscal_month_fraction_of12": [
+    1,
+    0.5
+  ],
+  "rows_actually_read": 0,
+  "actual_matched_paid_lot": null,
+  "next": "Find independently public monthly attachment and matched accepted weight/payment; list labels not transaction records."
+}

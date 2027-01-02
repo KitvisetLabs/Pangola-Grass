@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R320
+- CORE procurement index labels; AIR yield-scaled loss bound; FUEL source category split; FOOD official registry visible scope; CARBON certified vs reference ash. [Core](datasets/pg-core-r320-dld-monthly-procurement-scope.json), [special](datasets/pg-r320-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r320-nist-bulk-reference-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R319
 - CORE plan/report denominator; AIR recovery and loss nonjoin; FUEL rounding interval; FOOD grant/application record separation; CARBON chemical surface scope. [Core](datasets/pg-core-r319-dld-fy65-plan-per-report-scope.json), [special](datasets/pg-r319-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r319-chemical-surface-scope.json). No actual endpoints.
 

@@ -1,0 +1,64 @@
+{
+  "round": 320,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "fae6ab88c7e3eba15a6a07521f46ba8097023b41",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378429026004673",
+      "rights": "Original indexed primary abstract, facts/citation only",
+      "doi": "10.1016/j.fcr.2026.110791",
+      "total_loss_relative_ratio": 1.718,
+      "yield_relative_interval": [
+        1.52,
+        2.09
+      ],
+      "unpaired_yield_scaled_relative_interval": [
+        0.8220095693779905,
+        1.1302631578947369
+      ],
+      "actual_matched_yield_scaled_loss": null,
+      "actual_atmospheric_N": null,
+      "actual_fertilizer": null,
+      "next": "Inspect matched year emissions and yield ratios; source statement comparable not numerical equivalence. No fertilizer dose.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pure.qub.ac.uk/files/627785589/1-s2.0-S0961953424005336-main.pdf#page=10",
+      "rights": "Author institutional publisher copy CC BY4; source indexed excerpt, numerical facts only",
+      "doi": "10.1016/j.biombioe.2024.107580",
+      "reported_total_tCO2e": 421.84,
+      "reported_rice_straw_production_share": 0.6593,
+      "conditional_production_tCO2e": 278.119112,
+      "conditional_remaining_tCO2e": 143.720888,
+      "actual_finished_fuel": null,
+      "next": "Obtain matched unrounded category inventory and allocation, no process or actual product.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://qualityassurance.kebs.go.ke/products-with-smarks/",
+      "rights": "Official KEBS public registry landing; facts citation only, no unrelated records copied",
+      "faq": "https://qualityassurance.kebs.go.ke/faqs/",
+      "displayed_total_S_marks": 37009,
+      "view_index_lines": 484,
+      "visible_text_queries": [
+        "Wandia",
+        "Kabarak"
+      ],
+      "visible_text_matches": [
+        0,
+        0
+      ],
+      "full_dataset_search": false,
+      "actual_permit": null,
+      "actual_species": null,
+      "draft_status": "UNSENT",
+      "next": "Find exact permit number and product brand/site; verify authority's product-specific record, not page substring absence.",
+      "qualified_actual": null
+    }
+  ]
+}

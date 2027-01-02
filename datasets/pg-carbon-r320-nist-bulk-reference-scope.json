@@ -1,0 +1,42 @@
+{
+  "round": 320,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "fae6ab88c7e3eba15a6a07521f46ba8097023b41",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://tsapps.nist.gov/srmext/certificates/2790.pdf#page=4",
+  "softwood": "https://tsapps.nist.gov/srmext/certificates/2791.pdf#page=5",
+  "rights": "Official NIST reference material certificates, numerical facts citation only",
+  "matrix": [
+    "hardwood biomass",
+    "softwood biomass"
+  ],
+  "ash_g_100g": [
+    0.604,
+    0.52
+  ],
+  "expanded_uncertainty": [
+    0.084,
+    0.42
+  ],
+  "ash_status": [
+    "certified",
+    "non-certified reference"
+  ],
+  "conditional_intervals": [
+    [
+      0.52,
+      0.688
+    ],
+    [
+      0.1,
+      0.94
+    ]
+  ],
+  "cert_expiry": "2028-06-30 conditional for documented certification, not transferable lot",
+  "actual_local_assay": null,
+  "actual_buyer": null,
+  "next": "Seek matrix-specific char bulk reference, exact grade and accepted buyer method; G2/G3 remain unfilled, no contact/purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R320 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R320](PG_CORE_R320_DLD_MONTHLY_PROCUREMENT_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R320](PG_R320_AIR_N_YIELD_SCALED_LOSS_BOUND_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R320](PG_R320_FUEL_CULTIVATION_SHARE_SCOPE_2027-01-02.md)
+- [PG-FOOD-R320](PG_R320_FOOD_KEBS_REGISTER_VIEW_SCOPE_2027-01-02.md)
+- [PG-CARBON-R320](PG_CARBON_R320_NIST_BULK_REFERENCE_SCOPE_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r320-dld-monthly-procurement-scope.json); [special lanes](../../datasets/pg-r320-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r320-nist-bulk-reference-scope.json); actual endpoints null. FOOD R280 correction binding; R313 draft UNSENT. No lane substitution.
+
 ## R319 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R319](PG_CORE_R319_DLD_FY65_PLAN_PER_REPORT_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R319](PG_R319_AIR_N_RECOVERY_LOSS_NONJOIN_2027-01-02.md)
