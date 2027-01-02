@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R318
+- CORE separate output and producer denominators; AIR soil endpoint nonjoin; FUEL rounding reconstruction; FOOD archive accessibility; CARBON structural-only guide scope. [Core](datasets/pg-core-r318-dld-fy65-output-denominators.json), [special](datasets/pg-r318-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r318-gpg145-scope-hold.json). No actual endpoints.
+
 ## 2027-01-02 ICT R317
 - CORE mixed plot/person KPI; AIR separate fertilizer tracer; FUEL common CF numerator; FOOD bounded July journal search; CARBON two-category interpretation gate. [Core](datasets/pg-core-r317-dld-fy65-kpi-mixed-units.json), [special](datasets/pg-r317-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r317-interpretation-scope-gate.json). No actual endpoints.
 

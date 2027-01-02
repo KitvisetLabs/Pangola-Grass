@@ -1,0 +1,30 @@
+{
+  "round": 318,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "65482bbeb6c87700e16396a3634da5c9c634769b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://eprintspublications.npl.co.uk/8654/1/mgpg145.pdf#page=10",
+  "rights": "NPL official GPG145 2017; citation and paraphrase only",
+  "source_landing": "https://eprintspublications.npl.co.uk/8654/",
+  "guide_scope": [
+    "structural",
+    "predominantly sp2 carbon",
+    "sheet substrate versus powder/liquid flakes"
+  ],
+  "chemical_scope_explicitly_excluded": true,
+  "interpretation_gate_required": [
+    "structural",
+    "chemical"
+  ],
+  "document_scope_covered": [
+    "structural"
+  ],
+  "scope_coverage_count": 1,
+  "required_count": 2,
+  "actual_local_assay": null,
+  "actual_buyer": null,
+  "next": "Find separate chemical scope and exact buyer requirements, uncertainty and material identity, G2/G3 held; no procedure/contact/purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

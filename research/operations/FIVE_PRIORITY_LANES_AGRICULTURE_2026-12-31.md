@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R318 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R318](PG_CORE_R318_DLD_FY65_OUTPUT_DENOMINATORS_2027-01-02.md)
+- [PG-AIR-N-R318](PG_R318_AIR_N_SOIL_ENDPOINT_NONJOIN_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R318](PG_R318_FUEL_METHANOL_NORMALIZATION_ROUNDING_2027-01-02.md)
+- [PG-FOOD-R318](PG_R318_FOOD_KIPI_ARCHIVE_ACCESS_SCOPE_2027-01-02.md)
+- [PG-CARBON-R318](PG_CARBON_R318_GPG145_SCOPE_HOLD_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r318-dld-fy65-output-denominators.json); [special lanes](../../datasets/pg-r318-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r318-gpg145-scope-hold.json); actual endpoints null. FOOD R280 correction binding; R313 draft UNSENT. No lane substitution.
+
 ## R317 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R317](PG_CORE_R317_DLD_FY65_KPI_MIXED_UNITS_2027-01-02.md)
 - [PG-AIR-N-R317](PG_R317_AIR_N_FERTILIZER_TRACER_NONJOIN_2027-01-02.md)

@@ -1,0 +1,28 @@
+{
+  "round": 318,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "65482bbeb6c87700e16396a3634da5c9c634769b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/plan-reportyears/65report.pdf#page=24",
+  "rights": "DLD indexed official report, numerical facts only, visual unavailable",
+  "fiscal_BE": 2565,
+  "table": 3,
+  "reported_output_kg": [
+    1202900,
+    35661780
+  ],
+  "reported_total": 36864680,
+  "producer_report_counts": [
+    313,
+    1331
+  ],
+  "quotients_kg_per_report": [
+    3843.1309904153354,
+    26793.22314049587
+  ],
+  "actual_unique_producers": null,
+  "actual_paid_lot": null,
+  "next": "Find matched paid weighed lots and commodity breakdown, do not use mixed feed category as Pangola paid output."
+}

@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R318](pg-core-r318-dld-fy65-output-denominators.json)
+- [R318 three special lanes](pg-r318-mandatory-lane-evidence.json)
+- [PG-CARBON-R318](pg-carbon-r318-gpg145-scope-hold.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R317](pg-core-r317-dld-fy65-kpi-mixed-units.json)
 - [R317 three special lanes](pg-r317-mandatory-lane-evidence.json)
 - [PG-CARBON-R317](pg-carbon-r317-interpretation-scope-gate.json) — independent additive; actual endpoints null.

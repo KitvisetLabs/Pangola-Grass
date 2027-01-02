@@ -1,0 +1,82 @@
+{
+  "round": 318,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "65482bbeb6c87700e16396a3634da5c9c634769b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378429026004673",
+      "rights": "Publisher indexed primary abstract; exact license not confirmed, citation and facts",
+      "doi": "10.1016/j.fcr.2026.110791",
+      "endpoint_change_percent": [
+        14.3,
+        95.5,
+        3.51
+      ],
+      "endpoint_labels": [
+        "soil organic N",
+        "microbial biomass N",
+        "N-assimilation gene enrichment"
+      ],
+      "relative_response_ratio": [
+        1.143,
+        1.955,
+        1.0351
+      ],
+      "biomass_to_organic_response_quotient": 1.710411198600175,
+      "actual_atmospheric_N": null,
+      "actual_fertilizer": null,
+      "next": "Seek matched soil pool/sample mass and atmospheric source separately; no addition of relative changes.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pure.qub.ac.uk/files/627785589/1-s2.0-S0961953424005336-main.pdf#page=2",
+      "rights": "Author institution final copy CC BY4; cite source facts only",
+      "doi": "10.1016/j.biombioe.2024.107580",
+      "printed_straw_cf": 0.096,
+      "printed_methanol_cf": 0.347,
+      "straw_ref_t": 4411,
+      "methanol_ref_t": 1215,
+      "reconstructed_total_t": [
+        423.456,
+        421.60499999999996
+      ],
+      "source_total_t": 421.84,
+      "difference_due_to_rounding": [
+        1.6160000000000423,
+        -0.23500000000001364
+      ],
+      "actual_finished_fuel": null,
+      "next": "Use original total instead of rounded scalar for comparison, seek exact allocation, no production.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://newsite.kipi.go.ke/node/378",
+      "rights": "Official KIPI archive metadata; citation only",
+      "archive_2024_url": "https://newsite.kipi.go.ke/sites/default/files/2025-01/2024.rar",
+      "archive_declared_MB": 33.16,
+      "posted": "2024-12-11",
+      "december_landing": "https://newsite.kipi.go.ke/node/380",
+      "december_pdf": "https://newsite.kipi.go.ke/sites/default/files/2025-01/December%202024%20Journal.pdf",
+      "december_declared_MB": 2.07,
+      "archive_direct_read": "unavailable",
+      "december_direct_read": "unavailable",
+      "additional_search_issues_verified": 0,
+      "prior_bounded_months": [
+        "2024/05",
+        "2024/06",
+        "2024/07"
+      ],
+      "actual_species": null,
+      "actual_food_permit": null,
+      "actual_IP_status": null,
+      "draft_status": "UNSENT",
+      "next": "Recheck accessible authorized public archive or individual official journal files; avoid treating inaccessible as zero hits.",
+      "qualified_actual": null
+    }
+  ]
+}
