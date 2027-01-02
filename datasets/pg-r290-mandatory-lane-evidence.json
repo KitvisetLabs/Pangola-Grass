@@ -1,0 +1,63 @@
+{
+  "round": 290,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "1da1c79b1718b61c7792c2775f47222a3fa189bd",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "annual_BNF": [
+        63.1,
+        62.6
+      ],
+      "days": [
+        82,
+        88
+      ],
+      "conditional_per_flooded_day": [
+        0.7695121951219512,
+        0.7113636363636364
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0921344926000558",
+      "rights": "citation-only; unverified",
+      "reference_unit": "1 metric ton dry rice straw",
+      "modeled_open_burning_kgCO2e": 1580,
+      "conditional_per_kg_straw": 1.58,
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "citation-only; unverified",
+      "endpoint_dry": [
+        8.6,
+        18
+      ],
+      "endpoint_area": [
+        23.3,
+        45.8
+      ],
+      "rounding_only_difference_bounds": [
+        [
+          9.3,
+          9.5
+        ],
+        [
+          22.4,
+          22.6
+        ]
+      ],
+      "confidence_interval": null,
+      "actual": null,
+      "food_clearance": null,
+      "R280_correction": "B1 starch+pectic not isolated starch"
+    }
+  ]
+}

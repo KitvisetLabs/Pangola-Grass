@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R290
+- CORE visual dated reserve evidence; AIR matched modeled year; FUEL independent feedstock functional unit; FOOD rounding-only native starch bounds; CARBON direct A254 soil vs industrial material. [Core](datasets/pg-core-r290-khon-kaen-reserve-visual.json), [special](datasets/pg-r290-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r290-native-feedstock-vs-soil-carbon.json). Ethics and actual-null gates unchanged.
+
 ## 2027-01-01 ICT R289
 - CORE donation/reserve accounting; AIR NI4-OM1DT stock sum hold; FUEL independent source volume-to-mass comparison; FOOD native leaf endpoint algebra not causal attribution. R280 correction unchanged. [Core](datasets/pg-core-r289-nongkhai-reserve-donation-scope.json), [special](datasets/pg-r289-mandatory-lane-evidence.json). Ethics unchanged; actual endpoints null.
 

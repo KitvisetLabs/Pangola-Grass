@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R290 — Independent Malaysian LCA input functional unit
+
+2027-01-02 ICT | Research-owner: Kanutsanan Pongpanna | parent 1da1c79b1718b61c7792c2775f47222a3fa189bd | B5 special, independent
+
+[Original indexed publisher article](https://www.sciencedirect.com/science/article/abs/pii/S0921344926000558), Resources Conservation & Recycling229:108831 (2026), DOI10.1016/j.resconrec.2026.108831; rights unverified, citation only. Five residue-management alternatives evaluated per dry metric tonne rice straw, not per finished fuel service. Source figure3 open-burning modeled midpoint GWP1.58E3 kgCO₂e per tonne; conditional unit conversion1.58 kgCO₂e/kg dry straw. The unit is discarded feedstock, not ethanol product kg/L or equivalent transportation service. Cannot divide by invented yield; compared pathway ranking is not fuel quality or Pangola qualification. Preserve R288 corn-stover visual minus sign vs prose conflict and R289 independent modeled product-unit conversion. No production guidance. Next same scope, product/service denominator, separate allocation and independent qualified evidence. Actual fuel null.

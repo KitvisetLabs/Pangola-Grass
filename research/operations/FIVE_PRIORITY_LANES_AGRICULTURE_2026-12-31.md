@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R290 — four independent primary streams + PG-CARBON additive / ผลวิจัยแยกสี่สายและวัสดุเพิ่ม
+- [PG-CORE-R290](PG_CORE_R290_KHON_KAEN_RESERVE_VISUAL_2027-01-02.md)
+- [PG-AIR-N-R290](PG_R290_AIR_N_NI4_MATCHED_MODEL_YEAR_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R290](PG_R290_FUEL_FEEDSTOCK_FUNCTIONAL_UNIT_2027-01-02.md)
+- [PG-FOOD-R290](PG_R290_FOOD_NATIVE_LEAF_ROUNDING_BOUNDS_2027-01-02.md)
+- [PG-CARBON-R290](PG_CARBON_R290_NATIVE_FEEDSTOCK_VS_SOIL_CARBON_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r290-khon-kaen-reserve-visual.json); [special lanes](../../datasets/pg-r290-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r290-native-feedstock-vs-soil-carbon.json); actual endpoints null. FOOD R280 CHO:B1 starch+pectic correction binding. No lane substitution.
+
 ## R289 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R289](PG_CORE_R289_NONGKHAI_RESERVE_DONATION_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R289](PG_R289_AIR_N_NI4_OM1DT_STOCK_SUM_2027-01-01.md)

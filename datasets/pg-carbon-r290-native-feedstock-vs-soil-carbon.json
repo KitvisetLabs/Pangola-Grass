@@ -1,0 +1,31 @@
+{
+  "round": 290,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "1da1c79b1718b61c7792c2775f47222a3fa189bd",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://aa.npust.edu.tw/doc/6/101%E8%A3%9C%E5%8A%A9/13/121212%E6%B3%B0%E5%9C%8B%E5%87%BA%E5%B7%AE%E5%85%A8%E6%96%87.pdf#page=4",
+  "rights": "unstated; citation-only",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md",
+  "visual_table": true,
+  "biomass_t_ha": [
+    25.32,
+    27.29
+  ],
+  "soil_organic_C_g_kg_month9": [
+    18.53,
+    17.82
+  ],
+  "month15": [
+    20.66,
+    19.56
+  ],
+  "soil_concentration_delta": [
+    2.13,
+    1.74
+  ],
+  "local_char_carbon": null,
+  "qualified_material": null,
+  "paid_customer": null
+}
