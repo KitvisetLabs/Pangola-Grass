@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R310](pg-core-r310-huai-khayeng-reserve-scope.json)
+- [R310 three special lanes](pg-r310-mandatory-lane-evidence.json)
+- [PG-CARBON-R310](pg-carbon-r310-nominal-sem-diameter-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R309](pg-core-r309-kanchanaburi-reported-household-scope.json)
 - [R309 three special lanes](pg-r309-mandatory-lane-evidence.json)
 - [PG-CARBON-R309](pg-carbon-r309-application-test-scope.json) — independent additive; actual endpoints null.

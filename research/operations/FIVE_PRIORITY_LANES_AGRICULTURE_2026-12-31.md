@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R310 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R310](PG_CORE_R310_HUAI_KHAYENG_RESERVE_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R310](PG_R310_AIR_N_NI4_RS_ROUNDING_HOLD_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R310](PG_R310_FUEL_GRID_COMPARATOR_SIGN_2027-01-02.md)
+- [PG-FOOD-R310](PG_R310_FOOD_SUGARBEET_RESPONSE_RANK_2027-01-02.md)
+- [PG-CARBON-R310](PG_CARBON_R310_NOMINAL_SEM_DIAMETER_SCOPE_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r310-huai-khayeng-reserve-scope.json); [special lanes](../../datasets/pg-r310-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r310-nominal-sem-diameter-scope.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R309 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R309](PG_CORE_R309_KANCHANABURI_REPORTED_HOUSEHOLD_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R309](PG_R309_AIR_N_TABLE11_DENOMINATOR_SCOPE_2027-01-02.md)

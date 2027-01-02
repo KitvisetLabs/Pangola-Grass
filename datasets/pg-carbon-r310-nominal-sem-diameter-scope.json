@@ -1,0 +1,35 @@
+{
+  "round": 310,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "c551a68de7b0ab65050636100ad0843aa58fa4aa",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S2452262721000982",
+  "rights": "Publisher original public snippets; copyright and license unconfirmed, citation/numerical facts only",
+  "doi": "10.1016/j.flatc.2021.100319",
+  "nominal_diameter_um": [
+    1.5,
+    30
+  ],
+  "stated_area_m2_g": [
+    530,
+    135
+  ],
+  "measured_sem_mean_um": [
+    2.55,
+    34.35
+  ],
+  "measured_nominal_ratio": [
+    1.7,
+    1.145
+  ],
+  "nominal_size_ratio": 20,
+  "sem_size_ratio": 13.47058823529412,
+  "current_catalog_small_area": 800,
+  "small_area_cross_document_gap": -270,
+  "actual_local_grade": null,
+  "actual_buyer": null,
+  "next": "Seek original lot certificate, sample identity and tolerances under G2; protect voluntary farmer retained margin under G3. No contact or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

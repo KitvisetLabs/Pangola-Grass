@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R310
+- CORE 5000 kg reserve; AIR NI4-RS rounding hold; FUEL grid comparator sign; FOOD response basis ranking; CARBON nominal vs SEM scope. [Core](datasets/pg-core-r310-huai-khayeng-reserve-scope.json), [special](datasets/pg-r310-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r310-nominal-sem-diameter-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R309
 - CORE reported household counts not dedup; AIR model rounding; FUEL endpoint weighting nonjoin; FOOD sugarbeet control; CARBON independent application source and percentage wording discrepancy. [Core](datasets/pg-core-r309-kanchanaburi-reported-household-scope.json), [special](datasets/pg-r309-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r309-application-test-scope.json). No actual endpoints.
 

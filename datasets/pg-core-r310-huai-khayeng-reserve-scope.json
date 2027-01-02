@@ -1,0 +1,21 @@
+{
+  "round": 310,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "c551a68de7b0ab65050636100ad0843aa58fa4aa",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-17",
+  "rights": "DLD copyright notice; citation and numerical facts only",
+  "date_be": 25690305,
+  "documented_reserve_kg": 5000,
+  "beneficiary_reports": 20,
+  "cattle": 350,
+  "buffalo": 150,
+  "center_separate_kg": 100000,
+  "center_separate_bales": 5000,
+  "group_kg_per_reported_beneficiary": 250,
+  "group_to_center_reported_mass_ratio": 0.05,
+  "actual_payment": null,
+  "next": "Find matching anonymous accepted weight, paid settlement and stock movement keys; omit household details."
+}

@@ -1,0 +1,107 @@
+{
+  "round": 310,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "c551a68de7b0ab65050636100ad0843aa58fa4aa",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0; facts with attribution",
+      "doi": "10.3390/agriculture16020239",
+      "table": 11,
+      "site": "NI4-RS",
+      "pool_kgN_ha": [
+        5383,
+        5289,
+        4974
+      ],
+      "printed_contributions": [
+        316,
+        94,
+        410
+      ],
+      "recomputed": [
+        315,
+        94,
+        409
+      ],
+      "printed_percent": [
+        5.86,
+        1.74,
+        7.61
+      ],
+      "recomputed_percent": [
+        5.851755526657997,
+        1.7462381571614343,
+        7.597993683819432
+      ],
+      "source_discrepancy_unresolved": true,
+      "actual_tracer": null,
+      "next": "Inspect original unrounded model output or supplementary tables; never overwrite printed values.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2213138821005580",
+      "rights": "Publisher marks Creative Commons open access; precise license not confirmed, citation and numerical facts only",
+      "doi": "10.1016/j.seta.2021.101546",
+      "year_model": "2030–31 benchmark",
+      "pathways": [
+        "DA",
+        "SE"
+      ],
+      "avoided_ghg_ktCO2e_oil_grid": [
+        11954,
+        14375
+      ],
+      "avoided_ghg_ktCO2e_coal_grid": [
+        11498,
+        14498
+      ],
+      "coal_minus_oil": [
+        -456,
+        123
+      ],
+      "actual_qualified_fuel": null,
+      "next": "Inspect source full model table and allocation boundaries, not operational design.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 Physiologia Plantarum copyright; citation and numerical facts only, indexed original text not independent visual",
+      "doi": "10.1111/j.1399-3054.1980.tb02642.x",
+      "table": 2,
+      "printed_pangola_endpoint_ratios": [
+        2.09,
+        1.97
+      ],
+      "printed_sugarbeet_endpoint_ratios": [
+        1.6,
+        1.27
+      ],
+      "printed_pangola_rate_ratios": [
+        2.88,
+        2.65
+      ],
+      "printed_sugarbeet_rate_ratios": [
+        4.79,
+        2.56
+      ],
+      "endpoint_ratio_gap": [
+        0.48999999999999977,
+        0.7
+      ],
+      "rate_ratio_gap": [
+        -1.9100000000000001,
+        0.08999999999999986
+      ],
+      "actual_paired_starch_mass": null,
+      "food_clearance": null,
+      "next": "Seek authenticated original native fresh/dry tissue isolated mass, Kenya exact product/brand/site permit. No outreach.",
+      "qualified_actual": null
+    }
+  ]
+}
