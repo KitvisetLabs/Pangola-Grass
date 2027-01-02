@@ -1,0 +1,20 @@
+{
+  "round": 314,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "a9f931e54710460a143cc549f8cf456f979f7875",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/station/1khonkaen/680402.jpg",
+  "host": "https://nutrition.dld.go.th/index.php/th/hnwy-ngan-ni-sangkad/center-2/sma/%E0%B8%A8%E0%B8%A1%E0%B8%AD-6",
+  "rights": "DLD copyright; visual source only, cite numerical aggregate, no photo or personal details",
+  "event_date_be": "2568-04-02",
+  "page_date_be": "2569-01-05",
+  "reported_kg": 5000,
+  "reported_growers": 21,
+  "cattle": 133,
+  "buffalo": 44,
+  "kg_per_grower_report": 238.0952380952381,
+  "actual_paid_lot": null,
+  "next": "Match independent accepted weighing and settlement, not program delivery reports."
+}

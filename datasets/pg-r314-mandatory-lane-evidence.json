@@ -1,0 +1,82 @@
+{
+  "round": 314,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "a9f931e54710460a143cc549f8cf456f979f7875",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0038071726000842",
+      "rights": "Publisher indexed primary abstract; license unconfirmed, factual data and citation only",
+      "doi": "10.1016/j.soilbio.2026.110165",
+      "stage_labels": [
+        "seedling",
+        "tillering",
+        "heading",
+        "maturing",
+        "harvesting"
+      ],
+      "rate_nmol_N_g_h": [
+        0.33,
+        0.05,
+        0.07,
+        0.13,
+        0.14
+      ],
+      "reported_spread": [
+        0.13,
+        0.02,
+        0.01,
+        0.08,
+        0.03
+      ],
+      "spread_type": null,
+      "seedling_vs_tillering": 6.6,
+      "actual_area_n": null,
+      "actual_fertilizer": null,
+      "next": "Find full primary sample unit and spread definition; no extrapolation to crop kg N/ha.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0921344924005445",
+      "rights": "Publisher public abstract/snippets, rights not open confirmed; cite facts only",
+      "doi": "10.1016/j.resconrec.2024.107952",
+      "reference_straw_t": 1,
+      "ash_related_GWI_kgCO2e": 87,
+      "net_system_GWI_kgCO2e": -15,
+      "non_equivalent_endpoint_difference": 102,
+      "electricity_comparator": "California 2019 grid and cement substitution",
+      "actual_finished_fuel": null,
+      "next": "Verify original Table2 separate electricity and cement credit inventory; no operation or claims of fuel.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://kipi.go.ke/technology-and-innovation-support-centres-tisc",
+      "rights": "KIPI official directory and Kabarak public historical pages; facts only",
+      "other_directory": "https://newsite.kipi.go.ke/technology-and-innovation-support-centres-tiscs",
+      "directory_counts_main": {
+        "universities": 10,
+        "tvet": 4,
+        "research": 3,
+        "agency": 1
+      },
+      "directory_counts_other": {
+        "universities": 10,
+        "tvet": 3,
+        "research": 1,
+        "agency": 1
+      },
+      "count_total_difference": 3,
+      "kabarak_listed_in_observed_rows": false,
+      "actual_operational_status": null,
+      "prior_id_collision": "KE/P/2025/5269 unresolved self-reported",
+      "draft_status": "UNSENT",
+      "actual_food_clearance": null,
+      "next": "Check subsequent official KIPI/Kabarak announcements and exact botanical voucher/KEBS permit. No outreach.",
+      "qualified_actual": null
+    }
+  ]
+}

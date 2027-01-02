@@ -1,0 +1,37 @@
+{
+  "round": 314,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "a9f931e54710460a143cc549f8cf456f979f7875",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://assets.fishersci.com/TFS-Assets/GC/certificate/Certificates-of-Analysis/047132-Y09B019.pdf#page=1",
+  "rights": "Supplier CoA factual numeric values with citation; no document redistribution",
+  "product": 47132,
+  "lot": "Y09B019",
+  "nominal_m2_g": 500,
+  "reported_m2_g": 484.5,
+  "relative_nominal": 0.969,
+  "prior_lots_m2_g": [
+    476,
+    491,
+    493,
+    502
+  ],
+  "five_lots_m2_g": [
+    476,
+    491,
+    493,
+    502,
+    484.5
+  ],
+  "five_lot_mean": 489.3,
+  "conditional_hypothetical_min_500_passes": 1,
+  "denominator": 5,
+  "actual_method": null,
+  "actual_tolerance": null,
+  "actual_local_grade": null,
+  "actual_buyer": null,
+  "next": "Find explicit lot tolerance, uncertainty and methods; G2/G3 still null; no contact or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R314](pg-core-r314-kut-that-reserve-image-scope.json)
+- [R314 three special lanes](pg-r314-mandatory-lane-evidence.json)
+- [PG-CARBON-R314](pg-carbon-r314-fifth-lot-coa-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R313](pg-core-r313-non-sa-at-reserve-image-scope.json)
 - [R313 three special lanes](pg-r313-mandatory-lane-evidence.json)
 - [PG-CARBON-R313](pg-carbon-r313-descriptor-discrepancy.json) — independent additive; actual endpoints null.

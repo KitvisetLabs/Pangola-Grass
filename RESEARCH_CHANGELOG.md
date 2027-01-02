@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R314
+- CORE Kut That visual reserve; AIR tracer stage source; FUEL co-product boundary; FOOD KIPI directory versions; CARBON fifth CoA. [Core](datasets/pg-core-r314-kut-that-reserve-image-scope.json), [special](datasets/pg-r314-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r314-fifth-lot-coa-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R313
 - CORE Non Sa-at source image; AIR SH6 model rounding; FUEL avoided impact response; FOOD Kenya project identity collision and UNSENT draft; CARBON conflicting descriptors. [Core](datasets/pg-core-r313-non-sa-at-reserve-image-scope.json), [special](datasets/pg-r313-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r313-descriptor-discrepancy.json). No actual endpoints.
 
