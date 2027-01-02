@@ -1,0 +1,21 @@
+{
+  "round": 301,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0b5280ac1d60f08a9860f2fff80fbe2bf3f91f3b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.slri.or.th/services/industrial/pricing-synchrotron/",
+  "rights": "SLRI official public tariff facts citation-only",
+  "quantitative_ICP_MS_THB_per_sample": 2200,
+  "qualitative_ICP_MS_THB_per_sample": 1900,
+  "three_quantitative_THB": 6600,
+  "conditional_R300_plus_THB": 30900,
+  "local_IEC_scope": null,
+  "local_matrix_eligibility": null,
+  "local_assay": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Confirm requested analytes, matrix, exact report scope and charges only after owner approval.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

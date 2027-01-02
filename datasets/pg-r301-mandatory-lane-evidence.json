@@ -1,0 +1,68 @@
+{
+  "round": 301,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0b5280ac1d60f08a9860f2fff80fbe2bf3f91f3b",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Tables6–7 HO1-0N",
+      "ratoon_N_kg_ha": [
+        6.5,
+        5.13
+      ],
+      "dry_mass_t_ha": [
+        0.31,
+        0.17
+      ],
+      "conditional_N_kg_t": [
+        20.967741935483872,
+        30.17647058823529
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Matched biological sample IDs and atmospheric fraction.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.lunduniversity.lu.se/publication/e8911f58-518d-4168-90ff-30ac454c3958",
+      "rights": "Author abstract citation-only",
+      "reference": "Applied Energy 184 (2016) 353–364",
+      "reference_flow_t": 1,
+      "functional_unit_MJ": 1,
+      "reported_GHG_kgCO2e_t": [
+        292,
+        288
+      ],
+      "conditional_difference": 4,
+      "actual_finished_fuel": null,
+      "next": "Exact finished gasoline/diesel LCA and product unit.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 rights reserved citation-only",
+      "reference": "Chatterton Silvius Table2 p143",
+      "conditional_start_dry": [
+        5.35,
+        8.65
+      ],
+      "conditional_start_area": [
+        13.3,
+        19.3
+      ],
+      "conditional_short_long_ratio": [
+        1.6168224299065421,
+        1.4511278195488722
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native paired verified fresh/dry starch and exact KEBS permit.",
+      "qualified_actual": null
+    }
+  ]
+}
