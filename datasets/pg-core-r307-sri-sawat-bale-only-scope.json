@@ -1,0 +1,17 @@
+{
+  "round": 307,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "613ac5db6ede9d0ac181e5b76680a820b4e94a9f",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office1/activity-news/psusatw-pr6102568-105",
+  "rights": "DLD facts citation-only",
+  "date": "2026-10-07",
+  "pangola_bales": 175,
+  "source_mass_kg": null,
+  "scenario_if_assume20kg_per_bale": 3500,
+  "grower_count": null,
+  "actual_paid_lot": null,
+  "next": "Actual source kg and accepted paid receipts, no transfer of prior nominal weights."
+}

@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R307 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R307](PG_CORE_R307_SRI_SAWAT_BALE_ONLY_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R307](PG_R307_AIR_N_RATOON_PERIOD_NONJOIN_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R307](PG_R307_FUEL_MODEL_RELATIVE_GWP_SCOPE_2027-01-02.md)
+- [PG-FOOD-R307](PG_R307_FOOD_SPINACH_CONTROL_BASIS_SCOPE_2027-01-02.md)
+- [PG-CARBON-R307](PG_CARBON_R307_BUYER_SPEC_BLANK_CARD_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r307-sri-sawat-bale-only-scope.json); [special lanes](../../datasets/pg-r307-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r307-buyer-spec-blank-card.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R306 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R306](PG_CORE_R306_KLONDO_PANGOLA_AID_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R306](PG_R306_AIR_N_HO1_DURATION_RATIO_BOUNDARY_2027-01-02.md)

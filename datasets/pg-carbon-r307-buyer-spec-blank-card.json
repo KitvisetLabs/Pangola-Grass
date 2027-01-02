@@ -1,0 +1,79 @@
+{
+  "round": 307,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "613ac5db6ede9d0ac181e5b76680a820b4e94a9f",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://documents.thermofisher.com/TFS-Assets/GC/certificate/Certificate-of-Analysis/047132-W17F048.pdf",
+  "rights": "Thermo Fisher CoA factual citation-only; ISO public metadata copyright; NPL public form factual citation-only",
+  "commercial_product": "Thermo 047132 (CoA product 47132)",
+  "nominal_surface_area_m2_g": 500,
+  "lots": [
+    {
+      "lot": "W17F048",
+      "surface_area_m2_g": 476,
+      "source": "https://documents.thermofisher.com/TFS-Assets/GC/certificate/Certificate-of-Analysis/047132-W17F048.pdf",
+      "retest": null,
+      "illustrative_min500_pass": false
+    },
+    {
+      "lot": "Z31A002",
+      "surface_area_m2_g": 491,
+      "source": "https://documents.thermofisher.com/TFS-Assets/GC/certificate/Certificate-of-Analysis/047132-Z31A002.pdf",
+      "retest": null,
+      "illustrative_min500_pass": false
+    },
+    {
+      "lot": "P10B014",
+      "surface_area_m2_g": 493,
+      "source": "https://documents.thermofisher.com/TFS-Assets%2FGC%2Fcertificate%2FCertificates-of-Analysis%2F047132-P10B014.pdf",
+      "retest": null,
+      "illustrative_min500_pass": false
+    },
+    {
+      "lot": "Y17H029",
+      "surface_area_m2_g": 502,
+      "source": "https://documents.thermofisher.com/TFS-Assets/CCG/Alfa-Aesar/certificate/Certificate-of-Analysis/047132-Y17H029.pdf",
+      "retest": "2026-11-17",
+      "illustrative_min500_pass": true
+    }
+  ],
+  "illustrative_min500_pass_count": 1,
+  "observed_count": 4,
+  "range_m2_g": [
+    476,
+    502
+  ],
+  "width": 26,
+  "actual_supplier_tolerance": null,
+  "local_grade": null,
+  "buyer": null,
+  "quote": null,
+  "blank_G2_card": {
+    "intended_civilian_use": null,
+    "material_form": null,
+    "lot_id": null,
+    "source_chain": null,
+    "supplier_date": null,
+    "retest_date": null,
+    "method_and_edition": null,
+    "matrix_and_lab_scope": null,
+    "property_unit_basis": null,
+    "buyer_nominal": null,
+    "buyer_min_max_tolerance": null,
+    "uncertainty": null,
+    "actual_test_result": null,
+    "quote_currency_amount_date": null,
+    "acceptance_decision_date": null,
+    "payment_evidence": null,
+    "G3_retention_record": null
+  },
+  "standards": {
+    "published": "https://www.iso.org/standard/70757.html",
+    "draft": "https://www.iso.org/standard/87572.html",
+    "form_reference": "https://www.npl.co.uk/products-services/graphene-2d-materials/characterisation-of-graphene/quotation-request-form"
+  },
+  "next": "Owner approval before contact, obtain actual buyer-specific tolerance and matched test scope; no purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

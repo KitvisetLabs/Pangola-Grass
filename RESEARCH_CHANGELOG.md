@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R307
+- CORE bale-only aid; AIR period scope; FUEL relative model comparator; FOOD control basis rank; CARBON G2 blank buyer card and same-product CoAs, no actual tolerance. [Core](datasets/pg-core-r307-sri-sawat-bale-only-scope.json), [special](datasets/pg-r307-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r307-buyer-spec-blank-card.json). No actual endpoints.
+
 ## 2027-01-02 ICT R306
 - CORE Klon Do aid; AIR ratio denominator; FUEL cross-source nonjoin; FOOD rate/content contrast; CARBON historical IEC general nanoplatelet price scope, no local revenue. [Core](datasets/pg-core-r306-klondo-pangola-aid-scope.json), [special](datasets/pg-r306-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r306-iec-market-class-price-scope.json). No actual endpoints.
 

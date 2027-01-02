@@ -1,0 +1,66 @@
+{
+  "round": 307,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "613ac5db6ede9d0ac181e5b76680a820b4e94a9f",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto Tables6–7 HO1",
+      "CT_year_N": [
+        4.9,
+        5.16
+      ],
+      "program_0N_year_N": [
+        6.5,
+        5.13
+      ],
+      "duration_days": [
+        38,
+        18
+      ],
+      "conditional_period_ratio_2024_2023": 0.47368421052631576,
+      "CT_total_ratio": 1.0530612244897959,
+      "zeroN_total_ratio": 0.7892307692307692,
+      "actual_atmospheric_N": null,
+      "next": "Match plant mass, stage, direct isotope and sample IDs.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39112898/",
+      "rights": "Author abstract citation-only",
+      "cradle_gate_rice_GWP": 2.1,
+      "cradle_gate_MSW_GWP": 4.4,
+      "conditional_percent_lower_rice": 52.27272727272727,
+      "actual_finished_fuel": null,
+      "next": "Independent exact finished gasoline/diesel LCA product scope.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 copyright citation-only",
+      "reference": "Chatterton Silvius Table2 p143 control",
+      "Pangola_dry_area": [
+        8.6,
+        23.3
+      ],
+      "spinach_dry_area": [
+        4.1,
+        23.6
+      ],
+      "conditional_gaps": [
+        4.5,
+        -0.3
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native isolated paired tissue fresh/dry mass and exact KEBS approval; no contact.",
+      "qualified_actual": null
+    }
+  ]
+}
