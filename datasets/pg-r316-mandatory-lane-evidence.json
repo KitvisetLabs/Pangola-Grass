@@ -1,0 +1,84 @@
+{
+  "round": 316,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "a7065fa8509b472e8f9d097b7b126d5eddb579ad",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0038071726000842",
+      "rights": "Publisher indexed article availability statement; cite only; raw data/license inaccessible",
+      "doi": "10.1016/j.soilbio.2026.110165",
+      "reported_sequence_accessions": [
+        "PRJNA1348985",
+        "PRJNA1353063"
+      ],
+      "sequence_landing_links": [
+        "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1348985",
+        "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1353063"
+      ],
+      "reported_mass_spectrometry_code_link": "https://figshare.com/s/3329b8361d86d1ef8033",
+      "direct_landing_access": "all three blocked/unavailable in this check",
+      "verified_sample_rows": 0,
+      "verified_license": null,
+      "actual_tracer_mass": null,
+      "next": "Recheck authorized public accessions and original linked sample metadata; no operational procedure or raw redistribution.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2949736124000630",
+      "rights": "Publisher open-access CC, exact license unverified; factual numerical data and citation only",
+      "doi": "10.1016/j.grets.2024.100136",
+      "project1_pellet_power_model_reduction_MtCO2e_yr": [
+        4.06,
+        4.35
+      ],
+      "project2_biochar_model_reduction_MtCO2e_yr": [
+        12.19,
+        13.05
+      ],
+      "unpaired_ratio_bounds": [
+        2.802298850574713,
+        3.214285714285715
+      ],
+      "actual_finished_fuel": null,
+      "next": "Seek paired scenario identifiers and system boundary; no carbon credit or actual fuel inference.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.kipi.go.ke/sites/default/files/2024-06/May%202024%20Journal_3.pdf#page=1",
+      "second": "https://www.kipi.go.ke/sites/default/files/2024-07/JUNE%202024%20JOURNAL.pdf#page=1",
+      "rights": "Official journals, reference-only; no third-party record data copied",
+      "document_issues": [
+        "2024/05",
+        "2024/06"
+      ],
+      "published_dates": [
+        "2024-05-31",
+        "2024-06-30"
+      ],
+      "indexed_text_line_counts": [
+        12130,
+        6014
+      ],
+      "terms": [
+        "4356",
+        "Wandia"
+      ],
+      "matches_by_issue": [
+        0,
+        0
+      ],
+      "search_coverage": "indexed text only, no exhaustive legal absence statement",
+      "actual_publication": null,
+      "actual_permit": null,
+      "actual_species": null,
+      "draft_status": "UNSENT",
+      "next": "Search subsequent dated journals and public exact official identifiers; no outreach or recipes.",
+      "qualified_actual": null
+    }
+  ]
+}

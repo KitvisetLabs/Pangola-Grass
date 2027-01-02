@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R316](pg-core-r316-khon-kaen-herd-report-scope.json)
+- [R316 three special lanes](pg-r316-mandatory-lane-evidence.json)
+- [PG-CARBON-R316](pg-carbon-r316-product-dating-fields.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R315](pg-core-r315-khon-kaen-event-weighting.json)
 - [R315 three special lanes](pg-r315-mandatory-lane-evidence.json)
 - [PG-CARBON-R315](pg-carbon-r315-impurity-and-dating-gate.json) — independent additive; actual endpoints null.

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R316
+- CORE herd reporting estimand; AIR declared data accessions; FUEL national model bounds; FOOD bounded journal search; CARBON distinct dating fields. [Core](datasets/pg-core-r316-khon-kaen-herd-report-scope.json), [special](datasets/pg-r316-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r316-product-dating-fields.json). No actual endpoints.
+
 ## 2027-01-02 ICT R315
 - CORE event weighting; AIR model F scope; FUEL co-product quotient; FOOD source publication timing; CARBON impurity/date and hypothetical threshold boundary. [Core](datasets/pg-core-r315-khon-kaen-event-weighting.json), [special](datasets/pg-r315-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r315-impurity-and-dating-gate.json). No actual endpoints.
 

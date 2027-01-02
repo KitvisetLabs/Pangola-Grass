@@ -1,0 +1,25 @@
+{
+  "round": 316,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "a7065fa8509b472e8f9d097b7b126d5eddb579ad",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.sigmaaldrich.com/deepweb/assets/sigmaaldrich/marketing/global/documents/356/113/product-dating-information-06-25-ms.pdf",
+  "rights": "©2025 Merck all rights reserved; paraphrase and factual citation only",
+  "document_version": "2025-06",
+  "date_fields": [
+    "manufacture",
+    "release",
+    "expiration",
+    "retest"
+  ],
+  "distinct_event_fields": 4,
+  "none_assigned_expiry_policy": "release and/or manufacture only; no inferred shelf life",
+  "standard_warranty_from_shipment_year": 1,
+  "actual_lot": null,
+  "actual_local_grade": null,
+  "actual_buyer": null,
+  "next": "Obtain exact lot-specific date type and basis, buyer intended acceptance; no contact/purchase. G2/G3 unchanged.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

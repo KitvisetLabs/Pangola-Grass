@@ -1,0 +1,31 @@
+{
+  "round": 316,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "a7065fa8509b472e8f9d097b7b126d5eddb579ad",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/station/1khonkaen/680326.jpg",
+  "second": "https://nutrition.dld.go.th/images/station/1khonkaen/680402.jpg",
+  "rights": "DLD official image source, numerical facts only; no copied images or private details",
+  "cattle_reports": [
+    1098,
+    133
+  ],
+  "buffalo_reports": [
+    427,
+    44
+  ],
+  "event_total_animals": [
+    1525,
+    177
+  ],
+  "event_cattle_proportion": [
+    0.72,
+    0.751412429378531
+  ],
+  "pooled_cattle_proportion": 0.7232667450058754,
+  "equal_event_mean": 0.7357062146892654,
+  "actual_paid_lot": null,
+  "next": "Find anonymized actual accepted weight and payment, avoid inference from aggregate beneficiary stock."
+}
