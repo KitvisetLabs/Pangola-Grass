@@ -4,6 +4,12 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+> [!IMPORTANT]
+> **ยุทธศาสตร์วัสดุแห่งอนาคตจากเกษตรท้องถิ่น • ต้นทางและโรงแปรรูป**  
+> [ฟางข้าว • หญ้าแพงโกล่าแห้ง • ใบอ้อย](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) → ศึกษาถ่านร่วมผลิตและทางเลือกแยกสารตั้งต้นสำหรับคาร์บอนไฟเบอร์ กราฟีน เพชรสังเคราะห์ และแบตเตอรี่ความจุสูง  
+> ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
+> **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
+
 ## R289 — four independent primary streams / ผลวิจัยแยกสี่สาย
 - [PG-CORE-R289](PG_CORE_R289_NONGKHAI_RESERVE_DONATION_SCOPE_2027-01-01.md)
 - [PG-AIR-N-R289](PG_R289_AIR_N_NI4_OM1DT_STOCK_SUM_2027-01-01.md)
