@@ -1,0 +1,81 @@
+{
+  "round": 319,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0edfed39a708a0117b2e40e42b409d28bd47c0ed",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378429026004673",
+      "rights": "Original publisher indexed abstract; citation factual only, license not confirmed",
+      "doi": "10.1016/j.fcr.2026.110791",
+      "authors": "Jin et al",
+      "issue_date": "2027-02-01",
+      "fertilizer_recovery_SR_RR_percent": [
+        35.6,
+        42.3
+      ],
+      "recovery_pp_difference": 6.699999999999996,
+      "recovery_ratio": 1.1882022471910112,
+      "reactive_N_loss_relative_ratio": 1.718,
+      "actual_atmospheric_N": null,
+      "actual_fertilizer": null,
+      "next": "Find matched area/time absolute N balance, separate recovery vs loss and atmospheric tracer. No fertilizer advice.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pure.qub.ac.uk/en/publications/assessing-rice-straw-availability-and-associated-carbon-footprint/",
+      "rights": "CC BY4 institutional source previously verified, citation factual only",
+      "doi": "10.1016/j.biombioe.2024.107580",
+      "printed_normalization": [
+        0.096,
+        0.347
+      ],
+      "assumed_rounding_unit": 0.001,
+      "reference_mass_t": [
+        4411,
+        1215
+      ],
+      "conditional_intervals_t": [
+        [
+          421.2505,
+          425.6615
+        ],
+        [
+          420.99749999999995,
+          422.2125
+        ]
+      ],
+      "intersection_t": [
+        421.2505,
+        422.2125
+      ],
+      "source_total_t": 421.84,
+      "actual_finished_fuel": null,
+      "next": "Verify actual unrounded mass references and allocation before cross-product footprint use.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.wipo.int/wipolex/en/legislation/details/17214",
+      "rights": "Public regulatory text, factual citations only; no legal advice",
+      "section": "Regulation29, Form IP9/10",
+      "application_publication_reference": "KIPI Act §42 from R315",
+      "grant_document_labels": [
+        "IP9",
+        "IP10"
+      ],
+      "national_search": "https://ipsearch.kipi.go.ke/",
+      "national_search_access": "unavailable",
+      "actual_application_publication": null,
+      "actual_grant": null,
+      "actual_permit": null,
+      "actual_species": null,
+      "draft_status": "UNSENT",
+      "next": "Seek exact public application and separate grant documents or authoritative statement, no assumption of absence, no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}

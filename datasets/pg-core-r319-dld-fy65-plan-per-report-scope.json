@@ -1,0 +1,41 @@
+{
+  "round": 319,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0edfed39a708a0117b2e40e42b409d28bd47c0ed",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/plan-reportyears/65report.pdf#page=24",
+  "rights": "DLD report indexed original prior readback; citation/numbers only, current direct retrieval and visual unavailable",
+  "fiscal_BE": 2565,
+  "output_plan_kg": [
+    1000000,
+    30768000
+  ],
+  "output_report_kg": [
+    1202900,
+    35661780
+  ],
+  "producer_plan_counts": [
+    300,
+    1200
+  ],
+  "producer_report_counts": [
+    313,
+    1331
+  ],
+  "output_per_producer_plan": [
+    3333.3333333333335,
+    25640
+  ],
+  "output_per_report": [
+    3843.1309904153354,
+    26793.22314049587
+  ],
+  "relative_quotient_change": [
+    1.1529392971246006,
+    1.044977501579402
+  ],
+  "actual_paid_lot": null,
+  "next": "Seek actual anonymous matched producer settlement; plan and achieved counts not same cohort."
+}

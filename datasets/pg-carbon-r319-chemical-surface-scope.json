@@ -1,0 +1,24 @@
+{
+  "round": 319,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "0edfed39a708a0117b2e40e42b409d28bd47c0ed",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.npl.co.uk/products-services/graphene-2d-materials/chemical-characterisation",
+  "rights": "NPL official service scope, citation/factual paraphrase only",
+  "public_method_labels": [
+    "SIMS",
+    "XPS"
+  ],
+  "scope": [
+    "surface/subsurface chemistry",
+    "quantitative surface chemistry"
+  ],
+  "actual_bulk_impurity_measurement": null,
+  "actual_lot_scope": null,
+  "actual_local_assay": null,
+  "actual_buyer": null,
+  "next": "Verify separate bulk elemental/impurity method matrix and actual lot-specific test/uncertainty, G2/G3 held; no process/contact/purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

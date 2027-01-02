@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R319
+- CORE plan/report denominator; AIR recovery and loss nonjoin; FUEL rounding interval; FOOD grant/application record separation; CARBON chemical surface scope. [Core](datasets/pg-core-r319-dld-fy65-plan-per-report-scope.json), [special](datasets/pg-r319-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r319-chemical-surface-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R318
 - CORE separate output and producer denominators; AIR soil endpoint nonjoin; FUEL rounding reconstruction; FOOD archive accessibility; CARBON structural-only guide scope. [Core](datasets/pg-core-r318-dld-fy65-output-denominators.json), [special](datasets/pg-r318-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r318-gpg145-scope-hold.json). No actual endpoints.
 
