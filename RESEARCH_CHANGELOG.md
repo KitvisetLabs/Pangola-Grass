@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R313
+- CORE Non Sa-at source image; AIR SH6 model rounding; FUEL avoided impact response; FOOD Kenya project identity collision and UNSENT draft; CARBON conflicting descriptors. [Core](datasets/pg-core-r313-non-sa-at-reserve-image-scope.json), [special](datasets/pg-r313-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r313-descriptor-discrepancy.json). No actual endpoints.
+
 ## 2027-01-02 ICT R312
 - CORE event dedup; AIR NI4-CT compensating rounding; FUEL national scenario quotient; FOOD alfalfa response; CARBON distinct grade code. [Core](datasets/pg-core-r312-reserve-event-dedup-scope.json), [special](datasets/pg-r312-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r312-distinct-sku-descriptor-hold.json). No actual endpoints.
 

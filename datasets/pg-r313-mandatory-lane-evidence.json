@@ -1,0 +1,85 @@
+{
+  "round": 313,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "d55f6d3ceb3aa44112c4ec848d1f90bd9b94c398",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4 attribution",
+      "doi": "10.3390/agriculture16020239",
+      "table": 11,
+      "site": "SH6-CT",
+      "pool_kgN_ha": [
+        5212,
+        5104,
+        4931
+      ],
+      "printed_components": [
+        172,
+        108,
+        280
+      ],
+      "recomputed": [
+        173,
+        108,
+        281
+      ],
+      "printed_percent": [
+        3.31,
+        2.07,
+        5.38
+      ],
+      "recomputed_percent": [
+        3.3192632386799694,
+        2.072141212586339,
+        5.391404451266308
+      ],
+      "actual_atmospheric_tracer": null,
+      "next": "Find unrounded model outputs and independent crop tracer; retain source discrepancy.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2213138821005580",
+      "rights": "Publisher open-access CC; exact license unverified, factual numbers only",
+      "doi": "10.1016/j.seta.2021.101546",
+      "model_year": "2030–31",
+      "model_labels": [
+        "DA",
+        "SE"
+      ],
+      "ethanol_total_ratio": 1.0585948610979425,
+      "avoided_total_ratio_oil": 1.2025263510122135,
+      "avoided_total_ratio_coal": 1.2609149417289964,
+      "relative_normalized_scenario_ratio_oil": 1.1359646595723973,
+      "relative_normalized_scenario_ratio_coal": 1.1911213515822414,
+      "actual_finished_fuel": null,
+      "next": "Seek exact allocation denominator and independent high-level fuel qualification; no process.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://kabarak.ac.ke/innovations",
+      "rights": "Institutional pages and indexed public professional claims, facts/citation only; no private contact details",
+      "official_original_project": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+      "kipi_plan": "https://kipi.go.ke/institute-working-countrys-universities-quest-transform-kenya-knowledge-based-economy",
+      "kipi_date": "2026-09-23",
+      "wipo_nairobi": "https://www.wipo.int/tisc/en/search/details.jsp?id=5737",
+      "profile_self_report": "https://ke.linkedin.com/in/faith-wandia-11a702167",
+      "claimed_duplicate_id": "KE/P/2025/5269",
+      "disputed_title_categories": [
+        "bioplastics",
+        "human/animal food"
+      ],
+      "official_patent_status": null,
+      "actual_species": null,
+      "actual_food_permit": null,
+      "request_status": "UNSENT; owner approval required",
+      "next": "Public-only source search and institutional inquiry draft awaiting authorization; need original voucher, report, exact patent/food permit, no recipes or ingestion.",
+      "qualified_actual": null
+    }
+  ]
+}

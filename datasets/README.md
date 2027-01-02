@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R313](pg-core-r313-non-sa-at-reserve-image-scope.json)
+- [R313 three special lanes](pg-r313-mandatory-lane-evidence.json)
+- [PG-CARBON-R313](pg-carbon-r313-descriptor-discrepancy.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R312](pg-core-r312-reserve-event-dedup-scope.json)
 - [R312 three special lanes](pg-r312-mandatory-lane-evidence.json)
 - [PG-CARBON-R312](pg-carbon-r312-distinct-sku-descriptor-hold.json) — independent additive; actual endpoints null.

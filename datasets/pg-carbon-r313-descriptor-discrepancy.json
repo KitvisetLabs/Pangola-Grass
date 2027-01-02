@@ -1,0 +1,36 @@
+{
+  "round": 313,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "d55f6d3ceb3aa44112c4ec848d1f90bd9b94c398",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.mdpi.com/2075-4701/15/3/285",
+  "rights": "CC BY4 attribution",
+  "doi": "10.3390/met15030285",
+  "section": "2.1",
+  "author_material_description": {
+    "thickness_nm": [
+      6,
+      8
+    ],
+    "purity_percent": 99.5
+  },
+  "vendor_description": {
+    "thickness_nm": 5,
+    "purity_percent": 99.9,
+    "area_m2_g": 170,
+    "diameter_um": 18
+  },
+  "thickness_relative_descriptor": [
+    1.2,
+    1.6
+  ],
+  "purity_pp_difference": -0.4000000000000057,
+  "sku": null,
+  "lot": null,
+  "actual_local_grade": null,
+  "actual_buyer": null,
+  "next": "Find exact dated lot CoA and resolve duplicate descriptors before qualification; no purchase/contact.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
