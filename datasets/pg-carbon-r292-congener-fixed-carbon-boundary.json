@@ -1,0 +1,18 @@
+{
+  "round": 292,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "151430af30b08eb42c9937539e5e15c19dc34cb2",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://repository.nileuniversity.edu.ng/bitstreams/d66b918b-5ee7-4941-bb7b-ec6cfd82c5b1/download#page=1",
+  "rights": "CC BY-NC-ND4.0; citation-only facts",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md",
+  "source_taxon": "Digitaria sanguinalis",
+  "fixed_C_percent": 17.85,
+  "conditional_g_kg": 178.5,
+  "source_mass_basis_unverified": true,
+  "local_char_carbon": null,
+  "qualified_material": null,
+  "paid_customer": null
+}

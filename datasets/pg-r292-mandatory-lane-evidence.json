@@ -1,0 +1,68 @@
+{
+  "round": 292,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "151430af30b08eb42c9937539e5e15c19dc34cb2",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "id": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "CT": [
+        57.7,
+        58.7
+      ],
+      "zeroN": [
+        63.1,
+        62.6
+      ],
+      "year_contrast": [
+        5.4,
+        3.9
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-BIOMASS-FUEL",
+      "source": "https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=9",
+      "rights": "citation-only; exact variant unverified",
+      "burning": [
+        191,
+        242,
+        247
+      ],
+      "incorporation": [
+        142,
+        193,
+        198
+      ],
+      "differences": [
+        49,
+        49,
+        49
+      ],
+      "actual": null
+    },
+    {
+      "id": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "citation-only; unverified",
+      "pangola_change": [
+        9.4,
+        22.5
+      ],
+      "alfalfa_change": [
+        -0.7,
+        -4
+      ],
+      "conditional_difference": [
+        10.1,
+        26.5
+      ],
+      "actual": null,
+      "food_clearance": null,
+      "R280_correction": "B1 starch+pectic not isolated starch"
+    }
+  ]
+}

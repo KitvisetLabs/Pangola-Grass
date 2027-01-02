@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R292
+- CORE Nonthaburi aid aggregate; AIR matched modeled plot contrasts; FUEL counterfactual reference difference; FOOD internal species comparator; CARBON congener fixed carbon boundary. [Core](datasets/pg-core-r292-nonthaburi-aid-lot-scope.json), [special](datasets/pg-r292-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r292-congener-fixed-carbon-boundary.json). Ethics and actual-null gates unchanged.
+
 ## 2027-01-02 ICT R291
 - CORE Non Sa-at visual event; AIR HO1 annual/day rank; FUEL independent product unit modeled NER; FOOD native starch ratio rounding; CARBON direct feedstock ash basis, not char. [Core](datasets/pg-core-r291-non-sa-at-reserve-visual.json), [special](datasets/pg-r291-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r291-native-feedstock-ash-basis.json). Ethics and actual-null gates unchanged.
 

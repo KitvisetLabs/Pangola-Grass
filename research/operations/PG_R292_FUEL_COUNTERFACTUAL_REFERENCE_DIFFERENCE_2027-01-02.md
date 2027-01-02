@@ -1,0 +1,5 @@
+# PG-BIOMASS-FUEL-R292 — Expanded lifecycle reference contrast held separate
+
+2027-01-02 ICT | Research-owner: Kanutsanan Pongpanna | parent 151430af30b08eb42c9937539e5e15c19dc34cb2 | B5 special, independent
+
+Röder, Thornley & Jamieson 2024 Biomass and Bioenergy182:107072 DOI10.1016/j.biombioe.2024.107072 [original author report Table7 PDF9](https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=9), open access publisher indicates CC terms; exact variant unverified, citation only. Three modeled biogas use classes (electricity, cooking, pumping) report avoided-burning reductions191/242/247 vs avoided-incorporation142/193/198 kg CO₂e per tonne rice straw. Each difference49 equals distinct avoided reference188−139. This is an accounting shift of counterfactual reference, not superior product production or direct measured GHG; biogas ≠ gasoline/diesel, no Pangola. Prior R288 visual sign conflict and R289–291 product/input/scope holds retained. Next independently matched lifecycle reference and qualified fuel product. No operational production. Actual null.
