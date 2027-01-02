@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R295
+- CORE aggregate reserve value; AIR observed vs modeled contrast; FUEL lifecycle sensitivity; FOOD conditional area start; CARBON JGSEE budget estimate5600 THB/sample, unsent draft and scope hold. [Core](datasets/pg-core-r295-reserve-aggregate-value-scope.json), [special](datasets/pg-r295-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r295-local-assay-quote-preparation.json). No actual endpoints.
+
 ## 2027-01-02 ICT R294
 - CORE reserve scope; AIR HO1 annual contrast; FUEL seasonal boundary; FOOD conditional native start; CARBON independent EBC elemental declaration gap 3/7 not compliance. [Core](datasets/pg-core-r294-chanthaburi-reserve-scope.json), [special](datasets/pg-r294-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r294-ebc-declaration-gap.json). Ethics and actual-null gates unchanged.
 

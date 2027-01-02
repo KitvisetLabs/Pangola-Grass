@@ -17,6 +17,14 @@ Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 > ในสาย PG-BIOMASS-FUEL ให้ทวนบัญชีมวลแห้ง คาร์บอนในถ่าน ผลได้ส่วนผ่านเกณฑ์ และต้นทุนต่อกิโลกรัมทุกครั้งที่เปลี่ยนวัตถุดิบหรือผลได้เชื้อเพลิง เก็บผลคัดออกด้วย  
 > **สถานะ** ข้อเสนอวิจัย ยังไม่มีการรับรองผลิตภัณฑ์จากวัตถุดิบท้องถิ่นในแผนนี้
 
+## R295 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R295](PG_CORE_R295_RESERVE_AGGREGATE_VALUE_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R295](PG_R295_AIR_N_OBSERVED_CROP_MODEL_DIVERGENCE_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R295](PG_R295_FUEL_LCA_SENSITIVITY_SCOPE_2027-01-02.md)
+- [PG-FOOD-R295](PG_R295_FOOD_NATIVE_AREA_START_BOUNDS_2027-01-02.md)
+- [PG-CARBON-R295](PG_CARBON_R295_LOCAL_ASSAY_QUOTE_PREPARATION_2027-01-02.md)
+- [Core data](../../datasets/pg-core-r295-reserve-aggregate-value-scope.json); [special lanes](../../datasets/pg-r295-mandatory-lane-evidence.json); [additive carbon](../../datasets/pg-carbon-r295-local-assay-quote-preparation.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R294 — four independent primary streams + PG-CARBON additive / ผลวิจัยแยกสี่สายและวัสดุเพิ่ม
 - [PG-CORE-R294](PG_CORE_R294_CHANTHABURI_RESERVE_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R294](PG_R294_AIR_N_HO1_MATCHED_ANNUAL_CONTRAST_2027-01-02.md)

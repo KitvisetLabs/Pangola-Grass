@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R295](pg-core-r295-reserve-aggregate-value-scope.json)
+- [R295 three special lanes](pg-r295-mandatory-lane-evidence.json)
+- [PG-CARBON-R295](pg-carbon-r295-local-assay-quote-preparation.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R294](pg-core-r294-chanthaburi-reserve-scope.json)
 - [R294 three special lanes](pg-r294-mandatory-lane-evidence.json)
 - [PG-CARBON-R294](pg-carbon-r294-ebc-declaration-gap.json) — independent additive; actual endpoints null.

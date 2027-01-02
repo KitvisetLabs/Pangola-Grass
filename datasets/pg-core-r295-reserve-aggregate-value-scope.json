@@ -1,0 +1,24 @@
+{
+  "round": 295,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "405d612043d9fd15cbc298f03e46b3349b6e5b74",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://nutrition.dld.go.th/images/band/awards/dldaward/68Award_1.pdf#page=8",
+  "rights": "Official DLD citation-only",
+  "year_2566": {
+    "reserves": 72,
+    "hay_kg": 360000
+  },
+  "year_2567": {
+    "reserves": 86,
+    "hay_kg": 430000,
+    "stated_value_THB": 1720000
+  },
+  "conditional_aggregate_value_THB_per_kg": 4,
+  "delta_reserve_count": 14,
+  "delta_kg": 70000,
+  "actual_paid_lot": null,
+  "next": "Find matched accepted lot/payments, not reserve valuation."
+}

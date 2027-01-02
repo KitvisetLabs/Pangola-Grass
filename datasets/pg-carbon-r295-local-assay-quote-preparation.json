@@ -1,0 +1,43 @@
+{
+  "round": 295,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "405d612043d9fd15cbc298f03e46b3349b6e5b74",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.jgsee.kmutt.ac.th/v3/central-analytical-laboratory/",
+  "rights": "Official laboratory public tariff facts citation-only",
+  "certificate": "https://www.jgsee.kmutt.ac.th/v3/wp-content/uploads/2019/08/%E0%B9%83%E0%B8%9A%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A3%E0%B8%AD%E0%B8%87ISO17025_17%E0%B8%81.%E0%B8%8466-16%E0%B9%80%E0%B8%A1.%E0%B8%A271.pdf",
+  "scope": "https://www.jgsee.kmutt.ac.th/v3/scope-of-accreditation-for-testing/",
+  "test_scope_id": "Testing0617; certificate 23-LB0299",
+  "historical_scope_carbon_percent": {
+    "coal": [
+      54.9,
+      84.7
+    ],
+    "Leucaena": [
+      42.9,
+      50.1
+    ]
+  },
+  "Pangola_char_explicitly_listed": false,
+  "external_TBH": {
+    "moisture": 500,
+    "proximate": 1600,
+    "CHN": 3500,
+    "subtotal_one": 5600,
+    "subtotal_three": 16800
+  },
+  "matrices": [
+    "Pangola char",
+    "rice-straw char"
+  ],
+  "quote_status": "draft_unsent_not_quote",
+  "draft_th": "ขอสอบถามข้อมูลเพื่อเตรียมงบวิจัยวัสดุคาร์บอนจากชีวมวลท้องถิ่น (ยังไม่สั่งบริการ) ห้องปฏิบัติการรับตัวอย่างถ่านจากหญ้าแพงโกล่าและถ่านจากฟางข้าวแยกชนิดหรือไม่ ต้องการทราบมวลตัวอย่างขั้นต่ำ วิธีวิเคราะห์และฐานรายงานผลความชื้น เถ้า คาร์บอนรวม/คาร์บอนอินทรีย์ และ CHN ขอบข่ายการรับรองสำหรับแต่ละเมทริกซ์และช่วงผล ค่าเตรียมตัวอย่าง ค่าใช้จ่ายรวม ภาษี และระยะเวลาดำเนินการปกติ รวมถึงข้อจำกัดการรายงานและความไม่แน่นอน หากต้องตรวจสิ่งเจือปนเพิ่มเติมตามเกณฑ์ผู้ซื้อ ขอทราบว่ามีบริการใดบ้างโดยจะแจ้งเกณฑ์ผู้ซื้อที่ยืนยันแล้วก่อนสั่งตรวจ ขอบคุณครับ",
+  "local_assay": null,
+  "accepted_certificate": null,
+  "qualified_material": null,
+  "paid_customer": null,
+  "next": "Owner authorization before contact; confirm buyer limits and laboratory matrix, accredited scope, sample acceptance, full quote, then separate decision.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

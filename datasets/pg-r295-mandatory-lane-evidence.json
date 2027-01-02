@@ -1,0 +1,74 @@
+{
+  "round": 295,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "405d612043d9fd15cbc298f03e46b3349b6e5b74",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "reference": "Fumoto et al 2026 Table5 & Table9 HO1",
+      "aboveground_N_kg_ha": [
+        82.2,
+        76.2
+      ],
+      "contrast_0N_minus_CT": -6,
+      "model_BNF_kg_ha_yr": [
+        44.9,
+        49.2
+      ],
+      "model_contrast": 4.3,
+      "actual_atmospheric_N": null,
+      "next": "Direct matched atmospheric biological tracer sample IDs.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=10",
+      "rights": "CC BY 4.0",
+      "reference": "Röder et al section3.5.2",
+      "combined_model_increase_percent": [
+        3.1,
+        8.7
+      ],
+      "gap_pp": 5.6,
+      "actual_finished_fuel": null,
+      "next": "Finished product matched lifecycle scope, no manufacturing.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 copyright citation-only",
+      "reference": "Chatterton and Silvius Table2 p143",
+      "area_endpoint": [
+        23.3,
+        45.8
+      ],
+      "area_rate": [
+        2,
+        5.3
+      ],
+      "conditional_start": [
+        13.3,
+        19.3
+      ],
+      "conditional_rounding_bounds": [
+        [
+          13,
+          13.6
+        ],
+        [
+          19,
+          19.6
+        ]
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Original paired leaf/stem fresh/dry native mass; exact KEBS approval, no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}
