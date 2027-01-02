@@ -1,0 +1,19 @@
+{
+  "round": 298,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "29540f09a55ccf1244ff2ebc9366294318e43a97",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office8/activity-news/news25690218",
+  "rights": "DLD facts citation-only",
+  "date_published": "2026-02-18",
+  "place": "Suan Taeng, Suphan Buri",
+  "reported_GAP_label": true,
+  "kg": 5000,
+  "bales": 250,
+  "conditional_kg_per_bale": 20,
+  "actual_certificate_id": null,
+  "actual_paid_lot": null,
+  "next": "Matched GAP certificate identity, accepted individual lots and settlement."
+}

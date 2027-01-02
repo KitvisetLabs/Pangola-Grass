@@ -1,0 +1,27 @@
+{
+  "round": 298,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "29540f09a55ccf1244ff2ebc9366294318e43a97",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.iso.org/standard/83450.html",
+  "rights": "ISO copyright public abstract citation-only; no paid standard acquired",
+  "structural_published": "https://www.iso.org/standard/70757.html",
+  "structural_revision_draft": "https://www.iso.org/standard/87572.html",
+  "commercial_classification": "https://www.iso.org/standard/84232.html",
+  "published_documents": [
+    "ISO/TS 23359:2025",
+    "ISO/TS 21356-1:2021",
+    "ISO/TS 9651:2025"
+  ],
+  "draft_documents": [
+    "ISO/CD 21356-1 edition2"
+  ],
+  "local_assay": null,
+  "standard_compliance": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Verify accredited local matrix and buyer grade requirements against appropriate current issued document; no contact or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

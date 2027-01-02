@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R298
+- CORE GAP label scope; AIR ratoon observed contrast; FUEL postharvest scope; FOOD relative leaf ratios; CARBON three ISO published documents plus one committee draft, no qualification. [Core](datasets/pg-core-r298-suphanburi-gap-label-scope.json), [special](datasets/pg-r298-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r298-iso-document-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R297
 - CORE Sa Khwan aid; AIR straw N denominator; FUEL lifecycle boundary reversal; FOOD dry/area ranking; CARBON commercial grade basis comparator, no buyer or eligibility. [Core](datasets/pg-core-r297-srakwan-aid-scope.json), [special](datasets/pg-r297-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r297-commercial-graphene-grade-basis.json). No actual endpoints.
 
