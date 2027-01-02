@@ -1,0 +1,71 @@
+{
+  "round": 299,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "8c9e72a19ce6efff3b1ab3b145d50ab817aa80fd",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Tables6–7 HO1",
+      "ratoon_N_CT": [
+        4.9,
+        5.16
+      ],
+      "ratoon_N_0N": [
+        6.5,
+        5.13
+      ],
+      "conditional_group_ratios": [
+        1.3265306122448979,
+        0.9941860465116279
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Direct matched isotope source and sample identity.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22342582/",
+      "rights": "Publisher authors abstract citation-only",
+      "reference": "Roy et al 2012 DOI10.1016/j.biortech.2012.01.094",
+      "model_CO2_kg_l": [
+        -0.5,
+        1.6
+      ],
+      "model_cost_JPY_l": [
+        84.9,
+        144.3
+      ],
+      "CO2_range_width": 2.1,
+      "cost_range_width": 59.4,
+      "actual_finished_fuel": null,
+      "next": "Find matched finished gasoline/diesel product-specific life cycle inventory only.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 rights reserved citation-only",
+      "reference": "Chatterton Silvius Table2 p143",
+      "Pangola_rate_ratios": [
+        2.88,
+        2.65
+      ],
+      "corn_rate_ratios": [
+        3.68,
+        2.88
+      ],
+      "display_difference": [
+        -0.8,
+        -0.23
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native paired true starch mass and exact permit.",
+      "qualified_actual": null
+    }
+  ]
+}

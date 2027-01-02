@@ -79,6 +79,14 @@
 ## Owner ethics / ศักดิ์ศรีและไม่ครอบงำ
 - [Noncoercion, dignity, anti-exploitation and safe boundaries](research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md), [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Separate governance, not lane progress.
 
+## R299 — four independent primary streams + PG-CARBON additive
+- [PG-CORE-R299](research/operations/PG_CORE_R299_SUPHANBURI_FLOOD_AID_SCOPE_2027-01-02.md)
+- [PG-AIR-N-R299](research/operations/PG_R299_AIR_N_RATOON_RATIO_BOUNDARY_2027-01-02.md)
+- [PG-BIOMASS-FUEL-R299](research/operations/PG_R299_FUEL_HISTORIC_RANGE_SCOPE_2027-01-02.md)
+- [PG-FOOD-R299](research/operations/PG_R299_FOOD_CORN_RATE_RATIO_REVERSAL_2027-01-02.md)
+- [PG-CARBON-R299](research/operations/PG_CARBON_R299_IEC_ANALYTICAL_DENOMINATOR_SCOPE_2027-01-02.md)
+- [Core data](datasets/pg-core-r299-suphanburi-flood-aid-scope.json); [special lanes](datasets/pg-r299-mandatory-lane-evidence.json); [additive carbon](datasets/pg-carbon-r299-iec-analytical-denominator-scope.json); actual endpoints null. FOOD R280 correction binding. No lane substitution.
+
 ## R298 — four independent primary streams + PG-CARBON additive
 - [PG-CORE-R298](research/operations/PG_CORE_R298_SUPHANBURI_GAP_LABEL_SCOPE_2027-01-02.md)
 - [PG-AIR-N-R298](research/operations/PG_R298_AIR_N_HO1_RATOON_CONTRAST_2027-01-02.md)

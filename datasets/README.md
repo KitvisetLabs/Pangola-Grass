@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R299](pg-core-r299-suphanburi-flood-aid-scope.json)
+- [R299 three special lanes](pg-r299-mandatory-lane-evidence.json)
+- [PG-CARBON-R299](pg-carbon-r299-iec-analytical-denominator-scope.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R298](pg-core-r298-suphanburi-gap-label-scope.json)
 - [R298 three special lanes](pg-r298-mandatory-lane-evidence.json)
 - [PG-CARBON-R298](pg-carbon-r298-iso-document-scope.json) — independent additive; actual endpoints null.

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R299
+- CORE flood aid scope; AIR ratoon ratio; FUEL historical scenario ranges; FOOD rate ratio; CARBON four IEC analytical scopes, no qualification. [Core](datasets/pg-core-r299-suphanburi-flood-aid-scope.json), [special](datasets/pg-r299-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r299-iec-analytical-denominator-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R298
 - CORE GAP label scope; AIR ratoon observed contrast; FUEL postharvest scope; FOOD relative leaf ratios; CARBON three ISO published documents plus one committee draft, no qualification. [Core](datasets/pg-core-r298-suphanburi-gap-label-scope.json), [special](datasets/pg-r298-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r298-iso-document-scope.json). No actual endpoints.
 

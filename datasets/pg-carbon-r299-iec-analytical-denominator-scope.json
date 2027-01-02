@@ -1,0 +1,28 @@
+{
+  "round": 299,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "8c9e72a19ce6efff3b1ab3b145d50ab817aa80fd",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://webstore.iec.ch/en/publication/62185",
+  "rights": "IEC copyrighted public abstract citation-only; no purchase",
+  "documents": {
+    "IEC_TS_62607_6_19_2021": "https://webstore.iec.ch/en/publication/62181",
+    "IEC_TS_62607_6_20_2022": "https://webstore.iec.ch/en/publication/62183",
+    "IEC_TS_62607_6_21_2022": "https://webstore.iec.ch/en/publication/62184",
+    "IEC_TS_62607_6_22_2022": "https://webstore.iec.ch/en/publication/62185"
+  },
+  "document_fields": [
+    "bulk elemental composition",
+    "trace metallic impurity",
+    "XPS elemental composition/C:O",
+    "ash relative to dry portion"
+  ],
+  "local_assay": null,
+  "certified_scope": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Verify exact candidate product identity, matrix scope and buyer-requested method basis; no contact/purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
