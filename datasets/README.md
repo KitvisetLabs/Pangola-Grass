@@ -1,5 +1,9 @@
 # Pangola-Grass Dataset Catalogue
 
+- [PG-CORE-R302](pg-core-r302-krachan-mixed-animal-scope.json)
+- [R302 three special lanes](pg-r302-mandatory-lane-evidence.json)
+- [PG-CARBON-R302](pg-carbon-r302-sut-elemental-tariff-alternative.json) — independent additive; actual endpoints null.
+
 - [PG-CORE-R301](pg-core-r301-u-thong-aid-scope.json)
 - [R301 three special lanes](pg-r301-mandatory-lane-evidence.json)
 - [PG-CARBON-R301](pg-carbon-r301-thai-icp-ms-tariff-scope.json) — independent additive; actual endpoints null.

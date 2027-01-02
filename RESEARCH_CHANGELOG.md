@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R302
+- CORE mixed denominator; AIR ratio reversal; FUEL historical sensitivity; FOOD ratio bounds; CARBON alternative SUT CHNS/O budget, no automatic substitution. [Core](datasets/pg-core-r302-krachan-mixed-animal-scope.json), [special](datasets/pg-r302-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r302-sut-elemental-tariff-alternative.json). No actual endpoints.
+
 ## 2027-01-02 ICT R301
 - CORE U Thong aid; AIR dry-mass ratio; FUEL reference-flow distinction; FOOD start ratio; CARBON SLRI quantitative ICP-MS public tariff and matrix hold. [Core](datasets/pg-core-r301-u-thong-aid-scope.json), [special](datasets/pg-r301-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r301-thai-icp-ms-tariff-scope.json). No actual endpoints.
 

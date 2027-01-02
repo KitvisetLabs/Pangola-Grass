@@ -1,0 +1,22 @@
+{
+  "round": 302,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "714b2f1dc2d59f907a302b1014fa27ba1ad8ec8c",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://analytical.sut.ac.th/servicerate.php",
+  "rights": "SUT tariff factual citation-only",
+  "official_2565_tariff": "https://cste.sut.ac.th/wp-content/uploads/2024/12/Code-%E0%B8%AD%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3-CSTE-2565-%E0%B8%A3%E0%B8%AB%E0%B8%B1%E0%B8%AA%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A.pdf#page=4",
+  "first_CHNS_O_THB": 2500,
+  "subsequent_CHNS_O_THB": 1100,
+  "conditional_batch3_THB": 4700,
+  "conditional_three_separate_first_THB": 7500,
+  "alternative_JGSEE_CHN_only3_THB": 10500,
+  "local_matrix_eligibility": null,
+  "actual_assay": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Owner approval before inquiry; confirm pricing category, batching, matrix and accredited report; no contact or purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

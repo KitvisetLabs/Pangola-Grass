@@ -1,0 +1,22 @@
+{
+  "round": 302,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "714b2f1dc2d59f907a302b1014fa27ba1ad8ec8c",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office8/activity-news/news25691016-2",
+  "rights": "DLD citation-only",
+  "date": "2026-10-16",
+  "mass_kg": 10000,
+  "bales": 500,
+  "growers": 20,
+  "cattle_buffalo": 355,
+  "horses": 4,
+  "total_animals": 359,
+  "conditional_mixed_kg_per_animal": 27.855153203342617,
+  "conditional_cattle_only_denominator_kg": 28.169014084507044,
+  "species": null,
+  "actual_paid_lot": null,
+  "next": "Exact Pangola species and matched anonymous acceptance/payment."
+}

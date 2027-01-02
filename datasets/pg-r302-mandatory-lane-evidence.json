@@ -1,0 +1,60 @@
+{
+  "round": 302,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "714b2f1dc2d59f907a302b1014fa27ba1ad8ec8c",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Tables6–7 HO1",
+      "ratoon_N_dry_ratio_CT": [
+        23.333333333333336,
+        27.157894736842106
+      ],
+      "ratoon_N_dry_ratio_0N": [
+        20.967741935483872,
+        30.17647058823529
+      ],
+      "conditional_0N_minus_CT": [
+        -2.365591397849464,
+        3.0185758513931837
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Direct matched crop biological tracer.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.lunduniversity.lu.se/publication/e8911f58-518d-4168-90ff-30ac454c3958",
+      "rights": "Original institutional author abstract citation-only",
+      "reference": "Applied Energy184 (2016) 353–364",
+      "model_price_change_pct": 12.5,
+      "model_GHG_change_pct": 2.3,
+      "conditional_local_sensitivity_ratio": 0.184,
+      "actual_finished_fuel": null,
+      "next": "Independent finished fuel lifecycle product evidence.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 copyright citation-only",
+      "reference": "Chatterton–Silvius Table2 native leaf",
+      "conditional_dry_start_ratio_bounds": [
+        1.5806451612903225,
+        1.6540284360189572
+      ],
+      "conditional_area_start_ratio_bounds": [
+        1.397058823529412,
+        1.5076923076923079
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Original paired fresh/dry native tissue assay and exact KEBS permit.",
+      "qualified_actual": null
+    }
+  ]
+}
