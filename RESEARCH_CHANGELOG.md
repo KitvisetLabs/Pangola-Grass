@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R294
+- CORE reserve scope; AIR HO1 annual contrast; FUEL seasonal boundary; FOOD conditional native start; CARBON independent EBC elemental declaration gap 3/7 not compliance. [Core](datasets/pg-core-r294-chanthaburi-reserve-scope.json), [special](datasets/pg-r294-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r294-ebc-declaration-gap.json). Ethics and actual-null gates unchanged.
+
 ## 2027-01-02 ICT R293
 - CORE Sing Buri unit conflict; AIR matched model-class contrast; FUEL counterfactual reference denominator; FOOD rounded-input ratio negative control; CARBON original Taiwan direct Pangola char total C 64.2%, historical not local qualification. [Core](datasets/pg-core-r293-singburi-aid-unit-conflict.json), [special](datasets/pg-r293-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r293-direct-pangola-char-total-c.json). Ethics and actual-null gates unchanged.
 

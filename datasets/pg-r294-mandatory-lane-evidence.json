@@ -1,0 +1,87 @@
+{
+  "round": 294,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "4cace330eae85d01b0bf380e617d6d040581cba7",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY 4.0",
+      "reference": "Fumoto et al 2026 Table8/9",
+      "HO1_CT": [
+        44.2,
+        44.9
+      ],
+      "HO1_0N": [
+        48.8,
+        49.2
+      ],
+      "contrasts": [
+        4.6,
+        4.3
+      ],
+      "change": -0.3,
+      "matched_flooded_days": [
+        93,
+        96
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Matched biological isotope and crop sample identifiers.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://www.supergen-bioenergy.net/wp-content/uploads/2024/02/Rice-Straw-GHG-emissions.pdf#page=9",
+      "rights": "CC BY 4.0",
+      "reference": "Röder et al 2024 section 3.5.1",
+      "wet_season_reduction_percent": [
+        32,
+        17
+      ],
+      "gap_pp": 15,
+      "overall_R293_ranges": [
+        [
+          63,
+          68
+        ],
+        [
+          55,
+          63
+        ]
+      ],
+      "actual_finished_fuel": null,
+      "next": "Matched finished gasoline/diesel lifecycle report only.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "Copyright 1980 citation-only",
+      "reference": "Chatterton and Silvius Table2 p143",
+      "native_pangola_dry_endpoint": [
+        8.6,
+        18
+      ],
+      "dry_rate": [
+        0.65,
+        1.87
+      ],
+      "conditional_start_intervals": [
+        [
+          5.275,
+          5.425
+        ],
+        [
+          8.575,
+          8.725
+        ]
+      ],
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Original isolated native paired mass and exact KEBS permit; no contact.",
+      "qualified_actual": null
+    }
+  ]
+}

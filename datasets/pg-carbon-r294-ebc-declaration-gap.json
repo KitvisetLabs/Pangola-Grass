@@ -1,0 +1,42 @@
+{
+  "round": 294,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "4cace330eae85d01b0bf380e617d6d040581cba7",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://www.european-biochar.org/media/doc/7/ebc_en_10_5_red.pdf#page=6",
+  "rights": "EBC copyright citation-only",
+  "reference": "EBC archived 10.5 red section6 Table1, not latest legal determination",
+  "historical_assay_source": "https://kmweb.moa.gov.tw/files/document/403356/c7cd3b639242685e8b6e95576fe25a61_v1.pdf#page=3",
+  "required_elemental_declarations": [
+    "Ctot",
+    "Corg",
+    "H",
+    "N",
+    "O",
+    "S",
+    "ash"
+  ],
+  "historically_reported_intersection": [
+    "Ctot",
+    "N",
+    "ash"
+  ],
+  "missing": [
+    "Corg",
+    "H",
+    "O",
+    "S"
+  ],
+  "documentary_coverage_count": [
+    3,
+    7
+  ],
+  "local_assay": null,
+  "certificate": null,
+  "qualified_material": null,
+  "paid_customer": null,
+  "next": "Authenticated independent local lot report on dry basis and class-specific current issuer certificate; no contact.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}
