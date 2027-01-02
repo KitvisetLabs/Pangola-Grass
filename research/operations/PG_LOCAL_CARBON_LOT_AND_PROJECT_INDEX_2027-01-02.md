@@ -3,6 +3,11 @@
 **PG-BIOMASS-FUEL · 2 มกราคม 2570 · Kanutsanan Pongpanna**  
 [แผนหลักและสมดุลมวล](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md) · [หลักฐานปฐมภูมิ](https://github.com/KitvisetLabs/Pangola-Grass/blob/6de603bdc7b683b3385dae52154eb83f644bf725/research/external-sources/2027-01-02-agricultural-carbon-materials.md)
 
+> [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> ติดตามจากล็อตถึงใบตรวจรับ ยอดชำระจริง งานในพื้นที่และผลกระทบต่อผู้ปลูกด้วยข้อมูลรวม แยกการสอบถามสินค้าออกจากคำสั่งซื้อ  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
 ## บัญชีช่องว่างที่ต้องทดลอง
 
 ตารางนี้จัดลำดับจากเอกสารหกเรื่องที่ตรวจในรอบแรกเท่านั้น ทุกช่องยังขาดการทดสอบกับถ่านร่วมผลิตน้ำมันของเรา เลขในวงเล็บอ้างถึงบันทึกหลักฐาน แถวหนึ่งแทนวัตถุดิบหนึ่งชนิด ห้ามรวมถ่านก่อนจำแนกล็อต
