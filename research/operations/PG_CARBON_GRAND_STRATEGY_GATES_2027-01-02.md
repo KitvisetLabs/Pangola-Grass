@@ -4,6 +4,8 @@
 
 **Additive stream only.** A11 original PG-CORE continues independently; B5 AIR-N, BIOMASS-FUEL and FOOD continue distinctly. PG-CARBON receives only separately attributed coproduct and market evidence; no repeated credit. [Owner grand strategy](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_GRAND_STRATEGY_2027-01-02.md). Existing six-source materials evidence: [source packet](https://github.com/KitvisetLabs/Pangola-Grass/blob/6de603bdc7b683b3385dae52154eb83f644bf725/research/external-sources/2027-01-02-agricultural-carbon-materials.md); [earlier scope](https://github.com/KitvisetLabs/Pangola-Grass/blob/9e80af256b4cfe7d605c5f304e8c6d80222d26c7/research/operations/PG_BIOMASS_FUEL_LOCAL_CARBON_SUPPLY_CHAIN_2027-01-02.md). This ledger supersedes any reading of the earlier source packet as operating instruction.
 
+**[Fusion Jet · ฟิวชั่นเจ็ทและทองคำในอารยธรรมใหม่](https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/d54511cf3d2fcb787383a82a6bca92e3f90a72fc/FUSION_JET_GOLD_AND_CIVIL_TRANSPORT_2027-01-02.md)** — Use this long-term civilian vision to frame questions for potential materials buyers. Record the intended use, buyer specification, independent lot result and payment separately. A hypothetical transport application supplies no evidence of a purchase, material grade or gold revenue.
+
 ## Source-scoped evidence inventory (metadata and original findings only)
 
 | Candidate | Verified primary source | Actual boundary |
