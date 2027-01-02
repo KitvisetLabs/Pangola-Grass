@@ -1,0 +1,20 @@
+{
+  "round": 303,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7a2b8e39f21928c975b813ddb846fe084ca31732",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CORE",
+  "source": "https://region7.dld.go.th/index.php/th/news-office8/activity-news/news25691006",
+  "rights": "DLD facts citation-only",
+  "date": "2026-10-06",
+  "mass_kg": 9120,
+  "bales": 456,
+  "growers": 29,
+  "animals": 1485,
+  "conditional_kg_per_bale": 20,
+  "conditional_kg_per_grower": 314.48275862068965,
+  "species": null,
+  "actual_paid_lot": null,
+  "next": "Matched anonymous receipt and paid mass; species confirmation."
+}

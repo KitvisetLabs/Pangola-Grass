@@ -1,0 +1,33 @@
+{
+  "round": 303,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7a2b8e39f21928c975b813ddb846fe084ca31732",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lane": "PG-CARBON",
+  "source": "https://analytical.sut.ac.th/eq_page.php?id=2005",
+  "rights": "SUT official factual citation-only",
+  "matrix_public_classes": [
+    "biomass",
+    "charcoal",
+    "rice husk",
+    "fertilizer",
+    "soil",
+    "ash"
+  ],
+  "Pangola_char_specific_acceptance": null,
+  "accreditation_announcement": "https://analytical.sut.ac.th/newspage.php?id=000263",
+  "accreditation_register": "https://analytical.sut.ac.th/lqms.php",
+  "certificate_url": "https://analytical.sut.ac.th/files/Certificate_Testing_Laboratory_Accreditation_full.pdf",
+  "certificate_access": "blocked",
+  "lab_accreditation_no": "Testing-0023",
+  "issue_date": "2026-04-28",
+  "issue_no": 14,
+  "scope_count_reported": 28,
+  "actual_method_matrix_scope": null,
+  "actual_local_assay": null,
+  "qualified_grade": null,
+  "buyer": null,
+  "next": "Find official scope attachment or issuing body current matrix line; no contact/purchase.",
+  "parent_strategy": "research/operations/PG_CARBON_GRAND_STRATEGY_GATES_2027-01-02.md"
+}

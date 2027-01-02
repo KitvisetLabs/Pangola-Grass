@@ -1,0 +1,67 @@
+{
+  "round": 303,
+  "research_owner": "Kanutsanan Pongpanna",
+  "parent": "7a2b8e39f21928c975b813ddb846fe084ca31732",
+  "qualified_actual": null,
+  "checked_ict": "2027-01-02",
+  "lanes": [
+    {
+      "lane": "PG-AIR-N",
+      "source": "https://www.mdpi.com/2077-0472/16/2/239",
+      "rights": "CC BY4",
+      "reference": "Fumoto et al Tables6–7 HO1 CT",
+      "ratoon_N_kg_ha": [
+        4.9,
+        5.16
+      ],
+      "duration_days": [
+        38,
+        18
+      ],
+      "conditional_N_day": [
+        0.12894736842105264,
+        0.2866666666666667
+      ],
+      "actual_atmospheric_N": null,
+      "next": "Paired independent tracer mass and sample IDs.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-BIOMASS-FUEL",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/22342582/",
+      "rights": "Author abstract citation-only",
+      "reference": "Roy et al 2012 DOI10.1016/j.biortech.2012.01.094",
+      "model_cost_JPY_L": [
+        84.9,
+        144.3
+      ],
+      "conditional_max_min_ratio": 1.6996466431095407,
+      "actual_finished_fuel": null,
+      "next": "Matched finished gasoline/diesel LCA product evidence.",
+      "qualified_actual": null
+    },
+    {
+      "lane": "PG-FOOD",
+      "source": "https://www.academia.edu/86546090/Photosynthate_partitioning_into_leaf_starch_as_affected_by_daily_photosynthetic_period_duration_in_six_species",
+      "rights": "1980 publisher copyright citation-only",
+      "reference": "Chatterton Silvius Table2 p143",
+      "Pangola_short_leaf": [
+        18,
+        45.8
+      ],
+      "spinach_short_leaf": [
+        4.8,
+        25.3
+      ],
+      "conditional_gaps": [
+        13.2,
+        20.5
+      ],
+      "distinct_context": true,
+      "isolated_starch_mass": null,
+      "food_clearance": null,
+      "next": "Native paired fresh/dry isolated starch and exact KEBS permit; no outreach.",
+      "qualified_actual": null
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 # Pangola-Grass Research Changelog
 
+## 2027-01-02 ICT R303
+- CORE distinct aid event; AIR duration denominator; FUEL historical cost spread; FOOD spinach leaf comparator; CARBON SUT general charcoal/biomass matrix and exact accreditation scope held. [Core](datasets/pg-core-r303-chorakhe-aid-scope.json), [special](datasets/pg-r303-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r303-sut-char-matrix-accreditation-scope.json). No actual endpoints.
+
 ## 2027-01-02 ICT R302
 - CORE mixed denominator; AIR ratio reversal; FUEL historical sensitivity; FOOD ratio bounds; CARBON alternative SUT CHNS/O budget, no automatic substitution. [Core](datasets/pg-core-r302-krachan-mixed-animal-scope.json), [special](datasets/pg-r302-mandatory-lane-evidence.json), [additive](datasets/pg-carbon-r302-sut-elemental-tariff-alternative.json). No actual endpoints.
 
